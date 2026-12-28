@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CyberPlayground]] - concept - veilles/veille-ia-sec-2026-12-22-t2.md
-- [[Veille Sécurité IA 2026-12-22  Détection de vulnérabilités par IA]] - document - veilles/veille-ia-sec-2026-12-22-t2.md
+- [[AlphaProof Code]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
+- [[libsignal]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

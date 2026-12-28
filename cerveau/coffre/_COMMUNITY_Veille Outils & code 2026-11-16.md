@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[António Guterres]] - concept - feuilletons/f-0043.md
-- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
-- [[ONU]] - concept - dossiers/2026-11-24-1.md
-- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
+- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Trump Administration]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
-- [[António Guterres]] - degree 4, connects to 1 community
-- [[ONU]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
+- [[My Channel]] - degree 2, connects to 1 community

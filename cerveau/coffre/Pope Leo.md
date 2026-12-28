@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t3.md"
 type: "code"
-community: "Pope Leo"
+community: "Morningstar"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Pope_Leo
+  - community/Morningstar
 ---
 
 # Pope Leo
 
-#graphify/code #graphify/EXTRACTED #community/Pope_Leo
+#graphify/code #graphify/EXTRACTED #community/Morningstar

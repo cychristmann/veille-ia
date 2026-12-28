@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
+source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
 type: "concept"
-community: "DeepMind"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/NSA
 ---
 
 # NSA
@@ -32,4 +32,4 @@ tags:
 - [[Veille États-Unis 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/NSA

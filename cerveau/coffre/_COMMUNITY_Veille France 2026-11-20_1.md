@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille France 2026-11-20
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[DPC Ireland]] - concept - dossiers/2026-12-08-3.md
+- [[Emi]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[TikTok]] - code - dossiers/2026-12-08-3.md
+- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Veille France 2026-11-20]] - document - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[Zevra]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
+- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_AI Security_1]]
 
 ## Top bridge nodes
-- [[Centres antipoison]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-20]] - degree 9, connects to 6 communities
+- [[DPC Ireland]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t6.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Veille Chine 2026-11-21 : Modèles, agents et logiciels IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA
 ---
 
 # Veille États-Unis 2026-12-23
@@ -33,4 +33,4 @@ tags:
 - [[Trump says, 'We'll see' when asked if he will sign AI chips export control bill]] - `references` [EXTRACTED]
 - [[Who Decides What A.I. Music Is]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA

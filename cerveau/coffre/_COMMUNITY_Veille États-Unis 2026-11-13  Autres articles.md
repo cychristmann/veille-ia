@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-13  Autres articles]] - document - veilles/veille-ia-us-2026-11-13-t5.md
+- [[Feuilleton OpenAI poursuit Apple]] - document - feuilletons/f-0051.md
 
 ## Live Query (requires Dataview plugin)
 

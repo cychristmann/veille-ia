@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS AgentCore]] - concept - veilles/veille-ia-dev-2026-12-03-t4.md
-- [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - document - veilles/veille-ia-dev-2026-12-03-t4.md
+- [[Alexis Duquenoy]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Odile AI]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

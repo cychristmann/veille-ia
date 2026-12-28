@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-13 (T5)"
+community: "SCMP Tech"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-13_T5
+  - community/SCMP_Tech
 ---
 
 # GPT-4o
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Kumma (AI Toy)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5
+#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech

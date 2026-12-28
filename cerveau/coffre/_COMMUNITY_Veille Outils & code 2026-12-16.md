@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Veille Outils & code 2026-12-16
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Alexander Belfiore]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[Bad Times AI]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
-- [[CaLLM Edge]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
-- [[Chroma]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
-- [[Coder Workspaces]] - concept - veilles/veille-ia-dev-2026-12-16-t5.md
-- [[Factory Workstreams]] - concept - veilles/veille-ia-dev-2026-12-16-t5.md
-- [[Galileo]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
-- [[Harbor]] - code - veilles/veille-ia-dev-2026-12-17-t4.md
-- [[Joe Belfiore]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[LongCat-2.5]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[NVIDIA Kumo-Labs Tabular Model]] - concept - veilles/veille-ia-dev-2026-12-16-t1.md
-- [[Terminal Bench]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Veille Outils & code 2026-12-16]] - document - veilles/veille-ia-dev-2026-12-16-t5.md
+- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
+- [[Alkaidsemi Technologies Corp.]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Aperia International]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[AppFolio]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[CVA Innovation]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Ecer.com]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Equinix]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Kunlun New Energy]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
+- [[Pékin]] - concept - dossiers/2026-11-12-1.md
+- [[Veille États-Unis 2026-12-28]] - document - veilles/veille-ia-us-2026-12-28-t3.md
+- [[XTX Technology Inc.]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Youibot]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,18 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-11  Accélération et productivité IA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Ascend_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_China]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-16]] - degree 15, connects to 6 communities
-- [[Harbor]] - degree 3, connects to 1 community
-- [[LongCat-2.5]] - degree 3, connects to 1 community
-- [[Joe Belfiore]] - degree 2, connects to 1 community
+- [[Megaspeed]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-12-28]] - degree 12, connects to 2 communities
+- [[Alice Huang]] - degree 3, connects to 1 community

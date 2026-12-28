@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Anaconda]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Fiorano]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Upwind]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Veille Sécurité IA 2026-12-20  Défenses]] - document - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[National Computer Virus Emergency Response Center (CVERC)]] - concept - veilles/veille-ia-cn-2026-12-28-t3.md
+- [[Trojan targeting AI development environments on Windows]] - concept - veilles/veille-ia-cn-2026-12-28-t3.md
+- [[Veille Chine 2026-12-28  Industrie et marché]] - document - veilles/veille-ia-cn-2026-12-28-t2.md
+- [[Veille Chine 2026-12-28  Sécurité et risques]] - document - veilles/veille-ia-cn-2026-12-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

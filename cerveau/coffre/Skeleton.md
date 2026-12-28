@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Gusto"
+community: "Veille Outils & code 2026-12-17 : Sécurité et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gusto
+  - community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
 ---
 
 # Skeleton
 
-#graphify/concept #graphify/EXTRACTED #community/Gusto
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance

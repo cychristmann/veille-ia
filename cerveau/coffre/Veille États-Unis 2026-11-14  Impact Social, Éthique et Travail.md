@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-23 : Applications et usages sectoriels"
+community: "Veille Chine 2026-11-30 : Applications sectorielles de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-23__Applications_et_usages_sectoriels
+  - community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
 ---
 
 # Veille États-Unis 2026-11-14 : Impact Social, Éthique et Travail
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-23__Applications_et_usages_sectoriels
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA

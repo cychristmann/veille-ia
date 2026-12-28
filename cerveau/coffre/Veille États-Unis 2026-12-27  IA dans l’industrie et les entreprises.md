@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t2.md"
 type: "document"
-community: "Windows Photos Gallery"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Windows_Photos_Gallery
+  - community/Copilot
 ---
 
 # Veille États-Unis 2026-12-27 : IA dans l’industrie et les entreprises
@@ -15,4 +15,4 @@ tags:
 - [[Cerebras Systems (CBRS)]] - `references` [EXTRACTED]
 - [[Windows Photos Gallery]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Windows_Photos_Gallery
+#graphify/document #graphify/EXTRACTED #community/Copilot

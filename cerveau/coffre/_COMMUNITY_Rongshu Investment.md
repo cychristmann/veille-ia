@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Rongshu Investment]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
-- [[Zhai Jingyong]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
+- [[MoE Lightup]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[OLMoE-1B-7B-0125]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

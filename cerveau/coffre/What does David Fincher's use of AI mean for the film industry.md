@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04"
+community: "Veille Chine 2026-11-15 : Politiques publiques et gouvernance de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Veille_Chine_2026-11-15__Politiques_publiques_et_gouvernance_de_lIA
 ---
 
 # What does David Fincher's use of AI mean for the film industry?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Politiques_publiques_et_gouvernance_de_lIA

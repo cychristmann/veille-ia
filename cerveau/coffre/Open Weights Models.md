@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t2.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Mistral"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Fable_52
+  - community/Mistral
 ---
 
 # Open Weights Models
@@ -14,4 +14,4 @@ tags:
 - [[DeepSeek]] - `conceptually_related_to` [INFERRED]
 - [[Mistral]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Fable_52
+#graphify/concept #graphify/INFERRED #community/Mistral

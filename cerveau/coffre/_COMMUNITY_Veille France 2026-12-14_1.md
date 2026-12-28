@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille France 2026-12-14
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI46]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[CNTXT]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Capgemini]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[JIEC]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Veille France 2026-12-14]] - document - veilles/veille-ia-fr-2026-12-14-t6.md
+- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +22,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-12-14
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-14]] - degree 8, connects to 4 communities

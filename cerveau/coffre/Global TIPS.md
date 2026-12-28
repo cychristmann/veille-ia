@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-21-t3.md"
 type: "concept"
-community: "Feuilleton: Amazon lève 13 milliards de dollars"
+community: "Shield AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+  - community/Shield_AI
 ---
 
 # Global TIPS
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Naru Security]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+#graphify/concept #graphify/EXTRACTED #community/Shield_AI

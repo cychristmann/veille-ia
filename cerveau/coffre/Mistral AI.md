@@ -15,6 +15,8 @@ tags:
 - [[Alliance européenne de l'IA industrielle]] - `conceptually_related_to` [EXTRACTED]
 - [[Arthur Mensch]] - `references` [EXTRACTED]
 - [[BNP Paribas CIB]] - `references` [EXTRACTED]
+- [[Cyberattaque]] - `references` [EXTRACTED]
+- [[Dossier Compromission des sandbox Vibe de Mistral AI]] - `references` [EXTRACTED]
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Feuilleton Mistral AI dévoile deux nouveaux modèles IA]] - `references` [EXTRACTED]
 - [[ICAID]] - `references` [EXTRACTED]
@@ -34,5 +36,8 @@ tags:
 - [[Veille France 2026-12-15  Financement, investissements et marché]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-18  Industrie & Applications Business]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-27  Recherche, langage et impacts sociétaux de l’IA]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-28]] - `references` [EXTRACTED]
+- [[Vibe]] - `references` [EXTRACTED]
+- [[Vibe Coding Sandbox]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Mistral_AI

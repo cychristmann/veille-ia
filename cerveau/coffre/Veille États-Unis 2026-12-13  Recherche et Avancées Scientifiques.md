@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t5.md"
 type: "document"
-community: "CVE-2026-140097"
+community: "Devin"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2026-140097
+  - community/Devin
 ---
 
 # Veille États-Unis 2026-12-13 : Recherche et Avancées Scientifiques
@@ -16,4 +16,4 @@ tags:
 - [[LLM Training]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/document #graphify/EXTRACTED #community/Devin

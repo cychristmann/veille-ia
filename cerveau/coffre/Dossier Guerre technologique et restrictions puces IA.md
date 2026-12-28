@@ -11,9 +11,9 @@ tags:
 # Dossier: Guerre technologique et restrictions puces IA
 
 ## Connections
+- [[Export Controls Modernization Act]] - `references` [EXTRACTED]
 - [[Linformatique.org]] - `cites` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
-- [[S.6088]] - `references` [EXTRACTED]
 - [[miamiherald.com]] - `cites` [EXTRACTED]
 - [[sixactualites.fr]] - `cites` [EXTRACTED]
 

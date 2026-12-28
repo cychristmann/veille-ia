@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-16-t3.md"
 type: "document"
-community: "CVE-2025-3248"
+community: "AWS credsd daemon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CVE-2025-3248
+  - community/AWS_credsd_daemon
 ---
 
 # Veille États-Unis 2026-11-16 : Éducation, formation et environnement professionnel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Deploying AI into Workplaces What Leaders Need to Know]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CVE-2025-3248
+#graphify/document #graphify/EXTRACTED #community/AWS_credsd_daemon

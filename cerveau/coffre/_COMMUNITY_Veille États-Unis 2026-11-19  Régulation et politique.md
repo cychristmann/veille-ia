@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Veille États-Unis 2026-11-19 : Régulation et politique
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[BlackRock]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Larry Fink]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[South Korean Financial Watchdog]] - concept - veilles/veille-ia-us-2026-11-19-t2.md
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - document - veilles/veille-ia-us-2026-11-19-t2.md
+- [[Blood Browser]] - concept - veilles/veille-ia-dev-2026-12-27-t4.md
+- [[CVE-2026-81735]] - concept - veilles/veille-ia-dev-2026-12-27-t4.md
+- [[Manus AI Browser Operator]] - concept - veilles/veille-ia-dev-2026-12-27-t4.md
+- [[Tedcub]] - concept - veilles/veille-ia-dev-2026-12-27-t4.md
+- [[UI-TARS-desktop]] - concept - veilles/veille-ia-dev-2026-12-27-t4.md
+- [[Veille Outils & code 2026-12-27 (T4)]] - document - veilles/veille-ia-dev-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Synapse Medicine]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-19  Régulation et politique]] - degree 4, connects to 2 communities
+- [[Veille Outils & code 2026-12-27 (T4)]] - degree 6, connects to 2 communities

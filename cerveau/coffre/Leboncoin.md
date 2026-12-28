@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Apple Watch"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple_Watch
+  - community/ICAID
 ---
 
 # Leboncoin
@@ -15,4 +15,4 @@ tags:
 - [[Dots]] - `references` [EXTRACTED]
 - [[Muse]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple_Watch
+#graphify/concept #graphify/EXTRACTED #community/ICAID

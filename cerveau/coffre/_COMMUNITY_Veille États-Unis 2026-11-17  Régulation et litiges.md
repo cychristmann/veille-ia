@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Airtable]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Replit Agent]] - code - veilles/veille-ia-dev-2026-12-04-t1.md
 
 ## Live Query (requires Dataview plugin)
 

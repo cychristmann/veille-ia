@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0098.md"
 type: "concept"
-community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
+community: "Veille États-Unis 2026-12-24 : Régulation et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+  - community/Veille_États-Unis_2026-12-24__Régulation_et_politique
 ---
 
 # AI Air Traffic Control System
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[FAA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-24__Régulation_et_politique

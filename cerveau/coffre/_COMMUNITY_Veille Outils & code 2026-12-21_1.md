@@ -1,19 +1,26 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Veille Outils & code 2026-12-21
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[1Password]] - concept - veilles/veille-ia-dev-2026-12-21-t5.md
-- [[Hermes Agent]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
-- [[INTELLECT-4]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
-- [[OpenPhysics-Bench]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
-- [[Ory]] - concept - veilles/veille-ia-dev-2026-12-21-t5.md
-- [[Veille Outils & code 2026-12-21]] - document - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[BigQuery Graph]] - concept - veilles/veille-ia-dev-2026-12-25-t3.md
+- [[Colossal-AI]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
+- [[Google Cloud AI Stack]] - concept - veilles/veille-ia-dev-2026-12-25-t3.md
+- [[MCP Observability]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[OpenAI Codex Micro Keyboard]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[Qwen Audio 3.1]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
+- [[Railway Express]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[TestMu AI Agent Assurance]] - concept - veilles/veille-ia-dev-2026-12-25-t3.md
+- [[Veille Outils & code 2026-12-25 (T3)]] - document - veilles/veille-ia-dev-2026-12-25-t3.md
+- [[Veille Outils & code 2026-12-25 (T4)]] - document - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[Veille Outils & code 2026-12-26 (T3)]] - document - veilles/veille-ia-dev-2026-12-26-t3.md
+- [[n8n Werk]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[vgpu]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Ascend_2]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
 - 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Gemini Helium]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-22 (T3)]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-21]] - degree 11, connects to 6 communities
+- [[Veille Outils & code 2026-12-25 (T3)]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-12-26 (T3)]] - degree 5, connects to 1 community
+- [[Colossal-AI]] - degree 2, connects to 1 community
+- [[BigQuery Graph]] - degree 2, connects to 1 community

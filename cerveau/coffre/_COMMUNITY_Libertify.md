@@ -27,9 +27,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
 
 ## Top bridge nodes
 - [[Ubisoft]] - degree 5, connects to 2 communities

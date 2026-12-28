@@ -1,21 +1,28 @@
 ---
 type: community
-members: 8
+members: 15
 ---
 
 # Veille France 2026-12-04
 
-**Members:** 8 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Doctolib]] - code - dossiers/2026-12-24-3.md
-- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t5.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Devin]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04]] - degree 17, connects to 9 communities
-- [[Doctolib]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
+- [[Mozilla]] - degree 3, connects to 1 community
+- [[ZAYA1.5 Diffusion]] - degree 2, connects to 1 community

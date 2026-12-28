@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-20"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-20
+  - community/NSA
 ---
 
 # Cryptography
@@ -18,4 +18,4 @@ tags:
 - [[NSA]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20
+#graphify/concept #graphify/EXTRACTED #community/NSA

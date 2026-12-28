@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-21-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29 : Autres articles"
+community: "Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Autres_articles
+  - community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
 ---
 
 # Comité de Bâle
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque

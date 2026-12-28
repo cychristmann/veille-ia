@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Formal Verification
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Bioengineer.org]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Help Net Security]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Jalopnik]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Korea Biomedical Review]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Oncodaily]] - concept - veilles/veille-ia-us-2026-11-08-t3.md
-- [[South China Morning Post]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Guardian (IA)]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[The Japan Times]] - concept - veilles/veille-ia-us-2026-11-17-t4.md
-- [[Veille États-Unis 2026-11-08  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-08-t3.md
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-17-t4.md
+- [[Barclays Research]] - concept - dossiers/2026-11-13-2.md
+- [[Blue Origin]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
+- [[CESE]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
+- [[Chinese Robotics Industry]] - concept - dossiers/2026-11-13-2.md
+- [[Hyperscalers]] - concept - veilles/veille-ia-us-2026-12-08-t2.md
+- [[IAB]] - concept - veilles/veille-ia-fr-2026-12-08-t2.md
+- [[Morgan Stanley]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Naver]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
+- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - document - veilles/veille-ia-fr-2026-11-12-t1.md
+- [[Veille France 2026-12-08  Industrie & Infrastructure]] - document - veilles/veille-ia-fr-2026-12-08-t2.md
+- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - document - veilles/veille-ia-us-2026-12-08-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
+- 4 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-30  Infrastructure et performances techniques]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - degree 7, connects to 1 community
-- [[Veille États-Unis 2026-11-08  Applications sectorielles]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-08  Industrie & Infrastructure]] - degree 8, connects to 4 communities
+- [[Veille France 2026-11-12  Marchés financiers et investissements IA]] - degree 6, connects to 4 communities
+- [[Morgan Stanley]] - degree 5, connects to 1 community
+- [[Veille États-Unis 2026-12-08  Marchés financiers et investissement]] - degree 3, connects to 1 community
+- [[Naver]] - degree 2, connects to 1 community

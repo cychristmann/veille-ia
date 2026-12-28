@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t7.md"
 type: "document"
-community: "Cursor"
+community: "HomeView"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/HomeView
 ---
 
 # Veille États-Unis 2026-11-21 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[MONAI Label]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/HomeView

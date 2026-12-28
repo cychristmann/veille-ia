@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "Veille Outils & code 2026-11-24 (T4)"
+community: "AMD"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T4
+  - community/AMD
 ---
 
 # Dossier: Escalade des cyberattaques assistées par IA
@@ -19,4 +19,4 @@ tags:
 - [[Trump Federal Cybersecurity Memorandum]] - `references` [EXTRACTED]
 - [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4
+#graphify/document #graphify/EXTRACTED #community/AMD

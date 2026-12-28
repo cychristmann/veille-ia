@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t4.md"
 type: "concept"
-community: "ANSSI"
+community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ANSSI
+  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 ---
 
 # AWS AgentCore
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ANSSI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA

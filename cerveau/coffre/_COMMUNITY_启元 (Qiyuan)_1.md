@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[PLC Malware]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
-- [[Qi Xiangdong]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
-- [[Salon Community]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
-- [[Veille Chine 2026-12-10  Sécurité, éthique et risques]] - document - veilles/veille-ia-cn-2026-12-10-t5.md
+- [[ALC01]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[启元 (Qiyuan)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[西湖大学 (Westlake University)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[阿里巴巴达摩院 (Alibaba DAMO Academy)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

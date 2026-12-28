@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t3.md"
 type: "concept"
-community: "AI Agent Risk and Misbehavior"
+community: "Macy's"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Agent_Risk_and_Misbehavior
+  - community/Macys
 ---
 
 # Macy's
@@ -14,4 +14,4 @@ tags:
 - [[Alilo Smart AI Bunny]] - `references` [EXTRACTED]
 - [[Contixo Pixie Paw Plush Cat]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Agent_Risk_and_Misbehavior
+#graphify/concept #graphify/EXTRACTED #community/Macys

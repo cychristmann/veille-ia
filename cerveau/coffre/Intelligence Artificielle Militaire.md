@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0078.md"
 type: "concept"
-community: "DeepSeek"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_France_2026-12-11
 ---
 
 # Intelligence Artificielle Militaire
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - `references` [EXTRACTED]
 - [[Mirage 2000]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

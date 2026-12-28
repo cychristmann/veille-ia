@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Veille France 2026-12-13
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Feuilleton Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque]] - document - feuilletons/f-0006.md
+- [[ArkiaSuite]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[GS Informatique]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[Nuvacore]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[Veille France 2026-12-13]] - document - veilles/veille-ia-fr-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,16 @@ members: 1
 TABLE source_file, type FROM #community/Veille_France_2026-12-13
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-11  Marchés et investissements]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Zscaler]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-13]] - degree 8, connects to 6 communities
+- [[Nuvacore]] - degree 2, connects to 1 community

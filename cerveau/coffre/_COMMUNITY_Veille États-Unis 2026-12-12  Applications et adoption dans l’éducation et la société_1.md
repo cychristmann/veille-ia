@@ -1,19 +1,27 @@
 ---
 type: community
-members: 6
+members: 14
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
 
-**Members:** 6 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[CNBC]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
-- [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[San Francisco Unified School District]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
-- [[USA Today]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
-- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - document - veilles/veille-ia-us-2026-12-12-t3.md
-- [[Westborough Public Schools]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +29,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Autres articles]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - degree 6, connects to 2 communities
-- [[CNBC]] - degree 3, connects to 1 community

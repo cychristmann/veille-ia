@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-16"
+community: "Model Context Protocol"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-16
+  - community/Model_Context_Protocol
 ---
 
 # Veille États-Unis 2026-12-03
@@ -34,4 +34,4 @@ tags:
 - [[UNESCO]] - `cites` [EXTRACTED]
 - [[Zeta Global]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol

@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # HomeView
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[HomeView]] - concept - veilles/veille-ia-cn-2026-12-25-t5.md
-- [[Hunyuan AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Rabbit OS3]] - concept - veilles/veille-ia-cn-2026-12-25-t5.md
-- [[Rabbit R1]] - concept - veilles/veille-ia-cn-2026-12-25-t5.md
-- [[Veille Chine 2026-11-15  Autres articles]] - document - veilles/veille-ia-cn-2026-11-15-t7.md
-- [[Veille Chine 2026-12-25]] - document - veilles/veille-ia-cn-2026-12-25-t5.md
-- [[Xiaopeng G9]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
+- [[Alessandro Masullo]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
+- [[Levent Alpöge]] - concept - veilles/veille-ia-fr-2026-12-20-t4.md
+- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Maple]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Nifty 50]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Ravi Vakil]] - code - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Riemann Hypothesis]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Veille France 2026-11-22  Marchés et finance]] - document - veilles/veille-ia-fr-2026-11-22-t5.md
+- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
+- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
+- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Siri]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_2]]
+- 1 edge to [[_COMMUNITY_METR]]
 
 ## Top bridge nodes
-- [[HomeView]] - degree 4, connects to 2 communities
-- [[Veille Chine 2026-11-15  Autres articles]] - degree 4, connects to 2 communities
-- [[Hunyuan AI]] - degree 2, connects to 1 community
+- [[Riemann Hypothesis]] - degree 11, connects to 7 communities
+- [[Levent Alpöge]] - degree 12, connects to 5 communities
+- [[Veille France 2026-11-22  Marchés et finance]] - degree 6, connects to 1 community

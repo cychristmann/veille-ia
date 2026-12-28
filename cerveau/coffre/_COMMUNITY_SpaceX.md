@@ -1,54 +1,44 @@
 ---
 type: community
-members: 41
+members: 31
 ---
 
 # SpaceX
 
-**Members:** 41 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[AI computing campuses]] - code - veilles/veille-ia-us-2026-11-13-t1.md
-- [[AT&T]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
-- [[Ayar Labs]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Broadcom]] - concept - dossiers/2026-12-17-2.md
-- [[Epochal]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[FCC]] - concept - feuilletons/f-0015.md
-- [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - document - feuilletons/f-0060.md
-- [[Feuilleton SpaceX déploie un million de satellites dédiés à l'IA en orbite]] - document - feuilletons/f-0015.md
-- [[Feuilleton SpaceX développe sa propre puce d'IA avec Broadcom]] - document - feuilletons/f-0090.md
-- [[Higgsfield]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
-- [[Kessel]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Kyber Galaxy]] - concept - dossiers/2026-12-01-3.md
-- [[MediaTek]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Meijie Hezi (Media Box)]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
-- [[NVIDIA Space Computing Platform]] - concept - dossiers/2026-12-01-3.md
-- [[Nvidia Rubin GPU]] - concept - dossiers/2026-12-01-3.md
-- [[Nvidia Vera CPU]] - concept - dossiers/2026-12-01-3.md
-- [[Open Secure AI Alliance]] - concept - dossiers/2026-11-18-2.md
-- [[Project Starmind]] - concept - dossiers/2026-11-26-3.md
-- [[Projet Kessel]] - concept - veilles/veille-ia-fr-2026-11-12-t1.md
-- [[Rivian]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
-- [[SpaceX]] - concept - veilles/veille-ia-cn-2026-11-21-t1.md
-- [[SpaceXAI]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Starmind]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Starmind Initiative]] - concept - dossiers/2026-12-01-3.md
-- [[Starmind Project]] - concept - veilles/veille-ia-fr-2026-11-13-t1.md
-- [[Starship]] - concept - dossiers/2026-11-13-3.md
-- [[TSMC]] - concept - feuilletons/f-0001.md
-- [[The Verge]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Time Portal]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
-- [[TrustHouse.AI]] - concept - veilles/veille-ia-us-2026-12-12-t5.md
-- [[Veille Chine 2026-11-20  Éducation & Médias]] - document - veilles/veille-ia-cn-2026-11-20-t6.md
-- [[Veille France 2026-11-26 (T1)]] - document - veilles/veille-ia-fr-2026-11-26-t1.md
-- [[Veille Outils & code 2026-12-03 T8]] - document - veilles/veille-ia-dev-2026-12-03-t8.md
-- [[Veille États-Unis 2026-11-11  Autres articles]] - document - veilles/veille-ia-us-2026-11-11-t6.md
-- [[Veille États-Unis 2026-11-20  Marché et finance de l'IA]] - document - veilles/veille-ia-us-2026-11-20-t1.md
-- [[Veille États-Unis 2026-12-12]] - document - veilles/veille-ia-us-2026-12-12-t5.md
-- [[Veille États-Unis 2026-12-17]] - document - veilles/veille-ia-us-2026-12-17-t3.md
-- [[Vera]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Viasat]] - concept - dossiers/2026-11-26-3.md
-- [[WireGuard]] - concept - veilles/veille-ia-dev-2026-12-03-t8.md
+- [[Agentic Commerce Protocol]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
+- [[Amex]] - code - feuilletons/f-0019.md
+- [[Andreessen Horowitz (a16z)]] - concept - veilles/veille-ia-cn-2026-12-20-t6.md
+- [[Anne Josiane Kouam]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Charts of the Break Fresh Data On Paid Consumer AI]] - document - veilles/veille-ia-cn-2026-12-20-t6.md
+- [[ChatGPT]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
+- [[Gemini Live]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
+- [[IA agentique  de l'artisanat du code à l'industrialisation souveraine]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[IA dans les médias, création et droit]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Lumo (Proton)]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Minor Hotels]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Mustafa Suleyman]] - concept - veilles/veille-ia-cn-2026-12-20-t4.md
+- [[Prime Video]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Prusa MCP]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Prusa Research]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Rozz Games]] - concept - veilles/veille-ia-cn-2026-12-21-t6.md
+- [[Samsung QuickStar]] - concept - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Shangguan News]] - concept - veilles/veille-ia-cn-2026-12-20-t1.md
+- [[Sina News]] - concept - veilles/veille-ia-cn-2026-12-20-t1.md
+- [[Stripe]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
+- [[UPLIKE]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
+- [[Veille Chine 2026-12-20]] - document - veilles/veille-ia-cn-2026-12-20-t6.md
+- [[Veille Chine 2026-12-20  Applications et produits IA]] - document - veilles/veille-ia-cn-2026-12-20-t4.md
+- [[Veille Chine 2026-12-21  Autres articles]] - document - veilles/veille-ia-cn-2026-12-21-t6.md
+- [[Veille France 2026-11-28  Médias, création et droit]] - document - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Veille France 2026-11-30  Usages sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-11-30-t4.md
+- [[Veille France 2026-12-10  IA et économiefinance]] - document - veilles/veille-ia-fr-2026-12-10-t3.md
+- [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - document - veilles/veille-ia-dev-2026-11-24-t2.md
+- [[Veille Outils & code 2026-12-18 (t5)]] - document - veilles/veille-ia-dev-2026-12-18-t5.md
+- [[Wang Yi]] - concept - veilles/veille-ia-cn-2026-12-20-t1.md
+- [[Éthique et risques de l'IA]] - concept - veilles/veille-ia-cn-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,40 +48,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_NVIDIA]]
-- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 3 edges to [[_COMMUNITY_Elon Musk]]
-- 3 edges to [[_COMMUNITY_Veille Chine 2026-12-15_1]]
-- 3 edges to [[_COMMUNITY_Cursor_2]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 2 edges to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Trump Administration]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Ascend_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 6 edges to [[_COMMUNITY_ICAID]]
+- 4 edges to [[_COMMUNITY_Claude]]
+- 4 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 2 edges to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Gemma 4]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_RTX Spark]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-22  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_AI Governance_1]]
 
 ## Top bridge nodes
-- [[SpaceX]] - degree 47, connects to 18 communities
-- [[Broadcom]] - degree 11, connects to 6 communities
-- [[TSMC]] - degree 7, connects to 3 communities
-- [[Veille États-Unis 2026-12-12]] - degree 7, connects to 3 communities
-- [[Epochal]] - degree 4, connects to 3 communities
+- [[ChatGPT]] - degree 41, connects to 22 communities
+- [[Mustafa Suleyman]] - degree 5, connects to 3 communities
+- [[Veille Chine 2026-12-20  Applications et produits IA]] - degree 5, connects to 3 communities
+- [[Veille Chine 2026-12-20]] - degree 7, connects to 2 communities
+- [[Veille Outils & code 2026-12-18 (t5)]] - degree 4, connects to 2 communities

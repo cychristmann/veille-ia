@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Traficom (Finland)
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[AI Safety]] - concept - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 

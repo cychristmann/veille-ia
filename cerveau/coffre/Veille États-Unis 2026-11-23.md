@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "document"
-community: "Ant"
+community: "Veille Chine 2026-12-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ant
+  - community/Veille_Chine_2026-12-12
 ---
 
 # Veille États-Unis 2026-11-23
@@ -16,4 +16,4 @@ tags:
 - [[Visa Crypto Labs]] - `references` [EXTRACTED]
 - [[Xalgorix]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ant
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-12

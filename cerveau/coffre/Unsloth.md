@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "AMD"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/AMD
+  - community/AI_Agents
 ---
 
 # Unsloth
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AMD]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/AMD
+#graphify/concept #graphify/INFERRED #community/AI_Agents

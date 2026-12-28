@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t1.md"
 type: "concept"
-community: "Baidu"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Veille_France_2026-11-25
 ---
 
 # teamai-cli
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-29 Agents et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Baidu
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

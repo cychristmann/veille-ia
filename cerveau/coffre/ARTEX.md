@@ -60,6 +60,7 @@ tags:
 - [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-25 T2]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-26 (T2)]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-28  Sécurité et cyber‑menaces liées à l’IA]] - `references` [EXTRACTED]
 - [[美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 攻击]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ARTEX

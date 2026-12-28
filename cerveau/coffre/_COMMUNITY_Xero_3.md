@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Sécurité IA 2026-12-27  Incidents et perspectives IA]] - document - veilles/veille-ia-sec-2026-12-27-t4.md
+- [[La percée de 2026 les mathématiques à l’ère de l’IA]] - document - veilles/veille-ia-fr-2026-12-18-t5.md
 
 ## Live Query (requires Dataview plugin)
 

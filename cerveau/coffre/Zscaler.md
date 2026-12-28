@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t6.md"
 type: "code"
-community: "Veille Outils & code 2026-12-04"
+community: "Zscaler"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Zscaler
 ---
 
 # Zscaler
@@ -18,4 +18,4 @@ tags:
 - [[Shadow AI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Sécurité et menaces]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/code #graphify/EXTRACTED #community/Zscaler

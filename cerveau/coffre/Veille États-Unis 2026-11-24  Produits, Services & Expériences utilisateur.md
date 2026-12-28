@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "document"
-community: "États-Unis"
+community: "ABB"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/États-Unis
+  - community/ABB
 ---
 
 # Veille États-Unis 2026-11-24 : Produits, Services & Expériences utilisateur
@@ -14,4 +14,4 @@ tags:
 - [[ABB]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/États-Unis
+#graphify/document #graphify/EXTRACTED #community/ABB

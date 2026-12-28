@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[ZTE]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Blacklight Science]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Generali]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[Général Philippe Suhr]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
+- [[HypAIRion]] - concept - dossiers/2026-12-10-3.md
+- [[Ministère des Forces armées]] - concept - dossiers/2026-12-10-3.md
+- [[Mirage 2000D]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Projet HypAIRion]] - concept - veilles/veille-ia-fr-2026-12-19-t5.md
+- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Toobit]] - concept - veilles/veille-ia-fr-2026-12-17-t2.md
+- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-17  Industrie et financement]] - document - veilles/veille-ia-fr-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
 
 ## Top bridge nodes
-- [[SeedRealtime 1.0]] - degree 4, connects to 1 community
-- [[RISC-V]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-17  Industrie et financement]] - degree 10, connects to 6 communities
+- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community

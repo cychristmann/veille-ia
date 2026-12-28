@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # DeepSeek
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI Chips]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
-- [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
-- [[Gemma 4]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[GitLab Duo Agent Platform]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
-- [[Groundhog-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
-- [[LiteRT]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
-- [[Veille Outils & code 2026-12-19 T3]] - document - veilles/veille-ia-dev-2026-12-19-t3.md
+- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Australie]] - code - feuilletons/f-0030.md
+- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
+- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
+- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
+- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
+- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Reuters]] - document - dossiers/2026-12-15-1.md
+- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
+- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Ollama]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_China]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-22  Applications sectorielles]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_SCMP Tech_1]]
+- 1 edge to [[_COMMUNITY_Filiale OpenAI Chine]]
 
 ## Top bridge nodes
-- [[Gemma 4]] - degree 6, connects to 2 communities
-- [[EUV Lithography]] - degree 2, connects to 1 community
+- [[Reuters]] - degree 7, connects to 4 communities
+- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
+- [[The Korea Herald]] - degree 2, connects to 1 community

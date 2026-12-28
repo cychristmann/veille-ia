@@ -1,35 +1,29 @@
 ---
 type: community
-members: 22
+members: 16
 ---
 
 # DeepMind
 
-**Members:** 22 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Azerbaïdjan]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
-- [[CIRG]] - concept - dossiers/2026-12-12-2.md
-- [[CISA]] - concept - dossiers/2026-12-03-1.md
-- [[CNSA 2.0]] - concept - dossiers/2026-12-06-1.md
-- [[Cryptographie post-quantique]] - concept - feuilletons/f-0067.md
-- [[Dossier NSA restrictions on AI-powered cryptography]] - document - dossiers/2026-12-07-1.md
-- [[Dossier Pression de la NSA pour la cryptographie post-quantique]] - document - dossiers/2026-12-03-1.md
-- [[Failles cryptographiques]] - concept - feuilletons/f-0067.md
-- [[Free]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[IA et Cybersécurité]] - concept - veilles/veille-ia-fr-2026-12-05-t3.md
-- [[Interdiction UE des deepfakes sexuels]] - concept - veilles/veille-ia-fr-2026-12-03-t2.md
-- [[NSA]] - concept - veilles/veille-ia-fr-2026-12-04-t5.md
-- [[National Cyber Security Centre (NCSC)]] - concept - dossiers/2026-12-03-1.md
-- [[ONCD]] - concept - dossiers/2026-12-12-2.md
-- [[Office of the National Cyber Director]] - concept - dossiers/2026-12-03-1.md
-- [[Post-Quantum Cryptography]] - concept - dossiers/2026-12-07-1.md
-- [[RSA 2048 bits]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
-- [[Traficom (Finlande)]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Veille France 2026-12-03  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-03-t2.md
-- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - document - veilles/veille-ia-fr-2026-12-04-t2.md
-- [[Veille France 2026-12-05  IA et sécurité  cryptographie]] - document - veilles/veille-ia-fr-2026-12-05-t3.md
-- [[Wired]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
+- [[AI Security and Ethics Concerns]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Carbon]] - concept - dossiers/2026-12-28-2.md
+- [[CellGemma]] - code - veilles/veille-ia-dev-2026-12-09-t5.md
+- [[DeepMind]] - concept - feuilletons/f-0010.md
+- [[Dossier L'auto-amélioration chez DeepMind]] - document - dossiers/2026-11-29-1.md
+- [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - document - feuilletons/f-0054.md
+- [[Frontier Safety Framework]] - concept - dossiers/2026-12-22-3.md
+- [[Neon]] - concept - dossiers/2026-12-13-3.md
+- [[Politique d'utilisation interdite de l'IA générative]] - document - dossiers/2026-12-28-2.md
+- [[Recursive Self-Improvement (RSI)]] - concept - dossiers/2026-11-29-1.md
+- [[Shane Legg]] - concept - dossiers/2026-11-29-1.md
+- [[Stanford HAI]] - concept - dossiers/2026-12-22-3.md
+- [[USC]] - concept - veilles/veille-ia-us-2026-11-25-t3.md
+- [[Veille États-Unis 2026-11-11]] - document - veilles/veille-ia-us-2026-11-11-t4.md
+- [[Veille États-Unis 2026-11-25 (T3)]] - document - veilles/veille-ia-us-2026-11-25-t3.md
+- [[Veille États-Unis 2026-12-06  Autres articles]] - document - veilles/veille-ia-us-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,26 +33,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 5 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Trump Administration]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-20]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_DOJ]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
-- 1 edge to [[_COMMUNITY_ANSSI_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société]]
+- 3 edges to [[_COMMUNITY_Gemini]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Shirudo]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Epic Games_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
+- 1 edge to [[_COMMUNITY_METR]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-08  Innovation technologique et standards]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 
 ## Top bridge nodes
-- [[NSA]] - degree 20, connects to 8 communities
-- [[Post-Quantum Cryptography]] - degree 9, connects to 4 communities
-- [[Cryptographie post-quantique]] - degree 9, connects to 3 communities
-- [[CISA]] - degree 7, connects to 3 communities
-- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - degree 7, connects to 2 communities
+- [[DeepMind]] - degree 27, connects to 14 communities
+- [[Recursive Self-Improvement (RSI)]] - degree 4, connects to 2 communities
+- [[Neon]] - degree 3, connects to 1 community
+- [[Politique d'utilisation interdite de l'IA générative]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-11]] - degree 2, connects to 1 community

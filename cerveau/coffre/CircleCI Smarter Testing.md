@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t5.md"
 type: "concept"
-community: "IA militaire"
+community: "Feuilleton : IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_militaire
+  - community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D
 ---
 
 # CircleCI Smarter Testing
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-06  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_militaire
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D

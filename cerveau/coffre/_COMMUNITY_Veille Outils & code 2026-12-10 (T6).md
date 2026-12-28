@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille Outils & code 2026-12-10 (T6)
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Bizmatics Launches PrognoAI Suite]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Build generative AI apps with guardrails users can trust]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Embed security into AI applications from the first commit]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Veille Outils & code 2026-12-10 (T5)]] - document - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Where Rules, TFIDF, and Small Models Still Beat LLMs]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
 
 ## Live Query (requires Dataview plugin)
 

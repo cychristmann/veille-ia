@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Deepfake Risks
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Kyndryl]] - concept - veilles/veille-ia-sec-2026-12-15-t2.md
-- [[Veille Sécurité IA 2026-12-15  Services IA pour systèmes legacy]] - document - veilles/veille-ia-sec-2026-12-15-t2.md
+- [[BigGo Finance]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 

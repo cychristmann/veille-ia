@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-02-t1.md"
 type: "document"
 community: "Cursor"
 tags:

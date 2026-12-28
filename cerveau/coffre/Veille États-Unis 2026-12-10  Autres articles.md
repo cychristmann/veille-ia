@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-11-18 (T2)"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18_T2
+  - community/Veille_France_2026-12-15
 ---
 
 # Veille États-Unis 2026-12-10 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - `references` [EXTRACTED]
 - [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18_T2
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15

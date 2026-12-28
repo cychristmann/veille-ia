@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "12th China Entrepreneur Summit & AI New Entry Point Summit"
+community: "Amazon EC2 P6-B200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/12th_China_Entrepreneur_Summit__AI_New_Entry_Point_Summit
+  - community/Amazon_EC2_P6-B200
 ---
 
 # Amazon EC2 P6-B200
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Odyssey]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/12th_China_Entrepreneur_Summit__AI_New_Entry_Point_Summit
+#graphify/code #graphify/EXTRACTED #community/Amazon_EC2_P6-B200

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "Electronic Arts"
+community: "Ming-Chi Kuo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Electronic_Arts
+  - community/Ming-Chi_Kuo
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/Electronic_Arts
+#graphify/concept #graphify/EXTRACTED #community/Ming-Chi_Kuo

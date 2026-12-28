@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI Bill of Rights]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
+- [[MarkTechPost]] - concept - feuilletons/f-0031.md
 
 ## Live Query (requires Dataview plugin)
 

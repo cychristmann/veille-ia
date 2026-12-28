@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Central South University]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
-- [[Veille Chine 2026-11-19  Recherche et Éthique]] - document - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[AWS Fargate]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Amazon S3]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Deep Insight]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

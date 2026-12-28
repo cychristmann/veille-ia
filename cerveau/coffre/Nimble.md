@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t6.md"
 type: "concept"
-community: "Ollama"
+community: "Windows Photos Gallery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Windows_Photos_Gallery
 ---
 
 # Nimble
@@ -14,4 +14,4 @@ tags:
 - [[Gemma 4]] - `shares_data_with` [EXTRACTED]
 - [[Ollama]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ollama
+#graphify/concept #graphify/EXTRACTED #community/Windows_Photos_Gallery

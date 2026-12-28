@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
 type: "concept"
-community: "Qwen4-35B-A3B"
+community: "Clark Gable"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen4-35B-A3B
+  - community/Clark_Gable
 ---
 
 # ADATA
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B
+#graphify/concept #graphify/EXTRACTED #community/Clark_Gable

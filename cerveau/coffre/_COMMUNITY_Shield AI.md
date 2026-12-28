@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Développement 6G]] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
-- [[Ministère de l'Industrie et des Technologies de l'information (MIIT)]] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
-- [[Politique 'IA +']] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
-- [[Régulation des télécommunications]] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
-- [[Veille Chine 2026-12-26]] - document - veilles/veille-ia-cn-2026-12-26-t7.md
+- [[Global TIPS]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Korea Internet & Security Agency (KISA)]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Naru Security]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Veille Sécurité IA 2026-12-21  Initiatives et soutiens institutionnels]] - document - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[icetana]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +20,3 @@ members: 5
 TABLE source_file, type FROM #community/Shield_AI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-26]] - degree 2, connects to 1 community

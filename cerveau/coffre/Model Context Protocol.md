@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-18-t1.md"
-type: "concept"
+source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
+type: "code"
 community: "Model Context Protocol"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Model_Context_Protocol
 ---
@@ -46,4 +46,4 @@ tags:
 - [[Vercel]] - `references` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol

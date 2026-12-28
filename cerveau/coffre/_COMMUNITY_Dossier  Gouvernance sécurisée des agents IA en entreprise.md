@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Dossier : Gouvernance sécurisée des agents IA en entreprise
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Australie]] - code - feuilletons/f-0030.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Reuters]] - concept - feuilletons/f-0065.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[AI Cheating Prevention]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[AI Phone Comparison 2026]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[AI Rumor Liability]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[CCTV AI Media Innovation]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[China AI Wearables Growth]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[David Baker Paper Review]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[Ec19 Strain Research]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[Guotai Junan Securities]] - concept - veilles/veille-ia-cn-2026-12-27-t6.md
+- [[Hubei Daily Media Group]] - concept - veilles/veille-ia-cn-2026-12-27-t6.md
+- [[Princeton and Stanford Proctoring]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[Veille Chine 2026-12-27]] - document - veilles/veille-ia-cn-2026-12-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-26  Économie et Médias]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_ANSSI_1]]
-- 1 edge to [[_COMMUNITY_Adobe Creative Cloud]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
 
 ## Top bridge nodes
-- [[Reuters]] - degree 7, connects to 5 communities
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 2 communities
-- [[The Korea Herald]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-27]] - degree 11, connects to 1 community

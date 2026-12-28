@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Vercel"
+community: "AI Security"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Vercel
+  - community/AI_Security
 ---
 
 # Staan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Qwant]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Vercel
+#graphify/concept #graphify/EXTRACTED #community/AI_Security

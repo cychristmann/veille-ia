@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Veille France 2026-11-20
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[DPC Ireland]] - concept - dossiers/2026-12-08-3.md
-- [[Emi]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[TikTok]] - code - dossiers/2026-12-08-3.md
-- [[UTBM]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[Veille France 2026-11-20]] - document - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-20-t4.md
-- [[Zevra]] - concept - veilles/veille-ia-fr-2026-11-20-t2.md
-- [[École supérieure d’art de Lorraine (Metz)]] - concept - veilles/veille-ia-fr-2026-11-20-t4.md
+- [[ASM]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Besi]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Earendil]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[IndiGo Ventures]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Kaiser Permanente]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[NuPlay AI]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Pickle]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Third Intelligence]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Veille États-Unis 2026-12-22]] - document - veilles/veille-ia-us-2026-12-22-t4.md
+- [[Veille États-Unis 2026-12-28  Innovations technologiques et applications]] - document - veilles/veille-ia-us-2026-12-28-t4.md
+- [[Zodiem]] - code - veilles/veille-ia-us-2026-12-28-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Vercel]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Xpeng]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20]] - degree 9, connects to 6 communities
-- [[DPC Ireland]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-20  Applications sociétales et culturelles de l’IA]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-22]] - degree 12, connects to 5 communities
+- [[Veille États-Unis 2026-12-28  Innovations technologiques et applications]] - degree 3, connects to 1 community

@@ -14,7 +14,7 @@ members: 12
 - [[Google Computer Use]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
 - [[Google Flow Music]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
 - [[Kling 4.5]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Lyria 4]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[Lyria 4]] - concept - veilles/veille-ia-fr-2026-12-15-t4.md
 - [[Manhattan]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
 - [[Mochi 2]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
 - [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - document - veilles/veille-ia-dev-2026-12-15-t3.md
@@ -29,9 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
 - 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Siri]]
 

@@ -38,6 +38,7 @@ tags:
 - [[DualEntry AI]] - `references` [EXTRACTED]
 - [[DualEntry Accounting AI Benchmark]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
+- [[EthBench]] - `references` [EXTRACTED]
 - [[Fable 5.2]] - `conceptually_related_to` [EXTRACTED]
 - [[Feuilleton  L'IA bouleverse la recherche scientifique et mathématique]] - `references` [EXTRACTED]
 - [[GPT-6.2 Sol]] - `conceptually_related_to` [EXTRACTED]

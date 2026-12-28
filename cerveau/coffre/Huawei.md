@@ -19,6 +19,7 @@ tags:
 - [[HarmonyOS]] - `references` [EXTRACTED]
 - [[Huawei Xingmang]] - `references` [EXTRACTED]
 - [[IT之家]] - `cites` [EXTRACTED]
+- [[Liu Shengyu]] - `references` [EXTRACTED]
 - [[Moonshot AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
@@ -35,6 +36,7 @@ tags:
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-26]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-28]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-26]] - `references` [EXTRACTED]
 - [[Zhang Xiwei]] - `references` [EXTRACTED]
 

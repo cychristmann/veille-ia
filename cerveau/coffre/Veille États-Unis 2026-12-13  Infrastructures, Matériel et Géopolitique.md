@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t6.md"
 type: "document"
-community: "Gemma 4"
+community: "Baidu"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/Baidu
 ---
 
 # Veille États-Unis 2026-12-13 : Infrastructures, Matériel et Géopolitique
@@ -23,4 +23,4 @@ tags:
 - [[SoundHound AI]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemma_4
+#graphify/document #graphify/EXTRACTED #community/Baidu

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t3.md"
 type: "document"
-community: "AWS AI productivity tools"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_AI_productivity_tools
+  - community/Tuhao_Yingyuan
 ---
 
 # Veille Outils & code 2026-12-01 : Infrastructure et plateformes cloud IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AWS AI productivity tools]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_AI_productivity_tools
+#graphify/document #graphify/EXTRACTED #community/Tuhao_Yingyuan

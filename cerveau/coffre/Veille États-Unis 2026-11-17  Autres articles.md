@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t5.md"
 type: "document"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/DeepSeek
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
@@ -21,4 +21,4 @@ tags:
 - [[The Korea Herald]] - `cites` [EXTRACTED]
 - [[shattered.io]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

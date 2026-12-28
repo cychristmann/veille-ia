@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0108.md"
 type: "code"
-community: "Veille Outils & code 2026-11-24 (T4)"
+community: "AMD"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T4
+  - community/AMD
 ---
 
 # Chinese Financial Institutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI-Assisted Cyberattacks]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4
+#graphify/code #graphify/EXTRACTED #community/AMD

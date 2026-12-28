@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t2.md"
 type: "concept"
-community: "Consommation d'eau de l'IA"
+community: "Veille Outils & code 2026-11-29 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Consommation_deau_de_lIA
+  - community/Veille_Outils__code_2026-11-29__Autres_articles
 ---
 
 # AI Literacy
 
-#graphify/concept #graphify/EXTRACTED #community/Consommation_deau_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Autres_articles

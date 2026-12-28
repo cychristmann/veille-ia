@@ -26,8 +26,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
 - 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24_1]]
 
 ## Top bridge nodes
 - [[Veille Sécurité IA 2026-12-23 (T1)]] - degree 5, connects to 2 communities

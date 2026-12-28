@@ -1,22 +1,18 @@
 ---
 type: community
-members: 9
+members: 5
 ---
 
 # AI Gateway
 
-**Members:** 9 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[AI Deepfakes]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
+- [[AI in Education]] - concept - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[AI-generated content]] - concept - veilles/veille-ia-us-2026-12-13-t4.md
+- [[Veille Chine 2026-12-04  Société, éducation et talents]] - document - veilles/veille-ia-cn-2026-12-04-t5.md
+- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - document - veilles/veille-ia-us-2026-12-13-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
-- [[iFlytek (科大讯飞)]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - degree 4, connects to 1 community

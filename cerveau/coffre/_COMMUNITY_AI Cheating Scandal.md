@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cliff Booth]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[AI agent loop detection threshold]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

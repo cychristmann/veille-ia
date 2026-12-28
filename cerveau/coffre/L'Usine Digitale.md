@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "document"
-community: "Phai-E1"
+community: "AWS Budgets"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Phai-E1
+  - community/AWS_Budgets
 ---
 
 # L'Usine Digitale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Discovery Loop lève 1,2 milliard]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Phai-E1
+#graphify/document #graphify/EXTRACTED #community/AWS_Budgets

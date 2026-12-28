@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-25-t4.md"
+source_file: "veilles/veille-ia-fr-2026-12-28-t6.md"
 type: "concept"
-community: "Veille France 2026-12-25 : Applications commerciales et marché"
+community: "Noetra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-25__Applications_commerciales_et_marché
+  - community/Noetra
 ---
 
 # Sony
@@ -14,5 +14,6 @@ tags:
 - [[Noetra]] - `references` [EXTRACTED]
 - [[PlayStation]] - `references` [INFERRED]
 - [[Veille France 2026-12-25  Applications commerciales et marché]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-28]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-25__Applications_commerciales_et_marché
+#graphify/concept #graphify/EXTRACTED #community/Noetra

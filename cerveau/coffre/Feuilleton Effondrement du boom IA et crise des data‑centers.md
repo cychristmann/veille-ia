@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "document"
-community: "Wikimedia Foundation"
+community: "Data Centers"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Wikimedia_Foundation
+  - community/Data_Centers
 ---
 
 # Feuilleton: Effondrement du boom IA et crise des data‑centers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Data Centers]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Wikimedia_Foundation
+#graphify/document #graphify/EXTRACTED #community/Data_Centers

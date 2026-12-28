@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-26-2.md"
 type: "concept"
-community: "DORA"
+community: "Suez"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DORA
+  - community/Suez
 ---
 
 # Advanced Micro-Fabrication Equipment
 
-#graphify/concept #graphify/EXTRACTED #community/DORA
+#graphify/concept #graphify/EXTRACTED #community/Suez

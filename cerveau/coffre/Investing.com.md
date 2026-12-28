@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "DeepSeek V4.1 Pro"
+community: "Investing.com"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek_V41_Pro
+  - community/Investingcom
 ---
 
 # Investing.com
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek_V41_Pro
+#graphify/concept #graphify/EXTRACTED #community/Investingcom

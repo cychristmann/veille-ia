@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-14 : Infrastructure"
+community: "Top AI Tools to Learn in 2027, Ranked by Return on Your Time"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-14__Infrastructure
+  - community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
 ---
 
 # Tessl
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time

@@ -29,11 +29,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-25 (T3)]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol_1]]
+- 1 edge to [[_COMMUNITY_IA agentique]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
 
 ## Top bridge nodes
 - [[AI Gateway]] - degree 10, connects to 6 communities

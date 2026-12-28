@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-11-t7.md"
-type: "code"
-community: "Ollama"
+source_file: "veilles/veille-ia-dev-2026-12-07-t3.md"
+type: "concept"
+community: "Windows Photos Gallery"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Windows_Photos_Gallery
 ---
 
 # LLM
@@ -15,4 +15,4 @@ tags:
 - [[Ollama]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Ollama
+#graphify/concept #graphify/EXTRACTED #community/Windows_Photos_Gallery

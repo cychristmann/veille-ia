@@ -1,6 +1,389 @@
 {
-  "maj": "2026-12-27",
+  "maj": "2026-12-28",
   "feuilletons": [
+    {
+      "id": "f-0113",
+      "titre": "Intrusion et compromission des bacs à sable Vibe de Mistral AI",
+      "resume": "Un tiers non autorisé s'est introduit dans les bacs à sable Vibe coding de Mistral AI créés début novembre. L'incident soulève de sérieuses inquiétudes quant à l'exposition potentielle du code client et des secrets, incitant les utilisateurs à réinitialiser leurs environnements.",
+      "statut": "actif",
+      "debut": "2026-12-28",
+      "derniere_activite": "2026-12-28",
+      "regions": [
+        "dev",
+        "sec"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-28",
+          "texte": "Mistral AI confirme qu'un intrus a accédé aux bacs à sable Vibe coding de certains utilisateurs.",
+          "articles": [
+            {
+              "titre": "Intrusion dans le bac à sable Mistral Vibe : ce que dit l'avis du 24 décembre et ce qu'il faut réinitialiser maintenant",
+              "source": "explainx.ai",
+              "lien": "https://explainx.ai/blog/mistral-vibe-sandboxes-unauthorized-access-november-3-4-notice-december-2026?utm_source=rss&utm_medium=feed&utm_campaign=blog",
+              "region": "dev",
+              "note": 7
+            },
+            {
+              "titre": "Mistral affirme qu'un tiers a accédé aux bacs à sable Vibe coding créés les 3 et 4 novembre",
+              "source": "MLQ.ai",
+              "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjJiRWJPRmFnZTl6N2Ztd3pVVVN6WFN0dkpTLTcxSUdXeDRZclBxdjdwWFJYUTBvbmF0SWNfS0RIUFVGQnVDQ3lLUG43ZlhjaFQxNFhPYVBpR2tHWHlZOG01VnVuaTI4NkZRbnJWemc1WUgtRFdoNGlwLW5GTmVFUUY0MUJWU0E5MkhIclM3NFhPMkFJZE9fYVRpR2E2RU0zRmNzYkJ1MFEwMGQ4R1pkdllwTDVzQmpMbGc?oc=5",
+              "region": "dev",
+              "note": 7
+            },
+            {
+              "titre": "Mistral AI indique qu'un intrus s'est introduit dans les bacs à sable Vibe coding de certains utilisateurs",
+              "source": "Startup Fortune",
+              "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ1l0TlBDa056UkVEQ3lpRDZhVG16Y3pIUkVJYmtWcmR1RXVzMW5SOTB3VDh3TnVRVV9vanoyLUNhTEhxMTB2ZHpNOFFqMG5FLUczXzM0SUlKcE9UWVRYM0Q0RllFS2swVW9lQjZXSy1kSnhmUVctbUdFRzhkSFdSTXlFTHVQUEw0UUxMbmVWeE9DRk9Rc21QOUMxMFRrZw?oc=5",
+              "region": "dev",
+              "note": 7
+            },
+            {
+              "titre": "Un intrus a compromis les sandbox Vibe de Mistral AI, l'exposition du code client et des secrets reste non résolue",
+              "source": "The Hacker News",
+              "lien": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+              "region": "sec",
+              "note": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0112",
+      "titre": "Google restreint les capacités de Gemini pour la cryptanalyse",
+      "resume": "Google limite les capacités de son intelligence artificielle Gemini afin de l'empêcher d'aider à casser le chiffrement ou à mener des activités de cryptanalyse. Ces mesures visent à prévenir les risques croissants liés à la sécurité et au contournement des chiffrements.",
+      "statut": "actif",
+      "debut": "2026-12-28",
+      "derniere_activite": "2026-12-28",
+      "regions": [
+        "dev",
+        "fr",
+        "sec"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-28",
+          "texte": "Google déploie de nouvelles protections et restreint l'aide de Gemini pour empêcher le contournement du chiffrement.",
+          "articles": [
+            {
+              "titre": "Google restreint l'aide de Gemini en cryptanalyse",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/google-restreint-l-aide-de-gemini-en-cryptanalyse",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google limite les capacités de Gemini : l’IA ne pourra plus aider à casser certains chiffrements",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/google-limite-les-capacites-de-gemini-lia-ne-pourra-plus-aider-a-casser-certains-chiffrements",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google DeepMind déploye de nouvelles protections pour empêcher Gemini d'aider à contourner le chiffrement",
+              "source": "The Decoder",
+              "lien": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+              "region": "dev",
+              "note": 8
+            },
+            {
+              "titre": "Google restreint la capacité de Gemini à casser le chiffrement alors que les risques de sécurité liés à l'IA augmentent",
+              "source": "Coinpaper",
+              "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1R6dG5OeHZPTDI3ZkloblFSamVOUEdqVXZQZ1JjN3l2cVZxTmhXOXcxTENMSnhGWVNiNFpQQkJoY2Z2WGRZTF9jZms4eGQyNkttY3BMeURMN3pVcEhSc1NSRkJmb2U0dUxtZ09FZk9ERUVoSVZiMENjbkVJU3pBbkZGTnA4WlF1NzNNRmlZOFZmUHlrVnFkY1N5dXdBVUlfZWlCVURiaXNiYWM?oc=5",
+              "region": "sec",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0080",
+      "titre": "Donald Trump refuse de signer le projet de loi sur les puces IA chinoises mais le laisse entrer en vigueur",
+      "resume": "Le Congrès américain a adopté des restrictions sévères sur l'exportation de puces IA vers la Chine. Le président Donald Trump refuse finalement de signer formellement le texte tout en permettant son entrée en vigueur, déclenchant de vives réactions économiques et géopolitiques.",
+      "statut": "actif",
+      "debut": "2026-12-11",
+      "derniere_activite": "2026-12-28",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-11",
+          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
+          "articles": [
+            {
+              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
+              "source": "NeoTeo",
+              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
+              "source": "01net",
+              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
+              "source": "Crypto Briefing",
+              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
+          "articles": [
+            {
+              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
+              "source": "Tom's Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
+          "articles": [
+            {
+              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
+              "source": "BFM",
+              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
+              "region": "fr",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "texte": "Initiative américaine de désactivation à distance des puces IA.",
+          "articles": [
+            {
+              "titre": "Les États-Unis veulent désactiver à distance les puces d'intelligence artificielle détournées vers la Chine",
+              "source": "Génération NT",
+              "lien": "https://www.generation-nt.com/actualites/nvidia-puces-ia-exportation-chine-desactivation-kill-switch-2086413",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "texte": "Le Congrès américain vote à l'unanimité le renforcement des restrictions d'exportation de semi-conducteurs avancés.",
+          "articles": [
+            {
+              "titre": "Une “fureur bipartisane” pousse le Congrès à restreindre l’export de puces IA vers la Chine",
+              "source": "Courrier international",
+              "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb2JwNWtkWUlyUjFzS19JSFMtNThMNFhCdEthZDhubEY2WHJfcWxLaVpXdDlpRDlWRFM2TWJsYnVNakFVYl8tUFBLNHE5WGh4TzNIMWhyRHlmd1ZRNmdDM2lSYUFZWVIzeGd2cndpYW90aXpJM2tBWjQ0NFpSMkJQdks2QTBPVE55c2kwNFVVVms0UHdtdkZkVWxVMHlycUZsQnRzVDJFWmNObURZQ3pRUEtld2hKdjZUdklXY3JROVp1dTRNcVc5cy1wVHZuU1d2OWtvdTVRUkRndkhCV21yOVJEM1V1WjBncUFiRHhkOUlGSmN3bzExcHQzZVNGQW9u?oc=5",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "Le Congrès américain adopte des restrictions d’exportation de puces IA à la suite du scandale Nvidia",
+              "source": "BBC",
+              "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI interdit les publicités ChatGPT près des sujets de dette et d’expulsion ; le Congrès adopte une loi sur les puces",
+              "source": "PPC Land",
+              "lien": "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Un projet de loi américain vise à restreindre l’accès de la Chine aux puces IA avancées, intensifiant la rivalité technologique",
+              "source": "Modern Diplomacy",
+              "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHhpYkNLamFjZlg0VWJVSlVvRTBYeVNEdE9YeE1yaVotajNUclR4dVEwM0EzYi11eWNKUGxta194MTdDYXdnUVRpVkMwM2RVcFhuamJfZXdfSzNJQ2w1cjh4N1FETHZwamg4a3FVMTl5T3RPMlRnSXVBeGVZc3IwTFNDdUFWeDJKSGhZZ2VZRTFjbnNOcEpNalN2NlVucHNfaEJWT2kwaHJzWEMzaXBPZnRQTEhId09EeGZoYkh6TWRTcUFqcGxEaw?oc=5",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "La Chambre vote à l’unanimité pour renforcer les restrictions d’exportation de puces",
+              "source": "The New York Times",
+              "lien": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Donald Trump annonce qu'il examine le projet de loi limitant les exportations de puces vers la Chine.",
+          "articles": [
+            {
+              "titre": "Trump déclare qu'il n'est pas encore décidé sur les restrictions d'exportation de puces IA adoptées par le Congrès",
+              "source": "Politico",
+              "lien": "https://www.msn.com/en-us/news/other/trump-says-he-s-undecided-on-ai-chip-export-restrictions-passed-by-congress/ar-AA2k9nKO",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Trump affirme qu'il « examine » le projet de loi limitant les exportations de puces",
+              "source": "Bloomberg Technology",
+              "lien": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "texte": "Donald Trump annonce qu'il signera la loi limitant l'accès de la Chine aux puces d'IA malgré ses réserves.",
+          "articles": [
+            {
+              "titre": "Trump annonce qu'il signera une loi limitant l'accès de la Chine aux puces informatiques avancées américaines",
+              "source": "WLFI",
+              "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUN3RWNFY3MtRXdWVTZxaE9FcDZObHJNd2pLRnlicEg4QmxGOGxNQWZ2bjJPZE9zaGdyLXZrZDlvUWhKMGkyNEFwd0ttZzFwc01LTkdkSFQ5MS0zY0tjUkJZQkFMa1NIUk9nR05LTC1wMGZZUXBVb0gzRk9XczhwNFBLUnREX3ZKN2hBME9DRlBvWUtsZklrYmRQWEZTZi1XVjJFQXlfX1FQX3p1VDlHedIBxAFBVV95cUxPZEJndFZaMlNHYk8tRVA3RmNmVDNydU02VXBBR2Joc1U3ZHpmdk1ldkNuNElWcmprZVJ2MWRndm0tczlibGoyUF9PRTI5SUxPRVJwWFRkY0dBdGJ4bVJWMDhkRHJNZWVyc3Rva0hJR2s1YjRqV0FkNE1oVFM2dWtUbDkxTTA3SVlZcGJuMG03N0ZGQnhzMTR0cW5MRnRPWVRqUGFIRGFCN2VmOXpwQl9QLUFNX184Qk9mOUZHbWFSUGNyS3gt?oc=5",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Trump signera une loi limitant l'accès de la Chine aux puces d'IA ; Pékin menace de représailles",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/news/other/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation/ar-AA2kj5n6",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Trump signera une loi limitant l'accès de la Chine aux puces d'IA, Pékin menace de représailles",
+              "source": "The Japan Times",
+              "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczRMVmkwVnBNZERtZ1hiMURjYkw5MGljaVFMX3BwWkNVN201QzhFSzdjNU5qM0t2eFpCUlRlMV85MHJ3Q3otY1pXa1ZBRDVRRDhjb0tETnFpaWFDX0dmTC1odm5KR1Boc0ltWkdVUHFtYlViTVpMaFNxU3FybHhhcA?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Trump affirme qu'il signera la loi contrôlant les exportations de puces d'IA malgré ses réserves",
+              "source": "The New York Times",
+              "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "texte": "Donald Trump déclare qu'il signera le projet de loi limitant l'accès de la Chine aux puces IA américaines.",
+          "articles": [
+            {
+              "titre": "Trump déclare qu'il signera un projet de loi limitant l'accès de la Chine aux puces IA américaines.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/trump-sign-bill-restricting-china-ai-chip-access-122526",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "texte": "Donald Trump annonce qu'il refuse de signer le projet de loi limitant l'accès aux puces IA pour la Chine tout en le laissant passer.",
+          "articles": [
+            {
+              "titre": "La Chine soumet son projet de loi sur l’intelligence artificielle à un premier examen parlementaire",
+              "source": "Libnanews",
+              "lien": "https://libnanews.com/la-chine-soumet-son-projet-de-loi-sur-lintelligence-artificielle-a-un-premier-examen-parlementaire/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "La Chine soumet un projet de loi sur l’intelligence artificielle à la plus haute instance législative pour un premier examen, rapporte Xinhua",
+              "source": "Zonebourse Suisse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/la-chine-soumet-un-projet-de-loi-sur-la-intelligence-artificielle-ia-a-sa-plus-haute-instance-leg-ce7959dbdc8cff21",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Les futures américains reculent après la loi sur les puces IA en Chine",
+              "source": "Investing.com France",
+              "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRXRDRU5KbERUVkZHMEJ4VlBudzZOZTZISVFYTlFHRTFNNzRRWjYtcFg4bnRGbUdrdmo4cDBtbURja2szTFlOY3lMZHdjUEstRWM0clNJTWVvemJWNE5fbWxIY2NmVHBwYzZ3aG41QWRPQ2x0cUpfaTktOU9NaDl0REs2SXEyb0ExQzZtTUJob2N6allSWWg5ellpcHBoWHpzX1gxZ0ZKN0J2dG14Zkdrck1EU3YyQkZQOE5QbWFzRVpRNXhI?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Le revirement de Trump sur les restrictions américaines des puces IA chinoises révèle-t‑il une division plus profonde entre les États‑Unis et la Chine ?",
+              "source": "Modern Diplomacy",
+              "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnJmS1dqZko5bTV5T0I4SVFXWXJjc1BTZjdack01aXNIX2h3eFdJRTBueFhjTlVmZE5EUjNoUy01cERKU1ZpSU8zcEszcldDb0tOblRqRWxZN2pHTldDZTd6MTJBaEJDbGhZdFJyb0owWEZLX0xSRmd2SEw1dXlZNVdCVFBnTmE1NWR1Wl80M2Q2bGYwenFiSVAzV3E4cXFzVVk0SXZYN1ZWclFsbm1jdW5FRVZDb2JueFFxVVB4NA?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Le projet de loi IA de la Chine soumis à la première lecture du législatif – Xinhua",
+              "source": "FXStreet",
+              "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2lmVG9CbWUyUzhDRFBNZW9KbE5FSXJLR2FfWWJ3MWVvQ0F5QVFtS0lobldSdzdpbDV0eTg4Vk5UeGd4NXNaa05UT0d2LWIwTXVmc3Y5TTVMNGtLSWlPYUF5SWZ6WUNjQklnVDREMW9DWlBvMHFLUmhXOEZVb0lMTFJ1dGFXdGE3MjI5VG5QaDVpUXBfanhXRUMwdXd3VndKNll6UjlyT3BlbXh1c3otQl9hRTRxOGR2M2VHY0JOV25HOFpY?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "États‑Unis : Trump rejette le projet de loi sur le contrôle des exportations de puces IA, mais en permet le passage",
+              "source": "DW.com",
+              "lien": "https://www.msn.com/en-xl/news/other/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/ar-AA2kqxsB",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Trump affirme ne pas signer le texte qui impose des limites strictes aux exportations de puces IA",
+              "source": "BBC",
+              "lien": "https://www.msn.com/en-us/news/other/trump-says-he-will-not-sign-bill-that-puts-tight-limits-on-ai-chip-exports/ar-AA2kqJQz",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Trump refuse de signer les restrictions de puces IA sur la Chine, les laissera entrer en vigueur",
+              "source": "The Defense Post",
+              "lien": "https://thedefensepost.com/2026/12/27/trump-refuses-to-sign-ai-chip-curbs-on-china-will-let-them-become-law/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Trump change de cap, refuse de signer le projet de loi sur l’exportation de puces IA à cause de la Chine",
+              "source": "NewsNation",
+              "lien": "https://www.yahoo.com/news/videos/trump-reverses-course-refuses-sign-220707407.html",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Trump ne signera pas le projet de loi sur les puces IA chinoises mais les laissera entrer en vigueur",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/news/other/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law/ar-AA2krYC7",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0111",
       "titre": "Exploitation de failles zero-day PaperCut par l'IA",
@@ -653,216 +1036,6 @@
               "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
               "region": "us",
               "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0080",
-      "titre": "Donald Trump confirme qu'il signera le projet de loi limitant l'accès aux puces IA pour la Chine",
-      "resume": "Le Congrès américain a adopté des restrictions sévères sur l'exportation de puces IA vers la Chine. Le président Donald Trump annonce officiellement qu'il signera la loi limitant cet accès malgré ses réserves initiales.",
-      "statut": "actif",
-      "debut": "2026-12-11",
-      "derniere_activite": "2026-12-26",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-11",
-          "texte": "Nvidia annonce qu’il gardera la propriété de ses systèmes IA et les louera plutôt que de les vendre.",
-          "articles": [
-            {
-              "titre": "Nvidia veut garder la main sur ses puces IA, même après leur livraison",
-              "source": "Le Big Data",
-              "lien": "https://www.lebigdata.fr/nvidia-veut-garder-la-main-sur-ses-puces-ia-meme-apres-leur-livraison",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "NVIDIA plantea conservar la propiedad de sus sistemas de IA",
-              "source": "NeoTeo",
-              "lien": "https://www.neoteo.com/es/nvidia-plantea-conservar-la-propiedad-de-sus-sistemas-de-ia",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia a trouvé la solution pour empêcher ses puces IA de se retrouver en Chine",
-              "source": "01net",
-              "lien": "https://www.01net.com/actualites/nvidia-a-trouve-la-solution-pour-empecher-ses-puces-ia-de-se-retrouver-en-chine.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia prévoit de garder ses systèmes d'IA pour les suivre",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/nvidia-prevoit-de-garder-ses-systemes-d-ia-pour-les-suivre",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Les actions Dell chutent de 8 % alors que Nvidia prévoit de conserver la propriété de certains systèmes IA",
-              "source": "Crypto Briefing",
-              "lien": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Nvidia louera, au lieu de vendre, les systèmes d’IA Vera Rubin pour limiter le détournement de puces vers la Chine",
-              "source": "SCMP Tech",
-              "lien": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "texte": "Baidu est soupçonné d'avoir entraîné des modèles IA sur des puces Nvidia interdites via un cluster masqué.",
-          "articles": [
-            {
-              "titre": "Des publications de bugs supprimées sur GitHub laissent penser que Baidu a entraîné des modèles IA sur 6 144 GPU Nvidia B300 interdits – le cluster « B30Z » masqué contient trois fois plus de puces que DeepSeek n’a utilisé pour V3",
-              "source": "Tom's Hardware",
-              "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "Nvidia a annoncé la suspension de ses livraisons de puces d'IA en Chine.",
-          "articles": [
-            {
-              "titre": "Nvidia suspend ses livraisons de puces d'IA en Chine - 15/12",
-              "source": "BFM",
-              "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS1k4QXh0bDZPLXJKaU05WndXRHZ1Q1dYQ1dQazRMRzZ1WGNvQmpKMjBlTWo4VkQwX2xsV1U2M2xkTi12UmpRdVdrandURkxXRmdTcHRpbHFHWnhENS1tU21hMGRWNWRyZFBDcERrTXlwcm1uMEVLci1FbjZGQ0FHMjFuM3NZQTNmd2lIYldGNndpTnpya2Qyd0xhTlJPZXhNdlRDUkpjWVBiZUdyVlY1ZFVocTRrX2xpaHZGYTNJUXpPLU55WnR1aUQ1bUtvcnRHNFREUTJOQW1JWFl0bnc?oc=5",
-              "region": "fr",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "texte": "Initiative américaine de désactivation à distance des puces IA.",
-          "articles": [
-            {
-              "titre": "Les États-Unis veulent désactiver à distance les puces d'intelligence artificielle détournées vers la Chine",
-              "source": "Génération NT",
-              "lien": "https://www.generation-nt.com/actualites/nvidia-puces-ia-exportation-chine-desactivation-kill-switch-2086413",
-              "region": "fr",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "texte": "Le Congrès américain vote à l'unanimité le renforcement des restrictions d'exportation de semi-conducteurs avancés.",
-          "articles": [
-            {
-              "titre": "Une “fureur bipartisane” pousse le Congrès à restreindre l’export de puces IA vers la Chine",
-              "source": "Courrier international",
-              "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb2JwNWtkWUlyUjFzS19JSFMtNThMNFhCdEthZDhubEY2WHJfcWxLaVpXdDlpRDlWRFM2TWJsYnVNakFVYl8tUFBLNHE5WGh4TzNIMWhyRHlmd1ZRNmdDM2lSYUFZWVIzeGd2cndpYW90aXpJM2tBWjQ0NFpSMkJQdks2QTBPVE55c2kwNFVVVms0UHdtdkZkVWxVMHlycUZsQnRzVDJFWmNObURZQ3pRUEtld2hKdjZUdklXY3JROVp1dTRNcVc5cy1wVHZuU1d2OWtvdTVRUkRndkhCV21yOVJEM1V1WjBncUFiRHhkOUlGSmN3bzExcHQzZVNGQW9u?oc=5",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "Le Congrès américain adopte des restrictions d’exportation de puces IA à la suite du scandale Nvidia",
-              "source": "BBC",
-              "lien": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI interdit les publicités ChatGPT près des sujets de dette et d’expulsion ; le Congrès adopte une loi sur les puces",
-              "source": "PPC Land",
-              "lien": "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Un projet de loi américain vise à restreindre l’accès de la Chine aux puces IA avancées, intensifiant la rivalité technologique",
-              "source": "Modern Diplomacy",
-              "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHhpYkNLamFjZlg0VWJVSlVvRTBYeVNEdE9YeE1yaVotajNUclR4dVEwM0EzYi11eWNKUGxta194MTdDYXdnUVRpVkMwM2RVcFhuamJfZXdfSzNJQ2w1cjh4N1FETHZwamg4a3FVMTl5T3RPMlRnSXVBeGVZc3IwTFNDdUFWeDJKSGhZZ2VZRTFjbnNOcEpNalN2NlVucHNfaEJWT2kwaHJzWEMzaXBPZnRQTEhId09EeGZoYkh6TWRTcUFqcGxEaw?oc=5",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "La Chambre vote à l’unanimité pour renforcer les restrictions d’exportation de puces",
-              "source": "The New York Times",
-              "lien": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "texte": "Donald Trump annonce qu'il examine le projet de loi limitant les exportations de puces vers la Chine.",
-          "articles": [
-            {
-              "titre": "Trump déclare qu'il n'est pas encore décidé sur les restrictions d'exportation de puces IA adoptées par le Congrès",
-              "source": "Politico",
-              "lien": "https://www.msn.com/en-us/news/other/trump-says-he-s-undecided-on-ai-chip-export-restrictions-passed-by-congress/ar-AA2k9nKO",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Trump affirme qu'il « examine » le projet de loi limitant les exportations de puces",
-              "source": "Bloomberg Technology",
-              "lien": "https://www.bloomberg.com/news/videos/2026-12-23/trump-says-he-s-looking-at-bill-curbing-chip-exports-video",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "texte": "Donald Trump annonce qu'il signera la loi limitant l'accès de la Chine aux puces d'IA malgré ses réserves.",
-          "articles": [
-            {
-              "titre": "Trump annonce qu'il signera une loi limitant l'accès de la Chine aux puces informatiques avancées américaines",
-              "source": "WLFI",
-              "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUN3RWNFY3MtRXdWVTZxaE9FcDZObHJNd2pLRnlicEg4QmxGOGxNQWZ2bjJPZE9zaGdyLXZrZDlvUWhKMGkyNEFwd0ttZzFwc01LTkdkSFQ5MS0zY0tjUkJZQkFMa1NIUk9nR05LTC1wMGZZUXBVb0gzRk9XczhwNFBLUnREX3ZKN2hBME9DRlBvWUtsZklrYmRQWEZTZi1XVjJFQXlfX1FQX3p1VDlHedIBxAFBVV95cUxPZEJndFZaMlNHYk8tRVA3RmNmVDNydU02VXBBR2Joc1U3ZHpmdk1ldkNuNElWcmprZVJ2MWRndm0tczlibGoyUF9PRTI5SUxPRVJwWFRkY0dBdGJ4bVJWMDhkRHJNZWVyc3Rva0hJR2s1YjRqV0FkNE1oVFM2dWtUbDkxTTA3SVlZcGJuMG03N0ZGQnhzMTR0cW5MRnRPWVRqUGFIRGFCN2VmOXpwQl9QLUFNX184Qk9mOUZHbWFSUGNyS3gt?oc=5",
-              "region": "us",
-              "note": 9
-            },
-            {
-              "titre": "Trump signera une loi limitant l'accès de la Chine aux puces d'IA ; Pékin menace de représailles",
-              "source": "Reuters",
-              "lien": "https://www.msn.com/en-us/news/other/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation/ar-AA2kj5n6",
-              "region": "us",
-              "note": 9
-            },
-            {
-              "titre": "Trump signera une loi limitant l'accès de la Chine aux puces d'IA, Pékin menace de représailles",
-              "source": "The Japan Times",
-              "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczRMVmkwVnBNZERtZ1hiMURjYkw5MGljaVFMX3BwWkNVN201QzhFSzdjNU5qM0t2eFpCUlRlMV85MHJ3Q3otY1pXa1ZBRDVRRDhjb0tETnFpaWFDX0dmTC1odm5KR1Boc0ltWkdVUHFtYlViTVpMaFNxU3FybHhhcA?oc=5",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Trump affirme qu'il signera la loi contrôlant les exportations de puces d'IA malgré ses réserves",
-              "source": "The New York Times",
-              "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "texte": "Donald Trump déclare qu'il signera le projet de loi limitant l'accès de la Chine aux puces IA américaines.",
-          "articles": [
-            {
-              "titre": "Trump déclare qu'il signera un projet de loi limitant l'accès de la Chine aux puces IA américaines.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/trump-sign-bill-restricting-china-ai-chip-access-122526",
-              "region": "fr",
-              "note": 8
             }
           ]
         }

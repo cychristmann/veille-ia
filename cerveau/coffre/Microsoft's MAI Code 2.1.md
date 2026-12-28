@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t6.md"
 type: "concept"
-community: "无界进化 (INFevo)"
+community: "METR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/无界进化_INFevo
+  - community/METR
 ---
 
 # Microsoft's MAI Code 2.1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-10 (T6)]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/无界进化_INFevo
+#graphify/concept #graphify/EXTRACTED #community/METR

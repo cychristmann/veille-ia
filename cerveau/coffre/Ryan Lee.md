@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-26 : Économie et Médias"
+community: "SCMP Tech"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-26__Économie_et_Médias
+  - community/SCMP_Tech
 ---
 
 # Ryan Lee
@@ -15,4 +15,4 @@ tags:
 - [[Projet de loi américain KYC pour modèles IA]] - `references` [EXTRACTED]
 - [[SCMP Tech]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Économie_et_Médias
+#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech

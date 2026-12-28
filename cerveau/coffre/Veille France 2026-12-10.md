@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "document"
-community: "Veille France 2026-12-10"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-10
+  - community/AI_Governance
 ---
 
 # Veille France 2026-12-10
@@ -21,4 +21,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Virage AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-10
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

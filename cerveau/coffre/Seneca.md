@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "concept"
-community: "Discovery Loop"
+community: "Veille États-Unis 2026-12-12 : Autres articles"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Discovery_Loop
+  - community/Veille_États-Unis_2026-12-12__Autres_articles
 ---
 
 # Seneca
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Seneca AX-1 Drone]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Discovery_Loop
+#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-12-12__Autres_articles

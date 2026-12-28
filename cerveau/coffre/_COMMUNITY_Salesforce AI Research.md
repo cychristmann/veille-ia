@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[La Corée du Sud va durcir les sanctions pour triche aux examens avec des lunettes connectées]] - document - dossiers/2026-11-22-2.md
+- [[Consommation d'eau de l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

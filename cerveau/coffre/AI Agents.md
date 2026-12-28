@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "Meta"
+community: "CoreWeave"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Meta
+  - community/CoreWeave
 ---
 
 # AI Agents
@@ -23,6 +23,7 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Lovesac]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Ory]] - `shares_data_with` [INFERRED]
 - [[Pong]] - `references` [EXTRACTED]
 - [[Public]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
@@ -34,6 +35,7 @@ tags:
 - [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-27]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-12]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-28]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - `conceptually_related_to` [EXTRACTED]
@@ -43,4 +45,4 @@ tags:
 - [[Zenity]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Meta
+#graphify/code #graphify/EXTRACTED #community/CoreWeave

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "document"
-community: "Claude Ship"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/DeepSeek
 ---
 
 # Veille Outils & code 2026-12-15
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GitHub]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Ship
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
-- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +25,12 @@ members: 10
 TABLE source_file, type FROM #community/Cisco
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
+- [[Nasdaq 100]] - degree 6, connects to 1 community

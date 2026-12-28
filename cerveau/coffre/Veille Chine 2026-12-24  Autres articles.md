@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t6.md"
 type: "document"
-community: "AlphaProof Code"
+community: "Crunchbase"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AlphaProof_Code
+  - community/Crunchbase
 ---
 
 # Veille Chine 2026-12-24 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[12th China Entrepreneur Summit & AI New Entry Point Summit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AlphaProof_Code
+#graphify/document #graphify/EXTRACTED #community/Crunchbase

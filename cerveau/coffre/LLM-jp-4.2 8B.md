@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-27-t3.md"
 type: "concept"
-community: "Antigravity"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/DeepSeek
 ---
 
 # LLM-jp-4.2 8B
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-27 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Antigravity
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Your Algorithm]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[PixVerse]] - code - veilles/veille-ia-fr-2026-12-20-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Chine 2026-12-10 : Autres articles
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-10__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Politique & Régulation]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t1.md"
 type: "concept"
-community: "Alibaba"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/AI_Act
 ---
 
 # Embodied AI
@@ -14,4 +14,4 @@ tags:
 - [[Robin Li]] - `references` [EXTRACTED]
 - [[Su Hao]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

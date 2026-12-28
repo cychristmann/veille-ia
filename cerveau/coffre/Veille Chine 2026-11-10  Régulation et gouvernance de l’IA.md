@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-10-t3.md"
 type: "document"
-community: "Axelera AI"
+community: "Vector 35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Axelera_AI
+  - community/Vector_35
 ---
 
 # Veille Chine 2026-11-10 : Régulation et gouvernance de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[复旦发展研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Axelera_AI
+#graphify/document #graphify/EXTRACTED #community/Vector_35

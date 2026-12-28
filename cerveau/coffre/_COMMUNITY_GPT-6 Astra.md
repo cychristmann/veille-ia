@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # GPT-6 Astra
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[CVE-2026-140097]] - concept - veilles/veille-ia-dev-2026-12-14-t2.md
-- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[DEUTZ SerDia]] - code - veilles/veille-ia-sec-2026-12-16-t2.md
-- [[Gemini CLI]] - concept - veilles/veille-ia-sec-2026-12-14-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Sécurité IA 2026-12-14  Exploits de failles affectant les modèles IA]] - document - veilles/veille-ia-sec-2026-12-14-t1.md
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
-- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Veille Sécurité IA 2026-12-16  Autres articles]] - document - veilles/veille-ia-sec-2026-12-16-t4.md
-- [[Veille Sécurité IA 2026-12-16  Compromission de chaînes d'approvisionnement via IA]] - document - veilles/veille-ia-sec-2026-12-16-t2.md
-- [[Vite]] - concept - veilles/veille-ia-sec-2026-12-14-t1.md
-- [[Vite dev server]] - code - veilles/veille-ia-sec-2026-12-16-t2.md
+- [[Agentic AI Foundation]] - concept - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Amazon SageMaker HyperPod Inference]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Codex CLI]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[GPT-6.2 Sol]] - concept - feuilletons/f-0010.md
+- [[Hitachi Vantara VSP One]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Impartner MCP]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[JustSolve AI Mastery]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[MAI Code 2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Microsoft AI coding model]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Octopus Deploy]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Perplexity Computer]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Replit Missions]] - concept - veilles/veille-ia-dev-2026-11-18-t2.md
+- [[Veille Outils & code 2026-11-18]] - document - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - document - veilles/veille-ia-dev-2026-11-23-t4.md
+- [[Vibe Coding]] - concept - veilles/veille-ia-dev-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,17 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Hulud]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Antigravity]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-26  Autres articles_1]]
 
 ## Top bridge nodes
-- [[CVE-2026-140097]] - degree 8, connects to 3 communities
-- [[Vite]] - degree 6, connects to 2 communities
-- [[Gemini CLI]] - degree 3, connects to 1 community
-- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
-- [[Legora]] - degree 2, connects to 1 community
+- [[GPT-6.2 Sol]] - degree 7, connects to 6 communities
+- [[Veille Outils & code 2026-11-18]] - degree 16, connects to 4 communities
+- [[Vibe Coding]] - degree 5, connects to 2 communities
+- [[MAI Code 2]] - degree 2, connects to 1 community

@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Mistral
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
-- [[DeepSeek V4 Pro]] - concept - dossiers/2026-12-13-2.md
-- [[Dossier Jeux vidéo comme déflecteurs contre les agents IA malveillants]] - document - dossiers/2026-12-14-3.md
-- [[GPT-5.6 Cyber]] - concept - dossiers/2026-12-14-3.md
-- [[La sécurisation des données pour l'IA reste un coût indésirable]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
-- [[NetHack]] - concept - dossiers/2026-12-14-3.md
-- [[Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
-- [[Qwen 3.8 Max]] - concept - dossiers/2026-12-14-3.md
-- [[Tracebit]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
-- [[Veille France 2026-12-14  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[CIANum]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Cloudera]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Figma]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Gist LLM Defects]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Mistral]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Mistral Large 4]] - concept - dossiers/2026-12-11-3.md
+- [[OVH]] - concept - veilles/veille-ia-fr-2026-12-07-t5.md
+- [[Olala]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Open Weights Models]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
+- [[SkipLabs]] - concept - dossiers/2026-12-08-1.md
+- [[Taylor Finley]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - document - veilles/veille-ia-fr-2026-11-18-t3.md
+- [[Veille France 2026-12-07]] - document - veilles/veille-ia-fr-2026-12-07-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +30,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 2 edges to [[_COMMUNITY_ASML]]
+- 2 edges to [[_COMMUNITY_AI Security_1]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-27  IA industrielle et automobile]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Tracebit]] - degree 10, connects to 4 communities
-- [[DeepSeek V4 Pro]] - degree 4, connects to 2 communities
+- [[Mistral]] - degree 13, connects to 6 communities
+- [[Veille France 2026-12-07]] - degree 10, connects to 5 communities
+- [[Veille France 2026-11-18  Sécurité et cyber‑menaces IA]] - degree 3, connects to 2 communities
+- [[Gist LLM Defects]] - degree 2, connects to 1 community
+- [[Olala]] - degree 2, connects to 1 community

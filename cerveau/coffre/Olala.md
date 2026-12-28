@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Mistral"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Mistral
 ---
 
 # Olala
@@ -14,4 +14,4 @@ tags:
 - [[OVH]] - `references` [EXTRACTED]
 - [[OVHcloud]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Mistral

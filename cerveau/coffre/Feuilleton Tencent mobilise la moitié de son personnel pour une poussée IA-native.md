@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0014.md"
 type: "document"
-community: "同花顺财经"
+community: "Cohere Transcribe 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/同花顺财经
+  - community/Cohere_Transcribe_2
 ---
 
 # Feuilleton: Tencent mobilise la moitié de son personnel pour une poussée IA-native
 
-#graphify/document #graphify/EXTRACTED #community/同花顺财经
+#graphify/document #graphify/EXTRACTED #community/Cohere_Transcribe_2

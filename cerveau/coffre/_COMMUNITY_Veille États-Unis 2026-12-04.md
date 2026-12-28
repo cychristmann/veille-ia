@@ -32,17 +32,17 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Devin]]
-- 1 edge to [[_COMMUNITY_Dell_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12_1]]
 - 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-26  Avancées technologiques et applications]]
+- 1 edge to [[_COMMUNITY_Cloudflare]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-04]] - degree 16, connects to 9 communities

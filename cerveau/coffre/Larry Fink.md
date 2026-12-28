@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-19 : Régulation et politique"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+  - community/Federal_Reserve
 ---
 
 # Larry Fink
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BlackRock]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

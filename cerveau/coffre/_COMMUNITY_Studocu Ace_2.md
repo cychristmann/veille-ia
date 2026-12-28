@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Studocu Ace]] - concept - veilles/veille-ia-dev-2026-12-14-t5.md
+- [[Naura Technology Group]] - concept - dossiers/2026-12-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

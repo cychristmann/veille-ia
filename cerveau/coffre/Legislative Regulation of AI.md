@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-1.md"
 type: "concept"
-community: "Veille France 2026-12-05"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # Legislative Regulation of AI
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

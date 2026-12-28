@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille France 2026-11-10
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[2026 Node Kunpeng List]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[AI Training Data Disclosure Act (A6578BS6955A)]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[Digital Content Provenance Act (S6954BA6540E)]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[New York AI Laws]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[Token as AI Currency]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[UK AI Taxation]] - concept - veilles/veille-ia-cn-2026-12-22-t3.md
-- [[Veille Chine 2026-12-22  Régulation, fiscalité et gouvernance publique]] - document - veilles/veille-ia-cn-2026-12-22-t3.md
+- [[Amplitude Wave]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Brave Search API]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Claude Meetings]] - code - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[Veille Outils & code 2026-11-13 (T6)]] - document - veilles/veille-ia-dev-2026-11-13-t6.md
+- [[x402 protocol]] - concept - veilles/veille-ia-dev-2026-11-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +20,15 @@ members: 7
 TABLE source_file, type FROM #community/Veille_France_2026-11-10
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
+
+## Top bridge nodes
+- [[Claude Meetings]] - degree 4, connects to 3 communities
+- [[Veille Outils & code 2026-11-13 (T6)]] - degree 4, connects to 1 community
+- [[Amplitude Wave]] - degree 2, connects to 1 community

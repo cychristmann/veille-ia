@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Glifa]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
+- [[Bigger coding-agent patches don’t prove over-editing, study finds]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t4.md"
 type: "concept"
-community: "CoreWeave"
+community: "Veille Outils & code 2026-12-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Veille_Outils__code_2026-12-27
 ---
 
 # CoreWeave
@@ -24,4 +24,4 @@ tags:
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
 type: "code"
-community: "Veille France 2026-12-05"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # Danaher
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-22-t3.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Elon_Musk
 ---
 
 # Microsoft 365
@@ -14,4 +14,4 @@ tags:
 - [[Legora]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

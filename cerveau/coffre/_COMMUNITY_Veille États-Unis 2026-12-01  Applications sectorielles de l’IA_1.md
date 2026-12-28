@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-03  Économie et infrastructure de l'IA]] - document - veilles/veille-ia-dev-2026-12-03-t6.md
+- [[Minisforum GX4]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-24-2.md"
 type: "document"
-community: "Veille États-Unis 2026-12-07"
+community: "Veille France 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-07
+  - community/Veille_France_2026-12-02
 ---
 
 # Dossier: Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Sommet du G20 à Doral]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-02

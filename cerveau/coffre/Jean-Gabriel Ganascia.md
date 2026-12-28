@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-16 : Infrastructure et puissance de calcul"
+community: "Débats à Saint-Tropez"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
+  - community/Débats_à_Saint-Tropez
 ---
 
 # Jean-Gabriel Ganascia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Débats à Saint-Tropez]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
+#graphify/concept #graphify/INFERRED #community/Débats_à_Saint-Tropez

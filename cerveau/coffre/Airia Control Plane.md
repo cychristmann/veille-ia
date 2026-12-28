@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t3.md"
 type: "concept"
-community: "Ascend"
+community: "IA agentique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/IA_agentique
 ---
 
 # Airia Control Plane
@@ -14,4 +14,4 @@ tags:
 - [[LangChain]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-23 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/IA_agentique

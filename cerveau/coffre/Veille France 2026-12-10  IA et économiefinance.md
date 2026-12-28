@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t3.md"
 type: "document"
-community: "ChatGPT"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/SpaceX
 ---
 
 # Veille France 2026-12-10 : IA et économie/finance
@@ -14,4 +14,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/SpaceX

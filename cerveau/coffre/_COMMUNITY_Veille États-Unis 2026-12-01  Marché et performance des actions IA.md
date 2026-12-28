@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Data Center Financing]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Société Générale]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - document - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Barron's]] - document - feuilletons/f-0059.md
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - document - feuilletons/f-0059.md
+- [[GeekWire]] - document - feuilletons/f-0059.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - degree 3, connects to 1 community
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - degree 3, connects to 1 community

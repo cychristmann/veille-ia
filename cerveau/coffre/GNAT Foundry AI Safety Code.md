@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t7.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-11 : Sécurité et vulnérabilités des IA"
+community: "Deep Insight"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11__Sécurité_et_vulnérabilités_des_IA
+  - community/Deep_Insight
 ---
 
 # GNAT Foundry AI Safety Code
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11__Sécurité_et_vulnérabilités_des_IA
+#graphify/concept #graphify/EXTRACTED #community/Deep_Insight

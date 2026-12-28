@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-19-2.md"
 type: "document"
-community: "AMD"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Intel
 ---
 
 # Dossier : Désactivation à distance des puces IA
@@ -19,4 +19,4 @@ tags:
 - [[The Next Web]] - `cites` [EXTRACTED]
 - [[cryptobriefing.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/Intel

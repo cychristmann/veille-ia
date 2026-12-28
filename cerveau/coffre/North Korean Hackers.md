@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0109.md"
 type: "code"
-community: "FBI"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # North Korean Hackers
@@ -14,4 +14,4 @@ tags:
 - [[American AI Tools]] - `references` [EXTRACTED]
 - [[FaceStealer]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FBI
+#graphify/code #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA

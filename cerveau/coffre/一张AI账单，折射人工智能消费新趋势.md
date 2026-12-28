@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-20"
+community: "Adobe Creative Cloud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-20
+  - community/Adobe_Creative_Cloud
 ---
 
 # 一张AI账单，折射人工智能消费新趋势
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20
+#graphify/concept #graphify/EXTRACTED #community/Adobe_Creative_Cloud

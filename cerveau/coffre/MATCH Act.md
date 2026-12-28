@@ -13,8 +13,8 @@ tags:
 ## Connections
 - [[Dossier Exportations de puces IA vers la Chine]] - `references` [EXTRACTED]
 - [[Export Controls Modernization Act]] - `references` [EXTRACTED]
+- [[Export Controls Modernization Act of 2026 (S. 6088)]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
-- [[S.6088]] - `references` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs

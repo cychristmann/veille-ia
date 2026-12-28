@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "DeepSeek"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/DeepSeek
 ---
 
 # Australie
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Reuters]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/code #graphify/EXTRACTED #community/DeepSeek

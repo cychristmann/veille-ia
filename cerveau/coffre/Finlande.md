@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "AI Literacy Framework (2026 Edition)"
+community: "Finlande"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AI_Literacy_Framework_2026_Edition
+  - community/Finlande
 ---
 
 # Finlande
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Libnanews]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Literacy_Framework_2026_Edition
+#graphify/code #graphify/EXTRACTED #community/Finlande

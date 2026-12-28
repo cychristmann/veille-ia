@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # AMD
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[Bloomberg]] - document - dossiers/2026-12-19-2.md
-- [[Dossier  Désactivation à distance des puces IA]] - document - dossiers/2026-12-19-2.md
-- [[Kill-switch technology]] - concept - dossiers/2026-12-19-2.md
-- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[The Next Web]] - document - dossiers/2026-12-19-2.md
-- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
-- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[cryptobriefing.com]] - document - dossiers/2026-12-19-2.md
+- [[AI-Assisted Cyberattacks]] - concept - dossiers/2026-12-12-1.md
+- [[Chinese Financial Institutions]] - code - feuilletons/f-0108.md
+- [[Cyberattaque  les sites de l'Assurance chômage piratés dans 17 États américains]] - document - dossiers/2026-12-12-1.md
+- [[Dossier Escalade des cyberattaques assistées par IA]] - document - dossiers/2026-12-12-1.md
+- [[Face aux pirates dopés à l'IA, les Etats cherchent la parade et misent sur une riposte technologique]] - document - dossiers/2026-12-12-1.md
+- [[L'armée américaine affirme que ses systèmes informatiques sont sécurisés, après une possible cyberattaque]] - document - dossiers/2026-12-12-1.md
+- [[Pentagon]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Federal Cybersecurity Memorandum]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - document - dossiers/2026-12-12-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,21 +24,3 @@ members: 12
 TABLE source_file, type FROM #community/AMD
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Intel]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_T-Head_1]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-
-## Top bridge nodes
-- [[AMD]] - degree 14, connects to 8 communities
-- [[Dossier  Désactivation à distance des puces IA]] - degree 7, connects to 2 communities
-- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities

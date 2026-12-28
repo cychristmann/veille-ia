@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Suncly"
+community: "Veille Outils & code 2026-12-17 : Plateformes et extensions"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suncly
+  - community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
 ---
 
 # Agent Merge
 
-#graphify/concept #graphify/EXTRACTED #community/Suncly
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions

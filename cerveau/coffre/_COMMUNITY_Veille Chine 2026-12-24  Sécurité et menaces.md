@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Veille Chine 2026-12-24 : Sécurité et menaces
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI假研报批量发出 卖方研究为何更难辨]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[AI辅助攻击激增]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[Bittensor 子网与Pluralis]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[PoliceAI (UK)]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[Veille Chine 2026-12-24  Sécurité et menaces]] - document - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[美国警方试用 AI 转录工具]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[Apple at Work Event]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[三顿半 (Saturnbird Coffee)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[哈啰 (Hello Bike)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[汪氏皮影 (Wang's Shadow Puppetry)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Xpeng]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-24  Sécurité et menaces]] - degree 5, connects to 1 community
+- [[Apple at Work Event]] - degree 5, connects to 2 communities

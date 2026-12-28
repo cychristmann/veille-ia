@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t2.md"
 type: "concept"
-community: "DeepMind"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/NSA
 ---
 
 # Interdiction UE des deepfakes sexuels
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-03  Régulation et législation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/NSA

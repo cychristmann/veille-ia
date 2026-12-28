@@ -26,11 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]]
-- 1 edge to [[_COMMUNITY_Antigravity]]
-- 1 edge to [[_COMMUNITY_Ollama]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Windows Photos Gallery]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - degree 7, connects to 2 communities

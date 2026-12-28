@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t6.md"
 type: "concept"
-community: "Geoffrey Irving"
+community: "Qwen4-35B-A3B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geoffrey_Irving
+  - community/Qwen4-35B-A3B
 ---
 
 # Japan's draft budget for robot AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-25]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Geoffrey_Irving
+#graphify/concept #graphify/EXTRACTED #community/Qwen4-35B-A3B

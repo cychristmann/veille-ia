@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t6.md"
 type: "concept"
-community: "Feuilleton: Amazon lève 13 milliards de dollars"
+community: "Veille États-Unis 2026-12-08 : Innovation technologique et standards"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+  - community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
 ---
 
 # OpenAI's Sam Altman warns AI has reached turning point
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards

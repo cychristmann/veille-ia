@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0076.md"
+source_file: "veilles/veille-ia-dev-2026-12-28-t2.md"
 type: "code"
 community: "Claude Code"
 tags:
@@ -21,6 +21,7 @@ tags:
 - [[Anthropic]] - `references` [INFERRED]
 - [[Apiiro]] - `references` [EXTRACTED]
 - [[Astrolabe Studio]] - `references` [EXTRACTED]
+- [[Boris Cherny]] - `references` [EXTRACTED]
 - [[Boris Cherny]] - `references` [EXTRACTED]
 - [[Bun 1.5]] - `conceptually_related_to` [INFERRED]
 - [[Bun 1.5]] - `references` [EXTRACTED]
@@ -48,6 +49,7 @@ tags:
 - [[Gas Town]] - `conceptually_related_to` [INFERRED]
 - [[GitHits]] - `references` [EXTRACTED]
 - [[Glean]] - `references` [EXTRACTED]
+- [[Google Android CLI]] - `references` [EXTRACTED]
 - [[HProxy]] - `references` [EXTRACTED]
 - [[Haiku 5.5]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
@@ -134,6 +136,7 @@ tags:
 - [[Veille Outils & code 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-26 (T2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-27]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-28 (T2)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]

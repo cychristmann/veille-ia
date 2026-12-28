@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Airia Control Plane]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
-- [[Daybreak Program]] - concept - dossiers/2026-12-23-3.md
-- [[Daybreak Red]] - concept - dossiers/2026-12-22-2.md
-- [[ExploitBench Plus]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
-- [[Feuilleton Déploiement et capacités du modèle GPT-6.2 Cyber d'OpenAI]] - document - feuilletons/f-0103.md
-- [[GPT-6.2 Cyber]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
-- [[LangChain]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
-- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - document - veilles/veille-ia-sec-2026-12-22-t4.md
-- [[Veille Sécurité IA 2026-12-23 (T3)]] - document - veilles/veille-ia-sec-2026-12-23-t3.md
+- [[Coloscopie assistée par l'IA]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[Deezer IA exclusion feature]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[Formation IA en milieu rural]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[IA et bien-être animal]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[IA et Éducation]] - concept - veilles/veille-ia-cn-2026-12-21-t5.md
+- [[Impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-cn-2026-12-21-t5.md
+- [[Veille Chine 2026-11-13  Éducation et formation]] - document - veilles/veille-ia-cn-2026-11-13-t1.md
+- [[Veille Chine 2026-12-21  Éducation, emploi et société]] - document - veilles/veille-ia-cn-2026-12-21-t5.md
+- [[Veille France 2026-12-24  Applications santé et société]] - document - veilles/veille-ia-fr-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,16 +24,3 @@ members: 9
 TABLE source_file, type FROM #community/Ascend
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_EIM1]]
-
-## Top bridge nodes
-- [[GPT-6.2 Cyber]] - degree 10, connects to 3 communities
-- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - degree 3, connects to 2 communities
-- [[Daybreak Red]] - degree 2, connects to 1 community

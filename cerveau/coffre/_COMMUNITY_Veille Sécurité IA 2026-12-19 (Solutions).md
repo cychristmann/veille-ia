@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AMD GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[Nvidia GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
-- [[VRAMShare]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[Veille Chine 2026-12-27  Applications industrielles et services IA]] - document - veilles/veille-ia-cn-2026-12-27-t3.md
+- [[宁德时代50亿元成立能源科技公司 含人工智能业务]] - concept - veilles/veille-ia-cn-2026-12-27-t3.md
+- [[百洋医药集团与华为云联合发布医疗垂直大模型创新平台]] - concept - veilles/veille-ia-cn-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

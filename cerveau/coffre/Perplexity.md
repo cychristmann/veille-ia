@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t3.md"
 type: "concept"
-community: "ARTEX"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ARTEX
+  - community/Claude_Code
 ---
 
 # Perplexity
@@ -26,4 +26,4 @@ tags:
 - [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ARTEX
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

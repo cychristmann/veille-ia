@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-11-16
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Microsoft Outlook Outage]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Shield AI X-BAT]] - concept - veilles/veille-ia-cn-2026-11-14-t7.md
-- [[Veille Chine 2026-11-14  Autres articles]] - document - veilles/veille-ia-cn-2026-11-14-t7.md
+- [[Qoder (Aliyun)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Talkie]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Turing Embodied AI Architecture (Xiaopeng)]] - concept - veilles/veille-ia-cn-2026-11-26-t3.md
+- [[Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-cn-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Microsoft Outlook Outage]] - degree 2, connects to 1 community
+- [[Talkie]] - degree 2, connects to 1 community

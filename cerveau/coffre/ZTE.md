@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-19-t3.md"
+source_file: "veilles/veille-ia-cn-2026-12-11-t4.md"
 type: "concept"
-community: "Veille Chine 2026-11-23 : Finance, marchés et investissements IA"
+community: "SeedRealtime 1.0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+  - community/SeedRealtime_10
 ---
 
 # ZTE
@@ -14,4 +14,4 @@ tags:
 - [[RISC-V]] - `references` [EXTRACTED]
 - [[SeedRealtime 1.0]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10

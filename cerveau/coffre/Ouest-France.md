@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-25-t2.md"
-type: "concept"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+source_file: "veilles/veille-ia-fr-2026-12-21-t5.md"
+type: "code"
+community: "Veille France 2026-12-03"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/Veille_France_2026-12-03
 ---
 
 # Ouest-France
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-21]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-03

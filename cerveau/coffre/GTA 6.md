@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t3.md"
 type: "concept"
-community: "Veille France 2026-12-02"
+community: "Epic Games"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/Epic_Games
 ---
 
 # GTA 6
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Epic Games]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Epic_Games

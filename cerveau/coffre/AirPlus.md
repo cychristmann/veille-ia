@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Traficom (Finland)"
+community: "MarkTechPost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Traficom_Finland
+  - community/MarkTechPost
 ---
 
 # AirPlus
 
-#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland
+#graphify/concept #graphify/EXTRACTED #community/MarkTechPost

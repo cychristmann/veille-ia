@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Gemma 4
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AST SpaceMobile]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Amnon Shashua]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Corma]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Gina Raimondo]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Rocket Lab]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
-- [[SoundHound AI]] - concept - veilles/veille-ia-us-2026-12-13-t6.md
-- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
-- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
-- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - document - veilles/veille-ia-us-2026-12-13-t6.md
+- [[Anduril]] - code - veilles/veille-ia-us-2026-11-12-t3.md
+- [[Feuilleton Shield AI dévoile le prototype X‑BAT et délègue la navigation à GPT‑6 Astra]] - document - feuilletons/f-0020.md
+- [[Helsing]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
+- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Rafael]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
+- [[Shield AI]] - concept - feuilletons/f-0020.md
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t3.md
+- [[Veille États-Unis 2026-11-12 (Défense)]] - document - veilles/veille-ia-us-2026-11-12-t3.md
+- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-13]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - degree 11, connects to 4 communities
-- [[Decart]] - degree 7, connects to 3 communities
-- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 2 communities
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
+- [[Shield AI]] - degree 4, connects to 1 community
+- [[Palantir]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - degree 3, connects to 1 community

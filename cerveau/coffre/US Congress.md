@@ -11,9 +11,12 @@ tags:
 # US Congress
 
 ## Connections
+- [[AI Chip Export Restriction Bill]] - `references` [EXTRACTED]
 - [[Export Controls Modernization Act]] - `references` [EXTRACTED]
+- [[Export Controls Modernization Act of 2026 (S. 6088)]] - `references` [EXTRACTED]
 - [[FAA]] - `references` [EXTRACTED]
 - [[FIS]] - `references` [EXTRACTED]
+- [[Feuilleton Donald Trump refuse de signer le projet de loi sur les puces IA chinoises]] - `references` [EXTRACTED]
 - [[Government Accountability Project]] - `references` [EXTRACTED]
 - [[Jensen Huang]] - `conceptually_related_to` [EXTRACTED]
 - [[MATCH Act]] - `references` [EXTRACTED]

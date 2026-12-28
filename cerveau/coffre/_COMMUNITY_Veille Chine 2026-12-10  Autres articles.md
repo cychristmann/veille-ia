@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Jen Easterly]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
+- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
+- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI]]
 
 ## Top bridge nodes
-- [[Jen Easterly]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 1 community
+- [[Central Economic Work Conference]] - degree 3, connects to 1 community

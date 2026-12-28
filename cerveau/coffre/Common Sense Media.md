@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t3.md"
 type: "code"
-community: "Dossier : IA et découvertes scientifiques"
+community: "AI Toys"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier__IA_et_découvertes_scientifiques
+  - community/AI_Toys
 ---
 
 # Common Sense Media
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Toys]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques
+#graphify/code #graphify/EXTRACTED #community/AI_Toys

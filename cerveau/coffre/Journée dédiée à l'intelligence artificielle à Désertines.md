@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t6.md"
 type: "concept"
-community: "Blaze AutoPose 2.0"
+community: "Veille France 2026-11-29 : Société, éducation et sensibilisation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Blaze_AutoPose_20
+  - community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
 ---
 
 # Journée dédiée à l'intelligence artificielle à Désertines
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-29  Société, éducation et sensibilisation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Blaze_AutoPose_20
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation

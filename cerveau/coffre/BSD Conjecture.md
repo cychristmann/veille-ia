@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-3.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Fable_52
 ---
 
 # BSD Conjecture
@@ -14,4 +14,4 @@ tags:
 - [[Astra]] - `references` [EXTRACTED]
 - [[Clay Mathematics Institute]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

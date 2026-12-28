@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "CVS Health"
+community: "Bailey"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CVS_Health
+  - community/Bailey
 ---
 
 # Apache Kafka
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KubeMQ]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CVS_Health
+#graphify/code #graphify/EXTRACTED #community/Bailey

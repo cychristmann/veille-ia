@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t5.md"
 type: "document"
-community: "Ogletree Deakins Doubles Down on AI Training for First-Years"
+community: "Veille États-Unis 2026-12-11 T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+  - community/Veille_États-Unis_2026-12-11_T5
 ---
 
 # Veille États-Unis 2026-12-19 : Financement et marché
@@ -17,4 +17,4 @@ tags:
 - [[Is VGT an AI Bubble Waiting to Pop]] - `references` [EXTRACTED]
 - [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ogletree_Deakins_Doubles_Down_on_AI_Training_for_First-Years
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T5

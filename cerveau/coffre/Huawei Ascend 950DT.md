@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t5.md"
 type: "concept"
-community: "Alibaba"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/AI_Act
 ---
 
 # Huawei Ascend 950DT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AutoKernel DeepSeek-V4.1-Flash Inference Solution]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

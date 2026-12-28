@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AI in Health and Medicine
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI in Health and Medicine]] - concept - veilles/veille-ia-cn-2026-12-02-t2.md
-- [[Veille Chine 2026-12-02 Santé et médecine]] - document - veilles/veille-ia-cn-2026-12-02-t2.md
+- [[AI-powered Hacking]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
+- [[Rogue AI Agents]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
+- [[Veille États-Unis 2026-12-20  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

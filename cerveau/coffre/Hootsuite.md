@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-17 : Plateformes et extensions"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Hootsuite
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

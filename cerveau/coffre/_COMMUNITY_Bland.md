@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Bland
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Aurascape]] - concept - veilles/veille-ia-sec-2026-12-15-t1.md
-- [[Veille Sécurité IA 2026-12-15  Financement IA sécurité]] - document - veilles/veille-ia-sec-2026-12-15-t1.md
-- [[Zero Bypass AI Security Platform]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Bland]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Tofu-1]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

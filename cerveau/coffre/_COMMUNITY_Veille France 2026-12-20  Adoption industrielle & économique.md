@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Coopérative U]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
-- [[Strava]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
-- [[Veille France 2026-12-20  Adoption industrielle & économique]] - document - veilles/veille-ia-fr-2026-12-20-t5.md
+- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

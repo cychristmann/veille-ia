@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
+community: "GPT-6 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+  - community/GPT-6_Astra
 ---
 
 # GPT-6.2 Sol
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

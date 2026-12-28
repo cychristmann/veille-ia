@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t2.md"
 type: "document"
-community: "Risques et dysfonctionnements liés à l'IA"
+community: "AI in Health and Medicine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Risques_et_dysfonctionnements_liés_à_lIA
+  - community/AI_in_Health_and_Medicine
 ---
 
 # Veille États-Unis 2026-12-20 : Sécurité et risques
@@ -14,4 +14,4 @@ tags:
 - [[AI-powered Hacking]] - `references` [EXTRACTED]
 - [[Rogue AI Agents]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA
+#graphify/document #graphify/EXTRACTED #community/AI_in_Health_and_Medicine

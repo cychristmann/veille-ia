@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-30 : Applications sectorielles de l'IA"
+community: "XAIStack"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
+  - community/XAIStack
 ---
 
 # Veille IA US 2026-12-03 T1
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
+#graphify/document #graphify/EXTRACTED #community/XAIStack

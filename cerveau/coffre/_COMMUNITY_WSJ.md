@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-12-19  Autres articles]] - document - veilles/veille-ia-fr-2026-12-19-t6.md
+- [[Kunlunxin]] - concept - dossiers/2026-12-22-1.md
 
 ## Live Query (requires Dataview plugin)
 

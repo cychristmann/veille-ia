@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-10-t2.md"
+source_file: "veilles/veille-ia-us-2026-12-08-t3.md"
 type: "code"
 community: "Claude"
 tags:

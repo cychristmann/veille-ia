@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-30 : Éthique, société et régulation"
+community: "Veille Chine 2026-12-23 : Agents et systèmes autonomes"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation
+  - community/Veille_Chine_2026-12-23__Agents_et_systèmes_autonomes
 ---
 
 # TrustedSec
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[WKYC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-30__Éthique_société_et_régulation
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-23__Agents_et_systèmes_autonomes

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
+source_file: "dossiers/2026-12-28-1.md"
 type: "concept"
-community: "Claude Ship"
+community: "DeepSeek"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/DeepSeek
 ---
 
 # GitHub
@@ -17,5 +17,6 @@ tags:
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-12-21 T2]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-15]] - `cites` [EXTRACTED]
+- [[Vibe]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Ship
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

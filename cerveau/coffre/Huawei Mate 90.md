@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "code"
-community: "Veille États-Unis 2026-11-08 : Perception publique et sociétale"
+community: "Veille États-Unis 2026-12-13 (T1)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+  - community/Veille_États-Unis_2026-12-13_T1
 ---
 
 # Huawei Mate 90
@@ -15,4 +15,4 @@ tags:
 - [[OSTA O1 Pro]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17 (T4)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Perception_publique_et_sociétale
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1

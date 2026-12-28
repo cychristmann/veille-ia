@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Japan's draft budget for robot AI]] - concept - veilles/veille-ia-us-2026-12-25-t6.md
-- [[Veille États-Unis 2026-12-25]] - document - veilles/veille-ia-us-2026-12-25-t6.md
+- [[Lunit]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[M42]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

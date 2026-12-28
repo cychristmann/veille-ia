@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-25 T1"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-25_T1
+  - community/Fable_52
 ---
 
 # Fable 5.2
@@ -24,4 +24,4 @@ tags:
 - [[Télescope TESS]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25_T1
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

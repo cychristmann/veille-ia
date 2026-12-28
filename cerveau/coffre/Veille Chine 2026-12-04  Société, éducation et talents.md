@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-19"
+community: "AI Gateway"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/AI_Gateway
 ---
 
 # Veille Chine 2026-12-04 : Société, éducation et talents
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI in Education]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/document #graphify/EXTRACTED #community/AI_Gateway

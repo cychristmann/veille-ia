@@ -18,5 +18,6 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-28]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Elon_Musk

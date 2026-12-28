@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0088.md"
 type: "document"
-community: "Veille Chine 2026-12-11 : Accélération et productivité IA"
+community: "Veille Outils & code 2026-11-13 (T5)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
+  - community/Veille_Outils__code_2026-11-13_T5
 ---
 
 # Feuilleton: OpenAI Skydive sur Windows
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-11__Accélération_et_productivité_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-13_T5

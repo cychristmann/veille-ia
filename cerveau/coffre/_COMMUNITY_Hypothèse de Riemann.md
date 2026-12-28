@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Hypothèse de Riemann
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Astra]] - concept - veilles/veille-ia-fr-2026-11-29-t5.md
-- [[BSD Conjecture]] - concept - dossiers/2026-12-20-3.md
-- [[Clay Mathematics Institute]] - concept - dossiers/2026-11-22-1.md
-- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[Lean]] - concept - veilles/veille-ia-fr-2026-12-20-t2.md
-- [[ML-DSA-87]] - concept - dossiers/2026-12-03-1.md
-- [[ML-KEM-1024]] - concept - dossiers/2026-12-03-1.md
-- [[NSA (National Security Agency)]] - concept - dossiers/2026-12-04-1.md
-- [[P-256]] - concept - dossiers/2026-12-12-2.md
-- [[RSA]] - concept - dossiers/2026-11-28-2.md
-- [[Shing-Tong Yau]] - concept - feuilletons/f-0036.md
-- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[X25519]] - concept - dossiers/2026-12-04-1.md
+- [[AI Transparency Initiative]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Agent Pay]] - concept - dossiers/2026-11-17-2.md
+- [[Charte municipale sur l'utilisation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[ChatGPT Pro]] - concept - dossiers/2026-11-17-2.md
+- [[ChatGPT Wallet]] - code - feuilletons/f-0019.md
+- [[Dinan (Municipality)]] - concept - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Mastercard]] - code - feuilletons/f-0019.md
+- [[Veille France 2026-11-21  Politique & gouvernance]] - document - veilles/veille-ia-fr-2026-11-21-t1.md
+- [[Verifiable Intent]] - concept - dossiers/2026-11-17-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +26,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude]]
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-25 T1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Trump Administration]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)_1]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
 
 ## Top bridge nodes
-- [[Hypothèse de Riemann]] - degree 10, connects to 4 communities
-- [[Lean]] - degree 5, connects to 3 communities
-- [[P-256]] - degree 3, connects to 2 communities
-- [[NSA (National Security Agency)]] - degree 6, connects to 1 community
-- [[Astra]] - degree 3, connects to 1 community
+- [[ChatGPT Wallet]] - degree 8, connects to 4 communities
+- [[Mastercard]] - degree 4, connects to 1 community
+- [[AI Transparency Initiative]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-21  Politique & gouvernance]] - degree 3, connects to 1 community

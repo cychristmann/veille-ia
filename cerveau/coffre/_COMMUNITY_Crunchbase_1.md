@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[2026 APAC Tech and Engineering Intelligence Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t7.md
-- [[Veille Chine 2026-12-14  Autres articles]] - document - veilles/veille-ia-cn-2026-12-14-t7.md
+- [[12th China Entrepreneur Summit & AI New Entry Point Summit]] - concept - veilles/veille-ia-cn-2026-12-24-t6.md
+- [[Veille Chine 2026-12-24  Autres articles]] - document - veilles/veille-ia-cn-2026-12-24-t6.md
 
 ## Live Query (requires Dataview plugin)
 

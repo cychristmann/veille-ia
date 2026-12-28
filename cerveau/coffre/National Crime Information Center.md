@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-05-2.md"
 type: "concept"
-community: "FBI"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/FBI
+  - community/AI_Governance
 ---
 
 # National Crime Information Center
@@ -14,4 +14,4 @@ tags:
 - [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[FBI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/FBI
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

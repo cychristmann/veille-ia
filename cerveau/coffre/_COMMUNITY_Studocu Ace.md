@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier Restriction américaine des puces IA pour la Chine]] - document - dossiers/2026-12-26-2.md
+- [[Alexander Stubb]] - concept - dossiers/2026-12-16-1.md
 
 ## Live Query (requires Dataview plugin)
 

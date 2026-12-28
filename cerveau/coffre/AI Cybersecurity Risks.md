@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t4.md"
 type: "concept"
-community: "DOJ"
+community: "Zscaler"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/DOJ
+  - community/Zscaler
 ---
 
 # AI Cybersecurity Risks
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-14  Avancées techniques et applications concrètes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/DOJ
+#graphify/concept #graphify/INFERRED #community/Zscaler

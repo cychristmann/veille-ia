@@ -11,6 +11,7 @@ tags:
 # DeepMind
 
 ## Connections
+- [[Carbon]] - `references` [EXTRACTED]
 - [[CellGemma]] - `references` [EXTRACTED]
 - [[Dossier L'auto-amélioration chez DeepMind]] - `references` [EXTRACTED]
 - [[Feuilleton DeepMind attribue le bond des capacités IA à l’auto‑amélioration]] - `references` [EXTRACTED]
@@ -25,6 +26,7 @@ tags:
 - [[Google]] - `references` [INFERRED]
 - [[Google]] - `references` [INFERRED]
 - [[Neel Nanda]] - `references` [EXTRACTED]
+- [[Neon]] - `references` [EXTRACTED]
 - [[Shane Legg]] - `references` [EXTRACTED]
 - [[Signal]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]

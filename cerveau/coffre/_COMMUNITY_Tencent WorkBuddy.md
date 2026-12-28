@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Tencent WorkBuddy
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[GLM-5.4]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Horizon Robotics (地平线)]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Kimi K3.1 Pro]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Letta]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
-- [[Letta FrontierMemory]] - concept - veilles/veille-ia-dev-2026-12-26-t1.md
-- [[Tencent WorkBuddy]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Veille Chine 2026-12-19]] - document - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[battle.training]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[reyxnal-vector]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,21 +17,3 @@ members: 7
 TABLE source_file, type FROM #community/Tencent_WorkBuddy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_DeepMind_2]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-
-## Top bridge nodes
-- [[Tencent WorkBuddy]] - degree 6, connects to 3 communities
-- [[Veille Chine 2026-12-19]] - degree 5, connects to 3 communities
-- [[Kimi K3.1 Pro]] - degree 5, connects to 2 communities
-- [[GLM-5.4]] - degree 3, connects to 2 communities

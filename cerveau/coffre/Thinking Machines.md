@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-03 : Applications sectorielles et santé"
+community: "Mira Murati"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+  - community/Mira_Murati
 ---
 
 # Thinking Machines
@@ -14,4 +14,4 @@ tags:
 - [[Mira Murati]] - `references` [EXTRACTED]
 - [[Murati]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Mira_Murati

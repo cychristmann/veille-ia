@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t5.md"
 type: "concept"
-community: "Alibaba"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/AI_Act
 ---
 
 # Su Hao
@@ -15,4 +15,4 @@ tags:
 - [[GAIR 2026 Conference]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-24  Innovations technologiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

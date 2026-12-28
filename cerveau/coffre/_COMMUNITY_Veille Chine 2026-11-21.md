@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[AIVA]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[AI假研报批量发出 卖方研究为何更难辨]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[AI辅助攻击激增]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[Bittensor 子网与Pluralis]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[PoliceAI (UK)]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[Veille Chine 2026-12-24  Sécurité et menaces]] - document - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[美国警方试用 AI 转录工具]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
-- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
-- [[Volcano Engine]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-24  Sécurité et menaces]] - degree 5, connects to 1 community

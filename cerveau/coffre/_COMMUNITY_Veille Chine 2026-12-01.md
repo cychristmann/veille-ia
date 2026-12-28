@@ -1,18 +1,27 @@
 ---
 type: community
-members: 5
+members: 14
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 5 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
-- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[AI International Standards]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[AI Witch Hunt in Publishing]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[Anthropic CEO backs AI hotline]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[China’s First Judicial Rules On AI Disputes]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[Chinese AI Chip Stocks]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[ECCN Classification Practice]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[Haiguang (海光)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[New York Times Photoshop 2027 Policy]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[Nothing Essential App]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[Nvidia Export Compliance Statement]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[Nvidia Full Stack AI Strategy]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
+- [[Oxford Dictionary Word of the Year AI Spam]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[Sinochem (中国中化)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[Veille Chine 2026-12-01]] - document - veilles/veille-ia-cn-2026-12-01-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Veille IA Dev 2026-11-20 T3]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Dell]]
 
 ## Top bridge nodes
-- [[Orange]] - degree 4, connects to 2 communities
-- [[Nokia]] - degree 4, connects to 1 community
-- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
-- [[Neysa Networks]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-01]] - degree 19, connects to 6 communities

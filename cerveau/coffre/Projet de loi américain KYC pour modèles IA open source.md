@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0079.md"
 type: "document"
-community: "Veille France 2026-12-25 : Santé et bien‑être"
+community: "Projet de loi américain KYC"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-25__Santé_et_bienêtre
+  - community/Projet_de_loi_américain_KYC
 ---
 
 # Projet de loi américain KYC pour modèles IA open source
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Projet de loi américain KYC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-25__Santé_et_bienêtre
+#graphify/document #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC

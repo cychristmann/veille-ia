@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t5.md"
 type: "document"
-community: "Sam Altman"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Veille États-Unis 2026-12-27
@@ -28,4 +28,4 @@ tags:
 - [[Pope Leo XIV AI encyclical]] - `references` [EXTRACTED]
 - [[Seoul biologist Claude incident]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

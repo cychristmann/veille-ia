@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SageMaker AI Optimizer]] - concept - veilles/veille-ia-dev-2026-12-16-t2.md
+- [[Veille Sécurité IA 2026-12-27  Tests et outils IA]] - document - veilles/veille-ia-sec-2026-12-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

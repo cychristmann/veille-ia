@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
+- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
+- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t3.md"
 type: "concept"
-community: "Veille France 2026-12-17"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-17
+  - community/AI_Agents
 ---
 
 # Jotunn8
@@ -16,4 +16,4 @@ tags:
 - [[OVHcloud]] - `conceptually_related_to` [EXTRACTED]
 - [[Vsora]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-17
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

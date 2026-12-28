@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t3.md"
 type: "code"
-community: "DeepMind"
+community: "Gemma 4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemma_4
 ---
 
 # Anduril
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shield AI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DeepMind
+#graphify/code #graphify/EXTRACTED #community/Gemma_4

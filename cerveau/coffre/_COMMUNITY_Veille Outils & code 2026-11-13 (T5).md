@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Outils & code 2026-11-13 (T5)
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
-- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
-- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
-- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
-- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
-- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
+- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
+- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
+- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
+- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
+- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
+- [[Skydive]] - code - dossiers/2026-12-16-2.md
+- [[macOS]] - concept - dossiers/2026-12-16-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,15 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-13_T5
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Modèles et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+
+## Top bridge nodes
+- [[Skydive]] - degree 9, connects to 4 communities
+- [[macOS]] - degree 2, connects to 1 community
+- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-10 : Sécurité, éthique et risques"
+community: "Feuilleton: Amazon lève 13 milliards de dollars"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
+  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
 ---
 
 # Veille France 2026-12-06 : Éducation, emploi et société
@@ -15,4 +15,4 @@ tags:
 - [[Rapport IET sur l'ingénierie]] - `references` [EXTRACTED]
 - [[Étude Ifop pour OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars

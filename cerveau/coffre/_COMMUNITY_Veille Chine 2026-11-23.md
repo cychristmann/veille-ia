@@ -18,7 +18,7 @@ members: 13
 - [[Samsung AI Smart Glasses]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
 - [[Sunmi Technology]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 - [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
-- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Veille Chine 2026-11-23]] - document - veilles/veille-ia-cn-2026-11-23-t4.md
 - [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
 - [[WenDuoduo AI]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
 
@@ -33,7 +33,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Tencent]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-23]] - degree 9, connects to 2 communities

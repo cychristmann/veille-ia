@@ -13,7 +13,7 @@ members: 8
 - [[HoloAgent-1]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
 - [[Industrial AI]] - concept - veilles/veille-ia-cn-2026-11-17-t1.md
 - [[Pydantic Logfire]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Veille Chine 2026-11-17]] - document - veilles/veille-ia-cn-2026-11-17-t2.md
+- [[Veille Chine 2026-11-17]] - document - veilles/veille-ia-cn-2026-11-17-t6.md
 - [[Veille Outils & code 2026-12-17]] - document - veilles/veille-ia-dev-2026-12-17-t5.md
 - [[苹果手机 AI 功能]] - concept - veilles/veille-ia-cn-2026-11-17-t6.md
 
@@ -27,11 +27,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Datasette Agent]]
-- 1 edge to [[_COMMUNITY_SAP]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Zscaler]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
 
 ## Top bridge nodes

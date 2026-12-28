@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI International Standards]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[AI Witch Hunt in Publishing]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Anthropic CEO backs AI hotline]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[China’s First Judicial Rules On AI Disputes]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Chinese AI Chip Stocks]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[ECCN Classification Practice]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Haiguang (海光)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[New York Times Photoshop 2027 Policy]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Nothing Essential App]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[Nvidia Export Compliance Statement]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Nvidia Full Stack AI Strategy]] - concept - veilles/veille-ia-cn-2026-12-01-t2.md
-- [[Oxford Dictionary Word of the Year AI Spam]] - concept - veilles/veille-ia-cn-2026-12-01-t5.md
-- [[Sinochem (中国中化)]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
-- [[Veille Chine 2026-12-01]] - document - veilles/veille-ia-cn-2026-12-01-t5.md
+- [[50亿AI基金落地深圳]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[AI时代本科教学如何与时俱进？江苏高校在无锡共探育人新路径]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[AI进课堂：省时间，不能省思考]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[Veille Chine 2026-12-07  Éducation et formation IA]] - document - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[“火线燃梦”点亮山乡课堂 房县40所乡村学校迎来AI课]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[多所出版传媒高校专业“上新”！AI来了，岗位变了，课堂跟上了]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[智数学院顺利举办研究生教学改革交流会]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[第17期贸大卓越博士研究生学术论坛——人工智能与数据科学学院第四届博士生论坛举办]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +23,3 @@ members: 14
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-01
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-09  Régulation et politiques publiques]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Dell_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-01]] - degree 19, connects to 6 communities

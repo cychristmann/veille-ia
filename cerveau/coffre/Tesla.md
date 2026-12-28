@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-06-t3.md"
+source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-11"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Tesla
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 - [[Xpeng]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

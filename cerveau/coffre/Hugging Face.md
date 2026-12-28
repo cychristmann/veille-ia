@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-01-2.md"
 type: "concept"
-community: "Model Context Protocol"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Meta
 ---
 
 # Hugging Face
@@ -33,4 +33,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-26 (T2)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-26 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/Meta

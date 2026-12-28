@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-3.md"
 type: "document"
-community: "Discovery Loop"
+community: "Veille États-Unis 2026-12-12 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Discovery_Loop
+  - community/Veille_États-Unis_2026-12-12__Autres_articles
 ---
 
 # Dossier: Drones IA Seneca AX-1
@@ -17,4 +17,4 @@ tags:
 - [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - `cites` [EXTRACTED]
 - [[claimsjournal.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Discovery_Loop
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Autres_articles

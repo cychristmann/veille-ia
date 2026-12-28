@@ -1,28 +1,20 @@
 ---
 type: community
-members: 15
+members: 7
 ---
 
 # Veille Sécurité IA 2026-12-12 T3
 
-**Members:** 15 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Jen Easterly]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
+- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
+- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +22,9 @@ members: 15
 TABLE source_file, type FROM #community/Veille_Sécurité_IA_2026-12-12_T3
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+
+## Top bridge nodes
+- [[Jen Easterly]] - degree 3, connects to 1 community

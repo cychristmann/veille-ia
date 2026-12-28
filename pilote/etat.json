@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-27 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-28 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -24,7 +24,7 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-27 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-28 : répond, mais rien publié depuis le 2018-09-23"
    },
    "雷峰网": {
     "depuis": "2026-12-27",
@@ -35,7 +35,7 @@
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-27 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-28 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
@@ -59,7 +59,11 @@
    "Embrace The Red": {
     "depuis": "2026-12-15",
     "motif": "abandonné : aucun article publié depuis le 2026-10-13",
-    "dernier_essai": "2026-12-27 : répond, mais rien publié depuis le 2026-10-13"
+    "dernier_essai": "2026-12-28 : répond, mais rien publié depuis le 2026-10-13"
+   },
+   "ZATAZ": {
+    "depuis": "2026-12-28",
+    "motif": "hors sujet : 35 articles récents en 7 nuits, aucun sur l'IA"
    }
   }
  },
@@ -981,6 +985,33 @@
    "motif": "score actuel 71.6/100",
    "raison": "Allonger la fenêtre de collecte pour la Chine (24 h → 36 h) devrait permettre de récupérer plus d'articles récents et d'augmenter le pourcentage de liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-28",
+   "action": "annuler_reglage",
+   "section": "us",
+   "source": "fenêtre de collecte (heures) 24 → 36",
+   "motif": "score 79.6/100 sur 5 nuits, contre 80.9 avant (-1.3 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant"
+  },
+  {
+   "date": "2026-12-28",
+   "action": "pause",
+   "section": "sec",
+   "source": "ZATAZ",
+   "motif": "hors sujet : 35 articles récents en 7 nuits, aucun sur l'IA",
+   "raison": "ZATAZ fournit principalement des articles hors IA ; le mettre en pause libère des places pour des sources plus pertinentes.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-28",
+   "action": "experimenter",
+   "section": "fr",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score actuel 79.3/100",
+   "raison": "Réduire la part des places réservées aux médias déjà suivis (0.4 → 0.2) en France devrait augmenter la diversité et le taux de liens directs.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -1056,14 +1087,15 @@
   },
   "us": {
    "part_google": 1.0,
-   "heures_min": 36,
+   "heures_min": 24,
    "marge": 1.5,
    "garantie": 0.4
   },
   "fr": {
    "part_google": 1.0,
    "heures_min": 24,
-   "marge": 1.8
+   "marge": 1.8,
+   "garantie": 0.2
   },
   "sec": {
    "marge": 1.5,
@@ -1071,15 +1103,6 @@
   }
  },
  "experiences": {
-  "us": {
-   "param": "heures_min",
-   "avant": 24,
-   "apres": 36,
-   "base": 80.9,
-   "seuil": 2.0,
-   "depuis": "2026-12-23",
-   "hypothese": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs."
-  },
   "cn": {
    "param": "heures_min",
    "avant": 24,
@@ -1088,6 +1111,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-27",
    "hypothese": "Allonger la fenêtre de collecte pour la Chine (24 h → 36 h) devrait permettre de récupérer plus d'articles récents et d'augmenter le pourcentage de liens directs."
+  },
+  "fr": {
+   "param": "garantie",
+   "avant": 0.4,
+   "apres": 0.2,
+   "base": 79.3,
+   "seuil": 2.0,
+   "depuis": "2026-12-28",
+   "hypothese": "Réduire la part des places réservées aux médias déjà suivis (0.4 → 0.2) en France devrait augmenter la diversité et le taux de liens directs."
   }
  },
  "experiences_passees": [
@@ -1370,6 +1402,19 @@
    "section": "sec",
    "fin": "2026-12-27",
    "score_apres": 80.6,
+   "verdict": "annule"
+  },
+  {
+   "param": "heures_min",
+   "avant": 24,
+   "apres": 36,
+   "base": 80.9,
+   "seuil": 2.0,
+   "depuis": "2026-12-23",
+   "hypothese": "Allonger la fenêtre de collecte à 36 h a déjà porté le score US à 80,9 /100 et devrait augmenter le nombre d'articles avec liens directs.",
+   "section": "us",
+   "fin": "2026-12-28",
+   "score_apres": 79.6,
    "verdict": "annule"
   }
  ],

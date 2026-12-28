@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
+source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
 type: "concept"
 community: "Doubao"
 tags:

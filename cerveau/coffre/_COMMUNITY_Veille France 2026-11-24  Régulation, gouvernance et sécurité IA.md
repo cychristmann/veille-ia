@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Air Traffic Control System]] - concept - feuilletons/f-0098.md
-- [[Bryan Bedford]] - concept - dossiers/2026-12-19-1.md
-- [[Chicago O'Hare Airport]] - concept - dossiers/2026-12-19-1.md
-- [[FAA]] - concept - feuilletons/f-0098.md
-- [[Feuilleton 0098 FAA AI Integration]] - document - feuilletons/f-0098.md
-- [[Flow Management Data and Services (FMDS)]] - concept - dossiers/2026-12-20-1.md
-- [[Jennifer Homendy]] - concept - dossiers/2026-12-20-1.md
-- [[Michael Rejent]] - concept - dossiers/2026-12-19-1.md
-- [[NTSB (National Transportation Safety Board)]] - concept - dossiers/2026-12-20-1.md
-- [[Office of Special Counsel]] - concept - dossiers/2026-12-19-1.md
-- [[SMART AI System]] - concept - dossiers/2026-12-19-1.md
-- [[SMART Program]] - concept - dossiers/2026-12-20-1.md
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - document - veilles/veille-ia-us-2026-11-14-t1.md
+- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Autorité de conduite financière (UK)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
+- [[ONU]] - concept - dossiers/2026-11-24-1.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
+- 1 edge to [[_COMMUNITY_ANSSI]]
 
 ## Top bridge nodes
-- [[FAA]] - degree 9, connects to 2 communities
-- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - degree 3, connects to 1 community
+- [[CNIL]] - degree 3, connects to 1 community
+- [[ONU]] - degree 3, connects to 1 community

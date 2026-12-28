@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t4.md"
 type: "code"
-community: "Sam Altman"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # AI Traffic Light Project
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Sam_Altman
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

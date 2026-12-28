@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+community: "Veille France 2026-12-03"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/Veille_France_2026-12-03
 ---
 
 # BFM
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-11-25  Santé, médecine et recherche]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-03

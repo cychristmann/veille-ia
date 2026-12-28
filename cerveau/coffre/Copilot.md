@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
-type: "concept"
+source_file: "veilles/veille-ia-dev-2026-12-28-t3.md"
+type: "code"
 community: "Copilot"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Copilot
 ---
@@ -70,4 +70,4 @@ tags:
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/code #graphify/EXTRACTED #community/Copilot

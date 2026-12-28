@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-24-t4.md"
 type: "document"
-community: "Veille France 2026-11-26 : Autres articles"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Autres_articles
+  - community/Comité_dexperts_français
 ---
 
 # Veille France 2026-11-24 : Enjeux sociétaux et éthiques de l’IA
@@ -16,4 +16,4 @@ tags:
 - [[Shiptify]] - `references` [EXTRACTED]
 - [[eBay]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français

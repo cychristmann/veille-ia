@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-25-t5.md"
+source_file: "veilles/veille-ia-cn-2026-12-20-t4.md"
 type: "concept"
 community: "Siri"
 tags:

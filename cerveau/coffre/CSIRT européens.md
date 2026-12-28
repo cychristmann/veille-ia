@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "GitHub Pull Request Artifacts"
+community: "DuckDB"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GitHub_Pull_Request_Artifacts
+  - community/DuckDB
 ---
 
 # CSIRT européens
 
-#graphify/concept #graphify/EXTRACTED #community/GitHub_Pull_Request_Artifacts
+#graphify/concept #graphify/EXTRACTED #community/DuckDB

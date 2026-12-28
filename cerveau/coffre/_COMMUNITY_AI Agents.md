@@ -1,24 +1,31 @@
 ---
 type: community
-members: 11
+members: 18
 ---
 
 # AI Agents
 
-**Members:** 11 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Amazon SageMaker Canvas]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Amazon SageMaker Pipelines]] - concept - veilles/veille-ia-dev-2026-11-15-t4.md
-- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
-- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[TPU Sync]] - concept - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
-- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - document - veilles/veille-ia-dev-2026-11-14-t3.md
-- [[Veille Outils & code 2026-11-15 (T4)]] - document - veilles/veille-ia-dev-2026-11-15-t4.md
+- [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
+- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[F5 Networks]] - concept - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Feuilleton 0038]] - document - feuilletons/f-0038.md
+- [[GitLab]] - concept - veilles/veille-ia-dev-2026-12-18-t1.md
+- [[Jotunn8]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[La Redoute]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Unsloth]] - concept - veilles/veille-ia-fr-2026-11-22-t2.md
+- [[Veille Chine 2026-11-17 (T5)]] - document - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Veille France 2026-11-28]] - document - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Veille France 2026-12-17]] - document - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Veille Sécurité IA 2026-12-11 T2]] - document - veilles/veille-ia-sec-2026-12-11-t2.md
+- [[Veille États-Unis 2026-11-08]] - document - veilles/veille-ia-us-2026-11-08-t4.md
+- [[Vsora]] - concept - veilles/veille-ia-fr-2026-12-17-t3.md
+- [[Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042]] - paper - veilles/veille-ia-us-2026-11-08-t4.md
+- [[Zen 6 架构]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +35,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Antigravity]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_ARTEX_1]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Intel]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
+- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_DeepSeek_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_AI Security_1]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-14  Plateformes et infrastructures IA]] - degree 6, connects to 4 communities
-- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 2 communities
-- [[Gemini Decisions API]] - degree 3, connects to 1 community
-- [[Trainium]] - degree 2, connects to 1 community
-- [[Veille Outils & code 2026-11-15 (T4)]] - degree 2, connects to 1 community
+- [[AMD]] - degree 14, connects to 6 communities
+- [[Veille États-Unis 2026-11-08]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-17]] - degree 5, connects to 2 communities
+- [[Jotunn8]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-28]] - degree 3, connects to 2 communities

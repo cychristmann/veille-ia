@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-25 T1"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-25_T1
+  - community/Fable_52
 ---
 
 # Mathlib
@@ -14,4 +14,4 @@ tags:
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25_T1
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille États-Unis 2026-11-22 : Régulation, politique et éthique
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[BADFRIEND (Zero-click exploit)]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Citizen Lab]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Fresno County Sheriff's Office]] - concept - veilles/veille-ia-us-2026-12-19-t2.md
+- [[Veille États-Unis 2026-12-19  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

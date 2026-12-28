@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-12 : Déploiement et infrastructure IA"
+community: "Bedrock AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-12__Déploiement_et_infrastructure_IA
+  - community/Bedrock_AgentCore
 ---
 
 # Strands harness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-12__Déploiement_et_infrastructure_IA
+#graphify/concept #graphify/EXTRACTED #community/Bedrock_AgentCore

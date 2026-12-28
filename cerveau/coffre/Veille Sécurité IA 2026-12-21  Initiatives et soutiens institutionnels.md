@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-21-t3.md"
 type: "document"
-community: "Feuilleton: Amazon lève 13 milliards de dollars"
+community: "Shield AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+  - community/Shield_AI
 ---
 
 # Veille Sécurité IA 2026-12-21 : Initiatives et soutiens institutionnels
@@ -15,4 +15,4 @@ tags:
 - [[Naru Security]] - `references` [EXTRACTED]
 - [[icetana]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_lève_13_milliards_de_dollars
+#graphify/document #graphify/EXTRACTED #community/Shield_AI

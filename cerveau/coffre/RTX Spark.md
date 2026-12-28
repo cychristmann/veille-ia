@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
 type: "concept"
-community: "RTX Spark"
+community: "Veille France 2026-12-28"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/RTX_Spark
+  - community/Veille_France_2026-12-28
 ---
 
 # RTX Spark
@@ -15,4 +15,4 @@ tags:
 - [[Grace CPU]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/RTX_Spark
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-28

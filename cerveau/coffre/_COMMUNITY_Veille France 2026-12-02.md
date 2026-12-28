@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Epic]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Epic Games]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Fortnite]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[GTA 6]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
-- [[Tim Sweeney]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
+- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
 
 ## Live Query (requires Dataview plugin)
 

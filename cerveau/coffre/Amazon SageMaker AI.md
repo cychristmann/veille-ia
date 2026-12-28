@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t5.md"
 type: "concept"
-community: "Veille France 2026-12-04"
+community: "Windows Photos Gallery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Windows_Photos_Gallery
 ---
 
 # Amazon SageMaker AI
@@ -15,4 +15,4 @@ tags:
 - [[Veille Outils & code 2026-12-10 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-20 (T5)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Windows_Photos_Gallery

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t1.md"
 type: "document"
-community: "Cisco"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre
@@ -21,4 +21,4 @@ tags:
 - [[Parents Who Distrust AI in Classrooms Have a Point]] - `cites` [EXTRACTED]
 - [[Which US cities use AI the most]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cisco
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

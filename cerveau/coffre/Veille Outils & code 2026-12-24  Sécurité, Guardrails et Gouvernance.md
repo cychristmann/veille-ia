@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t3.md"
 type: "document"
-community: "AWS credsd daemon"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_credsd_daemon
+  - community/ICAID
 ---
 
 # Veille Outils & code 2026-12-24 : Sécurité, Guardrails et Gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[AWS Outside Guardrails]] - `references` [EXTRACTED]
 - [[Safety Cases]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_credsd_daemon
+#graphify/document #graphify/EXTRACTED #community/ICAID

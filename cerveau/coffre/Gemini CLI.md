@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
 type: "concept"
-community: "GPT-6 Astra"
+community: "CVE-2026-140097"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/CVE-2026-140097
 ---
 
 # Gemini CLI
@@ -15,4 +15,4 @@ tags:
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097

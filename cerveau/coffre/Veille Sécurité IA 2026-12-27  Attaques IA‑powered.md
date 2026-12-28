@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-27-t2.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-27 : Attaques IA‑powered"
+community: "Veille États-Unis 2026-11-13 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-27__Attaques_IApowered
+  - community/Veille_États-Unis_2026-11-13__Autres_articles
 ---
 
 # Veille Sécurité IA 2026-12-27 : Attaques IA‑powered
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-27__Attaques_IApowered
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t4.md"
 type: "document"
-community: "Veille France 2026-11-22 : Marchés et finance"
+community: "Veille Outils & code 2026-11-17 (T3)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-22__Marchés_et_finance
+  - community/Veille_Outils__code_2026-11-17_T3
 ---
 
 # Complex: Serena Williams AI agent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Marchés_et_finance
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3

@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Gemini
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
-- [[Howl.Link]] - document - feuilletons/f-0032.md
-- [[Les Numériques]] - document - feuilletons/f-0030.md
-- [[OX Security]] - document - feuilletons/f-0032.md
-- [[Suisse]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
-- [[The Hacker News]] - document - feuilletons/f-0032.md
-- [[The New Stack]] - document - feuilletons/f-0032.md
-- [[wiz.io]] - document - feuilletons/f-0032.md
+- [[AI Agent Retry Backoff Strategy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Agents Liability]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Hacking Tools Tracking]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Toys Safety Concerns]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Anthropic AI Agent Bureaucracy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[GitHub Copilot Cloud Sessions]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Neel Nanda DeepMind Resignation]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[SKKU Next-Generation AI Vision Sensor]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Veille États-Unis 2026-12-21]] - document - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Workplace AI Data Security]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[YouTube AI Shorts Effects]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[iOS 27.3 Siri AI]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +27,3 @@ members: 9
 TABLE source_file, type FROM #community/Gemini
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Moonshot AI]]
-
-## Top bridge nodes
-- [[Feuilleton Compromission du Microsoft Agent Framework]] - degree 7, connects to 1 community
-- [[Suisse]] - degree 3, connects to 1 community

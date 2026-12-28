@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Deepfake Risks
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Deepfake Risks]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AI app builders Anything, Rocket shut down]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Florida Supreme Court seeks 24 more judges, citing added work from AI filings]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Google Analytics shows AI search clicks]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Guns, Cash and Air Filters AI Doom Prep Widens Beyond Tech Super Rich]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[OpenAI’s revenue grew 3% from October to November]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
-- [[Veille États-Unis 2026-12-12  Autres articles]] - document - veilles/veille-ia-us-2026-12-12-t7.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1 Drone]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 

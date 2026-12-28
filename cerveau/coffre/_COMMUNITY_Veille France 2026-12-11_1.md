@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Veille France 2026-12-11
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AIR Security]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Amazon Mobile AI Devices]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Apple HomeView Software 27.3]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[ChatGPT Health]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[Décret californien sur la sécurité de l’IA]] - concept - feuilletons/f-0081.md
-- [[Feuilleton Décret californien sur la sécurité de l’IA]] - document - feuilletons/f-0081.md
-- [[Gavin Newsom]] - concept - feuilletons/f-0081.md
-- [[Hangzhou Pipiivo Technology]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[Nscale Anthropic Datacenter Project]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[PettiChat]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[SAFE AI Act]] - concept - veilles/veille-ia-us-2026-12-11-t1.md
-- [[SAS AI Predictions 2027]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Veille France 2026-12-11]] - document - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-11-t1.md
+- [[Cadence]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
+- [[Humanoid Robot]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Mark Cuban]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
+- [[Modexus Solutions Inc.]] - concept - veilles/veille-ia-us-2026-12-07-t2.md
+- [[Recompose]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Samsung]] - concept - feuilletons/f-0024.md
+- [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - document - veilles/veille-ia-us-2026-11-15-t3.md
+- [[Veille États-Unis 2026-12-07  Marchés & finance]] - document - veilles/veille-ia-us-2026-12-07-t2.md
+- [[WEIBUILD]] - concept - veilles/veille-ia-us-2026-11-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,18 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 3 edges to [[_COMMUNITY_Huawei]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_DeepSeek_2]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Antigravity]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Régulation & Gouvernance IA]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Data Centers]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-11]] - degree 17, connects to 9 communities
-- [[Veille États-Unis 2026-12-11  Régulation et gouvernance]] - degree 3, connects to 1 community
-- [[ChatGPT Health]] - degree 2, connects to 1 community
+- [[Samsung]] - degree 14, connects to 7 communities
+- [[Veille États-Unis 2026-12-07  Marchés & finance]] - degree 10, connects to 6 communities

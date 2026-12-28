@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t5.md"
 type: "concept"
-community: "米哈游"
+community: "Agensh 1.5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/米哈游
+  - community/Agensh_15
 ---
 
 # UpToDate Expert AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-25  Santé et médecine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/米哈游
+#graphify/concept #graphify/EXTRACTED #community/Agensh_15

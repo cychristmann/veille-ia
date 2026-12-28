@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "Veille France 2026-11-18"
+community: "WSJ"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/WSJ
 ---
 
 # Kunlunxin
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/WSJ

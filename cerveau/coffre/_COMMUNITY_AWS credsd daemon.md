@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # AWS credsd daemon
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AWS Outside Guardrails]] - concept - veilles/veille-ia-dev-2026-12-24-t3.md
-- [[Safety Cases]] - concept - veilles/veille-ia-dev-2026-12-24-t3.md
-- [[Veille Outils & code 2026-12-24  Sécurité, Guardrails et Gouvernance]] - document - veilles/veille-ia-dev-2026-12-24-t3.md
+- [[Deploying AI into Workplaces What Leaders Need to Know]] - document - veilles/veille-ia-us-2026-11-16-t3.md
+- [[Veille États-Unis 2026-11-16  Éducation, formation et environnement professionnel]] - document - veilles/veille-ia-us-2026-11-16-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/AWS_credsd_daemon
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Safety Cases]] - degree 2, connects to 1 community

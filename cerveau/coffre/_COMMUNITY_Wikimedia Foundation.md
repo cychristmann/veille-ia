@@ -1,25 +1,17 @@
 ---
 type: community
-members: 12
+members: 4
 ---
 
 # Wikimedia Foundation
 
-**Members:** 12 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
-- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
-- [[Data Centers]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
-- [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
-- [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
-- [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
-- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
-- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
-- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
-- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
-- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
+- [[JouéClub]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Veille France 2026-12-20]] - document - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Wikimedia Foundation]] - concept - dossiers/2026-11-19-2.md
+- [[Wikipedia]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_FBI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
 
 ## Top bridge nodes
-- [[Data Centers]] - degree 6, connects to 2 communities
+- [[Wikimedia Foundation]] - degree 3, connects to 2 communities
+- [[Veille France 2026-12-20]] - degree 3, connects to 1 community

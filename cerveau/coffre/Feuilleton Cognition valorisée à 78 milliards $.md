@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0069.md"
 type: "document"
-community: "Veille Chine 2026-11-12 : Régulation, géopolitique et politique"
+community: "Feuilleton: Cognition valorisée à 78 milliards $"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+  - community/Feuilleton_Cognition_valorisée_à_78_milliards_
 ---
 
 # Feuilleton: Cognition valorisée à 78 milliards $
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cognition (Start-up)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Cognition_valorisée_à_78_milliards_

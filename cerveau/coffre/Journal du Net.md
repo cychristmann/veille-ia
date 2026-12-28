@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-1.md"
 type: "document"
-community: "Veille France 2026-12-09 : Régulation et gouvernance"
+community: "AI Act"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-09__Régulation_et_gouvernance
+  - community/AI_Act
 ---
 
 # Journal du Net
@@ -14,4 +14,4 @@ tags:
 - [[Dossier  Gouvernance sécurisée des agents IA en entreprise]] - `cites` [EXTRACTED]
 - [[Microsoft]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-09__Régulation_et_gouvernance
+#graphify/document #graphify/EXTRACTED #community/AI_Act

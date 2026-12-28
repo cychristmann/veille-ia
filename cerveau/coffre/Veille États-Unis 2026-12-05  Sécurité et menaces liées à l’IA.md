@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-05-t5.md"
 type: "document"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Veille États-Unis 2026-12-25 : Développements technologiques et modèles d’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Veille_États-Unis_2026-12-25__Développements_technologiques_et_modèles_dIA
 ---
 
 # Veille États-Unis 2026-12-05 : Sécurité et menaces liées à l’IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25__Développements_technologiques_et_modèles_dIA

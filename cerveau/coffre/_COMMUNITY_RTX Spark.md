@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # RTX Spark
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Blackwell GPU]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[Grace CPU]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[RTX Spark]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +22,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-20]]
 
 ## Top bridge nodes
-- [[RTX Spark]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
+- [[DaisyRose-27B]] - degree 3, connects to 2 communities
+- [[Foundry IQ]] - degree 3, connects to 2 communities

@@ -1,27 +1,22 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Chine
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[247 Wall St.]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
-- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
-- [[Bruno Retailleau]] - concept - veilles/veille-ia-fr-2026-12-05-t4.md
-- [[Chine]] - concept - dossiers/2026-12-05-2.md
-- [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - document - feuilletons/f-0048.md
-- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
-- [[NPR]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
-- [[Projet de loi limitant l'accès aux puces IA pour la Chine]] - concept - feuilletons/f-0080.md
-- [[Pékin]] - concept - dossiers/2026-11-12-1.md
-- [[Semafor]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
-- [[Superpower Daily]] - concept - veilles/veille-ia-us-2026-12-12-t4.md
-- [[USA]] - concept - dossiers/2026-12-22-1.md
-- [[Veille France 2026-12-05  IA industrielle et économique]] - document - veilles/veille-ia-fr-2026-12-05-t4.md
-- [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - document - veilles/veille-ia-us-2026-12-12-t4.md
+- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,25 +24,3 @@ members: 14
 TABLE source_file, type FROM #community/Chine
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-06]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Dossier  Gouvernance sécurisée des agents IA en entreprise]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-
-## Top bridge nodes
-- [[Chine]] - degree 8, connects to 3 communities
-- [[USA]] - degree 7, connects to 3 communities
-- [[Veille France 2026-12-05  IA industrielle et économique]] - degree 5, connects to 3 communities
-- [[247 Wall St.]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - degree 5, connects to 1 community

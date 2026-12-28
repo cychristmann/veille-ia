@@ -1,16 +1,23 @@
 ---
 type: community
-members: 3
+members: 10
 ---
 
 # Filiale OpenAI Chine
 
-**Members:** 3 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Feuilleton Création de la première filiale OpenAI en Chine]] - document - feuilletons/f-0082.md
-- [[Filiale OpenAI Chine]] - concept - feuilletons/f-0082.md
-- [[Shanghai]] - concept - feuilletons/f-0082.md
+- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
+- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,8 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_DeepSeek_1]]
 
 ## Top bridge nodes
-- [[Filiale OpenAI Chine]] - degree 3, connects to 1 community
-- [[Feuilleton Création de la première filiale OpenAI en Chine]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Investing.com]] - concept - feuilletons/f-0025.md
+- [[Feuilleton  Sam Altman intensifie ses appels à Washington pour une régulation fédérale de l'IA]] - document - feuilletons/f-0087.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t5.md"
 type: "concept"
-community: "Sun Junhan"
+community: "Phai-E1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sun_Junhan
+  - community/Phai-E1
 ---
 
 # Phai-E1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[PhanthyMotus]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan
+#graphify/concept #graphify/EXTRACTED #community/Phai-E1

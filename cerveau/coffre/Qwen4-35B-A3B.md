@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-26-t1.md"
 type: "code"
-community: "Qwen4-35B-A3B"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qwen4-35B-A3B
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # Qwen4-35B-A3B
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qwen4-35B-A3B
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

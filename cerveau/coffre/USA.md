@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "Chine"
+community: "China"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Chine
+  - community/China
 ---
 
 # USA
@@ -19,4 +19,4 @@ tags:
 - [[Reuters]] - `cites` [EXTRACTED]
 - [[Superpower Daily]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Chine
+#graphify/concept #graphify/INFERRED #community/China

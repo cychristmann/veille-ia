@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # itsocial.fr
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[itsocial.fr]] - concept - dossiers/2026-12-22-2.md
+- [[Spyro A Realm Beyond]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
+- [[Toys For Bob]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t2.md"
 type: "document"
-community: "CoreWeave"
+community: "Formal Verification"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Formal_Verification
 ---
 
 # Veille États-Unis 2026-12-08 : Marchés financiers et investissement
@@ -15,4 +15,4 @@ tags:
 - [[Morgan Stanley]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CoreWeave
+#graphify/document #graphify/EXTRACTED #community/Formal_Verification

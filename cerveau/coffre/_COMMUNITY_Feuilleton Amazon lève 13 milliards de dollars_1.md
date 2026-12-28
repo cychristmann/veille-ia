@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Feuilleton: Amazon lève 13 milliards de dollars
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Global TIPS]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[Korea Internet & Security Agency (KISA)]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[Naru Security]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[Veille Sécurité IA 2026-12-21  Initiatives et soutiens institutionnels]] - document - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[icetana]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Bertrand Gaufryau]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Rapport IET sur l'ingénierie]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Veille France 2026-12-06  Éducation, emploi et société]] - document - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Étude Ifop pour OpenAI]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 

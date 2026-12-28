@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t1.md"
 type: "concept"
-community: "Mistral AI"
+community: "Hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Hypothèse_de_Riemann
 ---
 
 # Dinan (Municipality)
@@ -14,4 +14,4 @@ tags:
 - [[Charte municipale sur l'utilisation de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Politique & gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann

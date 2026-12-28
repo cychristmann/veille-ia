@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # itsocial.fr
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Elvis Presley]] - concept - veilles/veille-ia-us-2026-11-09-t4.md
-- [[Veille États-Unis 2026-11-09 (Applications)]] - document - veilles/veille-ia-us-2026-11-09-t4.md
+- [[techniques-ingenieur.fr]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

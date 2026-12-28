@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-19-t2.md"
 type: "concept"
-community: "Perplexity for Engineering"
+community: "Veille Chine 2026-12-17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Perplexity_for_Engineering
+  - community/Veille_Chine_2026-12-17
 ---
 
 # GPT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Perplexity for Engineering]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Perplexity_for_Engineering
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-17

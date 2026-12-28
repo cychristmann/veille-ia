@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Doubao"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Doubao
 ---
 
 # Houmo AI (后摩智能)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[openKylin]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Doubao

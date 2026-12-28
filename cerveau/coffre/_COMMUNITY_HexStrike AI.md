@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[HexStrike AI]] - concept - dossiers/2026-12-27-1.md
+- [[FAA Whistleblower AI Air Traffic Control System Increases Risk]] - document - dossiers/2026-12-19-1.md
 
 ## Live Query (requires Dataview plugin)
 

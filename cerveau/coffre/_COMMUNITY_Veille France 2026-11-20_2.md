@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Veille France 2026-11-20
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Datasette Lite]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[InfoHawk]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Martin Casado]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Satya Nadella]] - concept - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[Veille Outils & code 2026-12-21 (T8)]] - document - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - document - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Yubikey-Agent]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
+- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
+- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
+- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
+- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12_1]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Satya Nadella]] - degree 5, connects to 3 communities
-- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-12-21 (T8)]] - degree 4, connects to 1 community
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Pope Leo]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[UK Regulators]] - concept - veilles/veille-ia-us-2026-12-08-t1.md
 
 ## Live Query (requires Dataview plugin)
 

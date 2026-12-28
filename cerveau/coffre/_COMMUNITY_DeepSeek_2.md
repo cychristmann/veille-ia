@@ -1,23 +1,18 @@
 ---
 type: community
-members: 10
+members: 5
 ---
 
 # DeepSeek
 
-**Members:** 10 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
-- [[Intelligence Artificielle Militaire]] - concept - feuilletons/f-0078.md
-- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[Mirage 2000]] - concept - feuilletons/f-0078.md
-- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
-- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
-- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Neysa Networks]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Nokia]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
+- [[Orange]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Orange et Sosh super-apps]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[Sosh]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,19 +22,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_2]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
 
 ## Top bridge nodes
-- [[Emmanuel Macron]] - degree 17, connects to 12 communities
-- [[Intelligence Artificielle Militaire]] - degree 3, connects to 1 community
+- [[Orange]] - degree 4, connects to 2 communities
+- [[Nokia]] - degree 4, connects to 1 community
+- [[Orange et Sosh super-apps]] - degree 3, connects to 1 community
+- [[Neysa Networks]] - degree 2, connects to 1 community

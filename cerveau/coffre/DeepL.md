@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Oaktree"
+community: "UK ICO"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Oaktree
+  - community/UK_ICO
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/Oaktree
+#graphify/concept #graphify/EXTRACTED #community/UK_ICO

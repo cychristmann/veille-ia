@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[ALC01]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[启元 (Qiyuan)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[西湖大学 (Westlake University)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[阿里巴巴达摩院 (Alibaba DAMO Academy)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[AI Fraud and Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[AI Market Dynamics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[AI Regulation and Ethics]] - concept - veilles/veille-ia-cn-2026-11-16-t4.md
+- [[Veille Chine 2026-11-16]] - document - veilles/veille-ia-cn-2026-11-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,19 +1,30 @@
 ---
 type: community
-members: 6
+members: 17
 ---
 
 # IBM
 
-**Members:** 6 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[2026 年度单词：AI 时代，我们更需要「能动性」]] - concept - veilles/veille-ia-cn-2026-12-18-t3.md
-- [[AI之父：马文·明斯基的传奇人生]] - concept - veilles/veille-ia-cn-2026-12-18-t3.md
-- [[Poki]] - concept - veilles/veille-ia-cn-2026-12-18-t2.md
-- [[Veille Chine 2026-12-18]] - document - veilles/veille-ia-cn-2026-12-18-t2.md
-- [[Xi-Trump private dinner at G20; Chinese student’s AI solve claim SCMP’s 7 highlights]] - concept - veilles/veille-ia-cn-2026-12-18-t3.md
-- [[中国经济面面观丨解读中央经济工作会议：AI赋能构建就业友好型发展]] - concept - veilles/veille-ia-cn-2026-12-18-t3.md
+- [[Bedrock]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
+- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
+- [[Foundry]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Haiku 5.5]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
+- [[NCSC]] - concept - dossiers/2026-11-18-2.md
+- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
+- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
+- [[Torus]] - code - feuilletons/f-0012.md
+- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
+- [[Vertex AI]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +34,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Ascend_1]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-18]] - degree 9, connects to 4 communities
+- [[IBM]] - degree 9, connects to 5 communities
+- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 2 communities
+- [[Haiku 5.5]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 1 community
+- [[Foundry]] - degree 3, connects to 1 community

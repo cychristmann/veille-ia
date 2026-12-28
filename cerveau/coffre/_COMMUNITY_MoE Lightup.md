@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # MoE Lightup
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[MoE Lightup]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[OLMoE-1B-7B-0125]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Disaster Response AI Tools]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[National Science Foundation]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[University of Hawaiʻi at Mānoa]] - code - veilles/veille-ia-us-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Outils & code 2026-12-22
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
-- [[Chen Yixin]] - concept - dossiers/2026-11-23-2.md
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - document - dossiers/2026-11-23-2.md
-- [[John Ratcliffe]] - concept - dossiers/2026-11-23-2.md
-- [[Université de Fudan]] - concept - dossiers/2026-11-23-2.md
+- [[ParaTTT]] - concept - veilles/veille-ia-dev-2026-12-20-t3.md
+- [[Rattle]] - code - veilles/veille-ia-sec-2026-12-21-t1.md
+- [[Veille Outils & code 2026-12-20 (T3)]] - document - veilles/veille-ia-dev-2026-12-20-t3.md
+- [[Veille Outils & code 2026-12-21 (T7)]] - document - veilles/veille-ia-dev-2026-12-21-t7.md
+- [[Veille Outils & code 2026-12-22]] - document - veilles/veille-ia-dev-2026-12-22-t2.md
+- [[rust-blender-mcp]] - concept - veilles/veille-ia-dev-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +23,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Dossier  IA générative  un nouveau vecteur de menaces nucléaires]] - degree 6, connects to 2 communities
+- [[Veille Outils & code 2026-12-22]] - degree 5, connects to 4 communities
+- [[Rattle]] - degree 5, connects to 2 communities

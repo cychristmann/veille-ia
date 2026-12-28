@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t2.md"
 type: "code"
-community: "Philippe Bihouix"
+community: "AWS Budgets"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Philippe_Bihouix
+  - community/AWS_Budgets
 ---
 
 # Genesis Molecular AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gilead Sciences]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Philippe_Bihouix
+#graphify/code #graphify/EXTRACTED #community/AWS_Budgets

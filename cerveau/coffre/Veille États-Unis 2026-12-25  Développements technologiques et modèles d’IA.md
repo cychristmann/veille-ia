@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-25 : Développements technologiques et modèles d’IA"
+community: "Veille France 2026-11-28 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-25__Développements_technologiques_et_modèles_dIA
+  - community/Veille_France_2026-11-28__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-25 : Développements technologiques et modèles d’IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25__Développements_technologiques_et_modèles_dIA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-28__Autres_articles

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-22-t1.md"
-type: "concept"
-community: "Gemini"
+source_file: "feuilletons/f-0030.md"
+type: "code"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # Suisse
@@ -15,4 +15,4 @@ tags:
 - [[The Hacker News]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

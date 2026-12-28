@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0014.md"
+source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "concept"
-community: "Alibaba"
+community: "Tencent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Tencent
 ---
 
 # Tencent
@@ -32,4 +32,4 @@ tags:
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 - [[Yuanbao AI App]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Tencent

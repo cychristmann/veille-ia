@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0020.md"
 type: "document"
-community: "DeepMind"
+community: "Gemma 4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemma_4
 ---
 
 # Feuilleton: Shield AI dévoile le prototype X‑BAT et délègue la navigation à GPT‑6 Astra
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shield AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/Gemma_4

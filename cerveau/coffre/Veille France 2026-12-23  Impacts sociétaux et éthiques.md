@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t4.md"
 type: "document"
-community: "Veille Chine 2026-11-13 : Applications et services IA"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-13__Applications_et_services_IA
+  - community/Veille_France_2026-12-15
 ---
 
 # Veille France 2026-12-23 : Impacts sociétaux et éthiques
@@ -17,4 +17,4 @@ tags:
 - [[Expérience de mariage entre deux IA d'OpenAI]] - `references` [EXTRACTED]
 - [[Perception publique de l'IA en France]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Applications_et_services_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-15

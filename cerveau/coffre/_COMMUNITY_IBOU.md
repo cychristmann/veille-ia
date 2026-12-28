@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Atom Inc.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
-- [[Renesas Electronics Corp.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
+- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

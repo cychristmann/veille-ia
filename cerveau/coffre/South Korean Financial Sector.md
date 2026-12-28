@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-22-t1.md"
 type: "concept"
-community: "Microsoft Korea"
+community: "AI Agent Risk and Misbehavior"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft_Korea
+  - community/AI_Agent_Risk_and_Misbehavior
 ---
 
 # South Korean Financial Sector
@@ -14,4 +14,4 @@ tags:
 - [[Microsoft Korea]] - `references` [EXTRACTED]
 - [[S2W]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft_Korea
+#graphify/concept #graphify/EXTRACTED #community/AI_Agent_Risk_and_Misbehavior

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
+source_file: "dossiers/2026-12-13-2.md"
 type: "concept"
 community: "DeepSeek"
 tags:
@@ -24,6 +24,7 @@ tags:
 - [[Doubao]] - `references` [EXTRACTED]
 - [[Département de la Sécurité intérieure (USA)]] - `references` [EXTRACTED]
 - [[Huawei]] - `references` [EXTRACTED]
+- [[Liu Shengyu]] - `references` [EXTRACTED]
 - [[LobsterAI 3.0]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
@@ -38,6 +39,7 @@ tags:
 - [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-27 Gouvernance et agents IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-28 T6]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-13]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-15]] - `references` [EXTRACTED]

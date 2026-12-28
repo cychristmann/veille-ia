@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Alilo Smart AI Bunny]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
-- [[Contixo Pixie Paw Plush Cat]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
-- [[Macy's]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Microsoft Korea]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[S2W]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[South Korean Financial Sector]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 

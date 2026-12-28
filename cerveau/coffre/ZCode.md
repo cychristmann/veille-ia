@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t5.md"
 type: "code"
-community: "Copilot"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # ZCode
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Artificial Analysis Coding Agent Index]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Copilot
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

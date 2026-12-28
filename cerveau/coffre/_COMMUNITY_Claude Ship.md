@@ -1,24 +1,32 @@
 ---
 type: community
-members: 11
+members: 19
 ---
 
 # Claude Ship
 
-**Members:** 11 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Claude Approvals]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Claude Ship]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Code Review]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[GitHub]] - concept - veilles/veille-ia-fr-2026-12-05-t1.md
-- [[Laminar]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[OpenAI o1-preview]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[PR Steward]] - concept - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Veille IA Dev 2026-12-21 T2]] - document - veilles/veille-ia-dev-2026-12-21-t2.md
-- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - document - veilles/veille-ia-dev-2026-11-24-t1.md
-- [[Veille Outils & code 2026-11-25]] - document - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Veille Outils & code 2026-12-15]] - document - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Brief IA]] - concept - feuilletons/f-0058.md
+- [[Business AM]] - concept - feuilletons/f-0058.md
+- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Dossier Vers une régulation internationale des IA génératives]] - document - dossiers/2026-12-21-3.md
+- [[Euronews.com]] - document - feuilletons/f-0078.md
+- [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - document - feuilletons/f-0078.md
+- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
+- [[Feuilleton  Turbulences financières d'OpenAI]] - document - feuilletons/f-0058.md
+- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[IT Social]] - document - dossiers/2026-12-21-3.md
+- [[La Tribune]] - document - dossiers/2026-12-21-3.md
+- [[Le Monde Informatique]] - concept - feuilletons/f-0058.md
+- [[Le Revenu]] - concept - feuilletons/f-0058.md
+- [[Les Echos]] - concept - feuilletons/f-0058.md
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Zonebourse]] - concept - feuilletons/f-0021.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,20 +36,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-05_1]]
+- 2 edges to [[_COMMUNITY_Federal Reserve_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-26_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-11]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_IT之家]]
-- 1 edge to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Dossier Intensification des cyberattaques assistées par IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
 
 ## Top bridge nodes
-- [[Claude Ship]] - degree 12, connects to 5 communities
-- [[GitHub]] - degree 6, connects to 3 communities
-- [[Laminar]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-11-25]] - degree 4, connects to 1 community
-- [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - degree 2, connects to 1 community
+- [[Feuilleton  Turbulences financières d'OpenAI]] - degree 10, connects to 5 communities
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 3 communities
+- [[Brief IA]] - degree 5, connects to 2 communities
+- [[Le Monde Informatique]] - degree 3, connects to 2 communities
+- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - degree 3, connects to 2 communities

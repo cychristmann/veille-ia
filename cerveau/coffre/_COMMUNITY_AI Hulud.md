@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # AI Hulud
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Hulud]] - code - feuilletons/f-0076.md
-- [[Adesso AI Agents Myths]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
-- [[Agents]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
-- [[Fortinet FortiAI]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
-- [[Kaiyuan Instruments]] - concept - veilles/veille-ia-cn-2026-12-16-t3.md
-- [[Project Vellum]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
-- [[Veille Chine 2026-12-16]] - document - veilles/veille-ia-cn-2026-12-16-t6.md
-- [[Veille France 2026-12-17  Sécurité et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[ChatGPT Agent]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[LinkedIn]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille France 2026-12-19  Agents IA et intégration]] - document - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,14 +30,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Cursor_2]]
-- 1 edge to [[_COMMUNITY_AI Security]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
 
 ## Top bridge nodes
-- [[AI Hulud]] - degree 7, connects to 4 communities
-- [[Veille Chine 2026-12-16]] - degree 4, connects to 2 communities
-- [[Veille France 2026-12-17  Sécurité et cybersécurité]] - degree 5, connects to 1 community
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities
+- [[Veille France 2026-12-19  Agents IA et intégration]] - degree 4, connects to 2 communities

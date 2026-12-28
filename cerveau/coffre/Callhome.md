@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
-community: "Veille France 2026-11-09 : Finance, Bourse et IA"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-09__Finance_Bourse_et_IA
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Callhome
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-09__Finance_Bourse_et_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Insee
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Buncha.ai]] - code - veilles/veille-ia-us-2026-12-27-t4.md
-- [[boristsr]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[GitHub Pull Request Artifacts]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

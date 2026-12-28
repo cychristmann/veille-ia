@@ -1,21 +1,29 @@
 ---
 type: community
-members: 8
+members: 16
 ---
 
 # Veille Outils & code 2026-11-17 (T3)
 
-**Members:** 8 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Agent Arena]] - concept - veilles/veille-ia-dev-2026-11-17-t3.md
-- [[Apex Enterprise Solutions]] - concept - dossiers/2026-11-26-2.md
-- [[Blackwell]] - concept - dossiers/2026-11-20-2.md
-- [[Fleet Intelligence]] - concept - dossiers/2026-12-11-2.md
-- [[Megaspeed International]] - concept - dossiers/2026-11-26-2.md
-- [[Rubin]] - concept - dossiers/2026-11-20-2.md
-- [[US Department of Commerce]] - concept - dossiers/2026-11-26-2.md
-- [[Veille Outils & code 2026-11-17 (T3)]] - document - veilles/veille-ia-dev-2026-11-17-t3.md
+- [[Action News Jax Duval County Courts]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[AzerNews Elon Musk challenges rivals]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[BBC German voice actors]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[CNN Arts degrees in China]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Charleston Gazette-Mail Opinion pieces]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Complex Serena Williams AI agent]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Gizmodo AI Found a Nuclear Test]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[KOB 4 AI concerns]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[NBC Los Angeles God GPT]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[PBS 2026 last normal year]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[SCMP Expert interviews]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Boston Globe AI upending search]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Guardian King Charles AI warning]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Guardian Pope Leo AI risks]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Harvard Crimson Literature in age of AI]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +33,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-26  Avancées technologiques et applications]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-17 (T3)]] - degree 5, connects to 3 communities
-- [[Rubin]] - degree 4, connects to 1 community
-- [[US Department of Commerce]] - degree 4, connects to 1 community
-- [[Blackwell]] - degree 3, connects to 1 community
-- [[Fleet Intelligence]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - degree 16, connects to 1 community

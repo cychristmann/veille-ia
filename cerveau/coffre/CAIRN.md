@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-27-1.md"
 type: "concept"
-community: "User Access Reviews"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/User_Access_Reviews
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/User_Access_Reviews
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

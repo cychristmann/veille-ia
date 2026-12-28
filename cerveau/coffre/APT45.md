@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-27-1.md"
 type: "concept"
-community: "OpenClaw"
+community: "Dossier: Poursuites des États américains contre les géants de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenClaw
+  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
 ---
 
 # APT45
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenClaw]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenClaw
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA

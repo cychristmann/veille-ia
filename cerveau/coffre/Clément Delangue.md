@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t1.md"
 type: "concept"
-community: "Model Context Protocol"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Model_Context_Protocol
+  - community/Meta
 ---
 
 # Clément Delangue
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Model_Context_Protocol
+#graphify/concept #graphify/INFERRED #community/Meta

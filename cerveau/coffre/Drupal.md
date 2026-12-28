@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-20-t2.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-20 : Vulnérabilités"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # Drupal
@@ -15,4 +15,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-19 (Attaques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

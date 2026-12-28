@@ -11,7 +11,7 @@ members: 8
 - [[Apple Siri AI Agents]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
 - [[CERN]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
 - [[Nolej]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
-- [[Siri]] - concept - veilles/veille-ia-cn-2026-12-25-t5.md
+- [[Siri]] - concept - veilles/veille-ia-cn-2026-12-20-t4.md
 - [[Take Two]] - concept - veilles/veille-ia-fr-2026-11-09-t4.md
 - [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
 - [[Veille France 2026-12-15  Technologie, modèles et outils IA]] - document - veilles/veille-ia-fr-2026-12-15-t4.md
@@ -26,11 +26,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_HomeView]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_HomeView_1]]
 - 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15 T5]]
 
 ## Top bridge nodes
 - [[Siri]] - degree 6, connects to 3 communities

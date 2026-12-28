@@ -1,23 +1,18 @@
 ---
 type: community
-members: 10
+members: 5
 ---
 
 # T-Head
 
-**Members:** 10 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Feuilleton T‑Head d’Alibaba prépare son introduction en bourse à Hong Kong]] - document - feuilletons/f-0008.md
+- [[JL280NJL380NJL681N]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[T-Head]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[Veille Chine 2026-11-10  AI芯片与算力]] - document - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[杰理科技 (Jieli Technology)]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +22,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 2 edges to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
-- [[Nasdaq 100]] - degree 6, connects to 1 community
+- [[T-Head]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-10  AI芯片与算力]] - degree 3, connects to 1 community

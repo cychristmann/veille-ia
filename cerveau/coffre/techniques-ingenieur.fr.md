@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "Mon assistant numérique"
+community: "itsocial.fr"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mon_assistant_numérique
+  - community/itsocialfr
 ---
 
 # techniques-ingenieur.fr
 
-#graphify/document #graphify/EXTRACTED #community/Mon_assistant_numérique
+#graphify/document #graphify/EXTRACTED #community/itsocialfr

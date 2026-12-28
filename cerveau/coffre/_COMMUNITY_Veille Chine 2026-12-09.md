@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-16  Autres articles]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
-- [[Veille Chine 2026-11-16  Culture, consommation et divertissement]] - document - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[华为小艺AI]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[无界进化 (INFevo)]] - concept - veilles/veille-ia-cn-2026-11-16-t5.md
-- [[美联储金融稳定报告]] - document - veilles/veille-ia-cn-2026-11-16-t6.md
+- [[Développement 6G]] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
+- [[Ministère de l'Industrie et des Technologies de l'information (MIIT)]] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
+- [[Politique 'IA +']] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
+- [[Régulation des télécommunications]] - concept - veilles/veille-ia-cn-2026-12-26-t7.md
+- [[Veille Chine 2026-12-26]] - document - veilles/veille-ia-cn-2026-12-26-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +20,9 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-09
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-26]] - degree 2, connects to 1 community

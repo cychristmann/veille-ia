@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-26-t7.md"
 type: "concept"
-community: "Shield AI"
+community: "Veille Chine 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Shield_AI
+  - community/Veille_Chine_2026-12-09
 ---
 
 # Ministère de l'Industrie et des Technologies de l'information (MIIT)
@@ -16,4 +16,4 @@ tags:
 - [[Régulation des télécommunications]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-12-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Shield_AI
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-09

@@ -1,28 +1,18 @@
 ---
 type: community
-members: 15
+members: 5
 ---
 
 # Veille États-Unis 2026-12-20
 
-**Members:** 15 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
-- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
-- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Freedom Holding Corp.]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
-- [[Friend (startup)]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
-- [[Marvel Studios]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
-- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
-- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
-- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
-- [[Veille France 2026-12-24  Culture, médias et divertissement]] - document - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Axa]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Denis Villeneuve]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Dune 3]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Veille États-Unis 2026-12-20]] - document - veilles/veille-ia-us-2026-12-20-t6.md
+- [[World AI Cooperation Organization]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,23 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_DeepMind_2]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20_1]]
-- 1 edge to [[_COMMUNITY_Libertify]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_China]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26]] - degree 13, connects to 7 communities
-- [[ANSM]] - degree 6, connects to 3 communities
-- [[Veille France 2026-12-24  Culture, médias et divertissement]] - degree 6, connects to 2 communities
-- [[Veille France 2026-11-27  Santé et régulation]] - degree 2, connects to 1 community
-- [[Freedom Holding Corp.]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-20]] - degree 7, connects to 4 communities
+- [[World AI Cooperation Organization]] - degree 2, connects to 1 community

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-24"
+community: "WSJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-24
+  - community/WSJ
 ---
 
 # Veille États-Unis 2026-12-01 : Infrastructure et matériel IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-24
+#graphify/document #graphify/EXTRACTED #community/WSJ

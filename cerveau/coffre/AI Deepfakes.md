@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19"
+community: "AI Gateway"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/AI_Gateway
 ---
 
 # AI Deepfakes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-13  Société, Éducation et Culture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/AI_Gateway

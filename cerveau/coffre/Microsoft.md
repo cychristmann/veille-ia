@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Veille France 2026-12-05"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # Microsoft
@@ -48,6 +48,7 @@ tags:
 - [[John Langford]] - `references` [EXTRACTED]
 - [[Journal du Net]] - `cites` [EXTRACTED]
 - [[Legislative Regulation of AI]] - `references` [EXTRACTED]
+- [[Mico]] - `references` [EXTRACTED]
 - [[Microsoft Copilot Autopilot Preview]] - `references` [INFERRED]
 - [[Microsoft Copilot Super App]] - `references` [INFERRED]
 - [[Microsoft Defender]] - `references` [EXTRACTED]
@@ -95,6 +96,7 @@ tags:
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-28  Nouveaux Modèles et Outils Multimodaux]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - `references` [EXTRACTED]
@@ -114,7 +116,8 @@ tags:
 - [[Veille États-Unis 2026-12-22  IA et cybersécurité]] - `references` [EXTRACTED]
 - [[Windows 11]] - `implements` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
+- [[Windows Photos App]] - `references` [EXTRACTED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0065.md"
-type: "concept"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+source_file: "dossiers/2026-12-15-1.md"
+type: "document"
+community: "DeepSeek"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/DeepSeek
 ---
 
 # Reuters
@@ -19,4 +19,4 @@ tags:
 - [[Veille France 2026-12-22  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

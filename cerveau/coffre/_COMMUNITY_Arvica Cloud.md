@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Perfect Corp]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
-- [[YouCam Apps]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
+- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

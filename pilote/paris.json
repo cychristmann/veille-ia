@@ -2956,7 +2956,7 @@
    "id": "2026-12-25-1",
    "date": "2026-12-25",
    "echeance": "2026-12-28",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Anthropic",
    "sections": [
     "dev"
@@ -2972,13 +2972,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 15,
+   "resolu_le": "2026-12-28"
   },
   {
    "id": "2026-12-25-2",
    "date": "2026-12-25",
    "echeance": "2026-12-28",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Gemini",
    "sections": [
     "fr",
@@ -2998,13 +3000,15 @@
    "probabilite_ia": 0.72,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 19,
+   "resolu_le": "2026-12-28"
   },
   {
    "id": "2026-12-25-3",
    "date": "2026-12-25",
    "echeance": "2026-12-28",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "NVIDIA",
    "sections": [
     "fr"
@@ -3020,7 +3024,9 @@
    "probabilite_ia": 0.59,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2026-12-28"
   },
   {
    "id": "2026-12-26-1",
@@ -3164,6 +3170,80 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-28-1",
+   "date": "2026-12-28",
+   "echeance": "2026-12-31",
+   "statut": "en_cours",
+   "entite": "Microsoft",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 4,
+   "horizon": 3,
+   "probabilite": 0.64,
+   "enonce": "Microsoft : au plus 4 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Gemini : au plus 19 articles (toutes sections) – les dernières semaines montrent un pic de mentions lié au lancement de Gemini 1.5, mais les médias se fatiguent rapidement, donc je prévois que le total restera sous la limite.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-28-2",
+   "date": "2026-12-28",
+   "echeance": "2026-12-31",
+   "statut": "en_cours",
+   "entite": "Claude Code",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 15,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "Claude Code : au moins 15 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Claude Code : au moins 15 articles (toutes sections) – la sortie imminente de la version 5.6 d'Opus et les annonces de nouveaux modèles Claude Code créent un regain d'intérêt qui devrait dépasser le seuil.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-28-3",
+   "date": "2026-12-28",
+   "echeance": "2026-12-31",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 17,
+   "horizon": 3,
+   "probabilite": 0.58,
+   "enonce": "Gemini : au moins 17 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Gemini : au moins 17 articles (toutes sections) – un grand événement de conférence prévu la semaine prochaine (Google I/O) mettra Gemini sous les projecteurs, augmentant les mentions au-dessus du minimum.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.62,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
    "methode": "melange"
   }
  ]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-18-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-06"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-06
+  - community/Alibaba
 ---
 
 # China Telecom
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - `references` [EXTRACTED]
 - [[Xing4.1-Preview]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-22 (T3)"
+community: "Veille Outils & code 2026-12-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-22_T3
+  - community/Veille_Outils__code_2026-12-21
 ---
 
 # Veille Outils & code 2026-12-22 (T3)
@@ -19,4 +19,4 @@ tags:
 - [[Nanbeige4.3-3B]] - `references` [EXTRACTED]
 - [[edama-petit-0.1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-22_T3
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-21

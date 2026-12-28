@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
+source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
 community: "Amazon"
 tags:

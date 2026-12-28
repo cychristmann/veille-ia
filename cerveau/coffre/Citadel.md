@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "france24.com"
+community: "Caixin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/france24com
+  - community/Caixin
 ---
 
 # Citadel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Situational Awareness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/france24com
+#graphify/concept #graphify/EXTRACTED #community/Caixin

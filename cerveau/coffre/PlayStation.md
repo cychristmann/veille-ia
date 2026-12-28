@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t7.md"
 type: "concept"
-community: "Veille France 2026-12-25 : Applications commerciales et marché"
+community: "Noetra"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-12-25__Applications_commerciales_et_marché
+  - community/Noetra
 ---
 
 # PlayStation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Sony]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-25__Applications_commerciales_et_marché
+#graphify/concept #graphify/INFERRED #community/Noetra

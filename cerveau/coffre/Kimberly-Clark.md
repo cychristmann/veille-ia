@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "T-Head"
+community: "Cisco"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/Cisco
 ---
 
 # Kimberly-Clark
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/T-Head
+#graphify/concept #graphify/EXTRACTED #community/Cisco

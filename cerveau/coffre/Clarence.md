@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-27-1.md"
 type: "concept"
-community: "Clarence"
+community: "Top AI Tools to Learn in 2027, Ranked by Return on Your Time"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Clarence
+  - community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
 ---
 
 # Clarence
 
-#graphify/concept #graphify/EXTRACTED #community/Clarence
+#graphify/concept #graphify/EXTRACTED #community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time

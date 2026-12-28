@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t4.md"
 type: "code"
-community: "Veille Outils & code 2026-12-10"
+community: "MoE Lightup"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-10
+  - community/MoE_Lightup
 ---
 
 # Disaster Response AI Tools
@@ -14,4 +14,4 @@ tags:
 - [[National Science Foundation]] - `references` [EXTRACTED]
 - [[University of Hawaiʻi at Mānoa]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10
+#graphify/code #graphify/EXTRACTED #community/MoE_Lightup

@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-12-11 T5
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Le Monde Pixels]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
-- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Indian AI Funding $399M in 9 Rounds, 87% to Sarvam]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Is VGT an AI Bubble Waiting to Pop]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
+- [[Veille États-Unis 2026-12-19  Financement et marché]] - document - veilles/veille-ia-us-2026-12-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-11_T5
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-08]] - degree 3, connects to 1 community
-- [[Le Monde Pixels]] - degree 2, connects to 1 community

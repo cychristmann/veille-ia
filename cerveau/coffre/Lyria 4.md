@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-15-t5.md"
-type: "code"
+source_file: "veilles/veille-ia-fr-2026-12-15-t4.md"
+type: "concept"
 community: "Veille Outils & code 2026-12-15 T5"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Veille_Outils__code_2026-12-15_T5
 ---
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-15  Technologie, modèles et outils IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-15 T5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T5
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15_T5

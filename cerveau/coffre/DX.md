@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "GemJam"
+community: "Sun Junhan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GemJam
+  - community/Sun_Junhan
 ---
 
 # DX
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agent Effectiveness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GemJam
+#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan

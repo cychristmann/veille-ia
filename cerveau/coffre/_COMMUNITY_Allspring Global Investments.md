@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Allspring Global Investments]] - concept - dossiers/2026-11-20-2.md
+- [[Gary Tan]] - concept - dossiers/2026-11-20-2.md
 
 ## Live Query (requires Dataview plugin)
 

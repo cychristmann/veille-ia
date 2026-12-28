@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Daxly]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
+- [[Deepfake Risks]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

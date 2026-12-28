@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "document"
-community: "Veille IA US 2026-12-03 T1"
+community: "Hexatrust"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_IA_US_2026-12-03_T1
+  - community/Hexatrust
 ---
 
 # Feuilleton : L’IA agentique intensifie les cyber‑attaques massives
 
-#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1
+#graphify/document #graphify/EXTRACTED #community/Hexatrust

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-11-t1.md"
+source_file: "veilles/veille-ia-fr-2026-11-11-t2.md"
 type: "document"
-community: "CoreWeave"
+community: "Veille Outils & code 2026-12-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Veille_Outils__code_2026-12-27
 ---
 
 # Veille France 2026-11-11
@@ -19,4 +19,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CoreWeave
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27

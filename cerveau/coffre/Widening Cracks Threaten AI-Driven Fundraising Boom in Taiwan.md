@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Veille Chine 2026-11-18 : Financement et marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Veille_Chine_2026-11-18__Financement_et_marché
 ---
 
 # Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché

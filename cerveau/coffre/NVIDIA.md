@@ -11,6 +11,7 @@ tags:
 # NVIDIA
 
 ## Connections
+- [[AI Chip Export Restriction Bill]] - `conceptually_related_to` [INFERRED]
 - [[AI Infrastructure]] - `references` [EXTRACTED]
 - [[AI Market Volatility]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Overwatch Act]] - `references` [EXTRACTED]
@@ -63,6 +64,7 @@ tags:
 - [[ExtraHop]] - `shares_data_with` [EXTRACTED]
 - [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - `references` [EXTRACTED]
 - [[Feuilleton Anthropic Nvidia Deal]] - `references` [EXTRACTED]
+- [[Feuilleton Donald Trump refuse de signer le projet de loi sur les puces IA chinoises]] - `references` [EXTRACTED]
 - [[Feuilleton Les États-Unis désignent Nvidia parmi les champions nationaux de l’IA]] - `references` [EXTRACTED]
 - [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - `references` [EXTRACTED]
 - [[Feuilleton Restrictions américaines sur les puces IA]] - `references` [EXTRACTED]
@@ -95,6 +97,7 @@ tags:
 - [[Libertify]] - `references` [EXTRACTED]
 - [[MATCH Act]] - `references` [EXTRACTED]
 - [[Marchés financiers et IA]] - `conceptually_related_to` [INFERRED]
+- [[Megaspeed]] - `references` [EXTRACTED]
 - [[Mellanox]] - `references` [EXTRACTED]
 - [[MetaX]] - `references` [INFERRED]
 - [[Michael Burry]] - `references` [EXTRACTED]
@@ -113,7 +116,6 @@ tags:
 - [[Patriot SI Factory]] - `references` [EXTRACTED]
 - [[Project Starmind]] - `references` [EXTRACTED]
 - [[Projet Kessel]] - `references` [EXTRACTED]
-- [[Puces IA Nvidia]] - `references` [EXTRACTED]
 - [[RTX Spark]] - `references` [EXTRACTED]
 - [[Rapid7]] - `references` [EXTRACTED]
 - [[Reuters]] - `cites` [EXTRACTED]
@@ -187,6 +189,7 @@ tags:
 - [[Veille France 2026-12-23]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-23  Financement & marché]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-28]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T5)]] - `references` [EXTRACTED]
@@ -222,6 +225,7 @@ tags:
 - [[Veille États-Unis 2026-12-21  Régulation et politique de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-23  Impact économique et financier]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-26]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-28]] - `references` [EXTRACTED]
 - [[Vera Rubin AI systems]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[lerevenu.com]] - `cites` [EXTRACTED]

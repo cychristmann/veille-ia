@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "document"
-community: "Vercel"
+community: "AI Security"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Vercel
+  - community/AI_Security
 ---
 
 # Dossier : Renforcement de l’alliance industrielle européenne d’IA
@@ -22,4 +22,4 @@ tags:
 - [[Shadow]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Vercel
+#graphify/document #graphify/EXTRACTED #community/AI_Security

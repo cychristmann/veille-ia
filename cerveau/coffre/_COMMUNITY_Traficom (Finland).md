@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Traficom (Finland)
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Traficom (Finland)]] - concept - dossiers/2026-12-05-2.md
+- [[Buncha.ai]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[boristsr]] - code - veilles/veille-ia-us-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

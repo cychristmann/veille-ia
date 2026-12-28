@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t4.md"
 type: "document"
-community: "World Bank"
+community: "CyberStrikeAI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/World_Bank
+  - community/CyberStrikeAI
 ---
 
 # Veille Chine 2026-12-07 : Infrastructure et puissance de calcul IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI算力需求驱动高端覆铜板扩产潮]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/World_Bank
+#graphify/document #graphify/EXTRACTED #community/CyberStrikeAI

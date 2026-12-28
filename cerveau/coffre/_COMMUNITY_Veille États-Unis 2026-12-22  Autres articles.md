@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille États-Unis 2026-12-22 : Autres articles
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[23 predictions for AI in 2027 and what they mean for you]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Can Google win the AI race without killing its cash cow]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - concept - veilles/veille-ia-us-2026-12-22-t6.md
-- [[Veille États-Unis 2026-12-22  Autres articles]] - document - veilles/veille-ia-us-2026-12-22-t6.md
+- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 

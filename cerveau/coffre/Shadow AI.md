@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "concept"
-community: "DOJ"
+community: "Zscaler"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DOJ
+  - community/Zscaler
 ---
 
 # Shadow AI
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-12-14  Avancées techniques et applications concrètes]] - `references` [EXTRACTED]
 - [[Zscaler]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DOJ
+#graphify/concept #graphify/EXTRACTED #community/Zscaler

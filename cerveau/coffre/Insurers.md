@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-25-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-20 : Sécurité et risques"
+community: "Insurers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-20__Sécurité_et_risques
+  - community/Insurers
 ---
 
 # Insurers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-25 T3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20__Sécurité_et_risques
+#graphify/concept #graphify/EXTRACTED #community/Insurers

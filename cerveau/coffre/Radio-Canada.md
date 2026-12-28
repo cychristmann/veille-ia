@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-17-1.md"
 type: "concept"
-community: "Dossier: Poursuites des États américains contre les géants de l'IA"
+community: "Directive UE sur les images d'abus sexuels générées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+  - community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
 ---
 
 # Radio-Canada
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Poursuites des États américains contre les géants de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA

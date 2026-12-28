@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-17-t2.md"
 type: "concept"
-community: "MoE Lightup"
+community: "OpenFrogNano-4B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/OpenFrogNano-4B
 ---
 
 # Vector 35
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Xusheng Li]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/concept #graphify/EXTRACTED #community/OpenFrogNano-4B

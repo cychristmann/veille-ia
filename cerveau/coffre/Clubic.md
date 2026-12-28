@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
+community: "Veille Outils & code 2026-11-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+  - community/Veille_Outils__code_2026-11-27
 ---
 
 # Clubic
@@ -16,4 +16,4 @@ tags:
 - [[Science (Journal)]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-26]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t2.md"
 type: "concept"
-community: "Projet de loi KYC"
+community: "Surveillance des risques IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_KYC
+  - community/Surveillance_des_risques_IA
 ---
 
 # AI in Health and Wellness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-20  Applications santé et bien‑être]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_KYC
+#graphify/concept #graphify/EXTRACTED #community/Surveillance_des_risques_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t4.md"
 type: "concept"
-community: "Tuhao Yingyuan"
+community: "Impact sociétal de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tuhao_Yingyuan
+  - community/Impact_sociétal_de_lIA
 ---
 
 # Bristol Myers Squibb (BMS)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Medra]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan
+#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA

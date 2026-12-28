@@ -1,16 +1,16 @@
 ---
 source_file: "dossiers/2026-12-20-2.md"
 type: "concept"
-community: "IA agentique"
+community: "Synapse Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_agentique
+  - community/Synapse_Medicine
 ---
 
 # Chiffrement post‑quantique
 
 ## Connections
-- [[Cyber‑attaques]] - `references` [EXTRACTED]
+- [[Cyberattaque]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_agentique
+#graphify/concept #graphify/EXTRACTED #community/Synapse_Medicine

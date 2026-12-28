@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t1.md"
 type: "concept"
-community: "MoE Lightup"
+community: "Olala mini 7A1B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/Olala_mini_7A1B
 ---
 
 # AI in Urban Governance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-02 Gouvernance et services publics]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/concept #graphify/EXTRACTED #community/Olala_mini_7A1B

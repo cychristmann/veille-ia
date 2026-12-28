@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LeaderboardCoup]] - concept - veilles/veille-ia-sec-2026-12-22-t5.md
-- [[Veille Sécurité IA 2026-12-22  Faux profils IA et phishing]] - document - veilles/veille-ia-sec-2026-12-22-t5.md
+- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
+- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
 
 ## Live Query (requires Dataview plugin)
 

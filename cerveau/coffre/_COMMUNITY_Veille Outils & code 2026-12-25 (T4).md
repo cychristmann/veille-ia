@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille Outils & code 2026-12-25 (T4)
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[MCP Observability]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
-- [[OpenAI Codex Micro Keyboard]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
-- [[Railway Express]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
-- [[Veille Outils & code 2026-12-25 (T4)]] - document - veilles/veille-ia-dev-2026-12-25-t4.md
-- [[n8n Werk]] - concept - veilles/veille-ia-dev-2026-12-25-t4.md
+- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +24,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-25_T4
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-25 (T3)]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-25 (T4)]] - degree 5, connects to 1 community

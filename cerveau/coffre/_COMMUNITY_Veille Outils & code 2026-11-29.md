@@ -1,16 +1,15 @@
 ---
 type: community
-members: 23
+members: 22
 ---
 
 # Veille Outils & code 2026-11-29
 
-**Members:** 23 nodes
+**Members:** 22 nodes
 
 ## Members
 - [[AWS Nitro Sandboxes]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[AgentSight]] - concept - veilles/veille-ia-dev-2026-11-30-t3.md
-- [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Datasette Charts]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
 - [[Electron]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
 - [[F.A.S.T. AI Coding Copilot]] - concept - veilles/veille-ia-dev-2026-11-29-t2.md
@@ -41,18 +40,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-24]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 - 1 edge to [[_COMMUNITY_AI Gateway]]
 - 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_2]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
 - 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol_1]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 7 communities
+- [[Veille Outils & code 2026-11-29]] - degree 23, connects to 8 communities
 - [[Datasette Charts]] - degree 4, connects to 2 communities
 - [[T3 Code]] - degree 2, connects to 1 community
 - [[llm.asm]] - degree 2, connects to 1 community

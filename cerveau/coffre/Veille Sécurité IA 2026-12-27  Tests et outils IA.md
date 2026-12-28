@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-27-t1.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-27 : Tests et outils IA"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-27__Tests_et_outils_IA
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Veille Sécurité IA 2026-12-27 : Tests et outils IA
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-27__Tests_et_outils_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

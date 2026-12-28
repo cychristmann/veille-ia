@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t6.md"
 type: "document"
-community: "ChatGPT"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/SpaceX
 ---
 
 # Veille Chine 2026-12-20
@@ -19,4 +19,4 @@ tags:
 - [[Sina News]] - `cites` [EXTRACTED]
 - [[Wang Yi]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ChatGPT
+#graphify/document #graphify/EXTRACTED #community/SpaceX

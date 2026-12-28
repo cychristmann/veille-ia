@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t4.md"
 type: "document"
-community: "DeepMind"
+community: "AI Agents"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/AI_Agents
 ---
 
 # Veille États-Unis 2026-11-08
@@ -17,4 +17,4 @@ tags:
 - [[Palantir]] - `references` [EXTRACTED]
 - [[Xiao and Cai, “Follow the Policy, Fail the Benchmark”, arXiv 2611.07042]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/AI_Agents

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t6.md"
 type: "document"
-community: "无界进化 (INFevo)"
+community: "METR"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/无界进化_INFevo
+  - community/METR
 ---
 
 # Veille Outils & code 2026-12-10 (T6)
@@ -16,4 +16,4 @@ tags:
 - [[Escape launches AI self-care app]] - `cites` [EXTRACTED]
 - [[Microsoft's MAI Code 2.1]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/无界进化_INFevo
+#graphify/document #graphify/EXTRACTED #community/METR

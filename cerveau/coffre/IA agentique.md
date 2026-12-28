@@ -1,20 +1,21 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t3.md"
 type: "concept"
-community: "IA agentique"
+community: "Synapse Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_agentique
+  - community/Synapse_Medicine
 ---
 
 # IA agentique
 
 ## Connections
 - [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
-- [[Cyber‑attaques]] - `references` [EXTRACTED]
+- [[Cyberattaque]] - `references` [EXTRACTED]
 - [[Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]] - `references` [EXTRACTED]
 - [[SAS]] - `conceptually_related_to` [EXTRACTED]
+- [[Seneca AX-1]] - `references` [EXTRACTED]
 - [[Shadow AI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_agentique
+#graphify/concept #graphify/EXTRACTED #community/Synapse_Medicine
