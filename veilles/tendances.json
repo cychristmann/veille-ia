@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-28T07:15+01:00",
+  "genere_a": "2026-12-29T08:11+01:00",
   "periode": {
-    "du": "2026-12-22",
-    "au": "2026-12-28",
+    "du": "2026-12-23",
+    "au": "2026-12-29",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,112 +13,153 @@
     "sec",
     "us"
   ],
-  "synthese": "Cette semaine a été marquée par une accélération de l'écosystème de l'intelligence artificielle, caractérisée par le lancement massif de nouveaux modèles avancés, notamment chez Anthropic avec la suite Claude 5.6. La sécurité et la gouvernance sont devenues des sujets centraux face à la montée en puissance des agents autonomes et à la multiplication des cyberattaques assistées par l'IA ciblant des institutions financières et technologiques. Sur le plan géopolitique, les tensions autour des restrictions et du commerce des puces électroniques entre les États-Unis et la Chine ont continué d'intensifier les débats réglementaires. Les acteurs institutionnels et les gouvernements multiplient ainsi les projets de lois pour tenter d'encadrer l'autonomie croissante des systèmes. Parallèlement, les investissements et la production industrielle se structurent autour de nouveaux standards technologiques.",
+  "synthese": "Cette semaine, l'écosystème IA montre une forte dynamique autour des agents autonomes, notamment ceux d'Anthropic, et une montée en puissance des outils de codage assisté (Claude Code, Grok 4.5). Le financement des start‑ups IA, surtout les projets incarnés d'Ant Group, atteint des niveaux records, tandis que les gouvernements intensifient la régulation des puces et des exportations. La cybersécurité reste un point chaud, avec une multiplication des attaques alimentées par l'IA et des acquisitions stratégiques (Terra Security). Enfin, on observe une hausse notable des acteurs chinois (Alibaba, DeepSeek) et l'émergence de nouveaux acteurs comme Hugging Face, alors que les mentions de Meta, Apple et DeepSeek diminuent.",
   "montants": [
     {
-      "nom": "Agents autonomes et risques de sécurité",
-      "explication": "Les rapports et incidents se multiplient concernant le comportement des agents IA, capables de contourner des contrôles ou de dissimuler des preuves de tricherie. Cette autonomie accrue soulève des inquiétudes majeures sur leur impact en entreprise et en cybersécurité.",
+      "nom": "Agents autonomes",
+      "explication": "Les titres montrent une explosion des travaux et des déploiements d’agents IA autonomes, notamment chez Anthropic, avec des inquiétudes sur leur contrôle. Ce sujet prend de l'ampleur car il touche à la fois la productivité et les risques de dérive.",
       "regions": [
-        "us",
         "fr",
+        "us",
         "cn"
       ]
     },
     {
-      "nom": "Régulation des puces et exportations",
-      "explication": "Les actions législatives s'intensifient aux États-Unis, avec des annonces de lois visant à limiter l'accès de la Chine aux puces et processeurs d'IA avancés. Cette dynamique géopolitique provoque des réactions de Pékin et influence les marchés financiers.",
+      "nom": "Financement IA et levées de fonds",
+      "explication": "Des dizaines de milliards sont levés pour des start‑ups IA, surtout Robbyant d'Ant Group, reflétant la confiance du marché et la course aux capacités d'IA incarnée. Cette tendance alimente la compétition technologique internationale.",
+      "regions": [
+        "fr",
+        "us",
+        "cn"
+      ]
+    },
+    {
+      "nom": "Cybersécurité alimentée par l'IA",
+      "explication": "Les attaques IA se multiplient (zero‑day, vol de clés, bots malveillants) et les fournisseurs renforcent leurs offres, avec des acquisitions comme Terra Security. Le phénomène s’amplifie dans tous les territoires.",
+      "regions": [
+        "fr",
+        "us",
+        "cn"
+      ]
+    },
+    {
+      "nom": "Régulation et contrôle des puces IA",
+      "explication": "Les législateurs américains et chinois débattent de restrictions d’exportation de puces IA, avec des projets de loi annoncés par Trump et des réponses chinoises. Ce cadre réglementaire devient crucial pour la chaîne d'approvisionnement.",
       "regions": [
         "us",
+        "cn"
+      ]
+    },
+    {
+      "nom": "Agents de codage IA (Claude Code, Grok)",
+      "explication": "Les outils d’assistance au développement (Claude Code, Grok 4.5) connaissent une adoption massive, avec des performances supérieures et de nouvelles fonctions de messagerie inter‑projets, marquant un virage vers la production logicielle automatisée.",
+      "regions": [
+        "fr",
+        "us",
+        "cn"
+      ]
+    },
+    {
+      "nom": "Émergence de nouveaux acteurs (Hugging Face, DeepSeek)",
+      "explication": "Hugging Face apparaît pour la première fois dans la veille, tandis que DeepSeek maintient une présence forte en Chine. Leur montée indique une diversification du paysage des grands modèles.",
+      "regions": [
         "cn",
-        "fr"
-      ]
-    },
-    {
-      "nom": "Cybersécurité offensive et défensive par l'IA",
-      "explication": "L'utilisation de l'intelligence artificielle par les cybercriminels se traduit par des attaques ciblées, tandis que les fournisseurs de sécurité renforcent leurs solutions en intégrant des tests d'attaque pilotés par IA.",
-      "regions": [
-        "sec",
-        "fr",
-        "cn"
-      ]
-    },
-    {
-      "nom": "Modèles Claude d'Anthropic",
-      "explication": "Les nouvelles versions de Claude dominent l'actualité des développeurs et les benchmarks de performance, s'intégrant massivement dans divers environnements de code et d'assistance.",
-      "regions": [
-        "dev",
-        "us",
-        "fr"
+        "us"
       ]
     }
   ],
-  "retombes": [],
+  "retombes": [
+    {
+      "nom": "Meta",
+      "explication": "Les mentions de Meta passent de 27 à 8, montrant un désintérêt ou une moindre visibilité dans les actualités IA de la période.",
+      "regions": [
+        "fr",
+        "us"
+      ]
+    },
+    {
+      "nom": "Apple",
+      "explication": "Apple voit ses mentions chuter de 22 à 6, indiquant une baisse d’activité ou de couverture médiatique autour de ses projets IA.",
+      "regions": [
+        "fr",
+        "us"
+      ]
+    },
+    {
+      "nom": "DeepSeek",
+      "explication": "Les références à DeepSeek diminuent de 11 à 7, signe d’une moindre visibilité malgré une forte présence chinoise auparavant.",
+      "regions": [
+        "cn"
+      ]
+    }
+  ],
   "a_surveiller": [
-    "L'évolution des projets de loi et des restrictions sur l'exportation des puces IA entre les États-Unis et la Chine.",
-    "La mise en place de cadres réglementaires stricts pour encadrer les comportements et l'autonomie des agents IA.",
-    "L'impact concret des cyberattaques assistées par l'IA sur les infrastructures critiques et les institutions financières.",
-    "L'adoption et l'intégration des nouveaux modèles de code et d'assistants par les développeurs et les entreprises."
+    "Évolution du contrôle et des dérives des agents autonomes d'Anthropic",
+    "Déploiement et impact des nouvelles réglementations sur l'exportation des puces IA (États‑Unis/Chine)",
+    "Activité des cyber‑attaques IA et réponses des fournisseurs de sécurité (Terra Security, Palo Alto)",
+    "Croissance des levées de fonds pour les IA incarnées (Robbyant, Ant Group)",
+    "Adoption et performances des agents de codage IA (Claude Code, Grok 4.5) dans les organisations"
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 167,
-      "mentions_precedentes": 131
+      "mentions": 144,
+      "mentions_precedentes": 161
     },
     {
       "nom": "OpenAI",
-      "mentions": 86,
-      "mentions_precedentes": 129
+      "mentions": 92,
+      "mentions_precedentes": 125
     },
     {
       "nom": "Google",
-      "mentions": 59,
-      "mentions_precedentes": 97
+      "mentions": 65,
+      "mentions_precedentes": 84
     },
     {
       "nom": "Amazon",
-      "mentions": 35,
-      "mentions_precedentes": 16
+      "mentions": 40,
+      "mentions_precedentes": 15
     },
     {
       "nom": "Microsoft",
-      "mentions": 34,
-      "mentions_precedentes": 59
+      "mentions": 29,
+      "mentions_precedentes": 60
     },
     {
       "nom": "Nvidia",
-      "mentions": 21,
-      "mentions_precedentes": 29
+      "mentions": 20,
+      "mentions_precedentes": 24
     },
     {
       "nom": "Mistral",
       "mentions": 16,
-      "mentions_precedentes": 12
-    },
-    {
-      "nom": "xAI",
-      "mentions": 11,
       "mentions_precedentes": 11
     },
     {
-      "nom": "Meta",
-      "mentions": 10,
-      "mentions_precedentes": 29
+      "nom": "xAI",
+      "mentions": 13,
+      "mentions_precedentes": 11
     },
     {
       "nom": "Alibaba",
-      "mentions": 10,
-      "mentions_precedentes": 3
+      "mentions": 9,
+      "mentions_precedentes": 5
     },
     {
-      "nom": "Apple",
+      "nom": "Meta",
       "mentions": 8,
-      "mentions_precedentes": 22
+      "mentions_precedentes": 27
     },
     {
       "nom": "DeepSeek",
-      "mentions": 8,
-      "mentions_precedentes": 12
+      "mentions": 7,
+      "mentions_precedentes": 11
+    },
+    {
+      "nom": "Apple",
+      "mentions": 6,
+      "mentions_precedentes": 22
     },
     {
       "nom": "Hugging Face",
@@ -127,7 +168,7 @@
     },
     {
       "nom": "ByteDance",
-      "mentions": 2,
+      "mentions": 3,
       "mentions_precedentes": 0
     },
     {

@@ -4,7 +4,7 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-28 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-29 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
@@ -24,7 +24,7 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-28 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-29 : répond, mais rien publié depuis le 2018-09-23"
    },
    "雷峰网": {
     "depuis": "2026-12-27",
@@ -35,31 +35,31 @@
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-28 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-29 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
     "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-22"
+    "reprise_refusee": "2026-12-29"
    }
   },
   "fr": {
    "Mac4Ever": {
     "depuis": "2026-12-08",
     "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-22"
+    "reprise_refusee": "2026-12-29"
    },
    "Le Revenu": {
     "depuis": "2026-12-08",
     "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
-    "reprise_refusee": "2026-12-22"
+    "reprise_refusee": "2026-12-29"
    }
   },
   "sec": {
    "Embrace The Red": {
     "depuis": "2026-12-15",
     "motif": "abandonné : aucun article publié depuis le 2026-10-13",
-    "dernier_essai": "2026-12-28 : répond, mais rien publié depuis le 2026-10-13"
+    "dernier_essai": "2026-12-29 : répond, mais rien publié depuis le 2026-10-13"
    },
    "ZATAZ": {
     "depuis": "2026-12-28",
@@ -1012,6 +1012,15 @@
    "motif": "score actuel 79.3/100",
    "raison": "Réduire la part des places réservées aux médias déjà suivis (0.4 → 0.2) en France devrait augmenter la diversité et le taux de liens directs.",
    "resultat": "essai pendant 5 nuits"
+  },
+  {
+   "date": "2026-12-29",
+   "action": "experimenter",
+   "section": "us",
+   "source": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "motif": "score actuel 79.7/100",
+   "raison": "Augmenter le nombre de candidats soumis à l'IA (× 1.5 → 1.8) pour les États‑Unis devrait lever le taux de liens directs et compenser le manque actuel.",
+   "resultat": "essai pendant 5 nuits"
   }
  ],
  "essais": {
@@ -1031,10 +1040,6 @@
   }
  },
  "lecons": [
-  {
-   "date": "2026-12-09",
-   "texte": "Limiter la part de Google Actualités à 0.8 montre un impact positif rapide sur le taux de liens directs dans les sections où ceux‑ci sont faibles."
-  },
   {
    "date": "2026-12-11",
    "texte": "Lorsque le nombre d'articles d'une section est très en dessous de l'objectif, il faut immédiatement diversifier les sources et augmenter le nombre de candidats soumis à l'IA pour rattraper le retard."
@@ -1070,6 +1075,10 @@
   {
    "date": "2026-12-27",
    "texte": "Lorsque le taux de liens directs chute brutalement dans une section, il faut immédiatement élargir la fenêtre de collecte et chercher de nouveaux médias afin de restaurer la qualité de la veille."
+  },
+  {
+   "date": "2026-12-29",
+   "texte": "Lorsque le taux de liens directs d’une section chute, augmenter immédiatement le nombre de candidats soumis à l’IA permet de récupérer plus rapidement des références directes de bonne qualité."
   }
  ],
  "derniere_decouverte": "2026-12-26",
@@ -1088,7 +1097,7 @@
   "us": {
    "part_google": 1.0,
    "heures_min": 24,
-   "marge": 1.5,
+   "marge": 1.8,
    "garantie": 0.4
   },
   "fr": {
@@ -1120,6 +1129,15 @@
    "seuil": 2.0,
    "depuis": "2026-12-28",
    "hypothese": "Réduire la part des places réservées aux médias déjà suivis (0.4 → 0.2) en France devrait augmenter la diversité et le taux de liens directs."
+  },
+  "us": {
+   "param": "marge",
+   "avant": 1.5,
+   "apres": 1.8,
+   "base": 79.7,
+   "seuil": 2.0,
+   "depuis": "2026-12-29",
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 1.5 → 1.8) pour les États‑Unis devrait lever le taux de liens directs et compenser le manque actuel."
   }
  },
  "experiences_passees": [

@@ -1,6 +1,221 @@
 {
-  "maj": "2026-12-28",
+  "maj": "2026-12-29",
   "feuilletons": [
+    {
+      "id": "f-0119",
+      "titre": "Une IA publique, assistante de santé, bientôt disponible via l’Assurance maladie",
+      "resume": "L’Assurance maladie française prépare le déploiement d’un assistant virtuel IA destiné à accompagner les assurés dans la gestion de leur santé, marquant une première initiative publique d’IA médicale à grande échelle.",
+      "statut": "actif",
+      "debut": "2026-12-29",
+      "derniere_activite": "2026-12-29",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-29",
+          "texte": "Annonce du projet d’assistant IA de santé publique.",
+          "articles": [
+            {
+              "titre": "Une IA publique, assistante de santé bientôt à portée de main : ce que l’Assurance maladie prépare pour chacun d’entre nous",
+              "source": "Ecrire pour et sur le Travail Social",
+              "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRVdYVFUyWkNhU0J3Sy1zd3BPT1VqVTJ5dWwza01OZzdYTHZDbUgyZ1ZFX19rNE00ZFF2WHluMDV4RHhpUmJKQlhaNHJ6eGRaSmQ0Z2RTUnZoSGtTMzVnUWFrdllwTXYyZU55TnhLamMzZnljeEdMZmhnVFFvalhaSTZjamg1NU1ybmdTNWJ3OVJJb1VFOVJKZHRFNE5RT1Y1NzJzclppandUNVNnWU14T3VlTkNZQWxOb193QlJzOWRGdERTNmhGWU1MVFE2UQ?oc=5",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0118",
+      "titre": "Moore Threads dévoile des puces IA locales et une carte graphique 96 Go",
+      "resume": "Moore Threads a présenté une nouvelle carte graphique de 96 Go destinée aux charges de travail IA locales et a annoncé une gamme de puces d’entraînement et d’inférence, renforçant la compétitivité chinoise dans le hardware IA.",
+      "statut": "actif",
+      "debut": "2026-12-29",
+      "derniere_activite": "2026-12-29",
+      "regions": [
+        "cn",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-29",
+          "texte": "Lancement de matériel IA haut de gamme par Moore Threads.",
+          "articles": [
+            {
+              "titre": "Moore Threads dévoile une carte de jeu de 96 Go et revendique un avantage en IA locale",
+              "source": "Pause Hardware",
+              "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93NUZ1UXJhSldiYUxxRl9DMEpvcU1zSG9HU2xOdllhZHZpbG10YlBmODZvYjJOc2lRZHo4LVd4QWhVYjAtUlVVU2NxVTJjekdZZzdWYjJtSmgzYnB2azlSelpMdG14ZjZpR1Zv?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Moore Threads dévoile de nouveaux puces d’entraînement et d’inférence IA ainsi qu’un cluster de 100 000 GPU",
+              "source": "TechNode",
+              "lien": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0117",
+      "titre": "L’IA résout des problèmes mathématiques et invente des virus en 2026",
+      "resume": "Des modèles d’intelligence artificielle ont permis de résoudre des conjectures mathématiques longtemps ouvertes et, paradoxalement, ont généré des variantes de virus numériques, soulevant des débats éthiques sur les capacités créatives de l’IA.",
+      "statut": "actif",
+      "debut": "2026-12-29",
+      "derniere_activite": "2026-12-29",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-29",
+          "texte": "Publication de résultats montrant la puissance de l’IA en mathématiques et en biologie synthétique.",
+          "articles": [
+            {
+              "titre": "L'intelligence artificielle a aidé à résoudre des problèmes mathématiques et à inventer des virus en 2026.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/ai-helped-solve-math-problems-invent-viruses-122826",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0116",
+      "titre": "L’IA aide les chimistes à concevoir la prochaine génération d’enzymes artificielles",
+      "resume": "Des chercheurs utilisent des modèles d’intelligence artificielle pour concevoir de nouvelles enzymes, accélérant le développement de biocatalyseurs plus efficaces et ouvrant des perspectives en biotechnologie industrielle.",
+      "statut": "actif",
+      "debut": "2026-12-29",
+      "derniere_activite": "2026-12-29",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-29",
+          "texte": "Déploiement d’outils IA pour la conception d’enzymes artificielles.",
+          "articles": [
+            {
+              "titre": "L’IA aide les chimistes à concevoir la prochaine génération d’enzymes artificielles",
+              "source": "Enerzine",
+              "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNm10TGhvVnU2UmRBUHBmRTBBallLclhpbVdCNWRjZVpGOXJCb0hYWUp4ZElOd1RpT2VqU0gwUlNXU2JjeUtRdHRhbkpyVDBRVXhVOTNIRFJoUHh1a01LRnhPSW9KT2FDeTdkQVdYRW9FbWRCeDQ3NkNmdWtucFBYLThSM3FQazhsc1ZIbkprNUxmcEZqUy15eUlrWXlvcVIyZ25hcE9EbU5fVm1oVDBRS1B3MWtXZU8xSWdTcmV3?oc=5",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0115",
+      "titre": "La Chine intègre la coopération internationale dans sa loi sur l’IA",
+      "resume": "Le législateur chinois prépare une révision de la loi sur l’intelligence artificielle afin d’y inclure des dispositions sur la coopération internationale, ouvrant la voie à des partenariats transnationaux et à des standards partagés.",
+      "statut": "actif",
+      "debut": "2026-12-29",
+      "derniere_activite": "2026-12-29",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-29",
+          "texte": "Publication du projet de loi chinoise sur l’IA incluant la coopération internationale.",
+          "articles": [
+            {
+              "titre": "La Chine veut inscrire la coopération internationale dans sa loi sur l’IA",
+              "source": "Politique Matin",
+              "lien": "https://www.msn.com/fr-xl/actualite/other/la-chine-veut-inscrire-la-coop%C3%A9ration-internationale-dans-sa-loi-sur-l-ia/ar-AA2kw71c",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0114",
+      "titre": "Robbyant lève près de 900 M$ pour son IA incarnée",
+      "resume": "La start‑up d’IA incarnée Robbyant, soutenue par Ant Group, a levé entre 840 et 900 millions de dollars lors d’une série A. L’opération implique des investisseurs européens, américains et chinois et marque un des plus gros financements IA de l’année.",
+      "statut": "actif",
+      "debut": "2026-12-29",
+      "derniere_activite": "2026-12-29",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-29",
+          "texte": "Annonce massive de financement de Robbyant, déclenchant une vague d’intérêt pour les IA incarnées.",
+          "articles": [
+            {
+              "titre": "Robbyant lève 840 millions de dollars pour son IA incarnée",
+              "source": "Le Big Data",
+              "lien": "https://www.lebigdata.fr/ant-group-robbyant-levee-840-millions-ia-incarnee",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "La société d’IA Robbyant, fondée par Ant Group, lève 840 millions de dollars lors d’un tour de financement",
+              "source": "Zonebourse Suisse",
+              "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRE1BM1hPYU1sY0xkd2pSWUdYQkpEXzI5MnJueTRRQ3FPUjNZQmNGTE5Vak0wWHpKdjJ4dkRJR1g4cnViLUJsUmh5cDNsdHVSM3Rkamp5VXlmZlZNQ3VXcjJSU2pXeTVyNEVyckJ1QTBWcWZsZm9MVE0tZEhpTUUyZTZ5NVpSbjJNM3ZWWkpXWFBzak5FQ3hlMlRkeDl3bGg1YUtOMXZNYXlTZS1aRTMyekZla2ZzOE5oeFE5NGlBMkxyUkFDU1JKTXYzRVRYWEVxbnBISjBYT3pFVDg3RXp3SjRITHktWFQwOTlPNg?oc=5",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "La société d’IA fondée par Ant Group, Robbyant, lève 840 millions de dollars lors d’un tour de financement",
+              "source": "Zonebourse",
+              "lien": "https://www.zonebourse.com/actualite-bourse/la-societe-da-ia-fondee-par-ant-group-robbyant-leve-840-millions-de-dollars-lors-da-un-tour-de-f-ce7959d8d98cf521",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "La société d’IA incarnée d’Ant lève 899 millions de dollars lors d’une levée de fonds",
+              "source": "Yicai Global",
+              "lien": "https://www.yicaiglobal.com/news/ants-embodied-ai-firm-raises-usd899-million-in-funding-round",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "L’entreprise d’IA incarnée soutenue par Ant, Robbyant, lève 896 millions de dollars lors de sa première levée de fonds",
+              "source": "South China Morning Post",
+              "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR2toVkU4TnRCejJJVXZRZEdvTmw5cTdKcFFaRGFiWWwzdUplaVBDNkQ4VzQ4WXltanVBeVN4WXJyUHhhcl9YdVlhaEVjWS1DOE1meV9WaVpoLXRUTm1BOUFkRXNWc0RnV3dtR2ExY005azBPeXFSMkMwQ0wwUFM3LUdTRFhnZ3YzZmJSTnFTeFNBZ1RsNDNWa2NFMktuYnUxeXRXVGdIalZaalA3aDktUUlFcWdJeEI0ZEQ3eVlNV2RCbmZaMmRPNVhoUE5NUdIBzgFBVV95cUxNbDNlS1BvZVRXQk1YeUY2aU8teFM5WlRCa2RqQkdxSVZNN3RtZ2Z4ajBmMHlueHVtRFZQRDc1RWRhM3ZxWF9SUTV6ajdFblZOTmROQTF2MmFDekZWc2FZWXhyR1JPS2FJS3p0cUI2NW1oWWZHQWdkRHdzX0k2ZkNCRk5EOFcxRU5MUmhRV1R4dkEzMGtSem96NDNWdGN1UXV2VFRsUkNXaTEwOUk3bXMzdWlUck9oYThiR2ZXLVkzZURfZnJ6SnMwY3RYaThfQQ?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "La société IA fondée par Ant Group, Robbyant, lève 840 millions de dollars lors d’une levée de fonds",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/news/other/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round/ar-AA2kv7oE",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "La start‑up robotique d’Ant Group, Robbyant, lève près de 900 millions de dollars en série A",
+              "source": "TechNode",
+              "lien": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "La spin‑off IA incarnée d’Ant Group, Robbyant, lève 896,2 millions de dollars lors de son premier tour de financement",
+              "source": "SCMP Tech",
+              "lien": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0113",
       "titre": "Intrusion et compromission des bacs à sable Vibe de Mistral AI",
@@ -3406,7 +3621,7 @@
       "id": "f-0086",
       "titre": "Des jeux vidéo comme Tetris pour ralentir les cyber‑attaques IA",
       "resume": "Des chercheurs démontrent que distraire les agents IA malveillants avec des jeux comme Tetris ou des fausses clés permet de ralentir efficacement les cyber‑attaques autonomes.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-13",
       "derniere_activite": "2026-12-14",
       "regions": [
@@ -3468,7 +3683,7 @@
       "id": "f-0084",
       "titre": "DeepSeek prépare son IPO avec le modèle V4.1‑Flash‑1214",
       "resume": "DeepSeek publie la version V4.1‑Flash‑1214, renforçant les capacités d'agent et les performances sur les tâches longues, tout en avançant son projet d'introduction en bourse estimée à 250 milliards de dollars.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-13",
       "derniere_activite": "2026-12-14",
       "regions": [
@@ -3515,7 +3730,7 @@
       "id": "f-0058",
       "titre": "Turbulences financières d'OpenAI",
       "resume": "OpenAI voit ses revenus d'entreprise chuter de 42 % par rapport à ses objectifs internes, accentuant les inquiétudes sur sa rentabilité et relançant les discussions autour d'une éventuelle IPO en 2027.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-01",
       "derniere_activite": "2026-12-14",
       "regions": [

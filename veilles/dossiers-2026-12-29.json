@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-29",
+  "genere_a": "2026-12-29T08:10+01:00",
+  "dossiers": [
+    {
+      "titre": "Assistant IA de santé publique : promesse ou risque pour le système français ?",
+      "chapeau": "L’Assurance maladie prépare un assistant IA gratuit, ouvert au grand public dès le printemps 2027, puis personnalisé en 2028. Le dispositif soulève d’importantes questions d’éthique, de confidentialité et d’équité d’accès.",
+      "analyse": "Le projet, annoncé le 14 décembre 2026, repose sur un déploiement en deux phases : un premier niveau accessible sans identification, qui répondra uniquement à des questions de droits, de remboursements et de prévention, puis une version personnalisée, connectée au compte Ameli ou à Mon espace santé, à condition du consentement explicite de l’assuré. Les réponses seront générées à partir des contenus d’ameli.fr, sante.fr et d’autres sources officielles, sans jamais proposer de diagnostic ni de traitement. Une orientation vers un pharmacien, le médecin traitant ou les urgences sera ajoutée progressivement tout au long de 2027.\n\nCette architecture vise à garantir la souveraineté des données : les requêtes seront traitées en Europe et les données hébergées en France. La sécurité du service sera contrôlée par un médecin responsable, dont l’avis sera requis avant chaque nouvelle étape du déploiement. Le rapport de cadrage, rédigé par Stéphanie Allassonnière, Laurent Cytermann et Aymeril Hoang, propose 23 recommandations, dont la limitation du champ d’action de l’assistant et la protection des données personnelles.\n\nSur le plan éthique, le dispositif doit concilier accessibilité universelle (gratuité, aucune création de compte) et prévention des dérives d’automédication. La promesse d’une information fiable est mise en avant, mais la dépendance à un tiers de validation médicale soulève la question de la responsabilité en cas d’erreur ou d’interprétation inappropriée. L’orientation vers les professionnels de santé, bien que prévue, reste conditionnée à la capacité du chatbot à détecter les signes d’alerte, ce qui constitue un point sensible.\n\nEnfin, les enjeux d’équité sont au cœur du débat. Un tiers des Français aurait déjà interrogé une IA santé, ce qui montre une forte demande, mais l’accès différencié (premier niveau gratuit vs version personnalisée nécessitant un compte) pourrait créer une fracture entre les usagers disposant d’un suivi numérique et ceux qui n’en ont pas. La gratuité du service ne garantit pas une utilisation égale si la maîtrise des outils numériques varie fortement selon l’âge, le niveau d’éducation ou le territoire.",
+      "points_cles": [
+        "Déploiement en deux étapes : accès libre au printemps 2027, version personnalisée en 2028 avec consentement.",
+        "Le chatbot ne doit ni poser de diagnostic ni proposer de traitement ; il se limite aux informations de droits, démarches et prévention.",
+        "Les réponses sont issues de sources officielles (ameli.fr, sante.fr) et contrôlées par un médecin responsable avant chaque évolution du service.",
+        "Toutes les données sont hébergées en France et traitées en Europe, assurant la souveraineté des informations de santé.",
+        "Risques d’inégalités d’accès et de responsabilité médicale liés à la capacité du bot à détecter les urgences."
+      ],
+      "incertitudes": [
+        "Le niveau exact de précision de la détection des signes d’alerte par l’assistant n’est pas détaillé dans les sources.",
+        "Le cadre juridique exact du « sans marquage CE » mentionné par certaines sources reste flou et pourrait évoluer.",
+        "L’impact réel sur la charge de travail des professionnels de santé et sur la réduction des appels téléphoniques n’est pas encore mesuré."
+      ],
+      "feuilleton": "f-0119",
+      "angle": "Comment l’assistant virtuel d’IA déployé par l’Assurance maladie va-t‑il transformer la prise en charge des assurés et quels enjeux éthiques, de confidentialité et d’équité soulève‑t‑il ?",
+      "pourquoi": "C’est la première IA médicale à grande échelle dans le secteur public français, avec un impact potentiel sur des millions de patients et sur la confiance du public envers l’IA.",
+      "requetes": [
+        "assistant IA santé Assurance maladie 2026",
+        "déontologie IA santé assurance maladie"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "Assurance maladie : son IA santé gratuite arrive au printemps 2027, sans diagnostic",
+          "lien": "https://stephanelarue.com/assurance-maladie-son-ia-sante-gratuite-arrive-au-printemps-2027-sans-diagnostic/",
+          "source": "stephanelarue.com"
+        },
+        {
+          "titre": "IA santé gratuite de l'Assurance maladie : ce qu'elle pourrait vous répondre dès le printemps 2027",
+          "lien": "https://selectra.info/assurance/actualites/marche/ia-sante-gratuite-2027-assurance-maladie-assistant",
+          "source": "selectra.info"
+        },
+        {
+          "titre": "Face à ChatGPT, l’Assurance maladie prépare son propre assistant IA dédié à la santé",
+          "lien": "https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/",
+          "source": "siecledigital.fr"
+        },
+        {
+          "titre": "L'Assurance Maladie prépare une IA gratuite pour répondre à toutes vos questions de santé",
+          "lien": "https://www.commentcamarche.net/applis-sites/applications/39613-ia-pour-l-assurance-maladie/",
+          "source": "commentcamarche.net"
+        },
+        {
+          "titre": "L’Assurance Maladie promet un vrai chatbot IA spécialisé en santé pour le printemps 2027",
+          "lien": "https://next.ink/274242/lassurance-maladie-promet-un-vrai-chatbot-ia-specialise-en-sante-pour-le-printemps-2027/",
+          "source": "next.ink"
+        },
+        {
+          "titre": "Elle répondra à vos questions de santé : l’Assurance Maladie va lancer une IA publique médicale en 2027",
+          "lien": "https://www.presse-citron.net/elle-repondra-a-vos-questions-de-sante-lassurance-maladie-va-lancer-une-ia-publique-medicale-en-2027/",
+          "source": "presse-citron.net"
+        }
+      ]
+    },
+    {
+      "titre": "Financement record de Robbyant : modèle économique et ambitions des IA incarnées",
+      "chapeau": "Robbyant lève 6 milliards de RMB (≈ 840‑900 M$) en série A, soutenu par plus de vingt investisseurs. Ce financement vise à développer des modèles de fondation universels pour la robotique, intensifiant la course mondiale aux IA physiques.",
+      "analyse": "Robbyant a levé 6 milliards de RMB lors d’une série A en décembre 2026, avec plus de vingt investisseurs stratégiques et financiers, dont Ant Group, China Telecom, Inovance Technology, Shenzhen Capital Group, Legend Capital et CITIC Goldstone Investment. L’entreprise a lancé quatre modèles LingBot open source en janvier 2026, puis six modèles LingBot 2.0 en juillet 2026, et les modèles s’adaptent à plus de 20 configurations de robots provenant de 17 fabricants. Elle utilise 160 000 heures de données physiques, dont 50 000 heures de mouvements guidés par des humains, pour entraîner ses modèles, qui couvrent perception spatiale, interaction dynamique et manipulation dextre. Une pharmacie intelligente développée avec Guoda Pharmacy est déjà opérationnelle à Shanghai. Le financement sera dédié au développement et à la commercialisation de modèles de base natifs (native foundation models), renforçant la compétition internationale dans les IA physiques.",
+      "points_cles": [
+        "Levée de 6 milliards de RMB/CNY (≈ 840‑900 M$) en série A, soutenue par plus de 20 investisseurs dont Ant Group.",
+        "Développement de modèles de fondation natifs (LingBot) réutilisables sur 20+ configurations robotiques de 17 fabricants.",
+        "Utilisation de 160 000 heures de données physiques, dont 50 000 heures de mouvements guidés par humains, pour l’entraînement.",
+        "Déploiement d’une pharmacie intelligente à Shanghai, preuve de la viabilité industrielle des IA incarnées.",
+        "Ce financement intensifie la course mondiale aux IA physiques, attirant des capitaux transcontinentaux."
+      ],
+      "incertitudes": [
+        "Légère différence dans le montant déclaré : 6 milliards de RMB (unite.ai, Le Big Data) vs 6 milliards de CNY (Yicai Global) et variation du taux de conversion en dollars (840 M$ vs 899 M$).",
+        "Le degré de « cerveau universel » reste hypothétique ; aucune donnée concrète n’est fournie sur les performances comparatives aux modèles existants.",
+        "L’impact réel sur le marché international dépendra de la capacité de Robbyant à exporter ses solutions au‑delà du cadre chinois, ce qui n’est pas encore démontré."
+      ],
+      "feuilleton": "f-0114",
+      "angle": "Quel est le modèle économique et les ambitions technologiques de Robbyant, et comment ce financement massif influence‑t‑il la course internationale aux IA physiques et aux investissements transcontinentaux ?",
+      "pourquoi": "Avec près d’un milliard de dollars levés, ce tour de financement marque un tournant majeur pour les IA incarnées, un secteur encore embryonnaire mais aux implications sociétales et géopolitiques fortes.",
+      "requetes": [
+        "Robbyant financement IA incarnée 2026"
+      ],
+      "tours": 1,
+      "sources": [
+        {
+          "titre": "Robbyant lève 6 milliards de RMB lors d’une série A pour faire progresser les modèles d’IA incarnée",
+          "lien": "https://www.unite.ai/fr/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models/",
+          "source": "unite.ai"
+        },
+        {
+          "titre": "Robbyant lève 840 millions de dollars pour son IA incarnée",
+          "lien": "https://www.lebigdata.fr/ant-group-robbyant-levee-840-millions-ia-incarnee",
+          "source": "Le Big Data"
+        },
+        {
+          "titre": "La société d’IA incarnée d’Ant lève 899 millions de dollars lors d’une levée de fonds",
+          "lien": "https://www.yicaiglobal.com/news/ants-embodied-ai-firm-raises-usd899-million-in-funding-round",
+          "source": "Yicai Global"
+        }
+      ]
+    },
+    {
+      "titre": "IA résout des conjectures mathématiques et crée des virus numériques : frontières scientifiques et éthiques",
+      "chapeau": "Des modèles d’IA ont récemment prouvé la conjecture de Beal et sont accusés d’inventer des virus numériques, soulevant des questions sur la créativité artificielle et la régulation. Les faits rapportés divergent sur la portée réelle des avancées et les risques associés.",
+      "analyse": "En décembre 2026, OpenAI a présenté une preuve de la conjecture de Beal, un problème ouvert depuis plus de 30 ans, et a affirmé que son modèle interne aurait résolu les équations de Navier–Stokes, un des Millenium Prize Problems. Selon Scientific American, la résolution de Beal constitue un « force majeure » justifiant le prix d’un million de dollars offert par le banquier Andrew Beal. Les mathématiciens cités (Henry Cohn, Bjorn Poonen) la perçoivent davantage comme un benchmark de progrès que comme une avancée d’utilité pratique. De son côté, Cryptoslate indique que OpenAI aurait résolu plus de 100 problèmes mathématiques ouverts, mais aucune validation indépendante n’est fournie, ce qui laisse planer le doute sur la généralité de la méthode employée.\n\nParallèlement, le même mois, des médias francophones (Quartz) rapportent que l’IA a aidé à concevoir de nouveaux types de virus numériques, provoquant une série de pannes technologiques en novembre 2026 et soulevant des craintes quant à la rupture du chiffrement protégeant les comptes en ligne. Des experts alertent également sur les risques pour la vie privée liés aux appareils portables alimentés par l’IA, capables d’enregistrer secrètement l’environnement de l’utilisateur. Ces deux dimensions – mathématiques et cybersécurité – illustrent une créativité artificielle qui dépasse la simple assistance et touche des domaines critiques.\n\nLes sources divergent quant à la solidité des résultats. Scientific American confirme la preuve de Beal mais ne précise pas de validation externe, tandis que Cryptoslate souligne l’absence de preuve indépendante pour les 100 résolutions annoncées et note l’incertitude quant à savoir si les succès proviennent d’une méthode générale ou d’une sélection de problèmes favorables. Quartz, quant à lui, se concentre sur les conséquences sociétales et sécuritaires, sans apporter de données techniques sur la nature exacte des virus créés. Cette disparité rend difficile l’évaluation objective du réel impact scientifique et des menaces potentielles.\n\nFace à ces avancées, les acteurs du secteur (OpenAI, Anthropic, Meta) sont appelés à élaborer des mesures de protection pour sécuriser les chatbots, notamment pour les enfants. Le débat se déplace donc rapidement du domaine purement technique vers la nécessité de cadres de régulation capables de gérer la double facette de l’IA : puissance créatrice et risque d’abus. Les prévisions de marché (Polymarket) montrent une forte confiance dans la résolution de l’hypothèse de Riemann (64,5 %) mais restent prudentes sur d’autres conjectures, reflétant l’incertitude persistante autour de la reproductibilité des succès de l’IA.",
+      "points_cles": [
+        "OpenAI a présenté une preuve de la conjecture de Beal et affirme avoir résolu les équations de Navier–Stokes, sans validation indépendante.",
+        "Plus de 100 problèmes mathématiques ouverts seraient résolus par l’IA, mais la méthode exacte et sa généricité restent incertaines.",
+        "Des IA ont été accusées d’inventer de nouveaux virus numériques, déclenchant des pannes technologiques et menaçant le chiffrement en ligne.",
+        "Les experts appellent à des mesures de protection et à une régulation renforcée pour encadrer la créativité des IA, notamment en matière de sécurité des enfants.",
+        "Les sources divergent sur la solidité des résultats et sur la nature des risques, créant un climat d’incertitude scientifique et éthique."
+      ],
+      "incertitudes": [
+        "Absence de validation indépendante des preuves mathématiques présentées par OpenAI.",
+        "Inconnu si les succès proviennent d’une méthode générale applicable à tous les problèmes ou d’une sélection favorable de cas.",
+        "Nature exacte et portée des virus numériques créés par l’IA, ainsi que les mécanismes de leur propagation.",
+        "Efficacité des mesures de protection proposées par les grandes entreprises d’IA pour prévenir les abus et protéger les enfants."
+      ],
+      "feuilleton": "f-0117",
+      "angle": "En quoi les modèles d’IA capables de résoudre des problèmes mathématiques ouverts et de concevoir des virus numériques redéfinissent‑ils les limites de la créativité artificielle et quels cadres de régulation sont envisagés ?",
+      "pourquoi": "Ces avancées illustrent le double tranchant de l’IA – puissance de découverte scientifique exceptionnelle mais risques de mauvaise utilisation – suscitant un débat mondial urgent.",
+      "requetes": [
+        "AI solves math conjectures creates digital viruses 2026",
+        "régulation IA virus numérique législation 2026"
+      ],
+      "tours": 2,
+      "sources": [
+        {
+          "titre": "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
+          "lien": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
+          "source": "scientificamerican.com"
+        },
+        {
+          "titre": "Which math problems will AI solve in 2026?",
+          "lien": "https://cryptoslate.com/predictions/market/which-math-problems-will-ai-solve-in-2026/",
+          "source": "cryptoslate.com"
+        },
+        {
+          "titre": "L'intelligence artificielle a aidé à résoudre des problèmes mathématiques et à inventer des virus en 2026.",
+          "lien": "https://fr.qz.com/ai-helped-solve-math-problems-invent-viruses-122826",
+          "source": "Quartz en Français"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    "Sujet retenu : « Assistant IA de santé publique : promesse ou risque pour le système français ? » — C’est la première IA médicale à grande échelle dans le secteur public français, avec un impact potentiel sur des millions de patients et sur la confiance du public envers l’IA.",
+    "Sujet retenu : « Financement record de Robbyant : la montée en puissance des IA incarnées » — Avec près d’un milliard de dollars levés, ce tour de financement marque un tournant majeur pour les IA incarnées, un secteur encore embryonnaire mais aux implications sociétales et géopolitiques fortes.",
+    "Sujet retenu : « IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ? » — Ces avancées illustrent le double tranchant de l’IA – puissance de découverte scientifique exceptionnelle mais risques de mauvaise utilisation – suscitant un débat mondial urgent.",
+    "[Assistant IA de santé publique : promesse ou risque pour le système français ?] Recherche « assistant IA santé Assurance maladie 2026 » (fr) : 11 résultats.",
+    "[Assistant IA de santé publique : promesse ou risque pour le système français ?] Lecture : 3 articles lisibles sur 3 ouverts.",
+    "[Assistant IA de santé publique : promesse ou risque pour le système français ?] Pas assez : Les faits manquent d'analyses sur les enjeux éthiques, de confidentialité et d'équité → nouvelle recherche « déontologie IA santé assurance maladie ».",
+    "[Assistant IA de santé publique : promesse ou risque pour le système français ?] Recherche « déontologie IA santé assurance maladie » (fr) : 12 résultats.",
+    "[Assistant IA de santé publique : promesse ou risque pour le système français ?] Lecture : 3 articles lisibles sur 3 ouverts.",
+    "[Assistant IA de santé publique : promesse ou risque pour le système français ?] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[Assistant IA de santé publique : promesse ou risque pour le système français ?] Dossier rédigé à partir de 6 articles.",
+    "[Financement record de Robbyant : la montée en puissance des IA incarnées] Recherche « Robbyant financement IA incarnée 2026 » (fr) : 2 résultats.",
+    "[Financement record de Robbyant : la montée en puissance des IA incarnées] Lecture : 3 articles lisibles sur 5 ouverts.",
+    "[Financement record de Robbyant : la montée en puissance des IA incarnées] Assez d'éléments : Les articles donnent le montant du financement, la liste des investisseurs, les modèles IA et leurs applications, ainsi que les objectifs technologiques, couvrant l'angle économique et technologique ainsi que l'impact géopolitique",
+    "[Financement record de Robbyant : la montée en puissance des IA incarnées] Dossier rédigé à partir de 3 articles.",
+    "[IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ?] Recherche « AI solves math conjectures creates digital viruses 2026 » (en) : 4 résultats.",
+    "[IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ?] Lecture : 3 articles lisibles sur 5 ouverts.",
+    "[IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ?] Pas assez : Il manque des sources sur les cadres de régulation envisagés pour les IA créant des virus numériques → nouvelle recherche « régulation IA virus numérique législation 2026 ».",
+    "[IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ?] Recherche « régulation IA virus numérique législation 2026 » (fr) : 1 résultats.",
+    "[IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ?] Lecture : 1 articles lisibles sur 1 ouverts.",
+    "[IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ?] Fin de l'enquête (limite de tours ou de budget atteinte).",
+    "[IA résout des conjectures mathématiques et crée des virus numériques : quelles frontières scientifiques et éthiques ?] Dossier rédigé à partir de 3 articles."
+  ],
+  "appels": 12
+}
