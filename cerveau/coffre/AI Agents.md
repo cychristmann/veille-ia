@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0009.md"
 type: "code"
-community: "CoreWeave"
+community: "AI Agents"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/AI_Agents
 ---
 
 # AI Agents
@@ -13,21 +13,18 @@ tags:
 ## Connections
 - [[ARTEX]] - `conceptually_related_to` [EXTRACTED]
 - [[Agent Substrate]] - `conceptually_related_to` [EXTRACTED]
+- [[Amazon Web Services]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [EXTRACTED]
 - [[Bitcoin]] - `conceptually_related_to` [INFERRED]
-- [[Breakout]] - `references` [EXTRACTED]
-- [[Cyber-attacks]] - `references` [EXTRACTED]
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
-- [[Frogger]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Lovesac]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Ory]] - `shares_data_with` [INFERRED]
-- [[Pong]] - `references` [EXTRACTED]
 - [[Public]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
-- [[Tetris]] - `references` [EXTRACTED]
+- [[Tetris]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-12-21  Économie et marché]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22 (t5)]] - `cites` [EXTRACTED]
@@ -41,8 +38,9 @@ tags:
 - [[Veille États-Unis 2026-11-20  Développements technologiques et agents IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Recherche, agents & automatisation]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille États-Unis 2026-12-29  Applications industrielles et sectorielles]] - `references` [EXTRACTED]
 - [[Windows Photos Gallery]] - `conceptually_related_to` [EXTRACTED]
 - [[Zenity]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CoreWeave
+#graphify/code #graphify/EXTRACTED #community/AI_Agents

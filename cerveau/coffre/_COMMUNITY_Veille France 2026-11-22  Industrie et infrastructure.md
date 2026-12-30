@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-11-22  Industrie et infrastructure]] - document - veilles/veille-ia-fr-2026-11-22-t2.md
+- [[Hootsuite]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

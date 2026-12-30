@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 

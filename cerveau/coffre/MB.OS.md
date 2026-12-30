@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-01-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-07 : Éducation et formation IA"
+community: "Veille France 2026-11-25 : Société, éthique et éducation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+  - community/Veille_France_2026-11-25__Société_éthique_et_éducation
 ---
 
 # MB.OS
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Partenariat stratégique Mercedes-Benz et Meta]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Société_éthique_et_éducation

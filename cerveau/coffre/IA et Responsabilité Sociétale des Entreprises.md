@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t4.md"
 type: "concept"
-community: "Veille France 2026-12-04"
+community: "Veille Chine 2026-12-15 : Modèles et plateformes IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Veille_Chine_2026-12-15__Modèles_et_plateformes_IA
 ---
 
 # IA et Responsabilité Sociétale des Entreprises
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-26  Impact sociétal et économique]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Modèles_et_plateformes_IA

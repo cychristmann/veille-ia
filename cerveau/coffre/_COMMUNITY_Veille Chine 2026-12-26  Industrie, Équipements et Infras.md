@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Banking AI Governance]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[MIIT 2027 Task List (AI, 6G, Data Centers)]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[Mianyang AI Supermarket]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[RayNeo AI Glasses Market]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[Suzhou AI Economic Impact]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
-- [[Veille Chine 2026-12-26  Industrie, Équipements et Infras]] - document - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Alibaba Domestic Computing Power Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Grab AI Code Security Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Linger Project (Open Source)]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[OpenAI Chip Redesign Breakthroughs]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[SpaceX AI Chip Debt Financing Conflict]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Veille Chine 2026-11-20]] - document - veilles/veille-ia-cn-2026-11-20-t7.md
 
 ## Live Query (requires Dataview plugin)
 

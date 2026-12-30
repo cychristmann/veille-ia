@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Consommation d'eau de l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Cheops Technology]] - code - feuilletons/f-0076.md
 
 ## Live Query (requires Dataview plugin)
 

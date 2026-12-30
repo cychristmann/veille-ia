@@ -1,21 +1,20 @@
 ---
-source_file: "feuilletons/f-0058.md"
+source_file: "feuilletons/f-0087.md"
 type: "concept"
-community: "Sam Altman"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Jensen_Huang
 ---
 
 # Greg Brockman
 
 ## Connections
-- [[Agence fédérale de régulation de l'IA]] - `references` [EXTRACTED]
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 - [[GPT-6.2 Cyber]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-14-t4.md"
 type: "document"
-community: "Alpamayo 2 Edge"
+community: "datasette-cluster-map"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/datasette-cluster-map
 ---
 
 # Veille France 2026-11-14 : Sécurité, risques et fraudes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Sécurité et risques de l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/document #graphify/EXTRACTED #community/datasette-cluster-map

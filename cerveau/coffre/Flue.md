@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Neo4j"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Neo4j
+  - community/Veille_Chine_2026-12-01
 ---
 
 # Flue
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Neo4j]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Neo4j
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

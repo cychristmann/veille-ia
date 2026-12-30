@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Veille Chine 2026-12-08
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[AlphaFold]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[BlueForge Marketing]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Democrat and Chronicle]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[EdTech Innovation Hub]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kottke.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kurzgesagt]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Medical Xpress]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[OpenAI Foundation]] - concept - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Phys.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Times Higher Education]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Veille États-Unis 2026-11-15  Régulation, sécurité et éthique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - document - veilles/veille-ia-us-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_SeedRealtime 1.0]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
-- [[Seres]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community

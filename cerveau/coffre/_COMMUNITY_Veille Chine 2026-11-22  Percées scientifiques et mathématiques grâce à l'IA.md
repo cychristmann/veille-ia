@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Coopérative U]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
-- [[Strava]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
-- [[Veille France 2026-12-20  Adoption industrielle & économique]] - document - veilles/veille-ia-fr-2026-12-20-t5.md
+- [[AMD GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[Nvidia GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[VRAMShare]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

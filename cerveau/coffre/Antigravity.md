@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-28-t3.md"
 type: "code"
-community: "Gemini 4 Hydrogen"
+community: "Antigravity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Gemini_4_Hydrogen
+  - community/Antigravity
 ---
 
 # Antigravity
@@ -24,4 +24,4 @@ tags:
 - [[Veille Outils & code 2026-12-27 (T4)]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Gemini_4_Hydrogen
+#graphify/code #graphify/EXTRACTED #community/Antigravity

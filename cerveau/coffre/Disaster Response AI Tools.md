@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t4.md"
 type: "code"
-community: "MoE Lightup"
+community: "AWS credsd daemon"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/AWS_credsd_daemon
 ---
 
 # Disaster Response AI Tools
@@ -14,4 +14,4 @@ tags:
 - [[National Science Foundation]] - `references` [EXTRACTED]
 - [[University of Hawaiʻi at Mānoa]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/code #graphify/EXTRACTED #community/AWS_credsd_daemon

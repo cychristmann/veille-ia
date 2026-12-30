@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Veille France 2026-12-04
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
-- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[AI Traffic Light Project]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[AI impact on law vs math]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[AI impact on work]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[AI over-compliance]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[AI slop on X]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[CMG AI broadcasting]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Cartoonist AI truck]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[China AI microdramas]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Chinese AI detector VIP]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Cyberattack on AI ARTEX]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Hong Kong AI agents]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Japan AI suicide prevention]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Japan automakers AI driving systems]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[North Korean hackers FaceStealer]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Pope Leo XIV AI encyclical]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Seoul biologist Claude incident]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Veille États-Unis 2026-12-27]] - document - veilles/veille-ia-us-2026-12-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
-- [[Géopolitique de l'IA]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community
+- [[AI Traffic Light Project]] - degree 2, connects to 1 community

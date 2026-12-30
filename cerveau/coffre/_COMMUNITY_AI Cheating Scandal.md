@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # AI Cheating Scandal
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI agent loop detection threshold]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 

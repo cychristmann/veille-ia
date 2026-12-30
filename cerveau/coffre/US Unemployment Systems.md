@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/FBI
 ---
 
 # US Unemployment Systems
@@ -14,4 +14,4 @@ tags:
 - [[AI-assisted Cybersecurity Threats]] - `conceptually_related_to` [EXTRACTED]
 - [[US Department of Labor]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/FBI

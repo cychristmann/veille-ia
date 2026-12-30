@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0042.md"
 type: "document"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Veille_France_2026-11-12
 ---
 
 # Feuilleton 0042
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12

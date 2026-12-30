@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # DeepSeek
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Australie]] - code - feuilletons/f-0030.md
-- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
-- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
-- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Reuters]] - document - dossiers/2026-12-15-1.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Firefox]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mistral Small 4]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Mozilla]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_China]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-22  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_SCMP Tech_1]]
-- 1 edge to [[_COMMUNITY_Filiale OpenAI Chine]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
 
 ## Top bridge nodes
-- [[Reuters]] - degree 7, connects to 4 communities
-- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
-- [[The Korea Herald]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 3 communities
+- [[Mozilla]] - degree 3, connects to 1 community
+- [[ZAYA1.5 Diffusion]] - degree 2, connects to 1 community

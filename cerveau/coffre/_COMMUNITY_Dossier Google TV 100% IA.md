@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Dossier Google TV 100% IA]] - document - dossiers/2026-11-25-2.md
-- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Google AI TV Patent Application]] - concept - dossiers/2026-11-25-2.md
-- [[Google Gemini Pricing Increase]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Google TV 100% IA Project]] - concept - dossiers/2026-11-25-2.md
-- [[Le Monde Pixels]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
-- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Proposition de loi Darcos]] - concept - dossiers/2026-11-25-2.md
-- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Wavestone]] - concept - dossiers/2026-11-25-2.md
-- [[ZDNet]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[American Medical Association (AMA)]] - concept - veilles/veille-ia-us-2026-12-10-t4.md
+- [[FDA]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[ThePaper.cn]] - concept - feuilletons/f-0021.md
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[Veille Chine 2026-12-25 Adoption et cas d'usage IA]] - document - veilles/veille-ia-cn-2026-12-25-t1.md
+- [[Veille États-Unis 2026-12-10  Santé et Médecine]] - document - veilles/veille-ia-us-2026-12-10-t4.md
+- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[新浪网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Zscaler]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
 
 ## Top bridge nodes
-- [[ZDNet]] - degree 3, connects to 1 community
-- [[Proposition de loi Darcos]] - degree 2, connects to 1 community
-- [[Le Monde Pixels]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-10  Santé et Médecine]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-25 Adoption et cas d'usage IA]] - degree 3, connects to 1 community
+- [[American Medical Association (AMA)]] - degree 2, connects to 1 community

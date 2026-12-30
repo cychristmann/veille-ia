@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-24-3.md"
+source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -12,13 +12,13 @@ tags:
 
 ## Connections
 - [[ARTEX]] - `references` [EXTRACTED]
-- [[AWS]] - `references` [EXTRACTED]
 - [[AWS Quick]] - `references` [EXTRACTED]
 - [[AgentCore Gateway]] - `references` [EXTRACTED]
 - [[Alexa]] - `references` [EXTRACTED]
 - [[Amazon Bedrock Guardrails]] - `conceptually_related_to` [INFERRED]
 - [[Amazon Bedrock Trusted Access API]] - `conceptually_related_to` [EXTRACTED]
 - [[Amazon Employees for Climate Justice]] - `references` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[ChatGPT Enterprise]] - `references` [EXTRACTED]

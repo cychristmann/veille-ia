@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-13-t2.md"
 type: "document"
-community: "AI Regulation"
+community: "Veille États-Unis 2026-11-15 : Recherche et applications avancées de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Regulation
+  - community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA
 ---
 
 # Veille France 2026-11-13 : Applications & Outils IA
@@ -22,4 +22,4 @@ tags:
 - [[Ogilvy]] - `references` [EXTRACTED]
 - [[Palo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Regulation
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-15__Recherche_et_applications_avancées_de_lIA

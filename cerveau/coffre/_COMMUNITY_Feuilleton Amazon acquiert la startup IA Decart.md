@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[DuckDB]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[s2pmag.ch]] - concept - dossiers/2026-12-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

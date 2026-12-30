@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "UK ICO"
+community: "CNRS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UK_ICO
+  - community/CNRS
 ---
 
 # DeepL
 
-#graphify/concept #graphify/EXTRACTED #community/UK_ICO
+#graphify/concept #graphify/EXTRACTED #community/CNRS

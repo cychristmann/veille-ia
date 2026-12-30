@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Applications biomédicales de l'IA]] - concept - feuilletons/f-0095.md
-- [[Feuilleton  Anthropic finance des recherches en biologie moléculaire]] - document - feuilletons/f-0095.md
-- [[Industrie de la bio-fabrication]] - concept - veilles/veille-ia-cn-2026-12-18-t1.md
-- [[Veille Chine 2026-12-18  Modèles fondamentaux et infrastructures]] - document - veilles/veille-ia-cn-2026-12-18-t1.md
+- [[Air Space Intelligence]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[Portland City Council]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[SMART]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
+- [[Veille États-Unis 2026-12-19  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 

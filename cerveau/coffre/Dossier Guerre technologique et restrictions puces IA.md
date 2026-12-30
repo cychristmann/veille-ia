@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-23-2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
+community: "Veille Outils & code 2026-12-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+  - community/Veille_Outils__code_2026-12-27
 ---
 
 # Dossier: Guerre technologique et restrictions puces IA
@@ -17,4 +17,4 @@ tags:
 - [[miamiherald.com]] - `cites` [EXTRACTED]
 - [[sixactualites.fr]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27

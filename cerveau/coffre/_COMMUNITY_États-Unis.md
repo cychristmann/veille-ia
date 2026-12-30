@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Anaconda]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Fiorano]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Upwind]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
-- [[Veille Sécurité IA 2026-12-20  Défenses]] - document - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
+- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
+- [[Russie]] - concept - dossiers/2026-11-25-1.md
+- [[États-Unis]] - concept - feuilletons/f-0025.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,10 @@ members: 4
 TABLE source_file, type FROM #community/États-Unis
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Chine]]
+
+## Top bridge nodes
+- [[États-Unis]] - degree 4, connects to 2 communities

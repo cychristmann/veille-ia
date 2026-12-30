@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Sam Altman intensifie ses appels à Washington pour une régulation fédérale de l'IA]] - document - feuilletons/f-0087.md
+- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
 
 ## Live Query (requires Dataview plugin)
 

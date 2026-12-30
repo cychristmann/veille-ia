@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "document"
-community: "AI Governance"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/FBI
 ---
 
 # Veille France 2026-12-10
@@ -21,4 +21,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Virage AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/FBI

@@ -14,6 +14,7 @@ tags:
 - [[Kimi K3.2 Flash]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 - [[Nano Banana]] - `conceptually_related_to` [EXTRACTED]
+- [[Tencent Cloud]] - `references` [EXTRACTED]
 - [[Tinsel Alpha]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]

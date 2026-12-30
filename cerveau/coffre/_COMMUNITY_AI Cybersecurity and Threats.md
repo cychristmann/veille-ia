@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
 
 ## Top bridge nodes
 - [[AI Cybersecurity and Threats]] - degree 2, connects to 1 community

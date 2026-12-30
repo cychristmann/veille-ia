@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-23 : Finance, marchés et investissements IA"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # Mirage 2000D
@@ -15,4 +15,4 @@ tags:
 - [[Projet HypAIRion]] - `references` [EXTRACTED]
 - [[Thales]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-23__Finance_marchés_et_investissements_IA
+#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-22

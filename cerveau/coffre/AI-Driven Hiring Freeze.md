@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t5.md"
 type: "concept"
-community: "BigGo Finance"
+community: "Veille Sécurité IA 2026-12-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/BigGo_Finance
+  - community/Veille_Sécurité_IA_2026-12-18
 ---
 
 # AI-Driven Hiring Freeze
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/BigGo_Finance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-18

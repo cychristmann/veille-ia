@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "JPMorgan"
+community: "Deep Insight"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Deep_Insight
 ---
 
 # AWS Fargate
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Deep Insight]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/Deep_Insight

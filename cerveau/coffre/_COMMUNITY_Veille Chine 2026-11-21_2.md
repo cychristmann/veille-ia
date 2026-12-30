@@ -1,28 +1,20 @@
 ---
 type: community
-members: 15
+members: 7
 ---
 
 # Veille Chine 2026-11-21
 
-**Members:** 15 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Governance and Regulation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[AI Misinformation]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[Academic Integrity and AI Detection]] - concept - veilles/veille-ia-cn-2026-11-21-t4.md
-- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Alipay]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Huawei Xingmang]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Kuaishou]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Moomoo]] - concept - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[Veille Chine 2026-11-15  Finances, valorisation et marché de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[Veille Chine 2026-11-21]] - document - veilles/veille-ia-cn-2026-11-21-t5.md
-- [[中青在线 (China Youth Online)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[富途牛牛 (Futu Niuniu)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[招商证券 (China Merchants Securities)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[新浪财经 (Sina Finance)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
-- [[高毅资产 (High-Flyer Asset Management)]] - concept - veilles/veille-ia-cn-2026-11-15-t3.md
+- [[George Hotz]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Intel Arc Pro B65 Super]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Qualcomm Firewheel]] - concept - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - document - veilles/veille-ia-fr-2026-12-06-t4.md
+- [[Veille Outils & code 2026-12-11  Infrastructure, puces et passerelles]] - document - veilles/veille-ia-dev-2026-12-11-t6.md
+- [[Xiaomi Leeds phone]] - concept - veilles/veille-ia-dev-2026-12-11-t6.md
+- [[sqlite-utils]] - code - veilles/veille-ia-dev-2026-12-11-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_HomeView]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-26  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Discovery Loop_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-21]] - degree 10, connects to 3 communities
-- [[Huawei Xingmang]] - degree 2, connects to 1 community
-- [[Alipay]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-06  Recherche, industrie et matériel]] - degree 5, connects to 2 communities
+- [[Qualcomm Firewheel]] - degree 4, connects to 1 community

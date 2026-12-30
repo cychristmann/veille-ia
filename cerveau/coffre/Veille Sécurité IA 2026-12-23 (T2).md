@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t2.md"
 type: "document"
-community: "Abstract Agentic Detection and Response"
+community: "Veille Chine 2026-11-25 : Culture, Loisirs et Sport"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Abstract_Agentic_Detection_and_Response
+  - community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport
 ---
 
 # Veille Sécurité IA 2026-12-23 (T2)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Abstract Agentic Detection and Response]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Abstract_Agentic_Detection_and_Response
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Culture_Loisirs_et_Sport

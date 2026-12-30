@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[GitHub AI Scan]] - code - veilles/veille-ia-sec-2026-12-21-t1.md
+- [[Veille Sécurité IA 2026-12-21]] - document - veilles/veille-ia-sec-2026-12-21-t1.md
 
 ## Live Query (requires Dataview plugin)
 

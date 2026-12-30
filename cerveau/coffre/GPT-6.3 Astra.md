@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t4.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Veille Chine 2026-11-21 : Modèles, agents et logiciels IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA
 ---
 
 # GPT-6.3 Astra
@@ -42,4 +42,4 @@ tags:
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-14]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA

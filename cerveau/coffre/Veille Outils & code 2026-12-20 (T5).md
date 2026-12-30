@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t5.md"
 type: "document"
-community: "Windows Photos Gallery"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Windows_Photos_Gallery
+  - community/Veille_France_2026-12-11
 ---
 
 # Veille Outils & code 2026-12-20 (T5)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon SageMaker AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Windows_Photos_Gallery
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

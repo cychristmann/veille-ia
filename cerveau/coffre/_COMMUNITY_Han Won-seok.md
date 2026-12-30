@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Han Won-seok
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Ericsson]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Infrastructure et Technique IA]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - document - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
+- [[My Channel]] - degree 2, connects to 1 community

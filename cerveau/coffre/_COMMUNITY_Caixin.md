@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Caixin
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

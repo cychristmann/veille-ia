@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-25-t5.md"
 type: "document"
-community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
+community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
 ---
 
 # Tidal Will Delete 27 Million AI-Generated Tracks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias

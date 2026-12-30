@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t4.md"
 type: "document"
-community: "Parallel AI"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Parallel_AI
+  - community/Alpamayo_2_Edge
 ---
 
 # Veille Chine 2026-11-14 : Éthique, sécurité et réglementation IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Ethics, Security and Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Parallel_AI
+#graphify/document #graphify/EXTRACTED #community/Alpamayo_2_Edge

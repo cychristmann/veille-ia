@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-05-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24
+  - community/Microsoft
 ---
 
 # Microsoft
@@ -14,7 +14,7 @@ tags:
 - [[10 Microsoft Copilot Workflows]] - `references` [INFERRED]
 - [[AI Governance]] - `references` [EXTRACTED]
 - [[AI Transparency Initiative]] - `references` [EXTRACTED]
-- [[AWS]] - `conceptually_related_to` [INFERRED]
+- [[Amazon Web Services]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Azure]] - `references` [EXTRACTED]
 - [[Azure]] - `shares_data_with` [INFERRED]
@@ -92,11 +92,13 @@ tags:
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-25  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-28  Nouveaux Modèles et Outils Multimodaux]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-30 (T4)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - `references` [EXTRACTED]
@@ -120,4 +122,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

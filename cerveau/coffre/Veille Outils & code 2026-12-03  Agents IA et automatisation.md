@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
+community: "Impact sociétal de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+  - community/Impact_sociétal_de_lIA
 ---
 
 # Veille Outils & code 2026-12-03 : Agents IA et automatisation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AWS AgentCore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Impact_sociétal_de_lIA

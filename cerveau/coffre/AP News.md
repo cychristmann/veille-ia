@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Federal Reserve"
+community: "CASRAI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/CASRAI
 ---
 
 # AP News
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Département du travail américain]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/CASRAI

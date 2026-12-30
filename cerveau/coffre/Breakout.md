@@ -1,16 +1,13 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "CoreWeave"
+community: "Louis Perez"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Louis_Perez
 ---
 
 # Breakout
 
-## Connections
-- [[AI Agents]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/CoreWeave
+#graphify/concept #graphify/EXTRACTED #community/Louis_Perez

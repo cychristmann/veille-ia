@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-26-t2.md"
 type: "document"
-community: "Veille Outils & code 2026-11-20"
+community: "Veille Outils & code 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-20
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # Veille Outils & code 2026-12-26 (T2)
@@ -19,4 +19,4 @@ tags:
 - [[Niji 8]] - `references` [EXTRACTED]
 - [[Organizational AGI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-20
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

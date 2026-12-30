@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t4.md"
 type: "concept"
-community: "Impact sociétal de l'IA"
+community: "Global observatory for AI-enabled biological threats"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Impact_sociétal_de_lIA
+  - community/Global_observatory_for_AI-enabled_biological_threats
 ---
 
 # Bristol Myers Squibb (BMS)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Medra]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Global_observatory_for_AI-enabled_biological_threats

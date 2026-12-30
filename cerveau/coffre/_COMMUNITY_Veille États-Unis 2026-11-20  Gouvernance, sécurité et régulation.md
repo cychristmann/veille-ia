@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille États-Unis 2026-11-20 : Gouvernance, sécurité et régulation
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Business Adoption]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Overland AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Positron AI]] - concept - veilles/veille-ia-us-2026-12-08-t5.md
-- [[Veille États-Unis 2026-12-08  Innovation technologique et standards]] - document - veilles/veille-ia-us-2026-12-08-t5.md
+- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

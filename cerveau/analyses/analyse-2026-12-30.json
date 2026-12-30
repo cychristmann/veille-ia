@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-30",
+ "analyses": [
+  {
+   "signal": "lien nouveau",
+   "titre": "Premier lien médiatique entre Claude et Sam Altman incertain",
+   "constat": "Un article de Clubic (France, 30 /12 /2026) décrit Sam Altman transformant sa résidence en bunker, soulignant sa méfiance face à l'avenir de l'IA. Aucun extrait ne mentionne Claude dans ce même article.",
+   "pourquoi": "L'absence de mention de Claude empêche de confirmer le signal selon lequel les deux figures seraient citées ensemble pour la première fois. Sans preuve, il est impossible d'évaluer l'impact d'une éventuelle association médiatique entre les deux.",
+   "a_surveiller": "Surveiller les prochains articles français et internationaux pour une éventuelle citation conjointe de Claude et Sam Altman.",
+   "entites": [
+    "Claude",
+    "Sam Altman"
+   ],
+   "sources": [
+    {
+     "titre": "IA : Sam Altman transforme sa résidence en véritable bunker",
+     "lien": "https://www.clubic.com/actualite-646147-ia-sam-altman-transforme-sa-residence-en-veritable-bunker.html",
+     "source": "Clubic"
+    }
+   ]
+  }
+ ],
+ "rien": null
+}

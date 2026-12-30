@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-23-t2.md"
 type: "document"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
 ---
 
 # Veille Outils & code 2026-11-23
@@ -16,4 +16,4 @@ tags:
 - [[Perplexity Monitor API]] - `references` [EXTRACTED]
 - [[Unreal Engine 6]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société

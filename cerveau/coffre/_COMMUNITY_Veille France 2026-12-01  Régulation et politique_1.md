@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[E310 Starcore Pro AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[Haiguang 1000 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[Tiansi Wisdom (SKYSI)]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[OpenAI DNS Sandbox Escape]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[Veille Outils & code 2026-12-11  Sécurité et vulnérabilités des IA]] - document - veilles/veille-ia-dev-2026-12-11-t4.md
+- [[orjson Vulnerabilities]] - concept - veilles/veille-ia-dev-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

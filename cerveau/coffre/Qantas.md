@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Synapse Medicine"
+community: "AI Hulud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Synapse_Medicine
+  - community/AI_Hulud
 ---
 
 # Qantas
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Accenture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Synapse_Medicine
+#graphify/concept #graphify/EXTRACTED #community/AI_Hulud

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-28-t3.md"
 type: "document"
-community: "Bay Security"
+community: "WSJ"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bay_Security
+  - community/WSJ
 ---
 
 # Veille Outils & code 2026-12-28 (T3)
 
-#graphify/document #graphify/EXTRACTED #community/Bay_Security
+#graphify/document #graphify/EXTRACTED #community/WSJ

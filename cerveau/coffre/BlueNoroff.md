@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-27-2.md"
 type: "concept"
-community: "Dossier: Google TV 100% IA"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Veille_Chine_2026-11-20
 ---
 
 # BlueNoroff
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[FaceStealer]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

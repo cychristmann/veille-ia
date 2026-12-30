@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI Chip Export Regulation]] - concept - veilles/veille-ia-us-2026-12-28-t1.md
-- [[Export Controls Modernization Act de 2026]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Politique SDAIA 'L'intelligence artificielle d'abord']] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Projet de loi chinois sur l'IA]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Veille France 2026-12-28  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Veille États-Unis 2026-12-28  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-12-28-t1.md
+- [[Analyse d'Anne Donou sur l'impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Analyse de Pimco sur le refroidissement du marché de l'IA]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Critique de l'IA comme drogue dure par Fanny Lederlin]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Expérience de mariage entre deux IA d'OpenAI]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Perception publique de l'IA en France]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Veille France 2026-12-23  Impacts sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-12-23-t4.md
 
 ## Live Query (requires Dataview plugin)
 

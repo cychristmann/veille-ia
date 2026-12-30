@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-22-1.md"
+source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "China"
+community: "Veille Outils & code 2026-12-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Veille_Outils__code_2026-12-27
 ---
 
 # China
@@ -24,4 +24,4 @@ tags:
 - [[United States]] - `conceptually_related_to` [EXTRACTED]
 - [[World AI Cooperation Organization]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27

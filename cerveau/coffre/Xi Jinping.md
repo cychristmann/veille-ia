@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
+community: "Donald Trump"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+  - community/Donald_Trump
 ---
 
 # Xi Jinping
@@ -16,4 +16,4 @@ tags:
 - [[Trump]] - `references` [EXTRACTED]
 - [[WAIC 2026]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+#graphify/concept #graphify/EXTRACTED #community/Donald_Trump

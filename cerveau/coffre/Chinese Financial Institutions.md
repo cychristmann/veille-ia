@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0108.md"
 type: "code"
-community: "AMD"
+community: "Azure HorizonDB"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Azure_HorizonDB
 ---
 
 # Chinese Financial Institutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI-Assisted Cyberattacks]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AMD
+#graphify/code #graphify/EXTRACTED #community/Azure_HorizonDB

@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Chine 2026-11-20
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Alibaba Domestic Computing Power Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Grab AI Code Security Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Linger Project (Open Source)]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[OpenAI Chip Redesign Breakthroughs]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[SpaceX AI Chip Debt Financing Conflict]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
-- [[Veille Chine 2026-11-20]] - document - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[APT38]] - concept - dossiers/2026-12-27-2.md
+- [[American AI Tools]] - code - feuilletons/f-0109.md
+- [[Binance]] - concept - dossiers/2026-12-27-2.md
+- [[BlueNoroff]] - concept - dossiers/2026-12-27-2.md
+- [[FaceStealer]] - concept - dossiers/2026-12-27-2.md
+- [[North Korean Hackers]] - code - feuilletons/f-0109.md
+- [[Sapphire Sleet]] - concept - dossiers/2026-12-27-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-20
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_FBI]]
+
+## Top bridge nodes
+- [[FaceStealer]] - degree 6, connects to 1 community

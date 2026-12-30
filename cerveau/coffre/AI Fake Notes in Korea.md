@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-22 : IA dans l’éducation, les médias et la culture"
+community: "Huawei Mate 90"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22__IA_dans_léducation_les_médias_et_la_culture
+  - community/Huawei_Mate_90
 ---
 
 # AI Fake Notes in Korea
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-22  IA dans l’éducation, les médias et la culture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__IA_dans_léducation_les_médias_et_la_culture
+#graphify/concept #graphify/EXTRACTED #community/Huawei_Mate_90

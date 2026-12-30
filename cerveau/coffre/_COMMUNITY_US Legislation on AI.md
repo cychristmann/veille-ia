@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # US Legislation on AI
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-14-t5.md
-- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
-- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
-- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
-- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
-- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
-- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
-- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Veille Chine 2026-12-14  Financement et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-14-t5.md
+- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
+- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
+- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
+- [[France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
+- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
+- [[Sud global]] - concept - dossiers/2026-11-24-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
-- 1 edge to [[_COMMUNITY_CASRAI_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-14  Grands modèles et multimodalité]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
 
 ## Top bridge nodes
-- [[US Legislation on AI]] - degree 11, connects to 4 communities
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - degree 4, connects to 2 communities
+- [[France]] - degree 3, connects to 1 community

@@ -1,16 +1,22 @@
 ---
 type: community
-members: 3
+members: 9
 ---
 
 # Azure HorizonDB
 
-**Members:** 3 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Azure HorizonDB]] - concept - veilles/veille-ia-cn-2026-12-13-t2.md
-- [[HaishanDB]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
-- [[PostgreSQL]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[AI-Assisted Cyberattacks]] - concept - dossiers/2026-12-12-1.md
+- [[Chinese Financial Institutions]] - code - feuilletons/f-0108.md
+- [[Cyberattaque  les sites de l'Assurance chômage piratés dans 17 États américains]] - document - dossiers/2026-12-12-1.md
+- [[Dossier Escalade des cyberattaques assistées par IA]] - document - dossiers/2026-12-12-1.md
+- [[Face aux pirates dopés à l'IA, les Etats cherchent la parade et misent sur une riposte technologique]] - document - dossiers/2026-12-12-1.md
+- [[L'armée américaine affirme que ses systèmes informatiques sont sécurisés, après une possible cyberattaque]] - document - dossiers/2026-12-12-1.md
+- [[Pentagon]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Federal Cybersecurity Memorandum]] - concept - dossiers/2026-12-12-1.md
+- [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - document - dossiers/2026-12-12-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,13 +24,3 @@ members: 3
 TABLE source_file, type FROM #community/Azure_HorizonDB
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]]
-
-## Top bridge nodes
-- [[Azure HorizonDB]] - degree 4, connects to 3 communities
-- [[HaishanDB]] - degree 2, connects to 1 community

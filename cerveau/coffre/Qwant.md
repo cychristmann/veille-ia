@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-03-3.md"
+source_file: "feuilletons/f-0034.md"
 type: "concept"
-community: "AI Security"
+community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
 ---
 
 # Qwant
@@ -19,4 +19,4 @@ tags:
 - [[Staan]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Security
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA

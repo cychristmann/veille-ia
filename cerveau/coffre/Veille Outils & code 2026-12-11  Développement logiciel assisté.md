@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t3.md"
 type: "document"
-community: "DeepSeek"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Cursor
 ---
 
 # Veille Outils & code 2026-12-11 : Développement logiciel assisté
@@ -16,4 +16,4 @@ tags:
 - [[Lovable]] - `references` [EXTRACTED]
 - [[Vibe]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek
+#graphify/document #graphify/EXTRACTED #community/Cursor

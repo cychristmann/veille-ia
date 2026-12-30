@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Veille États-Unis 2026-12-05
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
-- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Action News Jax Duval County Courts]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[AzerNews Elon Musk challenges rivals]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[BBC German voice actors]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[CNN Arts degrees in China]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Charleston Gazette-Mail Opinion pieces]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Complex Serena Williams AI agent]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Gizmodo AI Found a Nuclear Test]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[KOB 4 AI concerns]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[NBC Los Angeles God GPT]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[PBS 2026 last normal year]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[SCMP Expert interviews]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Boston Globe AI upending search]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Guardian King Charles AI warning]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Guardian Pope Leo AI risks]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[The Harvard Crimson Literature in age of AI]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +31,9 @@ members: 15
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-05
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_METR_2]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - degree 16, connects to 1 community

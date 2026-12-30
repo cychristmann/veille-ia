@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "Mira Murati"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/Mira_Murati
 ---
 
 # Incident de triche à l'examen coréen via IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Mira_Murati

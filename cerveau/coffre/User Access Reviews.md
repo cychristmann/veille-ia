@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "concept"
-community: "User Access Reviews"
+community: "Veille France 2026-11-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/User_Access_Reviews
+  - community/Veille_France_2026-11-24
 ---
 
 # User Access Reviews
 
-#graphify/concept #graphify/EXTRACTED #community/User_Access_Reviews
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-24

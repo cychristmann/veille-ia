@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0058.md"
-type: "concept"
+source_file: "feuilletons/f-0030.md"
+type: "document"
 community: "Dossier: Intensification des cyberattaques assistées par IA"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
   - community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
 ---
@@ -12,6 +12,5 @@ tags:
 
 ## Connections
 - [[Allstate]] - `cites` [EXTRACTED]
-- [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
+#graphify/document #graphify/EXTRACTED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA

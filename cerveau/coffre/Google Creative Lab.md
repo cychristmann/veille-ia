@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t2.md"
 type: "concept"
-community: "Veille France 2026-12-02 : Régulation, éthique et sécurité de l'IA"
+community: "OpenFrogNano-4B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA
+  - community/OpenFrogNano-4B
 ---
 
 # Google Creative Lab
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GemJam]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02__Régulation_éthique_et_sécurité_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/OpenFrogNano-4B

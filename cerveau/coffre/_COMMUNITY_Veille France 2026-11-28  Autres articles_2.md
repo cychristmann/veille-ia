@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-14  Vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-14-t3.md
+- [[Pope Leo]] - code - veilles/veille-ia-us-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0030.md"
-type: "document"
-community: "China"
+source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
+type: "concept"
+community: "Veille Chine 2026-12-10 : Autres articles"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Veille_Chine_2026-12-10__Autres_articles
 ---
 
 # Superpower Daily
@@ -15,4 +15,4 @@ tags:
 - [[USA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles

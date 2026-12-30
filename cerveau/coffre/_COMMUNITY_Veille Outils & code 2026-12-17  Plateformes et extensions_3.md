@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cohere Transcribe 2]] - concept - veilles/veille-ia-dev-2026-12-08-t6.md
+- [[Ringleader]] - code - veilles/veille-ia-dev-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 

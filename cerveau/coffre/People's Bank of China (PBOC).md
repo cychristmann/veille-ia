@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-21 : Investissement et adoption de l'IA en entreprise"
+community: "Veille Outils & code 2026-12-12 : Sécurité et conformité des IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-21__Investissement_et_adoption_de_lIA_en_entreprise
+  - community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
 ---
 
 # People's Bank of China (PBOC)
@@ -14,4 +14,4 @@ tags:
 - [[Pan Gongsheng]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-04 Politique et régulation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-21__Investissement_et_adoption_de_lIA_en_entreprise
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA

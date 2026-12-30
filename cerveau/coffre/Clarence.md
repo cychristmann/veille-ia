@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-27-1.md"
 type: "concept"
-community: "Top AI Tools to Learn in 2027, Ranked by Return on Your Time"
+community: "Meshy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
+  - community/Meshy
 ---
 
 # Clarence
 
-#graphify/concept #graphify/EXTRACTED #community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
+#graphify/concept #graphify/EXTRACTED #community/Meshy

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t5.md"
 type: "document"
-community: "Cohere Transcribe 2"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cohere_Transcribe_2
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Veille Outils & code 2026-11-29 : Guides, listes et compétences IA 2027
 
-#graphify/document #graphify/EXTRACTED #community/Cohere_Transcribe_2
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

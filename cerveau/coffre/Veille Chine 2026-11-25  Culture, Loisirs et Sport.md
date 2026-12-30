@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
+community: "Dossier: Poursuites des États américains contre les géants de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
 ---
 
 # Veille Chine 2026-11-25 : Culture, Loisirs et Sport
@@ -14,4 +14,4 @@ tags:
 - [[AI in Creative Arts]] - `conceptually_related_to` [EXTRACTED]
 - [[AI in Sports Prediction]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+#graphify/document #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA

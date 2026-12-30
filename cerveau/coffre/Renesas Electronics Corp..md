@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t4.md"
 type: "code"
-community: "Veille Sécurité IA 2026-12-18"
+community: "Atom Inc."
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-18
+  - community/Atom_Inc
 ---
 
 # Renesas Electronics Corp.
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Atom Inc.]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-18
+#graphify/code #graphify/EXTRACTED #community/Atom_Inc

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-28-2.md"
 type: "document"
-community: "DeepMind"
+community: "Gemini"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemini
 ---
 
 # Politique d'utilisation interdite de l'IA générative
@@ -15,4 +15,4 @@ tags:
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Neon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepMind
+#graphify/document #graphify/EXTRACTED #community/Gemini

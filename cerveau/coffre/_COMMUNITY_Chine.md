@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Chine
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI制药的下一个瓶颈在实验室？这家瑞士仪器商股价年内接近翻倍]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[Veille Chine 2026-12-08  Financement, investissement et marché IA]] - document - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行唱多中国AI股：资本支出料猛增 六只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[华尔街投行，唱多中国AI股，6只半导体股获点名]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[博通AI热潮面临三大考验。财报能否重振信心？]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[外资研判2027全球投资：AI进入“兑现考验”，债券重回配置组合]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[歌尔股份：目前没有开展AI智能眼镜自主品牌业务的计划]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[经济观察研究院院长余政：AI越强大，越不能忽视每一个人的价值]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
-- [[跟着抽卡师学“抽卡” 你刷到的AI漫剧是这样被“造”出来的]] - concept - veilles/veille-ia-cn-2026-12-08-t3.md
+- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Brookings Institution]] - concept - dossiers/2026-11-23-2.md
+- [[Chine]] - concept - veilles/veille-ia-fr-2026-12-19-t4.md
+- [[Feuilleton La Chine en tête du développement de normes internationales d'IA]] - document - feuilletons/f-0048.md
+- [[Gemini Robotics 2.5]] - concept - feuilletons/f-0010.md
+- [[Gouvernance IA]] - concept - veilles/veille-ia-cn-2026-12-28-t1.md
+- [[RAND Corporation]] - concept - veilles/veille-ia-cn-2026-12-28-t1.md
+- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +23,22 @@ members: 9
 TABLE source_file, type FROM #community/Chine
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Antigravity_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek_2]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_États-Unis]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-04  Industrie et applications sectorielles]]
+
+## Top bridge nodes
+- [[Chine]] - degree 9, connects to 5 communities
+- [[Veille Chine 2026-12-06]] - degree 6, connects to 3 communities
+- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
+- [[Brookings Institution]] - degree 2, connects to 1 community

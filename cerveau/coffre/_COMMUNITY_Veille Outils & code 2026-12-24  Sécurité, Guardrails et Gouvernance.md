@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
-- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[JMIR IA]] - concept - veilles/veille-ia-fr-2026-12-25-t2.md
+- [[Science]] - concept - veilles/veille-ia-fr-2026-12-25-t2.md
+- [[Veille France 2026-12-25  Santé et bien‑être]] - document - veilles/veille-ia-fr-2026-12-25-t2.md
 
 ## Live Query (requires Dataview plugin)
 

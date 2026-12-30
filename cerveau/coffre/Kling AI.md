@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Financement et marché"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Financement_et_marché
+  - community/JPMorgan
 ---
 
 # Kling AI
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-18  Financement et marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Financement_et_marché
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

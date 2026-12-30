@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-28-t1.md"
 type: "document"
-community: "CoreWeave"
+community: "AI Agents"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/AI_Agents
 ---
 
 # Veille Sécurité IA 2026-12-28
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `references` [EXTRACTED]
 - [[Ory]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CoreWeave
+#graphify/document #graphify/EXTRACTED #community/AI_Agents

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Informotion]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
-- [[ThinkingStreams]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[Feuilleton Discovery Loop lève 1,2 milliard]] - document - feuilletons/f-0072.md
+- [[L'Usine Digitale]] - document - feuilletons/f-0072.md
 
 ## Live Query (requires Dataview plugin)
 

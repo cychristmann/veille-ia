@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Cryptopolitan]] - concept - dossiers/2026-12-17-1.md
-- [[Dossier Poursuites des États américains contre les géants de l'IA]] - document - dossiers/2026-12-17-1.md
-- [[Radio-Canada]] - concept - dossiers/2026-12-17-1.md
+- [[AI Agent Security Evolution]] - concept - veilles/veille-ia-sec-2026-12-28-t3.md
+- [[Nvidia Chip Security Probe]] - concept - veilles/veille-ia-sec-2026-12-28-t3.md
+- [[Veille Sécurité IA 2026-12-28  Perspectives et marché de la sécurité IA]] - document - veilles/veille-ia-sec-2026-12-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

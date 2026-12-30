@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Dossier: Google TV 100% IA
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[APT38]] - concept - dossiers/2026-12-27-2.md
-- [[American AI Tools]] - code - feuilletons/f-0109.md
-- [[Binance]] - concept - dossiers/2026-12-27-2.md
-- [[BlueNoroff]] - concept - dossiers/2026-12-27-2.md
-- [[FaceStealer]] - concept - dossiers/2026-12-27-2.md
-- [[North Korean Hackers]] - code - feuilletons/f-0109.md
-- [[Sapphire Sleet]] - concept - dossiers/2026-12-27-2.md
+- [[DeepSeek API]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[Moomoo AI]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[SenseTime Raccoon (商汤小浣熊)]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[Tencent Hy4 Flash Model]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[Veille Chine 2026-11-14  Outils, plateformes et applications IA]] - document - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[Veille Chine 2026-11-19  Infrastructure et Technologie IA]] - document - veilles/veille-ia-cn-2026-11-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
 
 ## Top bridge nodes
-- [[FaceStealer]] - degree 6, connects to 1 community
+- [[Tencent Hy4 Flash Model]] - degree 2, connects to 1 community

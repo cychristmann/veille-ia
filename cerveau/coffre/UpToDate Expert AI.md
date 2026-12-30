@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t5.md"
 type: "concept"
-community: "Agensh 1.5"
+community: "DATAW.AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agensh_15
+  - community/DATAWAI
 ---
 
 # UpToDate Expert AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-25  Santé et médecine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agensh_15
+#graphify/concept #graphify/EXTRACTED #community/DATAWAI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t3.md"
 type: "concept"
-community: "Veille France 2026-12-24"
+community: "SCMP Tech"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-24
+  - community/SCMP_Tech
 ---
 
 # FireworksAI Hack
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cursor Claude Code Extension Incident]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-24
+#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech

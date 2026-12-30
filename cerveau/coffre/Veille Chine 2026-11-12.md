@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t8.md"
 type: "document"
-community: "Veille Outils & code 2026-11-29 : Autres articles"
+community: "Cohere Transcribe 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Autres_articles
+  - community/Cohere_Transcribe_2
 ---
 
 # Veille Chine 2026-11-12
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Cohere_Transcribe_2

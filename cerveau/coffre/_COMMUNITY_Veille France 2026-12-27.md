@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[LLM-jp-4.2 8B Thinking]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
-- [[Ling-3.3-flash]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
-- [[Netflix Inference Platform]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
-- [[PlayStation Privacy Policy]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
-- [[SenseNova-Decision-4B]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
-- [[Veille France 2026-12-27]] - document - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[The New York Times]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
+- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,13 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-12-27
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]]
+
+## Top bridge nodes
+- [[The New York Times]] - degree 4, connects to 3 communities
+- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community

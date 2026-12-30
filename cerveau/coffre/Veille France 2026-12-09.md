@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-27"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-27
+  - community/FBI
 ---
 
 # Veille France 2026-12-09
@@ -21,4 +21,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Yann LeCun]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27
+#graphify/document #graphify/EXTRACTED #community/FBI

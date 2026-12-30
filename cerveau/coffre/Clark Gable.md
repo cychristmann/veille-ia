@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t4.md"
 type: "concept"
-community: "Exploitation Agent"
+community: "Barracuda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exploitation_Agent
+  - community/Barracuda
 ---
 
 # Clark Gable
 
-#graphify/concept #graphify/EXTRACTED #community/Exploitation_Agent
+#graphify/concept #graphify/EXTRACTED #community/Barracuda

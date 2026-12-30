@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t3.md"
 type: "concept"
-community: "DeepSeek"
+community: "Orange"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Orange
 ---
 
 # Orange et Sosh super-apps
@@ -15,4 +15,4 @@ tags:
 - [[Sosh]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-22  Applications grand public]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Orange

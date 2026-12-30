@@ -1,15 +1,16 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # AI Act
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AI Act]] - concept - dossiers/2026-11-16-3.md
+- [[AI Act]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
 - [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
+- [[Arthur Mensch]] - concept - feuilletons/f-0022.md
 - [[Article 27]] - concept - dossiers/2026-11-17-1.md
 - [[Banque centrale européenne]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
 - [[Boursorama]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
@@ -41,26 +42,27 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Synapse Medicine]]
-- 2 edges to [[_COMMUNITY_Lenovo_1]]
-- 2 edges to [[_COMMUNITY_Technical Marking]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Greenlight]]
+- 2 edges to [[_COMMUNITY_AI Hulud]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Technical Marking_1]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_European Union]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Formal Verification]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_AI Governance_1]]
 - 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
+- 1 edge to [[_COMMUNITY_IA dans la production culturelle]]
 
 ## Top bridge nodes
-- [[AI Act]] - degree 24, connects to 11 communities
+- [[AI Act]] - degree 24, connects to 10 communities
 - [[Dossier  Prolifération des agents IA en entreprise]] - degree 5, connects to 3 communities
 - [[Boursorama]] - degree 4, connects to 3 communities
+- [[Arthur Mensch]] - degree 3, connects to 2 communities
 - [[Veille France 2026-12-09  Régulation et gouvernance]] - degree 7, connects to 1 community
-- [[Formal]] - degree 5, connects to 1 community

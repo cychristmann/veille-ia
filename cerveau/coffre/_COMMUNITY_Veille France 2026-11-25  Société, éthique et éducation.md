@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Veille France 2026-11-25 : Société, éthique et éducation
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Berkeley Center for Law & Technology]] - code - veilles/veille-ia-us-2026-12-27-t3.md
-- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Vincent Joralemon]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Agentic Ecommerce Commons]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Google Samsung Smart Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Huawei Star River AI]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Kunlun Wanwei SkyAudio]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[McKinsey AI Report]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-10]] - document - veilles/veille-ia-cn-2026-12-10-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +25,11 @@ members: 9
 TABLE source_file, type FROM #community/Veille_France_2026-11-25__Société_éthique_et_éducation
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-10]] - degree 7, connects to 1 community
+- [[AI Glasses]] - degree 3, connects to 1 community

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[National Computer Virus Emergency Response Center (CVERC)]] - concept - veilles/veille-ia-cn-2026-12-28-t3.md
-- [[Trojan targeting AI development environments on Windows]] - concept - veilles/veille-ia-cn-2026-12-28-t3.md
-- [[Veille Chine 2026-12-28  Industrie et marché]] - document - veilles/veille-ia-cn-2026-12-28-t2.md
-- [[Veille Chine 2026-12-28  Sécurité et risques]] - document - veilles/veille-ia-cn-2026-12-28-t3.md
+- [[AI Fake Notes in Korea]] - concept - veilles/veille-ia-cn-2026-12-22-t4.md
+- [[AI Short Drama Legal Issues]] - concept - veilles/veille-ia-cn-2026-12-22-t4.md
+- [[Sanya AI Education Seminar]] - concept - veilles/veille-ia-cn-2026-12-22-t4.md
+- [[Veille Chine 2026-12-22  IA dans l’éducation, les médias et la culture]] - document - veilles/veille-ia-cn-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

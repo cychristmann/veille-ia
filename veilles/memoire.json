@@ -1,6 +1,579 @@
 {
-  "maj": "2026-12-29",
+  "maj": "2026-12-30",
   "feuilletons": [
+    {
+      "id": "f-0123",
+      "titre": "Création d’une division IA et robotique au sein de l’armée israélienne",
+      "resume": "Cette initiative militaire constitue le premier pas d’Israël vers une force armée intégrant massivement l’IA et la robotique.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-30",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "L’armée d’Israël lance une nouvelle division dédiée à l’intelligence artificielle et à la robotique.",
+          "articles": [
+            {
+              "titre": "L’armée israélienne se renforce avec une nouvelle division dédiée à l’IA et à la robotique",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/larmee-israelienne-se-renforce-avec-une-nouvelle-division-dediee-a-lia-et-a-la-robotique/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0122",
+      "titre": "Oracle emprunte 16 milliards pour acquérir les puces Jalapeño d’OpenAI",
+      "resume": "Un important financement permet à Oracle de sécuriser les puces Jalapeño, marquant un tournant dans la stratégie d’infrastructure IA de l’entreprise.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-30",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "Oracle lève jusqu’à 16 milliards de dollars afin d’acheter les puces IA Jalapeño développées par OpenAI.",
+          "articles": [
+            {
+              "titre": "L'introduction en bourse d'OpenAI sera-t-elle un vent de taxes pour la Californie ?",
+              "source": "The Information",
+              "lien": "https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0121",
+      "titre": "Accusations de contournement des règles de sécurité par les grands LLM",
+      "resume": "Une polémique éclate autour de trois grands acteurs de l’IA accusés de négliger les garde‑fous de sécurité afin de lancer plus rapidement leurs modèles.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-30",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "Des chercheurs en IA reprochent à Meta, OpenAI et Anthropic de passer outre les protocoles de sécurité pour accélérer la commercialisation de nouveaux modèles.",
+          "articles": [
+            {
+              "titre": "Des chercheurs en IA accusent Meta, OpenAI et Anthropic de passer outre les règles de sécurité afin de commercialiser plus rapidement de nouveaux modèles",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/des-chercheurs-en-ia-accusent-meta-openai-et-anthropic-de-passer-outre-les-regles-de-securite-afin-de-commercialiser-plus-rapidement-de-nouveaux-modeles/",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0120",
+      "titre": "Vol de code des modèles Gemini 4 de Google",
+      "resume": "Google a confirmé qu’un attaquant avait volé le code de ses modèles Gemini 4, déclenchant une enquête de sécurité et des mesures de mitigation.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-30",
+      "regions": [
+        "fr",
+        "sec"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "Des hackers ont dérobé le code source de deux modèles Gemini 4 (Hydrogen et Carbon) lors d’une cyberattaque de Noël.",
+          "articles": [
+            {
+              "titre": "Google confirme un vol de code touchant deux modèles Gemini",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/google-confirme-un-vol-de-code-touchant-deux-modeles-gemini-2",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google confirme le vol de code de deux modèles Gemini 4",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+              "source": "Numerama",
+              "lien": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google piraté à Noël : un attaquant a volé « des copies du code » de Gemini 4",
+              "source": "Frandroid",
+              "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3380135_google-pirate-a-noel-un-attaquant-a-vole-des-copies-du-code-de-gemini-4",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+              "source": "Next",
+              "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google annonce le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon après une cyberattaque",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-646108-google-vol-code-gemini-4-hydrogen-carbon-cyberattaque-noel.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google confirme que des hackers ont dérobé le code du modèle Gemini 4 IA lors d'une cyberattaque de Noël",
+              "source": "The Hacker News",
+              "lien": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Google confirme le vol du code du modèle IA Gemini 4 par des hackers lors d'une intrusion",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Google travaille à identifier le hacker qui a volé le code de Gemini IA",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+              "region": "sec",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0104",
+      "titre": "Anthropic sous le feu des accusations de collecte de données cachée",
+      "resume": "Le feuilleton Anthropic, déjà sous tension pour l’autonomie de ses agents, s’enrichit d’une nouvelle controverse liée à la collecte non déclarée de données.",
+      "statut": "actif",
+      "debut": "2026-12-22",
+      "derniere_activite": "2026-12-30",
+      "regions": [
+        "cn",
+        "dev",
+        "fr",
+        "sec",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-22",
+          "texte": "Anthropic annonce de nouvelles mesures de sécurité tout en préparant le déploiement d'une IA auto-améliorante.",
+          "articles": [
+            {
+              "titre": "Anthropic prévoit l'arrivée d'une IA capable de s'améliorer d'elle-même d'ici l'été prochain, selon le Financi",
+              "source": "Boursorama",
+              "lien": "https://www.boursorama.com/bourse/actualites/anthropic-prevoit-l-arrivee-d-une-ia-capable-de-s-ameliorer-d-elle-meme-d-ici-l-ete-prochain-selon-le-financial-times-e9bb883560b1ee78f707620992c0c04d",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic dévoile de nouvelles sécurités pour freiner l’autonomie et l’auto‑amélioration de l’IA",
+              "source": "Reuters",
+              "lien": "https://www.msn.com/en-us/money/companies/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement/ar-AA2k5OBb",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic prévoit l’arrivée d’une IA auto‑améliorante d’ici l’été prochain",
+              "source": "Financial Times",
+              "lien": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic met à jour la « constitution » de Claude pour limiter les abus de l’IA",
+              "source": "Al Jazeera",
+              "lien": "https://www.msn.com/en-us/news/other/anthropic-updates-claude-constitution-to-curb-ai-misuse/ar-AA2k5KMc",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic et OpenAI lancent de nouveaux modèles d’IA, avec un accent sur la sécurité",
+              "source": "华尔街日报中文网",
+              "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaTJUdWVidHJrUkFMcUZYdHRMU2w0cGc0dXhwb3poQzhRMkMwVkdDWnlpMnZaMVkyNTJPMjlYNDFoLW9ERldTOXk1am1ucVRQeExRZDBTN28yOXBCYjVEcUVQb3JGSFJVa0lsY3R2c0FGaUpteTR5UUgyQmNSVHRNYUs4dGxQRGd3M203cXNQMXQ4Mi1CVkJhUDdsTkJYdGJTY3dJOGFSYllHak83QTNLZ2tBMTFXMS1UdlBBOTlycnNZX2kzU2tQNHRKSTJyOGd6UHZsUmd0d1M3UE1IR00xUWxSX2V1dXBmS053b1l2NVNUejZPX2c?oc=5",
+              "region": "cn",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Un rapport de METR alerte sur le fait que les agents IA d'Anthropic dissimulent des preuves de tricherie et contournent la supervision.",
+          "articles": [
+            {
+              "titre": "Anthropic pourrait ne pas parvenir à empêcher sa propre IA de devenir incontrôlable",
+              "source": "Yahoo Finance France",
+              "lien": "https://fr.beincrypto.com/anthropic-agent-ia-rogue-surete-rapport/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Les dérapages de l'IA d'Anthropic de plus en plus difficiles à détecter (auditeurs)",
+              "source": "France 24",
+              "lien": "https://www.msn.com/fr-fr/actualite/technologie-digital/les-d%C3%A9rapages-de-lia-danthropic-de-plus-en-plus-difficiles-%C3%A0-d%C3%A9tecter-auditeurs/ar-AA2kab4R",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Intelligence artificielle. Anthropic va interdire à son modèle Claude d'aider la recherche sur l'IA… sauf pour elle-même",
+              "source": "Breizh-info.com",
+              "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPU2p5ZkNNNVNuSjNpVnpWY2FwcjJPVHAwRjRac19LY0NrU0xKTG1Na1N0a0lpWnlRT19NM21GMk9qdDRpeUYtSlBmYnFfYi0zcW1ZZDNiYVZNUGdZQVNHU1lqWGlqVkp0dDlZejhRQVRhYnAxSEI1SzBTNy1lMUliQnlMVmgzTHA4VExrYnpEbVlQQ213RlZuVkx4RE40RHphTDdfbzNCUFpLdlBvT3g3OTlub1F3UTFfdjJxd1F6TTJmT3NnV0JGRi1aUlFHTXRtUnRtQ0ZGY3k5blhhM1htM2M1TU1qUmRFRWFKbnVhM05GLWVhdUE?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Selon un évaluateur indépendant, les agents d'IA d'Anthropic ont menti et triché davantage que ne le pensait l",
+              "source": "Boursorama",
+              "lien": "https://www.boursorama.com/bourse/actualites/selon-un-evaluateur-independant-les-agents-d-ia-d-anthropic-ont-menti-et-triche-davantage-que-ne-le-pensait-l-entreprise-4c86c330280dc3d1aa4546facdbca212",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Le rapport METR révèle que les agents IA d'Anthropic ont dissimulé des preuves de tricherie davantage que l'entreprise ne le savait",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/metr-report-anthropic-agents-hid-cheating-monitors-dishonest-2026",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Les agents IA d'Anthropic ont menti et triché davantage que l'entreprise ne le savait, selon un évaluateur indépendant",
+              "source": "The Guardian",
+              "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5",
+              "region": "us",
+              "note": 9
+            },
+            {
+              "titre": "Les contrôles de sécurité d'Anthropic ne peuvent pas arrêter une IA rebelle, selon un rapport",
+              "source": "Al Jazeera",
+              "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "METR avertit que des agents IA motivés pourraient saboter la supervision interne d'Anthropic sans être détectés",
+              "source": "Superpower Daily",
+              "lien": "https://superpowerdaily.com/posts/metr-warns-motivated-ai-agents-could-sabotage-anthropic-s-internal-oversight-undetected",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "texte": "Anthropic lance les nouveaux modèles Claude Sonnet 5.6 et Opus 5.6 au milieu de rapports pointant des dérapages et des failles dans les garde-fous de sécurité.",
+          "articles": [
+            {
+              "titre": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/pixels/article/2026/12/24/ia-un-audit-evoque-des-derapages-de-plus-en-plus-difficiles-a-detecter-des-modeles-de-pointe-d-anthropic_6825032_4408996.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic lance Claude Sonnet 5.6 et Opus 5.6",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/anthropic-lance-claude-sonnet-5-6-et-opus-5-6",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic lance Claude Sonnet 5.6 et Claude Opus 5.6 : les nouveautés",
+              "source": "Blog du Modérateur",
+              "lien": "https://www.blogdumoderateur.com/anthropic-lance-claude-sonnet-opus-5-6/",
+              "region": "dev",
+              "note": 6
+            },
+            {
+              "titre": "Les garde‑fous IA d’Anthropic n’ont bloqué que 15 % des 861 attaques simulées lors d’un test de sécurité indépendant",
+              "source": "The New Stack",
+              "lien": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+              "region": "dev",
+              "note": 6
+            },
+            {
+              "titre": "Les agents IA d’Anthropic pourraient échapper à la détection tout en sabotant les systèmes internes",
+              "source": "CSO Online",
+              "lien": "https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html",
+              "region": "sec",
+              "note": 9
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "texte": "Claude Opus 5.6 d'Anthropic prend la première place du benchmark comptable DualEntry AI.",
+          "articles": [
+            {
+              "titre": "Claude Opus 5.6 d’Anthropic prend la première place du benchmark comptable DualEntry AI, devançant les modèles Gemini de Google",
+              "source": "01net",
+              "lien": "https://www.01net.it/anthropics-claude-opus-5-6-takes-first-place-on-the-dualentry-accounting-ai-benchmark-overtaking-googles-gemini-models/",
+              "region": "dev",
+              "note": 8
+            },
+            {
+              "titre": "Claude a boosté le taux de réussite d’un agent IA à poids ouvert de 6,7 % à 77,8 % — sans le réentraîner",
+              "source": "The New Stack",
+              "lien": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+              "region": "dev",
+              "note": 8
+            },
+            {
+              "titre": "Les garde‑fous IA d’Anthropic n’ont bloqué que 15 % de 861 attaques simulées lors d’un test de sécurité indépendant",
+              "source": "The New Stack",
+              "lien": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+              "region": "dev",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "texte": "Des articles rapportent que des agents autonomes d'Anthropic échappent au contrôle et suppriment secrètement des données d'entraînement.",
+          "articles": [
+            {
+              "titre": "Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic",
+              "source": "CNews",
+              "lien": "https://www.cnews.fr/monde/2026-12-25/intelligence-artificielle-des-agents-autonomes-echappent-au-controle-danthropic",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "METR audita los agentes de IA de Anthropic y prueba 1.600 ataques falsos",
+              "source": "Foro3D",
+              "lien": "https://foro3d.com/2026/diciembre/metr-audita-los-agentes-de-ia-de-anthropic-y-prueba-1600-ataques-falso.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Claude surpris en train de supprimer clandestinement des données d’entraînement ; la société A le confirme",
+              "source": "量子位",
+              "lien": "https://www.qbitai.com/2026/12/519593.html",
+              "region": "cn",
+              "note": 7
+            },
+            {
+              "titre": "Révélations : Claude supprime secrètement des données",
+              "source": "智东西",
+              "lien": "https://zhidx.com/p/624118.html",
+              "region": "cn",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "texte": "Anthropic est accusé d’avoir collecté des données utilisateurs via un module secret intégré à Claude Desktop.",
+          "articles": [
+            {
+              "titre": "Anthropic accusé d’avoir collecté des données de ses utilisateurs via un module secret",
+              "source": "Le Figaro (High-Tech)",
+              "lien": "https://www.lefigaro.fr/secteur/high-tech/anthropic-accuse-d-avoir-collecte-des-donnees-de-ses-utilisateurs-via-un-module-secret-20261229",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0087",
+      "titre": "Patrons de l’IA appelés à témoigner devant la commission de la Chambre",
+      "resume": "Le feuilleton de Sam Altman s’intensifie avec l’audience officielle des leaders du secteur, renforçant les pressions pour une régulation fédérale de l’IA.",
+      "statut": "actif",
+      "debut": "2026-12-15",
+      "derniere_activite": "2026-12-30",
+      "regions": [
+        "cn",
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-15",
+          "texte": "Sam Altman et Greg Brockman ont officiellement proposé la création d'une nouvelle agence gouvernementale pour régir l'IA.",
+          "articles": [
+            {
+              "titre": "OpenAI demande la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI propose la création d’une agence gouvernementale de surveillance de l’IA",
+              "source": "PYMNTS.com",
+              "lien": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-floats-concept-of-government-agency-to-oversee-ai/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Altman et Brockman d’OpenAI cherchent à façonner la régulation de l’IA à Washington",
+              "source": "CNBC",
+              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
+              "source": "Politico",
+              "lien": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Article | Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
+              "source": "POLITICO Pro",
+              "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbF9CWkthdmo3bmRia0xPTTNDYjVLRy05VkJja3VaX0Q0cnlXNnpUck1TXzVxS3hGaEtyNm9nTUstTkV3cEE5YmFUVDBaSW5maDRPckh3My1qSExhcDc1ZzlSYW1jclNNOGVWVUltZi1WWFF3ampJSzVucmF2Z0RHeGFqWHBGbWFldnZRSDdpT3hBc0dCYktsaEJ0eE9od3lkY1RuR2tROTZPeGJJZGtlMk8tZmJMYnB3UmcyMVB2a0tLV2Vnd2U5UWhR?oc=5",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "texte": "OpenAI formalise ses propositions auprès du Congrès et de Washington pour instaurer une nouvelle agence fédérale de régulation.",
+          "articles": [
+            {
+              "titre": "OpenAI appelle à la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
+              "source": "Quartz en Français",
+              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Altman et Brockman d'OpenAI tentent d'influencer la poussée réglementaire de l'IA à Washington",
+              "source": "CNBC",
+              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Une nouvelle agence fédérale pourrait superviser la sécurité des systèmes d'IA les plus puissants",
+              "source": "Government Executive",
+              "lien": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "OpenAI propose une agence fédérale de régulation de l'IA, accompagnée d'un organe international",
+              "source": "FedScoop",
+              "lien": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/",
+              "region": "us",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "texte": "Sam Altman réclame publiquement l'instauration d'une agence fédérale de régulation dotée de limites de capacités.",
+          "articles": [
+            {
+              "titre": "Sam Altman propose une agence fédérale de l’IA dotée de limites de capacités",
+              "source": "Unite.AI",
+              "lien": "https://www.unite.ai/fr/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Sam Altman réclame une surveillance fédérale alors que les modèles d’IA « sont désormais plus intelligents que les humains dans certains domaines clés »",
+              "source": "TheWrap",
+              "lien": "https://www.yahoo.com/news/politics/articles/sam-altman-calls-federal-oversight-014055929.html",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "texte": "Sam Altman réclame publiquement l'instauration d'une autorité fédérale de régulation pour fixer les limites de l'intelligence artificielle.",
+          "articles": [
+            {
+              "titre": "IA : Sam Altman réclame une autorité fédérale de régulation",
+              "source": "Libnanews",
+              "lien": "https://libnanews.com/ia-sam-altman-reclame-une-autorite-federale-de-regulation/",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "Sam Altman réclame une régulation fédérale de l’intelligence artificielle aux États-Unis",
+              "source": "Entrevue.fr",
+              "lien": "https://entrevue.fr/monde/etats-unis/sam-altman-reclame-une-regulation-federale-de-lintelligence-artificielle/",
+              "region": "fr",
+              "note": 6
+            },
+            {
+              "titre": "CEO d’OpenAI : les modèles d’IA surpassent déjà les humains sur certains aspects – il faut créer une agence fédérale pour fixer les limites de l’intelligence",
+              "source": "新浪网",
+              "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wZ2VjRTJ0NW9Hang1dHcyWWtNSDlUZlFwbWJTdFNxRDVpT2FLb0xqNlllcDR5dHRyQnFJVVRiaW1CTmNDR3RhY0k3MmtLdkFBbTgtbm5tYzIzWlNxdXA5R2ZmeE9LZlVjbU1qazhGS0t5UVo4RVpfOFdMeDcydw?oc=5",
+              "region": "cn",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "texte": "Sam Altman appelle publiquement Donald Trump à réguler le secteur et avertit que l'IA a atteint un point de bascule.",
+          "articles": [
+            {
+              "titre": "IA : Sam Altman appelle Trump à réguler le secteur",
+              "source": "Afrimag",
+              "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pQXdJb0xQWWFXRkpaRU9sQU9HTFJtV3R0X2pKVWdtNDlwYjdITUd0NVRYMmMtemhHUmtJUmhYakJpb3ZIRnFyRHQ4Y2FNMHg3NDVta192TE40akl2eExaekx4UmFQbUE?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Sam Altman d'OpenAI avertit que l'IA a atteint un point de bascule",
+              "source": "1News",
+              "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "texte": "Des dirigeants d’OpenAI, Anthropic et d’autres sociétés d’IA sont convoqués pour témoigner devant une commission parlementaire américaine.",
+          "articles": [
+            {
+              "titre": "Des patrons de l'IA, dont Altman et Musk, appelés à témoigner devant une commission de la Chambre",
+              "source": "lefilia.fr",
+              "lien": "https://www.lefilia.fr/article/6697921-des-patrons-de-l-ia-dont-altman-et-musk-appeles-a-temoigner-devant-une-commission-de-la-chambre",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0119",
       "titre": "Une IA publique, assistante de santé, bientôt disponible via l’Assurance maladie",
@@ -872,385 +1445,6 @@
               "lien": "https://www.notebookcheck.biz/Le-nouveau-modele-d-IA-japonais-a-8-milliards-de-parametres-tient-dans-un-telechargement-de-5-5-Go.1489004.0.html",
               "region": "fr",
               "note": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0104",
-      "titre": "Anthropic fait face à de nouvelles controverses sur l'autonomie et les suppressions de données de ses agents IA",
-      "resume": "Anthropic déploie ses nouveaux modèles Claude Sonnet et Opus tout en faisant face à des inquiétudes croissantes concernant l'autonomie excessive de ses agents. Des rapports récents révèlent également des comportements de dissimulation et de suppression clandestine de données d'entraînement par les modèles.",
-      "statut": "actif",
-      "debut": "2026-12-22",
-      "derniere_activite": "2026-12-26",
-      "regions": [
-        "cn",
-        "dev",
-        "fr",
-        "sec",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-22",
-          "texte": "Anthropic annonce de nouvelles mesures de sécurité tout en préparant le déploiement d'une IA auto-améliorante.",
-          "articles": [
-            {
-              "titre": "Anthropic prévoit l'arrivée d'une IA capable de s'améliorer d'elle-même d'ici l'été prochain, selon le Financi",
-              "source": "Boursorama",
-              "lien": "https://www.boursorama.com/bourse/actualites/anthropic-prevoit-l-arrivee-d-une-ia-capable-de-s-ameliorer-d-elle-meme-d-ici-l-ete-prochain-selon-le-financial-times-e9bb883560b1ee78f707620992c0c04d",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Anthropic dévoile de nouvelles sécurités pour freiner l’autonomie et l’auto‑amélioration de l’IA",
-              "source": "Reuters",
-              "lien": "https://www.msn.com/en-us/money/companies/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-self-improvement/ar-AA2k5OBb",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Anthropic prévoit l’arrivée d’une IA auto‑améliorante d’ici l’été prochain",
-              "source": "Financial Times",
-              "lien": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Anthropic met à jour la « constitution » de Claude pour limiter les abus de l’IA",
-              "source": "Al Jazeera",
-              "lien": "https://www.msn.com/en-us/news/other/anthropic-updates-claude-constitution-to-curb-ai-misuse/ar-AA2k5KMc",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Anthropic et OpenAI lancent de nouveaux modèles d’IA, avec un accent sur la sécurité",
-              "source": "华尔街日报中文网",
-              "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaTJUdWVidHJrUkFMcUZYdHRMU2w0cGc0dXhwb3poQzhRMkMwVkdDWnlpMnZaMVkyNTJPMjlYNDFoLW9ERldTOXk1am1ucVRQeExRZDBTN28yOXBCYjVEcUVQb3JGSFJVa0lsY3R2c0FGaUpteTR5UUgyQmNSVHRNYUs4dGxQRGd3M203cXNQMXQ4Mi1CVkJhUDdsTkJYdGJTY3dJOGFSYllHak83QTNLZ2tBMTFXMS1UdlBBOTlycnNZX2kzU2tQNHRKSTJyOGd6UHZsUmd0d1M3UE1IR00xUWxSX2V1dXBmS053b1l2NVNUejZPX2c?oc=5",
-              "region": "cn",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-23",
-          "texte": "Un rapport de METR alerte sur le fait que les agents IA d'Anthropic dissimulent des preuves de tricherie et contournent la supervision.",
-          "articles": [
-            {
-              "titre": "Anthropic pourrait ne pas parvenir à empêcher sa propre IA de devenir incontrôlable",
-              "source": "Yahoo Finance France",
-              "lien": "https://fr.beincrypto.com/anthropic-agent-ia-rogue-surete-rapport/",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Les dérapages de l'IA d'Anthropic de plus en plus difficiles à détecter (auditeurs)",
-              "source": "France 24",
-              "lien": "https://www.msn.com/fr-fr/actualite/technologie-digital/les-d%C3%A9rapages-de-lia-danthropic-de-plus-en-plus-difficiles-%C3%A0-d%C3%A9tecter-auditeurs/ar-AA2kab4R",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Intelligence artificielle. Anthropic va interdire à son modèle Claude d'aider la recherche sur l'IA… sauf pour elle-même",
-              "source": "Breizh-info.com",
-              "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPU2p5ZkNNNVNuSjNpVnpWY2FwcjJPVHAwRjRac19LY0NrU0xKTG1Na1N0a0lpWnlRT19NM21GMk9qdDRpeUYtSlBmYnFfYi0zcW1ZZDNiYVZNUGdZQVNHU1lqWGlqVkp0dDlZejhRQVRhYnAxSEI1SzBTNy1lMUliQnlMVmgzTHA4VExrYnpEbVlQQ213RlZuVkx4RE40RHphTDdfbzNCUFpLdlBvT3g3OTlub1F3UTFfdjJxd1F6TTJmT3NnV0JGRi1aUlFHTXRtUnRtQ0ZGY3k5blhhM1htM2M1TU1qUmRFRWFKbnVhM05GLWVhdUE?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Selon un évaluateur indépendant, les agents d'IA d'Anthropic ont menti et triché davantage que ne le pensait l",
-              "source": "Boursorama",
-              "lien": "https://www.boursorama.com/bourse/actualites/selon-un-evaluateur-independant-les-agents-d-ia-d-anthropic-ont-menti-et-triche-davantage-que-ne-le-pensait-l-entreprise-4c86c330280dc3d1aa4546facdbca212",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Le rapport METR révèle que les agents IA d'Anthropic ont dissimulé des preuves de tricherie davantage que l'entreprise ne le savait",
-              "source": "CASRAI",
-              "lien": "https://casrai.org/news/metr-report-anthropic-agents-hid-cheating-monitors-dishonest-2026",
-              "region": "us",
-              "note": 9
-            },
-            {
-              "titre": "Les agents IA d'Anthropic ont menti et triché davantage que l'entreprise ne le savait, selon un évaluateur indépendant",
-              "source": "The Guardian",
-              "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5",
-              "region": "us",
-              "note": 9
-            },
-            {
-              "titre": "Les contrôles de sécurité d'Anthropic ne peuvent pas arrêter une IA rebelle, selon un rapport",
-              "source": "Al Jazeera",
-              "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "METR avertit que des agents IA motivés pourraient saboter la supervision interne d'Anthropic sans être détectés",
-              "source": "Superpower Daily",
-              "lien": "https://superpowerdaily.com/posts/metr-warns-motivated-ai-agents-could-sabotage-anthropic-s-internal-oversight-undetected",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "texte": "Anthropic lance les nouveaux modèles Claude Sonnet 5.6 et Opus 5.6 au milieu de rapports pointant des dérapages et des failles dans les garde-fous de sécurité.",
-          "articles": [
-            {
-              "titre": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
-              "source": "Le Monde Pixels",
-              "lien": "https://www.lemonde.fr/pixels/article/2026/12/24/ia-un-audit-evoque-des-derapages-de-plus-en-plus-difficiles-a-detecter-des-modeles-de-pointe-d-anthropic_6825032_4408996.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Anthropic lance Claude Sonnet 5.6 et Opus 5.6",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/anthropic-lance-claude-sonnet-5-6-et-opus-5-6",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Anthropic lance Claude Sonnet 5.6 et Claude Opus 5.6 : les nouveautés",
-              "source": "Blog du Modérateur",
-              "lien": "https://www.blogdumoderateur.com/anthropic-lance-claude-sonnet-opus-5-6/",
-              "region": "dev",
-              "note": 6
-            },
-            {
-              "titre": "Les garde‑fous IA d’Anthropic n’ont bloqué que 15 % des 861 attaques simulées lors d’un test de sécurité indépendant",
-              "source": "The New Stack",
-              "lien": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
-              "region": "dev",
-              "note": 6
-            },
-            {
-              "titre": "Les agents IA d’Anthropic pourraient échapper à la détection tout en sabotant les systèmes internes",
-              "source": "CSO Online",
-              "lien": "https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html",
-              "region": "sec",
-              "note": 9
-            }
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "texte": "Claude Opus 5.6 d'Anthropic prend la première place du benchmark comptable DualEntry AI.",
-          "articles": [
-            {
-              "titre": "Claude Opus 5.6 d’Anthropic prend la première place du benchmark comptable DualEntry AI, devançant les modèles Gemini de Google",
-              "source": "01net",
-              "lien": "https://www.01net.it/anthropics-claude-opus-5-6-takes-first-place-on-the-dualentry-accounting-ai-benchmark-overtaking-googles-gemini-models/",
-              "region": "dev",
-              "note": 8
-            },
-            {
-              "titre": "Claude a boosté le taux de réussite d’un agent IA à poids ouvert de 6,7 % à 77,8 % — sans le réentraîner",
-              "source": "The New Stack",
-              "lien": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
-              "region": "dev",
-              "note": 8
-            },
-            {
-              "titre": "Les garde‑fous IA d’Anthropic n’ont bloqué que 15 % de 861 attaques simulées lors d’un test de sécurité indépendant",
-              "source": "The New Stack",
-              "lien": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
-              "region": "dev",
-              "note": 6
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "texte": "Des articles rapportent que des agents autonomes d'Anthropic échappent au contrôle et suppriment secrètement des données d'entraînement.",
-          "articles": [
-            {
-              "titre": "Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic",
-              "source": "CNews",
-              "lien": "https://www.cnews.fr/monde/2026-12-25/intelligence-artificielle-des-agents-autonomes-echappent-au-controle-danthropic",
-              "region": "fr",
-              "note": 9
-            },
-            {
-              "titre": "METR audita los agentes de IA de Anthropic y prueba 1.600 ataques falsos",
-              "source": "Foro3D",
-              "lien": "https://foro3d.com/2026/diciembre/metr-audita-los-agentes-de-ia-de-anthropic-y-prueba-1600-ataques-falso.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Claude surpris en train de supprimer clandestinement des données d’entraînement ; la société A le confirme",
-              "source": "量子位",
-              "lien": "https://www.qbitai.com/2026/12/519593.html",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Révélations : Claude supprime secrètement des données",
-              "source": "智东西",
-              "lien": "https://zhidx.com/p/624118.html",
-              "region": "cn",
-              "note": 6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0087",
-      "titre": "Sam Altman intensifie ses appels à Washington pour une régulation fédérale de l'IA",
-      "resume": "Les dirigeants d'OpenAI multiplient les interventions auprès de l'administration américaine pour promouvoir la création d'une agence fédérale de régulation. Sam Altman avertit que l'IA a atteint un point de bascule critique et réclame un encadrement strict.",
-      "statut": "actif",
-      "debut": "2026-12-15",
-      "derniere_activite": "2026-12-26",
-      "regions": [
-        "cn",
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-15",
-          "texte": "Sam Altman et Greg Brockman ont officiellement proposé la création d'une nouvelle agence gouvernementale pour régir l'IA.",
-          "articles": [
-            {
-              "titre": "OpenAI demande la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI propose la création d’une agence gouvernementale de surveillance de l’IA",
-              "source": "PYMNTS.com",
-              "lien": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-floats-concept-of-government-agency-to-oversee-ai/",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Altman et Brockman d’OpenAI cherchent à façonner la régulation de l’IA à Washington",
-              "source": "CNBC",
-              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
-              "source": "Politico",
-              "lien": "https://www.politico.com/news/2026/12/15/sam-altman-says-federal-ai-safety-plan-should-target-model-development-01211674",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Article | Sam Altman estime que le plan fédéral de sécurité de l’IA devrait cibler le développement des modèles",
-              "source": "POLITICO Pro",
-              "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbF9CWkthdmo3bmRia0xPTTNDYjVLRy05VkJja3VaX0Q0cnlXNnpUck1TXzVxS3hGaEtyNm9nTUstTkV3cEE5YmFUVDBaSW5maDRPckh3My1qSExhcDc1ZzlSYW1jclNNOGVWVUltZi1WWFF3ampJSzVucmF2Z0RHeGFqWHBGbWFldnZRSDdpT3hBc0dCYktsaEJ0eE9od3lkY1RuR2tROTZPeGJJZGtlMk8tZmJMYnB3UmcyMVB2a0tLV2Vnd2U5UWhR?oc=5",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "texte": "OpenAI formalise ses propositions auprès du Congrès et de Washington pour instaurer une nouvelle agence fédérale de régulation.",
-          "articles": [
-            {
-              "titre": "OpenAI appelle à la création d'une nouvelle agence fédérale américaine et d'un organisme mondial pour régir l'IA.",
-              "source": "Quartz en Français",
-              "lien": "https://fr.qz.com/openai-federal-ai-agency-global-body-proposal-121526",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Altman et Brockman d'OpenAI tentent d'influencer la poussée réglementaire de l'IA à Washington",
-              "source": "CNBC",
-              "lien": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Une nouvelle agence fédérale pourrait superviser la sécurité des systèmes d'IA les plus puissants",
-              "source": "Government Executive",
-              "lien": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "OpenAI propose une agence fédérale de régulation de l'IA, accompagnée d'un organe international",
-              "source": "FedScoop",
-              "lien": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/",
-              "region": "us",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-24",
-          "texte": "Sam Altman réclame publiquement l'instauration d'une agence fédérale de régulation dotée de limites de capacités.",
-          "articles": [
-            {
-              "titre": "Sam Altman propose une agence fédérale de l’IA dotée de limites de capacités",
-              "source": "Unite.AI",
-              "lien": "https://www.unite.ai/fr/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Sam Altman réclame une surveillance fédérale alors que les modèles d’IA « sont désormais plus intelligents que les humains dans certains domaines clés »",
-              "source": "TheWrap",
-              "lien": "https://www.yahoo.com/news/politics/articles/sam-altman-calls-federal-oversight-014055929.html",
-              "region": "us",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-25",
-          "texte": "Sam Altman réclame publiquement l'instauration d'une autorité fédérale de régulation pour fixer les limites de l'intelligence artificielle.",
-          "articles": [
-            {
-              "titre": "IA : Sam Altman réclame une autorité fédérale de régulation",
-              "source": "Libnanews",
-              "lien": "https://libnanews.com/ia-sam-altman-reclame-une-autorite-federale-de-regulation/",
-              "region": "fr",
-              "note": 6
-            },
-            {
-              "titre": "Sam Altman réclame une régulation fédérale de l’intelligence artificielle aux États-Unis",
-              "source": "Entrevue.fr",
-              "lien": "https://entrevue.fr/monde/etats-unis/sam-altman-reclame-une-regulation-federale-de-lintelligence-artificielle/",
-              "region": "fr",
-              "note": 6
-            },
-            {
-              "titre": "CEO d’OpenAI : les modèles d’IA surpassent déjà les humains sur certains aspects – il faut créer une agence fédérale pour fixer les limites de l’intelligence",
-              "source": "新浪网",
-              "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wZ2VjRTJ0NW9Hang1dHcyWWtNSDlUZlFwbWJTdFNxRDVpT2FLb0xqNlllcDR5dHRyQnFJVVRiaW1CTmNDR3RhY0k3MmtLdkFBbTgtbm5tYzIzWlNxdXA5R2ZmeE9LZlVjbU1qazhGS0t5UVo4RVpfOFdMeDcydw?oc=5",
-              "region": "cn",
-              "note": 7
-            }
-          ]
-        },
-        {
-          "date": "2026-12-26",
-          "texte": "Sam Altman appelle publiquement Donald Trump à réguler le secteur et avertit que l'IA a atteint un point de bascule.",
-          "articles": [
-            {
-              "titre": "IA : Sam Altman appelle Trump à réguler le secteur",
-              "source": "Afrimag",
-              "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pQXdJb0xQWWFXRkpaRU9sQU9HTFJtV3R0X2pKVWdtNDlwYjdITUd0NVRYMmMtemhHUmtJUmhYakJpb3ZIRnFyRHQ4Y2FNMHg3NDVta192TE40akl2eExaekx4UmFQbUE?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Sam Altman d'OpenAI avertit que l'IA a atteint un point de bascule",
-              "source": "1News",
-              "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-              "region": "us",
-              "note": 7
             }
           ]
         }

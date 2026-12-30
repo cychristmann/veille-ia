@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
+source_file: "dossiers/2026-12-29-3.md"
 type: "concept"
-community: "HomeView"
+community: "Mistral AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Mistral_AI
 ---
 
 # Riemann Hypothesis
@@ -14,6 +14,7 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Clay Institute]] - `references` [EXTRACTED]
+- [[Dossier IA résout des conjectures mathématiques et crée des virus numériques]] - `references` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 - [[Levent Alpöge]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-21]] - `references` [EXTRACTED]
@@ -23,4 +24,4 @@ tags:
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HomeView
+#graphify/concept #graphify/EXTRACTED #community/Mistral_AI

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Amazon acquiert la startup IA Decart]] - document - feuilletons/f-0041.md
+- [[Feuilleton  DeepMind présente Gemini Robotics 2.5]] - document - feuilletons/f-0010.md
 
 ## Live Query (requires Dataview plugin)
 

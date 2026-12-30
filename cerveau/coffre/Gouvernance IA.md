@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-28-t1.md"
 type: "concept"
-community: "China"
+community: "Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Chine
 ---
 
 # Gouvernance IA
@@ -15,4 +15,4 @@ tags:
 - [[Chine]] - `conceptually_related_to` [EXTRACTED]
 - [[RAND Corporation]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Chine

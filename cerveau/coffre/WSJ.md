@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "WSJ"
+community: "Investing.com"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/Investingcom
 ---
 
 # WSJ
 
-#graphify/concept #graphify/EXTRACTED #community/WSJ
+#graphify/concept #graphify/EXTRACTED #community/Investingcom

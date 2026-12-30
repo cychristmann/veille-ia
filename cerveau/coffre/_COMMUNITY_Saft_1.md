@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Saft]] - concept - dossiers/2026-12-03-3.md
-- [[TotalEnergies]] - concept - dossiers/2026-12-03-3.md
+- [[Dan Daugherty]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[Shutterstock]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 

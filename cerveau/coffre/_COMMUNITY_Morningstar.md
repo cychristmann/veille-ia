@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille France 2026-11-18]] - document - veilles/veille-ia-fr-2026-11-18-t6.md
+- [[Citrini]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 

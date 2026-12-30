@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0050.md"
 type: "concept"
-community: "Zscaler"
+community: "SAP"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zscaler
+  - community/SAP
 ---
 
 # SAP
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - `cites` [EXTRACTED]
 - [[ZDNet]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Zscaler
+#graphify/concept #graphify/EXTRACTED #community/SAP

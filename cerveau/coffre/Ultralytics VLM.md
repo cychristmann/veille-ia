@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "concept"
-community: "Bristol Myers Squibb (BMS)"
+community: "Abstract Agentic Detection and Response"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bristol_Myers_Squibb_BMS
+  - community/Abstract_Agentic_Detection_and_Response
 ---
 
 # Ultralytics VLM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bristol_Myers_Squibb_BMS
+#graphify/concept #graphify/EXTRACTED #community/Abstract_Agentic_Detection_and_Response

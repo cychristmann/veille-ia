@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Veille Chine 2026-12-01
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[50亿AI基金落地深圳]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[AI时代本科教学如何与时俱进？江苏高校在无锡共探育人新路径]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[AI进课堂：省时间，不能省思考]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[Veille Chine 2026-12-07  Éducation et formation IA]] - document - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[“火线燃梦”点亮山乡课堂 房县40所乡村学校迎来AI课]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[多所出版传媒高校专业“上新”！AI来了，岗位变了，课堂跟上了]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[智数学院顺利举办研究生教学改革交流会]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
-- [[第17期贸大卓越博士研究生学术论坛——人工智能与数据科学学院第四届博士生论坛举办]] - concept - veilles/veille-ia-cn-2026-12-07-t2.md
+- [[CrewAI]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[DataRobot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Flue]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Google ADK 2.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Harika Gajjela]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Haystack 3.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Missionforce Foundry]] - code - veilles/veille-ia-us-2026-12-01-t5.md
+- [[Neo4j]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Salesforce]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +24,13 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-01
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+
+## Top bridge nodes
+- [[Salesforce]] - degree 8, connects to 5 communities

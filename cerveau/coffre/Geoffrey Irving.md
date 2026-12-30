@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-29-1.md"
 type: "concept"
-community: "Kairos Materials"
+community: "Geoffrey Irving"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kairos_Materials
+  - community/Geoffrey_Irving
 ---
 
 # Geoffrey Irving
 
-#graphify/concept #graphify/EXTRACTED #community/Kairos_Materials
+#graphify/concept #graphify/EXTRACTED #community/Geoffrey_Irving

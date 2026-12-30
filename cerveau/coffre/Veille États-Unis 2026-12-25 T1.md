@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
+community: "Donald Trump"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+  - community/Donald_Trump
 ---
 
 # Veille États-Unis 2026-12-25 T1
@@ -16,4 +16,4 @@ tags:
 - [[National Policing Institute]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+#graphify/document #graphify/EXTRACTED #community/Donald_Trump

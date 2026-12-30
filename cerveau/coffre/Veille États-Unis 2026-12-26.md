@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-26-t6.md"
+source_file: "veilles/veille-ia-us-2026-12-26-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-08 : Innovation technologique et standards"
+community: "Veille États-Unis 2026-12-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+  - community/Veille_États-Unis_2026-12-26
 ---
 
 # Veille États-Unis 2026-12-26
@@ -23,4 +23,4 @@ tags:
 - [[OpenAI's Sam Altman warns AI has reached turning point]] - `references` [EXTRACTED]
 - [[SentinelOne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-08__Innovation_technologique_et_standards
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-26

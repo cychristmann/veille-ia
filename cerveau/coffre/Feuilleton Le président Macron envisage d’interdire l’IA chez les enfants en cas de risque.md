@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0006.md"
 type: "document"
-community: "Feuilleton : Sam Altman intensifie ses appels à Washington pour une régulation fédérale de l'IA"
+community: "Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Sam_Altman_intensifie_ses_appels_à_Washington_pour_une_régulation_fédérale_de_lIA
+  - community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
 ---
 
 # Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Sam_Altman_intensifie_ses_appels_à_Washington_pour_une_régulation_fédérale_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque

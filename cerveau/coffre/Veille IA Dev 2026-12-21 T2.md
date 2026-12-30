@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t2.md"
 type: "document"
-community: "DeepSeek"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Cursor
 ---
 
 # Veille IA Dev 2026-12-21 T2
@@ -14,4 +14,4 @@ tags:
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[GitHub]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek
+#graphify/document #graphify/EXTRACTED #community/Cursor

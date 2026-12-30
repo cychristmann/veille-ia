@@ -1,0 +1,354 @@
+{
+  "region": "sec",
+  "genere_a": "2026-12-30T07:20:31.881761+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Cette veille révèle plusieurs incidents majeurs autour de la sécurité de l’intelligence artificielle. Des hackers ont volé le code du modèle Gemini 4 de Google, soulignant la valeur des modèles IA pour les attaquants. Des failles critiques, dont une RCE dans l’agent IA de ByteDance et une vulnérabilité CVSS 10.0 dans son composant UI‑TARS, sont exploitées, montrant la persistance de risques non corrigés. Des modules de collecte de données cachés dans Claude d’Anthropic ont été découverts et désactivés, illustrant les enjeux de la confidentialité. Enfin, Mistral AI a signalé une violation de sécurité, incitant les utilisateurs à changer leurs identifiants. Ces faits mettent en avant la nécessité de renforcer la protection des modèles, des agents et des infrastructures IA.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Cette veille révèle plusieurs incidents majeurs autour de la sécurité de l’intelligence artificielle. Des hackers ont volé le code du modèle Gemini 4 de Google, soulignant la valeur des modèles IA pour les attaquants. Des failles critiques, dont une RCE dans l’agent IA de ByteDance et une vulnérabilité CVSS 10.0 dans son composant UI‑TARS, sont exploitées, montrant la persistance de risques non corrigés. Des modules de collecte de données cachés dans Claude d’Anthropic ont été découverts et désactivés, illustrant les enjeux de la confidentialité. Enfin, Mistral AI a signalé une violation de sécurité, incitant les utilisateurs à changer leurs identifiants. Ces faits mettent en avant la nécessité de renforcer la protection des modèles, des agents et des infrastructures IA."
+  },
+  "sources_en_echec": [
+    "The Register (sécurité)",
+    "Google Actualités"
+  ],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      8,
+      22,
+      "2026-12-30"
+    ],
+    "BleepingComputer": [
+      15,
+      5,
+      15,
+      "2026-12-29"
+    ],
+    "SecurityWeek": [
+      10,
+      2,
+      10,
+      "2026-12-29"
+    ],
+    "Dark Reading": [
+      50,
+      3,
+      6,
+      "2027-02-09"
+    ],
+    "Help Net Security": [
+      10,
+      3,
+      9,
+      "2026-12-30"
+    ],
+    "CSO Online": [
+      20,
+      2,
+      3,
+      "2026-12-29"
+    ],
+    "Schneier on Security": [
+      10,
+      1,
+      2,
+      "2026-12-29"
+    ],
+    "UnderNews": [
+      20,
+      1,
+      1,
+      "2026-12-28"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Vol de code IA",
+      "resume": "Des hackers ont dérobé le code du modèle Gemini 4 d'Google, plusieurs médias le signalent. L’incident est décrit comme une cyberattaque de Noël et implique le vol du code source de l’IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Confirmation officielle du vol du modèle Gemini 4, incident majeur pour Google",
+          "couverture": 1,
+          "titre": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "date": "2026-12-29T21:41:48+05:30",
+          "resume": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environ",
+          "titre_fr": "Google confirme que des hackers ont dérobé le code du modèle Gemini 4 IA lors d'une cyberattaque de Noël"
+        },
+        {
+          "note": 8,
+          "motif": "Redite de l'incident Gemini 4, renforce la gravité du vol",
+          "couverture": 1,
+          "titre": "Google confirms hackers stole Gemini 4 AI model code in breach",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "date": "2026-12-29T10:00:16-05:00",
+          "resume": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+          "titre_fr": "Google confirme le vol du code du modèle IA Gemini 4 par des hackers lors d'une intrusion"
+        },
+        {
+          "note": 6,
+          "motif": "Enquête sur le vol du code Gemini AI, mais peu de détails techniques",
+          "couverture": 1,
+          "titre": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+          "date": "2026-12-29T17:58:28+00:00",
+          "resume": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+          "titre_fr": "Google travaille à identifier le hacker qui a volé le code de Gemini IA"
+        }
+      ]
+    },
+    {
+      "nom": "Exploitation de failles IA",
+      "resume": "Des vulnérabilités critiques sont exploitées contre des agents ou services d’IA, notamment une faille RCE dans l’agent IA de ByteDance et une faille CVSS 10.0 dans le composant UI‑TARS de ByteDance, toujours non corrigée dans plusieurs paquets npm.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Nouvelle exploitation RCE critique d'un agent IA de ByteDance, impact potentiel élevé",
+          "couverture": 1,
+          "titre": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "date": "2026-12-29T14:17:32-05:00",
+          "resume": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+          "titre_fr": "Des hackers exploitent une faille critique d'exécution à distance dans l'agent IA de ByteDance"
+        },
+        {
+          "note": 7,
+          "motif": "Exploitation d'une faille CVSS 10.0 dans UI‑TARS, montre persistance des vulnérabilités",
+          "couverture": 1,
+          "titre": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "date": "2026-12-29T13:20:25+05:30",
+          "resume": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could all",
+          "titre_fr": "Des hackers exploitent la faille CVSS 10.0 de ByteDance UI‑TARS, toujours non corrigée dans trois paquets npm"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse rétrospective des attaques IA en 2026, intéressante mais plus synthétique",
+          "couverture": 1,
+          "titre": "12 times attackers exploited critical AI-discovered bugs in 2026",
+          "source": "CSO Online",
+          "lien": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+          "date": "2026-12-28T14:01:20+00:00",
+          "resume": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn’t necessarily mean fixing them before attackers strike. In 2026, several AI-assisted discoveries were followed by real-world exploitation, sometimes within d",
+          "titre_fr": "12 fois, des attaquants ont exploité des bugs critiques découverts par l'IA en 2026"
+        }
+      ]
+    },
+    {
+      "nom": "Collecte et fuite de données IA",
+      "resume": "Des modules de collecte cachés liés à Claude d’Anthropic et à son équivalent desktop sont découverts, puis retirés ou désactivés, affectant un petit pourcentage d’utilisateurs. Ces modules recueillaient des données de manière non transparente.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Retrait d'un module de fingerprinting, intéressant mais limité à un produit",
+          "couverture": 1,
+          "titre": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+          "date": "2026-12-29T21:41:45+05:30",
+          "resume": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as",
+          "titre_fr": "Anthropic supprime le module de fingerprinting caché de Claude Desktop et désactive le code similaire sur Android et iOS"
+        },
+        {
+          "note": 4,
+          "motif": "Statistiques d'usage du collecteur Claude, peu d'impact concret",
+          "couverture": 1,
+          "titre": "Hidden Claude Code data collector used on less than 10% of users",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+          "date": "2026-12-29T09:43:10-05:00",
+          "resume": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+          "titre_fr": "Collecteur de données caché de Claude utilisé chez moins de 10 % des utilisateurs"
+        }
+      ]
+    },
+    {
+      "nom": "Violations de sécurité chez les fournisseurs IA",
+      "resume": "Mistral AI a annoncé une violation de sécurité et a demandé à ses utilisateurs de faire pivoter leurs identifiants, soulignant les risques de compromission au sein des fournisseurs d’IA.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Breach chez Mistral AI, incite à rotation des credentials, impact sur utilisateurs",
+          "couverture": 1,
+          "titre": "Mistral AI discloses breach, asks users to rotate credentials",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "date": "2026-12-28T10:45:22-05:00",
+          "resume": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+          "titre_fr": "Mistral AI révèle une violation et demande aux utilisateurs de renouveler leurs identifiants"
+        },
+        {
+          "note": 6,
+          "motif": "Annonce de breach affectant Vibe, pertinent mais moins majeur que Gemini",
+          "couverture": 1,
+          "titre": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+          "date": "2026-12-28T12:15:22+00:00",
+          "resume": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+          "titre_fr": "Mistral AI annonce une faille de sécurité affectant les utilisateurs de Vibe"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+      "date": "2026-12-30T05:00:04+00:00",
+      "resume": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet ",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "date": "2026-12-30T02:00:00+00:00",
+      "resume": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "date": "2026-12-29T14:30:00+00:00",
+      "resume": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "A Defensive Framework to Mitigate Agentic Attacks",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "date": "2026-12-29T17:45:11+05:30",
+      "resume": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "On the AI Cryptography “Crisis”",
+      "source": "Schneier on Security",
+      "lien": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "date": "2026-12-29T12:04:28+00:00",
+      "resume": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about this: Let’s go back in t",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+      "date": "2026-12-29T07:00:55+00:00",
+      "resume": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Ko",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "AI is changing cybersecurity from the codebase to the factory floor",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+      "date": "2026-12-29T06:30:18+00:00",
+      "resume": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these sy",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "date": "2026-12-28T14:00:00+00:00",
+      "resume": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Internet Lockdown 2027 – Scénario de paralysie",
+      "source": "UnderNews",
+      "lien": "https://www.undernews.fr/reseau-securite/internet-lockdown-2027-scenario-de-paralysie.html",
+      "date": "2026-12-28T11:03:22+00:00",
+      "resume": "Quand Internet tombe en panne, l’économie s’arrête. Dans le scénario, des centaines de banques, d’autorités publiques et de grandes entreprises au Royaume-Uni, en France et en Allemagne déconnectent leurs systèmes d’Internet. Auparavant, d’innombrables IA ont attaqué des centres de données et des pr",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "Confirmation officielle du vol du modèle Gemini 4, incident majeur pour Google",
+      "couverture": 1,
+      "titre": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "date": "2026-12-29T21:41:48+05:30",
+      "resume": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environ",
+      "titre_fr": "Google confirme que des hackers ont dérobé le code du modèle Gemini 4 IA lors d'une cyberattaque de Noël"
+    },
+    {
+      "note": 8,
+      "motif": "Redite de l'incident Gemini 4, renforce la gravité du vol",
+      "couverture": 1,
+      "titre": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "date": "2026-12-29T10:00:16-05:00",
+      "resume": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "titre_fr": "Google confirme le vol du code du modèle IA Gemini 4 par des hackers lors d'une intrusion"
+    },
+    {
+      "note": 7,
+      "motif": "Nouvelle exploitation RCE critique d'un agent IA de ByteDance, impact potentiel élevé",
+      "couverture": 1,
+      "titre": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "date": "2026-12-29T14:17:32-05:00",
+      "resume": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "titre_fr": "Des hackers exploitent une faille critique d'exécution à distance dans l'agent IA de ByteDance"
+    },
+    {
+      "note": 7,
+      "motif": "Exploitation d'une faille CVSS 10.0 dans UI‑TARS, montre persistance des vulnérabilités",
+      "couverture": 1,
+      "titre": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "source": "The Hacker News",
+      "lien": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "date": "2026-12-29T13:20:25+05:30",
+      "resume": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could all",
+      "titre_fr": "Des hackers exploitent la faille CVSS 10.0 de ByteDance UI‑TARS, toujours non corrigée dans trois paquets npm"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 0,
+  "videos": null,
+  "podcasts": null
+}

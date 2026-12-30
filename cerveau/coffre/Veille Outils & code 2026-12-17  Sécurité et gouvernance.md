@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
 type: "document"
-community: "Delaware Proposal"
+community: "Veille Outils & code 2026-12-17 : Sécurité et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Delaware_Proposal
+  - community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance
 ---
 
 # Veille Outils & code 2026-12-17 : Sécurité et gouvernance
 
-#graphify/document #graphify/EXTRACTED #community/Delaware_Proposal
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Sécurité_et_gouvernance

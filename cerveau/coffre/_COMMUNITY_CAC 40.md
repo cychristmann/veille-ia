@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[同德 (Palit)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
-- [[影驰 (GALAX)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[Buncha.ai]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[boristsr]] - code - veilles/veille-ia-us-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

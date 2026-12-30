@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Pope Leo]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[Anthropic Claude Agents]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

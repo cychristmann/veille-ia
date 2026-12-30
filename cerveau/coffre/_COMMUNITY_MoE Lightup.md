@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Disaster Response AI Tools]] - code - veilles/veille-ia-us-2026-12-27-t4.md
-- [[National Science Foundation]] - code - veilles/veille-ia-us-2026-12-27-t4.md
-- [[University of Hawaiʻi at Mānoa]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[Microsoft Korea]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[S2W]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[South Korean Financial Sector]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 

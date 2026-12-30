@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "Propriété intellectuelle et IA"
+community: "Feuilleton : IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Propriété_intellectuelle_et_IA
+  - community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D
 ---
 
 # ASE Technology
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Taiwan Fore Electronics]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Propriété_intellectuelle_et_IA
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D

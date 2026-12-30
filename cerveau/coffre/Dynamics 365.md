@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-18-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24
+  - community/Microsoft
 ---
 
 # Dynamics 365
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

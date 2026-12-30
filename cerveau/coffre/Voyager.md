@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-21"
+community: "Antigravity"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-21
+  - community/Antigravity
 ---
 
 # Voyager
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GPT-Ada]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-21
+#graphify/concept #graphify/EXTRACTED #community/Antigravity

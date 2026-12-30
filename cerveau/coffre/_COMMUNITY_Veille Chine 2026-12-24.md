@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-13  Enjeux du marché et turbulences]] - document - veilles/veille-ia-us-2026-11-13-t4.md
+- [[Veille Sécurité IA 2026-12-27  Incidents et perspectives IA]] - document - veilles/veille-ia-sec-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

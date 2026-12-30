@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Finlande"
+community: "Department of Energy (DOE)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Finlande
+  - community/Department_of_Energy_DOE
 ---
 
 # Libnanews
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Finlande]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Finlande
+#graphify/document #graphify/EXTRACTED #community/Department_of_Energy_DOE

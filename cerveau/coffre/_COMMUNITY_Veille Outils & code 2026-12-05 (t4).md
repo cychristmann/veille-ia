@@ -28,8 +28,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Cursor]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities

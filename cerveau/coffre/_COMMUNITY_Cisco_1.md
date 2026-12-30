@@ -27,12 +27,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-16  Financement et acquisitions pour la sécurité IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
+- 2 edges to [[_COMMUNITY_Federal Reserve_1]]
 - 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-20  Développements industriels et économiques]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
 
 ## Top bridge nodes
 - [[Cisco]] - degree 9, connects to 4 communities

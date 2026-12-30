@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "OpenFrogNano-4B"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/OpenFrogNano-4B
+  - community/DORA
 ---
 
 # Earshot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cohere Transcript 2 Nano]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/OpenFrogNano-4B
+#graphify/concept #graphify/EXTRACTED #community/DORA

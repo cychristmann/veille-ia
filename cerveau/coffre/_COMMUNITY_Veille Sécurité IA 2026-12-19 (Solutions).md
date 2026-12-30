@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-12-27  Applications industrielles et services IA]] - document - veilles/veille-ia-cn-2026-12-27-t3.md
-- [[宁德时代50亿元成立能源科技公司 含人工智能业务]] - concept - veilles/veille-ia-cn-2026-12-27-t3.md
-- [[百洋医药集团与华为云联合发布医疗垂直大模型创新平台]] - concept - veilles/veille-ia-cn-2026-12-27-t3.md
+- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-08-t6.md"
-type: "concept"
-community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
+source_file: "feuilletons/f-0060.md"
+type: "document"
+community: "SpaceX"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+  - community/SpaceX
 ---
 
 # The Verge
@@ -15,4 +15,4 @@ tags:
 - [[Veille États-Unis 2026-11-08  Autres articles]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+#graphify/document #graphify/EXTRACTED #community/SpaceX

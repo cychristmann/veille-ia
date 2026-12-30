@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI-powered attacks]] - concept - veilles/veille-ia-us-2026-12-24-t2.md
-- [[Veille États-Unis 2026-12-24  Sécurité et cyberattaques]] - document - veilles/veille-ia-us-2026-12-24-t2.md
+- [[Sécurité et risques de l'IA]] - concept - veilles/veille-ia-fr-2026-11-14-t4.md
+- [[Veille France 2026-11-14  Sécurité, risques et fraudes]] - document - veilles/veille-ia-fr-2026-11-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

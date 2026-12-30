@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t6.md"
 type: "concept"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Andrej Karpathy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Andrej_Karpathy
 ---
 
 # Qwen AI Hardware
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-19  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy

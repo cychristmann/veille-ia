@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t3.md"
 type: "concept"
-community: "Satya Nadella"
+community: "agence de sécurité nationale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Satya_Nadella
+  - community/agence_de_sécurité_nationale
 ---
 
 # InfoHawk
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Satya_Nadella
+#graphify/concept #graphify/EXTRACTED #community/agence_de_sécurité_nationale

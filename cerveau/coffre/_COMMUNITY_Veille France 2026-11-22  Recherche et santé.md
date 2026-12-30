@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-17  Intégration d'IA]] - document - veilles/veille-ia-dev-2026-12-17-t2.md
+- [[Feuilleton L’IA résout des problèmes mathématiques et invente des virus en 2026]] - document - feuilletons/f-0117.md
 
 ## Live Query (requires Dataview plugin)
 

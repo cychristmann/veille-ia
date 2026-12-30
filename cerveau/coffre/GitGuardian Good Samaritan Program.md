@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t4.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "Veille France 2026-11-16 : Régulation, sécurité et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance
 ---
 
 # GitGuardian Good Samaritan Program
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-17 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Régulation_sécurité_et_gouvernance

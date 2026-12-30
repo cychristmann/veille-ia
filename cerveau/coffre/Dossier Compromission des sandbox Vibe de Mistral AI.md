@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-28-1.md"
 type: "document"
-community: "Mistral AI"
+community: "Doubao"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Doubao
 ---
 
 # Dossier: Compromission des sandbox Vibe de Mistral AI
@@ -14,4 +14,4 @@ tags:
 - [[Black October]] - `cites` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Doubao

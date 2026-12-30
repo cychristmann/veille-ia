@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-28-t4.md"
 type: "concept"
-community: "Lenovo"
+community: "Filiale OpenAI Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/Filiale_OpenAI_Chine
 ---
 
 # Snapdragon X
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Adreno 2026.12.1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Lenovo
+#graphify/concept #graphify/EXTRACTED #community/Filiale_OpenAI_Chine

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t5.md"
 type: "concept"
-community: "Devin"
+community: "NVIDIA MPS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Devin
+  - community/NVIDIA_MPS
 ---
 
 # NVIDIA MPS
@@ -15,4 +15,4 @@ tags:
 - [[LLM Training]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Devin
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA_MPS

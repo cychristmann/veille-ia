@@ -1,0 +1,18 @@
+---
+source_file: "veilles/veille-ia-sec-2026-12-30-t2.md"
+type: "concept"
+community: "ByteDance"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/ByteDance
+---
+
+# UI-TARS
+
+## Connections
+- [[ByteDance]] - `shares_data_with` [INFERRED]
+- [[CVE-2026-81735]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-30  Exploitation de failles IA]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/ByteDance

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t6.md"
 type: "concept"
-community: "Suncly"
+community: "Veille Sécurité IA 2026-12-13 (Scans)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suncly
+  - community/Veille_Sécurité_IA_2026-12-13_Scans
 ---
 
 # MIT + NO CLAUDE license
 
-#graphify/concept #graphify/EXTRACTED #community/Suncly
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-13_Scans

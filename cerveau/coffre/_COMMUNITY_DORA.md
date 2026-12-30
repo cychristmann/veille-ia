@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GitHub MCP Registry]] - concept - veilles/veille-ia-dev-2026-12-22-t5.md
-- [[cTrader]] - code - veilles/veille-ia-dev-2026-12-22-t5.md
+- [[Cohere Transcript 2 Nano]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Earshot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

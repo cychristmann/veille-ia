@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "document"
-community: "IA agentique"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IA_agentique
+  - community/Intel
 ---
 
 # Veille France 2026-12-22
@@ -21,4 +21,4 @@ tags:
 - [[Voxtral 3.1]] - `references` [EXTRACTED]
 - [[freee]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IA_agentique
+#graphify/document #graphify/EXTRACTED #community/Intel

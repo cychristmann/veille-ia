@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
-- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Vector 35]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
+- [[Xusheng Li]] - concept - veilles/veille-ia-cn-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

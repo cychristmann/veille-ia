@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-21-t5.md"
-type: "code"
-community: "Veille France 2026-12-03"
+source_file: "veilles/veille-ia-fr-2026-11-25-t2.md"
+type: "concept"
+community: "Sam Altman"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-03
+  - community/Sam_Altman
 ---
 
 # Ouest-France
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-03
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

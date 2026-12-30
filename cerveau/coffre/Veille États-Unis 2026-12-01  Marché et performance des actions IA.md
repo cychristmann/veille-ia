@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-01-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-10 : Sécurité, éthique et risques"
+community: "Veille États-Unis 2026-12-13 (T1)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
+  - community/Veille_États-Unis_2026-12-13_T1
 ---
 
 # Veille États-Unis 2026-12-01 : Marché et performance des actions IA
@@ -15,4 +15,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Société Générale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Sécurité_éthique_et_risques
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1

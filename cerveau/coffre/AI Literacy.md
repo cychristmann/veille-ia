@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29 : Autres articles"
+community: "Feuilleton: Snowflake lance Cortex IA générative"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Autres_articles
+  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
 ---
 
 # AI Literacy
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative

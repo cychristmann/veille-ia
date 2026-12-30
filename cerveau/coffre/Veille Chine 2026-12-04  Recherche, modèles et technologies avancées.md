@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+  - community/Veille_France_2026-12-10
 ---
 
 # Veille Chine 2026-12-04 : Recherche, modèles et technologies avancées
@@ -15,4 +15,4 @@ tags:
 - [[MedGemma 2]] - `references` [EXTRACTED]
 - [[openJiuwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-10

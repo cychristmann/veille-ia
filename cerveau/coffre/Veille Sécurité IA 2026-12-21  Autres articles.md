@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-21-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-24"
+community: "Microsoft"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24
+  - community/Microsoft
 ---
 
 # Veille Sécurité IA 2026-12-21 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24
+#graphify/document #graphify/EXTRACTED #community/Microsoft

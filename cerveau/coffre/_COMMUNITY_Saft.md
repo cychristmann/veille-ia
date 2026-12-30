@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CVS Health]] - code - veilles/veille-ia-us-2026-11-14-t6.md
-- [[Veille États-Unis 2026-11-14]] - document - veilles/veille-ia-us-2026-11-14-t6.md
+- [[Deepfake Scams]] - concept - veilles/veille-ia-sec-2026-12-24-t5.md
+- [[Veille Sécurité IA 2026-12-24  Deepfake et ingénierie sociale]] - document - veilles/veille-ia-sec-2026-12-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille Outils & code 2026-11-24 (T3)
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Amazon Bedrock Trusted Access API]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Attentive Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Snowflake Marketplace]] - concept - veilles/veille-ia-dev-2026-11-24-t3.md
-- [[Strands Decider v2]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
-- [[Veille Outils & code 2026-11-24 (T3)]] - document - veilles/veille-ia-dev-2026-11-24-t3.md
+- [[Chuck Schumer]] - concept - veilles/veille-ia-fr-2026-12-21-t3.md
+- [[Florida Department of Education]] - concept - veilles/veille-ia-us-2026-12-21-t5.md
+- [[John Hickenlooper]] - concept - veilles/veille-ia-us-2026-12-21-t5.md
+- [[Timothée Chalamet]] - concept - veilles/veille-ia-fr-2026-12-21-t3.md
+- [[Veille France 2026-12-21  Régulation et politiques publiques]] - document - veilles/veille-ia-fr-2026-12-21-t3.md
+- [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - document - veilles/veille-ia-us-2026-12-21-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
 
 ## Top bridge nodes
-- [[Amazon Bedrock Trusted Access API]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-21  Impact sociétal et débat public sur l'IA]] - degree 5, connects to 2 communities
+- [[Veille France 2026-12-21  Régulation et politiques publiques]] - degree 3, connects to 1 community

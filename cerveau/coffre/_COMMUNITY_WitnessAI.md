@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # WitnessAI
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[WitnessAI]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[Pentera Apps]] - concept - veilles/veille-ia-sec-2026-12-11-t4.md
+- [[Veille Sécurité IA 2026-12-11 T4]] - document - veilles/veille-ia-sec-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 

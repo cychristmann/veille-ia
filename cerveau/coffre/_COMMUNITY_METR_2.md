@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # METR
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Maven Pet]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[NikiBot]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Nikita]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Things (App)]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Veille France 2026-12-27  Applications sectorielles de l’IA]] - document - veilles/veille-ia-fr-2026-12-27-t5.md
+- [[AI Weekly Pace-quitting]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[AI Reset to Zero 1312]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[Artificial Intelligence]] - concept - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Bloomberg China data rules]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[DoorDash]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
+- [[Phoronix Linux 7.5 AI activity]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[Superpower Daily Shanghai AI support]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[Veille États-Unis 2026-12-26  Avancées technologiques et applications]] - document - veilles/veille-ia-us-2026-12-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +23,12 @@ members: 5
 TABLE source_file, type FROM #community/METR
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_2]]
+
+## Top bridge nodes
+- [[Artificial Intelligence]] - degree 4, connects to 2 communities
+- [[DoorDash]] - degree 3, connects to 2 communities

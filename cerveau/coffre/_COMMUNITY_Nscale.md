@@ -1,28 +1,21 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Nscale
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Amazon AI Trap for Hackers]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Amazon Alexa (Shopping)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Apple Connected Glasses]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Apple Mac AI Agents]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Box]] - concept - veilles/veille-ia-fr-2026-11-17-t1.md
-- [[Cyberattaque Crédit Mutuel Arkéa]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Cécile Pierrot]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[DORA 2025 Report]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Google Project Zero]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
-- [[Instinct (AI Agent)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Olala mini]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
-- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t1.md
+- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
+- [[Fable 5.2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[MIT]] - concept - dossiers/2026-12-09-3.md
+- [[Mayo Clinic]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Nolan Koblischke]] - concept - dossiers/2026-12-09-3.md
+- [[Rubin Observatory]] - concept - dossiers/2026-12-09-3.md
+- [[Télescope TESS]] - concept - dossiers/2026-12-09-3.md
+- [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - document - veilles/veille-ia-us-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,18 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_Dell]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_AI Security_1]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Mistral AI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-17]] - degree 23, connects to 8 communities
-- [[Mubadala]] - degree 3, connects to 2 communities
-- [[Olala mini]] - degree 2, connects to 1 community
+- [[Fable 5.2]] - degree 14, connects to 9 communities
+- [[Andrew Sutherland]] - degree 2, connects to 1 community

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
-- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
-- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Boeing]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Everful]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Fujitsu]] - concept - veilles/veille-ia-dev-2026-11-25-t4.md
+- [[IONOS]] - concept - dossiers/2026-11-27-2.md
+- [[Priyanka Sharma]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Puces photoniques IA]] - concept - dossiers/2026-11-27-2.md
+- [[Q.ANT]] - concept - veilles/veille-ia-us-2026-11-27-t3.md
+- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - document - veilles/veille-ia-us-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6]]
-- 1 edge to [[_COMMUNITY_Zscaler]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 4 communities
-- [[Sakana AI]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - degree 6, connects to 2 communities
+- [[Fujitsu]] - degree 3, connects to 1 community
+- [[Puces photoniques IA]] - degree 2, connects to 1 community

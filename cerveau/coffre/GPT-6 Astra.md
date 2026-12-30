@@ -18,6 +18,7 @@ tags:
 - [[Fable 5.2]] - `conceptually_related_to` [EXTRACTED]
 - [[Lean 4]] - `references` [EXTRACTED]
 - [[Martin Cid Magazine]] - `cites` [EXTRACTED]
+- [[Mercor AI Humor Study]] - `references` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [INFERRED]
 - [[Shield]] - `references` [EXTRACTED]
 - [[Shield AI]] - `references` [EXTRACTED]

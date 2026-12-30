@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-27-t3.md"
 type: "document"
-community: "DeepSeek"
+community: "Model 7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Model_7
 ---
 
 # Veille Outils & code 2026-12-27 (T3)
@@ -18,4 +18,4 @@ tags:
 - [[Vibe]] - `references` [EXTRACTED]
 - [[WholeChip]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek
+#graphify/document #graphify/EXTRACTED #community/Model_7

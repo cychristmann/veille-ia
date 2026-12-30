@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Cisco
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
-- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
+- [[Datasette Enrichments]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[Google Cloud]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[HoloAgent-1]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[Pydantic Logfire]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
+- [[Simon Willison]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
+- [[Veille Outils & code 2026-12-17]] - document - veilles/veille-ia-dev-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Tencent WorkBuddy]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
-- [[Nasdaq 100]] - degree 6, connects to 1 community
+- [[Datasette Agent]] - degree 4, connects to 3 communities
+- [[Google Cloud]] - degree 2, connects to 1 community

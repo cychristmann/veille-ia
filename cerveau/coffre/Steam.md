@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "Axelera AI"
+community: "Steam"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Axelera_AI
+  - community/Steam
 ---
 
 # Steam
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Valve]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Axelera_AI
+#graphify/concept #graphify/EXTRACTED #community/Steam

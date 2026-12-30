@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Akko]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
-- [[Linx68]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
+- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
 
 ## Live Query (requires Dataview plugin)
 

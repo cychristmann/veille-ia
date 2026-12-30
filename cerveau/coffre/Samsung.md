@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "HomeView"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/HomeView
 ---
 
 # Samsung
@@ -23,7 +23,8 @@ tags:
 - [[Veille Chine 2026-11-15  IA industrielle et technologique]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-17]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/HomeView

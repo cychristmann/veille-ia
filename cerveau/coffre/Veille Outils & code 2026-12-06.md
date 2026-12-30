@@ -1,17 +1,17 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-06-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-06-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-07"
+community: "Veille Outils & code 2026-12-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07
+  - community/Veille_Outils__code_2026-12-26__Autres_articles
 ---
 
 # Veille Outils & code 2026-12-06
 
 ## Connections
-- [[AWS]] - `references` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[Ash]] - `references` [EXTRACTED]
 - [[Chronos-3]] - `references` [EXTRACTED]
 - [[Crashtral]] - `references` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[Qwen4-35B-A3B]] - `references` [EXTRACTED]
 - [[Xing4.1-Preview]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-26__Autres_articles

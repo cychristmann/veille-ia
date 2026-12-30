@@ -3108,7 +3108,7 @@
    "id": "2026-12-27-1",
    "date": "2026-12-27",
    "echeance": "2026-12-30",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Agents IA",
    "sections": [
     "dev"
@@ -3124,13 +3124,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 7,
+   "resolu_le": "2026-12-30"
   },
   {
    "id": "2026-12-27-2",
    "date": "2026-12-27",
    "echeance": "2026-12-30",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "GPT",
    "sections": [
     "fr",
@@ -3150,13 +3152,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2026-12-30"
   },
   {
    "id": "2026-12-27-3",
    "date": "2026-12-27",
    "echeance": "2026-12-30",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Trump",
    "sections": [
     "fr",
@@ -3176,7 +3180,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 17,
+   "resolu_le": "2026-12-30"
   },
   {
    "id": "2026-12-28-1",
@@ -3324,6 +3330,80 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.59,
    "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-30-1",
+   "date": "2026-12-30",
+   "echeance": "2027-01-02",
+   "statut": "en_cours",
+   "entite": "Chine",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 17,
+   "horizon": 3,
+   "probabilite": 0.69,
+   "enonce": "Chine : au plus 17 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Chine montre un pic d'articles ces deux derniers jours (16 puis 6), mais la tendance baisse après la conférence sur la régulation IA prévue la semaine prochaine, ce qui rend probable que le total sur 3 jours reste sous la limite supérieure de 17.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.78,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-30-2",
+   "date": "2026-12-30",
+   "echeance": "2027-01-02",
+   "statut": "en_cours",
+   "entite": "Codex",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 11,
+   "horizon": 3,
+   "probabilite": 0.65,
+   "enonce": "Codex : au plus 11 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "Codex bénéficie d'une annonce de mise à jour majeure d'OpenAI prévue vendredi, ce qui devrait augmenter le nombre d'articles dans les outils & code et dépasser le plafond de 11, rendant le pari « au plus 11 » moins probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-30-3",
+   "date": "2026-12-30",
+   "echeance": "2027-01-02",
+   "statut": "en_cours",
+   "entite": "GPT",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 8,
+   "horizon": 3,
+   "probabilite": 0.63,
+   "enonce": "GPT : au moins 8 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "GPT a connu un regain d'intérêt après la sortie d'une nouvelle version de l'API, mais les volumes récents restent modestes (5‑6 articles par jour) et aucune annonce majeure n'est prévue, ce qui rend plausible d'atteindre au moins 8 articles sur l'ensemble des sections dans les trois prochains jours.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
    "methode": "melange"
   }
  ]

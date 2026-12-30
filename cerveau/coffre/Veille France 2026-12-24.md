@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-24-t1.md"
 type: "document"
-community: "Veille France 2026-12-24"
+community: "Noetra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-24
+  - community/Noetra
 ---
 
 # Veille France 2026-12-24
@@ -23,4 +23,4 @@ tags:
 - [[SK Hynix]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-24
+#graphify/document #graphify/EXTRACTED #community/Noetra

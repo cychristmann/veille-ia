@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t2.md"
 type: "concept"
-community: "SambaNova SN50"
+community: "Verda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SambaNova_SN50
+  - community/Verda
 ---
 
 # Telegent
 
-#graphify/concept #graphify/EXTRACTED #community/SambaNova_SN50
+#graphify/concept #graphify/EXTRACTED #community/Verda

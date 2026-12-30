@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
+community: "UK ICO"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+  - community/UK_ICO
 ---
 
 # Veille États-Unis 2026-11-10 : Régulation, sécurité et éthique
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
+#graphify/document #graphify/EXTRACTED #community/UK_ICO

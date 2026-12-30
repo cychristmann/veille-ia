@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "DERM"
+community: "Oaktree"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DERM
+  - community/Oaktree
 ---
 
 # Oaktree
 
-#graphify/concept #graphify/EXTRACTED #community/DERM
+#graphify/concept #graphify/EXTRACTED #community/Oaktree

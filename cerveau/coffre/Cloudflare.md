@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-04-t2.md"
 type: "concept"
-community: "Cloudflare"
+community: "Veille France 2026-12-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cloudflare
+  - community/Veille_France_2026-12-26
 ---
 
 # Cloudflare
@@ -19,4 +19,4 @@ tags:
 - [[Veille États-Unis 2026-12-09  Investissements et marchés]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cloudflare
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-26

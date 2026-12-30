@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
 type: "concept"
-community: "China"
+community: "Veille Chine 2026-12-10 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/China
+  - community/Veille_Chine_2026-12-10__Autres_articles
 ---
 
 # NPR
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/China
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles

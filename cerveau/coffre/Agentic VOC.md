@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "Retail VR"
+community: "I-TRACING"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Retail_VR
+  - community/I-TRACING
 ---
 
 # Agentic VOC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[I-TRACING]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Retail_VR
+#graphify/concept #graphify/EXTRACTED #community/I-TRACING

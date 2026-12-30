@@ -1,21 +1,28 @@
 ---
 type: community
-members: 8
+members: 15
 ---
 
 # Cursor
 
-**Members:** 8 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Courrier international]] - concept - feuilletons/f-0058.md
-- [[Kimi Flash]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Kimi for Science Research Program]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Moonshot AI]] - concept - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Politique Matin]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
-- [[Veille Chine 2026-11-27  Culture, médias et divertissement]] - document - veilles/veille-ia-cn-2026-11-27-t8.md
-- [[Veille France 2026-12-22  Régulation et fiscalité]] - document - veilles/veille-ia-fr-2026-12-22-t1.md
-- [[gbv-dillenburg.de]] - concept - veilles/veille-ia-fr-2026-12-22-t1.md
+- [[Claude Opus 4.7]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
+- [[Clubic]] - document - feuilletons/f-0058.md
+- [[Cornell Weill Medical College]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
+- [[GPT-5.5]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
+- [[Gemini 3.1]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
+- [[Gizmodo]] - document - feuilletons/f-0035.md
+- [[Haier Consumer Finance]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
+- [[Harvard Medical School]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
+- [[Mac4Ever]] - document - feuilletons/f-0035.md
+- [[MacGeneration]] - document - feuilletons/f-0035.md
+- [[Nacionale]] - document - feuilletons/f-0035.md
+- [[Science (Journal)]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
+- [[Veille Chine 2026-12-28]] - document - veilles/veille-ia-cn-2026-12-28-t4.md
+- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_IA agentique]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Autres articles]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Moonshot AI]] - degree 10, connects to 6 communities
-- [[Veille France 2026-12-22  Régulation et fiscalité]] - degree 5, connects to 1 community
-- [[Courrier international]] - degree 2, connects to 1 community
+- [[Science (Journal)]] - degree 7, connects to 3 communities
+- [[Clubic]] - degree 4, connects to 2 communities
+- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
+- [[Gizmodo]] - degree 2, connects to 1 community

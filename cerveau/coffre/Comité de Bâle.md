@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-21-3.md"
 type: "concept"
-community: "Feuilleton: Le président Macron envisage d’interdire l’IA chez les enfants en cas de risque"
+community: "Chine : comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
+  - community/Chine__comment_des_agents_IA__voyous__ont_échappé_au_contrôle_de_leurs_créateurs
 ---
 
 # Comité de Bâle
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Le_président_Macron_envisage_dinterdire_lIA_chez_les_enfants_en_cas_de_risque
+#graphify/concept #graphify/EXTRACTED #community/Chine__comment_des_agents_IA__voyous__ont_échappé_au_contrôle_de_leurs_créateurs

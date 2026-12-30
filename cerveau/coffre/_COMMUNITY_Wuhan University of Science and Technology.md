@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-24]] - document - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[Amazon Australia]] - code - veilles/veille-ia-us-2026-12-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

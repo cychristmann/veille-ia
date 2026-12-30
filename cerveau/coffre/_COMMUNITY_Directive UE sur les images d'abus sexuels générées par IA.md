@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Directive UE sur les images d'abus sexuels générées par IA
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CWG]] - code - veilles/veille-ia-us-2026-12-28-t6.md
-- [[Model parameters]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
-- [[The Southern AI Business Summit]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
-- [[Veille États-Unis 2026-12-28  Autres articles]] - document - veilles/veille-ia-us-2026-12-28-t6.md
+- [[Groupe de travail IA Maison Blanche]] - concept - veilles/veille-ia-fr-2026-12-29-t4.md
+- [[Projet de loi IA Chine]] - concept - veilles/veille-ia-fr-2026-12-29-t4.md
+- [[Veille France 2026-12-29  Régulation, législation et gouvernance IA]] - document - veilles/veille-ia-fr-2026-12-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

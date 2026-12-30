@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-18-t4.md"
 type: "document"
-community: "What Brandon Thinks"
+community: "Veille États-Unis 2026-11-12 : IA dans l'éducation et la société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/What_Brandon_Thinks
+  - community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société
 ---
 
 # Veille France 2026-12-18
 
-#graphify/document #graphify/EXTRACTED #community/What_Brandon_Thinks
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société

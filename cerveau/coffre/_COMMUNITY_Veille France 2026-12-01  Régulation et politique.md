@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Veille France 2026-12-01 : Régulation et politique
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Cortex]] - concept - feuilletons/f-0013.md
-- [[Feuilleton 0042]] - document - feuilletons/f-0042.md
-- [[Palo Alto Networks]] - concept - veilles/veille-ia-sec-2026-12-25-t1.md
-- [[Snowflake]] - concept - feuilletons/f-0013.md
-- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Terra Security]] - concept - veilles/veille-ia-sec-2026-12-25-t1.md
-- [[Veille Sécurité IA 2026-12-25 (T1)]] - document - veilles/veille-ia-sec-2026-12-25-t1.md
-- [[Veille Sécurité IA 2026-12-26]] - document - veilles/veille-ia-sec-2026-12-26-t1.md
-- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
+- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
+- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
+- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
+- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
+- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
+- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
+- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_Shirudo]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-23]]
-- 1 edge to [[_COMMUNITY_Cisco_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 
 ## Top bridge nodes
-- [[Palo Alto Networks]] - degree 8, connects to 2 communities
-- [[Snowflake]] - degree 4, connects to 2 communities
-- [[Cortex]] - degree 5, connects to 1 community
-- [[Feuilleton 0042]] - degree 2, connects to 1 community
+- [[Boom de l'intelligence artificielle]] - degree 3, connects to 1 community

@@ -13,8 +13,8 @@ tags:
 ## Connections
 - [[A2UI]] - `references` [EXTRACTED]
 - [[AI Context Flow]] - `references` [EXTRACTED]
-- [[AWS]] - `references` [EXTRACTED]
 - [[Agents Office]] - `references` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[Chronos-3]] - `references` [EXTRACTED]
 - [[Claude Code]] - `references` [EXTRACTED]
 - [[Claude Sonnet]] - `references` [EXTRACTED]

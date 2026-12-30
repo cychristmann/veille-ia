@@ -1,27 +1,23 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Veille France 2026-12-14
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI46]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[ByteDance]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[CNTXT]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[Capgemini]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[JIEC]] - concept - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[RayNeo]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille France 2026-12-14]] - document - veilles/veille-ia-fr-2026-12-14-t6.md
-- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[梁汝波]] - concept - veilles/veille-ia-cn-2026-12-09-t6.md
-- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Goke Microelectronics (国科微)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[ModelScope (魔搭社区)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[Veille Chine 2026-12-12]] - document - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[Yuanguang Software]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[作家马伯庸：不担心AI侵占写作领域]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[快手 Vision 设计 Agent 的多智能体与人机协同实践]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[篆刻笔墨遇上 AI 动画，虹口校园美育成果登陆中华艺术宫]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[马斯克抛出1000倍预言：AI智能体疯狂吞Token 人类只算零头]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Fable 5.2_1]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-14]] - degree 8, connects to 3 communities
-- [[ByteDance]] - degree 6, connects to 2 communities
-- [[RayNeo]] - degree 3, connects to 2 communities
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - degree 7, connects to 1 community
-- [[JD.com]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-12]] - degree 13, connects to 4 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-05"
+community: "Dossier : Effondrement du boom IA et crise des data-centers"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
 ---
 
 # AI and Workplace Loneliness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers

@@ -1,17 +1,17 @@
 ---
 source_file: "dossiers/2026-12-03-1.md"
 type: "concept"
-community: "NIST"
+community: "NSA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NIST
+  - community/NSA
 ---
 
 # ML-KEM-1024
 
 ## Connections
 - [[Claude]] - `references` [EXTRACTED]
-- [[NSA (National Security Agency)]] - `references` [EXTRACTED]
+- [[NSA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NIST
+#graphify/concept #graphify/EXTRACTED #community/NSA

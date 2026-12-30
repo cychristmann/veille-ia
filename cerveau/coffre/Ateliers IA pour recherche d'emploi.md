@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-28-t3.md"
 type: "concept"
-community: "London Stock Exchange Group"
+community: "Veille France 2026-12-28 : Applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/London_Stock_Exchange_Group
+  - community/Veille_France_2026-12-28__Applications_sectorielles
 ---
 
 # Ateliers IA pour recherche d'emploi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-28  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/London_Stock_Exchange_Group
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-28__Applications_sectorielles

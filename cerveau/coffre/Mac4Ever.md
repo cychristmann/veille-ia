@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0035.md"
 type: "document"
-community: "Veille Outils & code 2026-12-04"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04
+  - community/Cursor
 ---
 
 # Mac4Ever
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/Cursor

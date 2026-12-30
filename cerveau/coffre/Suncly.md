@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-23 : Applications et usages sectoriels"
+community: "Veille Outils & code 2026-12-14 : SaaS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-23__Applications_et_usages_sectoriels
+  - community/Veille_Outils__code_2026-12-14__SaaS
 ---
 
 # Suncly
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-23__Applications_et_usages_sectoriels
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__SaaS

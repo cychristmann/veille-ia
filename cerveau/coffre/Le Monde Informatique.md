@@ -1,18 +1,17 @@
 ---
-source_file: "feuilletons/f-0058.md"
-type: "concept"
-community: "Claude Ship"
+source_file: "feuilletons/f-0030.md"
+type: "document"
+community: "Lenovo"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Lenovo
 ---
 
 # Le Monde Informatique
 
 ## Connections
 - [[ARTEX]] - `cites` [EXTRACTED]
-- [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 - [[IBM]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Ship
+#graphify/document #graphify/EXTRACTED #community/Lenovo

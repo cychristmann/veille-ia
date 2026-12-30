@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Culture Numérique]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
-- [[Tongji University (同济大学)]] - concept - veilles/veille-ia-cn-2026-11-24-t5.md
-- [[Veille Chine 2026-11-24  Recherche académique et collaborations]] - document - veilles/veille-ia-cn-2026-11-24-t5.md
+- [[Abstract Agentic Detection and Response]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Astro AI]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Veille Sécurité IA 2026-12-23 (T2)]] - document - veilles/veille-ia-sec-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

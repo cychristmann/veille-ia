@@ -25,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
 
 ## Top bridge nodes

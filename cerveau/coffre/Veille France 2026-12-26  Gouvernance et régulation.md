@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t1.md"
 type: "document"
-community: "Sam Altman"
+community: "Donald Trump"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Donald_Trump
 ---
 
 # Veille France 2026-12-26 : Gouvernance et régulation
@@ -16,4 +16,4 @@ tags:
 - [[Roi Charles III]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/Donald_Trump

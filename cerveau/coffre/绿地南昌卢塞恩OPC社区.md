@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
 type: "concept"
-community: "Veille France 2026-12-14"
+community: "GPT-6 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-14
+  - community/GPT-6_Astra
 ---
 
 # 绿地南昌卢塞恩OPC社区
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-14
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

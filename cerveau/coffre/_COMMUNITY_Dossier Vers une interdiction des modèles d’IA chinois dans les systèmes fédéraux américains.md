@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
-- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
+- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
+- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
+- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
+- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 2 communities
+- [[John Moolenaar]] - degree 2, connects to 1 community

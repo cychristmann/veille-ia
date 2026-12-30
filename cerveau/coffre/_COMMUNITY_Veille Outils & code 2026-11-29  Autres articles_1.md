@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Outils & code 2026-11-29 : Autres articles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI Literacy]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Akko]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
+- [[Linx68]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
 
 ## Live Query (requires Dataview plugin)
 

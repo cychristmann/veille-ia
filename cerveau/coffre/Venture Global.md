@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t7.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Veille Chine 2026-12-20 : Développements industriels et économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques
 ---
 
 # Venture Global
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-10  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques

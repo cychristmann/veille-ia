@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
 type: "document"
-community: "IBM"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Lenovo
 ---
 
 # Veille États-Unis 2026-11-17 : Marchés et finance
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Torus]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IBM
+#graphify/document #graphify/EXTRACTED #community/Lenovo

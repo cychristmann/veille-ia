@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[星之低语]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
-- [[米哈游]] - concept - veilles/veille-ia-cn-2026-12-17-t3.md
+- [[Department of Energy (DOE)]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
+- [[University at Buffalo]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

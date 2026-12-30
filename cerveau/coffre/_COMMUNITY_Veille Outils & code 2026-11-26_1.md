@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Veille Outils & code 2026-11-26
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Meta AI]] - concept - veilles/veille-ia-us-2026-12-26-t3.md
-- [[Meta 版权诉讼案法庭文件解封]] - concept - veilles/veille-ia-cn-2026-12-27-t2.md
-- [[Veille Chine 2026-12-27  Sécurité et menaces IA]] - document - veilles/veille-ia-cn-2026-12-27-t2.md
-- [[勒索病毒与AI攻击叠加]] - concept - veilles/veille-ia-cn-2026-12-27-t2.md
-- [[国内首起，50多家金融机构的结算账户遭AI攻击｜合规周报]] - concept - veilles/veille-ia-cn-2026-12-27-t2.md
-- [[曝黑客借 AI 攻击国内支付机构结算账户]] - concept - veilles/veille-ia-cn-2026-12-27-t2.md
-- [[美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 攻击]] - concept - veilles/veille-ia-cn-2026-12-27-t2.md
+- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
+- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Bedrock AgentCore]] - code - feuilletons/f-0076.md
+- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
+- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
+- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Model Context Protocol (MCP) Gateway]] - concept - veilles/veille-ia-dev-2026-12-30-t2.md
+- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
+- [[SailPoint]] - code - feuilletons/f-0076.md
+- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
+- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
+- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-08  Innovation technologique et standards]]
+- 1 edge to [[_COMMUNITY_Martel]]
+- 1 edge to [[_COMMUNITY_Skydive]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Antigravity_1]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
 
 ## Top bridge nodes
-- [[Meta AI]] - degree 3, connects to 2 communities
-- [[美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 攻击]] - degree 2, connects to 1 community
+- [[Bedrock AgentCore]] - degree 20, connects to 9 communities

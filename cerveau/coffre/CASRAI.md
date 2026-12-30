@@ -19,5 +19,6 @@ tags:
 - [[Veille États-Unis 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  Régulation, litiges et gouvernance]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - `cites` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/CASRAI

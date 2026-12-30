@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "AMD"
+community: "Azure HorizonDB"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Azure_HorizonDB
 ---
 
 # Cyberattaque : les sites de l'Assurance chômage piratés dans 17 États américains
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Escalade des cyberattaques assistées par IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/Azure_HorizonDB

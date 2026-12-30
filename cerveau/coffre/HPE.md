@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t3.md"
 type: "concept"
-community: "WSJ"
+community: "HPE"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/HPE
 ---
 
 # HPE
 
-#graphify/concept #graphify/EXTRACTED #community/WSJ
+#graphify/concept #graphify/EXTRACTED #community/HPE

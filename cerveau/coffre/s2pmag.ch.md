@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-22-2.md"
 type: "concept"
-community: "GMKtec Evo-X2"
+community: "Feuilleton: Amazon acquiert la startup IA Decart"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GMKtec_Evo-X2
+  - community/Feuilleton_Amazon_acquiert_la_startup_IA_Decart
 ---
 
 # s2pmag.ch
 
-#graphify/concept #graphify/EXTRACTED #community/GMKtec_Evo-X2
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Amazon_acquiert_la_startup_IA_Decart

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-05-t7.md"
 type: "concept"
-community: "Deep Insight"
+community: "Veille Outils & code 2026-12-05 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deep_Insight
+  - community/Veille_Outils__code_2026-12-05__Autres_articles
 ---
 
 # OpenAI dot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Deep_Insight
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05__Autres_articles

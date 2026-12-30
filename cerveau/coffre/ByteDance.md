@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Veille France 2026-12-14"
+community: "ByteDance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-14
+  - community/ByteDance
 ---
 
 # ByteDance
@@ -14,8 +14,10 @@ tags:
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[RayNeo]] - `references` [EXTRACTED]
+- [[UI-TARS]] - `shares_data_with` [INFERRED]
 - [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-14]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2026-12-30  Exploitation de failles IA]] - `references` [EXTRACTED]
 - [[梁汝波]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-14
+#graphify/concept #graphify/EXTRACTED #community/ByteDance

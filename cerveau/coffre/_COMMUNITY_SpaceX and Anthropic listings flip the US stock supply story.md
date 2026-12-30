@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # SpaceX and Anthropic listings flip the US stock supply story
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
-- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
-- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
+- [[ALC01]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[启元 (Qiyuan)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[西湖大学 (Westlake University)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[阿里巴巴达摩院 (Alibaba DAMO Academy)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

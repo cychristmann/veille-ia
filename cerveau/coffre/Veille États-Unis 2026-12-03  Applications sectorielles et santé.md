@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t4.md"
 type: "document"
-community: "Veille France 2026-12-01 : Impact sociétal et culturel"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+  - community/Veille_Chine_2026-12-15
 ---
 
 # Veille États-Unis 2026-12-03 : Applications sectorielles et santé
@@ -14,4 +14,4 @@ tags:
 - [[ERIS2]] - `references` [EXTRACTED]
 - [[Novo Nordisk Autonomous AI Lab]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

@@ -1,25 +1,37 @@
 ---
 type: community
-members: 12
+members: 24
 ---
 
 # Gemini 4 Hydrogen
 
-**Members:** 12 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Anthropic Claude Controversy]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Azure AI Gateway Reaches General Availability]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Cisco Systems]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[DXC Technology]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Dan Ives]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Delta Electronics]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Federal Filings]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[OpenAI and Apple Lawsuit]] - concept - veilles/veille-ia-us-2026-11-28-t5.md
-- [[Opera]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Qumulo]] - concept - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Veille États-Unis 2026-11-28]] - document - veilles/veille-ia-us-2026-11-28-t4.md
-- [[Who knew Israel's AI revolution made me realize I am a content creator, too - opinion]] - document - veilles/veille-ia-us-2026-11-28-t6.md
+- [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Agent Skills]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[AgentRun]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[CopilotKit]] - concept - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Gemini 4 Hydrogen]] - concept - feuilletons/f-0010.md
+- [[Google Antigravity Orchestrator]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Google Maps]] - concept - feuilletons/f-0010.md
+- [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[OpenBot]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
+- [[RAG Retrieval Lost 40 Points When Distracting Passages Grew to 2.68M]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
+- [[Veille Outils & code 2026-11-13]] - document - veilles/veille-ia-dev-2026-11-13-t1.md
+- [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[Viirtue MCP]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[Zendesk Outcome AI Platform]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
+- [[llm-gemini]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
+- [[os.neu]] - concept - veilles/veille-ia-dev-2026-11-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +41,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 4 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Antigravity_1]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-18 (t6)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[OpenAI and Apple Lawsuit]] - degree 3, connects to 2 communities
-- [[Veille États-Unis 2026-11-28]] - degree 10, connects to 1 community
-- [[Dan Ives]] - degree 2, connects to 1 community
-- [[Anthropic Claude Controversy]] - degree 2, connects to 1 community
-- [[Azure AI Gateway Reaches General Availability]] - degree 2, connects to 1 community
+- [[Gemini 4 Hydrogen]] - degree 16, connects to 8 communities
+- [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
+- [[Veille Outils & code 2026-11-12]] - degree 13, connects to 2 communities
+- [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities
+- [[Agent Skills]] - degree 4, connects to 2 communities

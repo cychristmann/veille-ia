@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # ANSSI
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Convention sur certaines armes classiques]] - concept - dossiers/2026-11-25-1.md
-- [[Président Trump]] - concept - dossiers/2026-11-25-1.md
-- [[Russie]] - concept - dossiers/2026-11-25-1.md
-- [[États-Unis]] - concept - feuilletons/f-0025.md
+- [[Bank of America]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Brian Moynihan]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - document - veilles/veille-ia-us-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/ANSSI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[États-Unis]] - degree 3, connects to 1 community

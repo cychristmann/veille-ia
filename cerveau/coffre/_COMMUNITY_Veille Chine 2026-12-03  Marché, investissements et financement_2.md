@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[CAIRN]] - concept - dossiers/2026-12-27-1.md
+- [[SambaNova SN50]] - code - veilles/veille-ia-dev-2026-12-22-t7.md
 
 ## Live Query (requires Dataview plugin)
 

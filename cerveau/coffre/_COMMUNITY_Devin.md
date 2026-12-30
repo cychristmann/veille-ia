@@ -1,21 +1,17 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Devin
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Alpheva AI]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[Extended Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[LLM Training]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - document - veilles/veille-ia-us-2026-12-13-t5.md
+- [[BAIC]] - code - veilles/veille-ia-us-2026-12-29-t2.md
+- [[DeepRoute.ai]] - code - veilles/veille-ia-us-2026-12-29-t2.md
+- [[Veille États-Unis 2026-12-29  Financement et investissements]] - document - veilles/veille-ia-us-2026-12-29-t2.md
+- [[VinFast]] - code - veilles/veille-ia-us-2026-12-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
+- 1 edge to [[_COMMUNITY_Gemma 4]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - degree 4, connects to 1 community
-- [[Extended Riemann Hypothesis]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-29  Financement et investissements]] - degree 5, connects to 4 communities

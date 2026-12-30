@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Veille Chine 2026-11-27
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
 - [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
@@ -16,6 +16,7 @@ members: 9
 - [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
 - [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
 - [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Veille Chine 2026-12-29  Modèles, recherche et performances IA]] - document - veilles/veille-ia-cn-2026-12-29-t5.md
 - [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
@@ -27,8 +28,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
-- [[iFlytek (科大讯飞)]] - degree 2, connects to 1 community
+- [[iFlytek (科大讯飞)]] - degree 3, connects to 1 community

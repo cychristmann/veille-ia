@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Global TIPS]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[Korea Internet & Security Agency (KISA)]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[Naru Security]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[Veille Sécurité IA 2026-12-21  Initiatives et soutiens institutionnels]] - document - veilles/veille-ia-sec-2026-12-21-t3.md
-- [[icetana]] - concept - veilles/veille-ia-sec-2026-12-21-t3.md
+- [[Maven Pet]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
+- [[NikiBot]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
+- [[Nikita]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
+- [[Things (App)]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
+- [[Veille France 2026-12-27  Applications sectorielles de l’IA]] - document - veilles/veille-ia-fr-2026-12-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 

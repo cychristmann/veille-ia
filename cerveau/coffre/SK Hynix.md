@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t4.md"
 type: "concept"
-community: "Huawei"
+community: "Noetra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Noetra
 ---
 
 # SK Hynix
@@ -23,4 +23,4 @@ tags:
 - [[Veille États-Unis 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-25  Adoption industrielle et économique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Noetra

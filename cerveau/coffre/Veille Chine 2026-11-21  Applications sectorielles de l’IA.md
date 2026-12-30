@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-21-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05"
+community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
 ---
 
 # Veille Chine 2026-11-21 : Applications sectorielles de l’IA
@@ -17,4 +17,4 @@ tags:
 - [[程子芮：AI推动金融科技从数字化到数智化]] - `references` [EXTRACTED]
 - [[香港人工智能与生命科学伦理研究院]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques

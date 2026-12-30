@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Florida Legislature]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korea Financial Supervisory Service (FSS)]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[South Korean Ministry of Education]] - concept - veilles/veille-ia-us-2026-11-22-t2.md
-- [[Veille États-Unis 2026-11-22  Régulation, politique et éthique]] - document - veilles/veille-ia-us-2026-11-22-t2.md
+- [[CISO AI Governance]] - concept - veilles/veille-ia-sec-2026-12-28-t2.md
+- [[Gemini Encryption Restriction]] - concept - veilles/veille-ia-sec-2026-12-28-t2.md
+- [[Mistral AI Vibe Sandbox Breach]] - concept - veilles/veille-ia-sec-2026-12-28-t2.md
+- [[Veille Sécurité IA 2026-12-28  Menaces et attaques contre l'IA]] - document - veilles/veille-ia-sec-2026-12-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

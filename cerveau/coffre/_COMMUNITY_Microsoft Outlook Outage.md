@@ -20,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
 - [[Microsoft Outlook Outage]] - degree 2, connects to 1 community

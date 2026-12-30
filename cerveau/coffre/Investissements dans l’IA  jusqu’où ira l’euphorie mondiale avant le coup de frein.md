@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-15-2.md"
 type: "document"
-community: "Dossier : Effondrement du boom IA et crise des data-centers"
+community: "Veille France 2026-12-01 : Régulation et politique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+  - community/Veille_France_2026-12-01__Régulation_et_politique
 ---
 
 # Investissements dans l’IA : jusqu’où ira l’euphorie mondiale avant le coup de frein ?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Effondrement du boom IA et crise des data-centers]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique

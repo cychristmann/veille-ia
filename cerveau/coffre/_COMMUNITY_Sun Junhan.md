@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agent Effectiveness]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[DX]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Retail VR]] - concept - veilles/veille-ia-fr-2026-11-13-t5.md
+- [[Veille France 2026-11-13  Autres articles]] - document - veilles/veille-ia-fr-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 

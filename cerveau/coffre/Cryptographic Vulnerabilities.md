@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "FBI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/FBI
 ---
 
 # Cryptographic Vulnerabilities
@@ -15,4 +15,4 @@ tags:
 - [[FBI]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/FBI

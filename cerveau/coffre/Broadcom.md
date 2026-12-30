@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-17-2.md"
-type: "concept"
-community: "SpaceX"
+source_file: "feuilletons/f-0003.md"
+type: "code"
+community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
 ---
 
 # Broadcom
@@ -16,6 +16,7 @@ tags:
 - [[Anthropic]] - `shares_data_with` [EXTRACTED]
 - [[David Tepper]] - `references` [EXTRACTED]
 - [[Feuilleton SpaceX développe sa propre puce d'IA avec Broadcom]] - `references` [EXTRACTED]
+- [[Oracle]] - `references` [EXTRACTED]
 - [[SpaceX]] - `shares_data_with` [EXTRACTED]
 - [[Veille Chine 2026-12-16  Adoption en entreprise et dynamique du marché]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Autres articles]] - `references` [EXTRACTED]
@@ -23,4 +24,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale

@@ -14,5 +14,6 @@ tags:
 - [[Claude Fable]] - `conceptually_related_to` [EXTRACTED]
 - [[GLM-5.3]] - `conceptually_related_to` [EXTRACTED]
 - [[Kimi]] - `conceptually_related_to` [EXTRACTED]
+- [[Veille France 2026-12-29  IA et cybersécurité  menaces]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

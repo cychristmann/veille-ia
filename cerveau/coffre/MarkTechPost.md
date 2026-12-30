@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "AI Bill of Rights"
+community: "DERM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Bill_of_Rights
+  - community/DERM
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights
+#graphify/concept #graphify/EXTRACTED #community/DERM

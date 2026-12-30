@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t3.md"
 type: "concept"
-community: "Veille France 2026-12-19 : Autres articles"
+community: "Morningstar"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-19__Autres_articles
+  - community/Morningstar
 ---
 
 # Citrini
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-19__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Morningstar

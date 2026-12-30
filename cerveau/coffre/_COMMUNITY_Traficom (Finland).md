@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Traficom (Finland)
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Buncha.ai]] - code - veilles/veille-ia-us-2026-12-27-t4.md
-- [[boristsr]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[La Corée du Sud va durcir les sanctions pour triche aux examens avec des lunettes connectées]] - document - dossiers/2026-11-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

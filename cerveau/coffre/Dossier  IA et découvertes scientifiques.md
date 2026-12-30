@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-09-3.md"
 type: "document"
-community: "Veille France 2026-11-18"
+community: "User Access Reviews"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/User_Access_Reviews
 ---
 
 # Dossier : IA et découvertes scientifiques
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/document #graphify/EXTRACTED #community/User_Access_Reviews

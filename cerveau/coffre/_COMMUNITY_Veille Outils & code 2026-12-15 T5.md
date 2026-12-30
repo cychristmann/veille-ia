@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Veille Outils & code 2026-12-15 T5
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[BigQuery Data Agents]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Claude Widgets]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Diffusers.js]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Google Computer Use]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Google Flow Music]] - concept - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Kling 4.5]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Lyria 4]] - concept - veilles/veille-ia-fr-2026-12-15-t4.md
-- [[Manhattan]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Mochi 2]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - document - veilles/veille-ia-dev-2026-12-15-t3.md
-- [[Veille Outils & code 2026-12-15 T5]] - document - veilles/veille-ia-dev-2026-12-15-t5.md
-- [[WeftCut]] - code - veilles/veille-ia-dev-2026-12-15-t5.md
+- [[AI Ethics in Education]] - concept - veilles/veille-ia-us-2026-11-15-t1.md
+- [[Choi Kyo-jin]] - concept - dossiers/2026-11-22-2.md
+- [[Han Won-seok]] - concept - dossiers/2026-11-22-2.md
+- [[Lee Jae-myung]] - concept - dossiers/2026-11-22-2.md
+- [[Ministry of Education]] - concept - dossiers/2026-11-22-2.md
+- [[Suneung Exam]] - concept - dossiers/2026-11-22-2.md
+- [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - document - veilles/veille-ia-us-2026-11-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Claude]]
 
 ## Top bridge nodes
-- [[Lyria 4]] - degree 4, connects to 2 communities
-- [[WeftCut]] - degree 3, connects to 2 communities
-- [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - degree 5, connects to 1 community
-- [[Mochi 2]] - degree 2, connects to 1 community
+- [[Han Won-seok]] - degree 3, connects to 1 community

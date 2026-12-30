@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "VLA"
+community: "Veille Sécurité IA 2026-12-20 : Vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/VLA
+  - community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
 ---
 
 # VLA
@@ -18,4 +18,4 @@ tags:
 - [[Xpeng]] - `references` [EXTRACTED]
 - [[何小鹏]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/VLA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités

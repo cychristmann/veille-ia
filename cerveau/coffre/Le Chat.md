@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-28-t1.md"
 type: "concept"
-community: "DeepSeek"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Cursor
 ---
 
 # Le Chat
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Vibe]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Cursor

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t1.md"
 type: "concept"
-community: "Loi américaine KYC sur l'IA open source"
+community: "Ming-Chi Kuo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Loi_américaine_KYC_sur_lIA_open_source
+  - community/Ming-Chi_Kuo
 ---
 
 # Daxly
 
-#graphify/concept #graphify/EXTRACTED #community/Loi_américaine_KYC_sur_lIA_open_source
+#graphify/concept #graphify/EXTRACTED #community/Ming-Chi_Kuo

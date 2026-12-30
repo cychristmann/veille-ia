@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-11-24-1.md"
+source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
 type: "concept"
-community: "NSA (National Security Agency)"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NSA_National_Security_Agency
+  - community/US_Legislation_on_AI
 ---
 
 # France
@@ -15,4 +15,4 @@ tags:
 - [[SALA (Systèmes d'armes létales autonomes)]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NSA_National_Security_Agency
+#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI

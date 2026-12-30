@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
-- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
-- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
-- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SCMP Tech_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
-- [[AI Short Dramas]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 2 communities

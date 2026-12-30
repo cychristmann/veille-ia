@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-17"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-17
+  - community/Jensen_Huang
 ---
 
 # Veille Chine 2026-11-17
@@ -23,4 +23,4 @@ tags:
 - [[SAP]] - `references` [EXTRACTED]
 - [[苹果手机 AI 功能]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-17
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

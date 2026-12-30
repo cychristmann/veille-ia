@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t6.md"
 type: "code"
-community: "Claude Code"
+community: "Codex"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Codex
 ---
 
 # NotebookLM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/code #graphify/EXTRACTED #community/Codex

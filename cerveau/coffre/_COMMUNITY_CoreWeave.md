@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[AI Agents]] - code - feuilletons/f-0009.md
-- [[Agent Substrate]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
-- [[Breakout]] - concept - feuilletons/f-0086.md
-- [[Coinbase]] - concept - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Cyber-attacks]] - concept - feuilletons/f-0086.md
-- [[Frogger]] - concept - feuilletons/f-0086.md
-- [[Kia]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
-- [[Lovesac]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[Milliman]] - concept - veilles/veille-ia-us-2026-12-07-t4.md
-- [[Ory]] - concept - veilles/veille-ia-dev-2026-12-21-t5.md
-- [[Pong]] - concept - feuilletons/f-0086.md
-- [[Public]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[Veille Outils & code 2026-12-18  Sécurité et menaces de l'IA]] - document - veilles/veille-ia-dev-2026-12-18-t3.md
-- [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - document - veilles/veille-ia-dev-2026-12-18-t4.md
-- [[Veille Sécurité IA 2026-12-28]] - document - veilles/veille-ia-sec-2026-12-28-t1.md
-- [[Veille États-Unis 2026-11-12  Applications industrielles et commerciales de l'IA]] - document - veilles/veille-ia-us-2026-11-12-t6.md
-- [[Veille États-Unis 2026-11-12  Régulation, politiques et protestations liées à l'IA]] - document - veilles/veille-ia-us-2026-11-12-t2.md
-- [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - document - veilles/veille-ia-us-2026-11-14-t5.md
-- [[Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]] - document - veilles/veille-ia-us-2026-12-07-t4.md
-- [[gVisor]] - concept - veilles/veille-ia-dev-2026-11-22-t5.md
+- [[Aoshikang]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Arista Networks]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Brian Armstrong]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[CoreWeave]] - concept - veilles/veille-ia-fr-2026-12-09-t4.md
+- [[DDR5 1-gamma]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Databricks]] - concept - veilles/veille-ia-us-2026-11-14-t3.md
+- [[David Tepper]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
+- [[Feuilleton Fractile atteint 7 Mds $ après tour de financement]] - document - feuilletons/f-0011.md
+- [[Fractile]] - concept - veilles/veille-ia-fr-2026-11-11-t1.md
+- [[Guangdong Province]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Micron]] - concept - veilles/veille-ia-fr-2026-12-07-t4.md
+- [[Nanling Technology]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[QCon AI NY 2026]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
+- [[Sandisk]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Seagate]] - concept - veilles/veille-ia-us-2026-11-11-t1.md
+- [[Shanghai Film]] - concept - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille Chine 2026-11-11  Marchés et investissements]] - document - veilles/veille-ia-cn-2026-11-11-t1.md
+- [[Veille France 2026-11-11]] - document - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t1.md
+- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - document - veilles/veille-ia-us-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,31 +37,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21_1]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Apple]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
-- 1 edge to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_AI Governance_1]]
+- 1 edge to [[_COMMUNITY_FBI]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27_1]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_IBM_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol_1]]
-- 1 edge to [[_COMMUNITY_Noetra]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-08  Industrie & Infrastructure]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_Intel_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Coinbase]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-16  Santé, recherche médicale et biomédicale]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
 
 ## Top bridge nodes
-- [[AI Agents]] - degree 33, connects to 15 communities
-- [[Coinbase]] - degree 6, connects to 3 communities
-- [[Ory]] - degree 3, connects to 1 community
-- [[Agent Substrate]] - degree 3, connects to 1 community
-- [[gVisor]] - degree 3, connects to 1 community
+- [[CoreWeave]] - degree 12, connects to 6 communities
+- [[Veille France 2026-11-11]] - degree 7, connects to 5 communities
+- [[David Tepper]] - degree 6, connects to 4 communities
+- [[Veille États-Unis 2026-11-22  Marché, investissements et actions IA]] - degree 6, connects to 2 communities
+- [[Micron]] - degree 5, connects to 2 communities

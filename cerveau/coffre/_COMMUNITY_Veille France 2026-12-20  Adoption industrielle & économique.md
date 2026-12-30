@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Veille Chine 2026-12-20  Éducation et formation]] - document - veilles/veille-ia-cn-2026-12-20-t3.md
-- [[大千新文科大模型]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
-- [[福建师范大学]] - concept - veilles/veille-ia-cn-2026-12-20-t3.md
+- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Advanced Technology & Digital Security Committee]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Jen Easterly]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Mike Giallombardo]] - concept - veilles/veille-ia-us-2026-12-12-t1.md
-- [[Proofpoint]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[UAE Cybersecurity Council]] - concept - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille Sécurité IA 2026-12-12 T3]] - document - veilles/veille-ia-sec-2026-12-12-t3.md
-- [[Veille États-Unis 2026-12-12 T1]] - document - veilles/veille-ia-us-2026-12-12-t1.md
+- [[AI Urban Governance Initiative]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[NSA Warning on AI and Encryption]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Netskope Skylight AI]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[PBOC AI Policy Evaluation]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Project Solas]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Stripe AI Acquisition]] - concept - veilles/veille-ia-cn-2026-12-03-t2.md
+- [[Veille Chine 2026-12-03  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +22,3 @@ members: 7
 TABLE source_file, type FROM #community/Veille_Sécurité_IA_2026-12-12_T3
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[Jen Easterly]] - degree 3, connects to 1 community

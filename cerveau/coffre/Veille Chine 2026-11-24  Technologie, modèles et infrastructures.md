@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t4.md"
 type: "document"
-community: "Veille France 2026-11-20 : IPO et dynamique du marché de l'IA"
+community: "AI Cybersecurity and Threats"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+  - community/AI_Cybersecurity_and_Threats
 ---
 
 # Veille Chine 2026-11-24 : Technologie, modèles et infrastructures
@@ -16,4 +16,4 @@ tags:
 - [[Moore Threads]] - `references` [EXTRACTED]
 - [[Thunderobot (雷神)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-20__IPO_et_dynamique_du_marché_de_lIA
+#graphify/document #graphify/EXTRACTED #community/AI_Cybersecurity_and_Threats

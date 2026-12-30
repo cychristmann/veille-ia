@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
 type: "code"
-community: "IBM"
+community: "Veille Outils & code 2026-12-04"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/IBM
+  - community/Veille_Outils__code_2026-12-04
 ---
 
 # Bedrock
 
 ## Connections
+- [[Codex]] - `references` [EXTRACTED]
 - [[Haiku 5.5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/IBM
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04

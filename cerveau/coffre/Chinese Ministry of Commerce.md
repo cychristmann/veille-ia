@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-26-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-13 : Développements et investissements corporatifs"
+community: "Veille Outils & code 2026-12-27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+  - community/Veille_Outils__code_2026-12-27
 ---
 
 # Chinese Ministry of Commerce
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Export Controls Modernization Act]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Développements_et_investissements_corporatifs
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27

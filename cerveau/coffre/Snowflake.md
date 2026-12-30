@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Veille_France_2026-11-12
 ---
 
 # Snowflake
@@ -16,4 +16,4 @@ tags:
 - [[Feuilleton 0042]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12

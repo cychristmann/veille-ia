@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t6.md"
 type: "concept"
-community: "Veille Chine 2026-12-10 : Autres articles"
+community: "Veille France 2026-12-15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Autres_articles
+  - community/Veille_France_2026-12-15
 ---
 
 # Fan Haoyu
@@ -14,4 +14,4 @@ tags:
 - [[Livis AI Glasses]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Chine 2026-12-10  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-15

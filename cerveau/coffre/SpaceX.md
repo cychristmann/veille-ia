@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-13-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
+type: "concept"
 community: "SpaceX"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -25,6 +25,7 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Grok]] - `references` [EXTRACTED]
 - [[Grok Build]] - `references` [EXTRACTED]
+- [[Jim Cramer]] - `references` [EXTRACTED]
 - [[Kyber Galaxy]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
@@ -59,5 +60,6 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-17]] - `references` [EXTRACTED]
+- [[xAI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

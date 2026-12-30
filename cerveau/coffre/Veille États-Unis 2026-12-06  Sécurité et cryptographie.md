@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t1.md"
 type: "document"
-community: "AI Governance"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/FBI
 ---
 
 # Veille États-Unis 2026-12-06 : Sécurité et cryptographie
@@ -15,4 +15,4 @@ tags:
 - [[FBI]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/FBI

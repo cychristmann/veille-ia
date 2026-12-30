@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Incident de triche à l'examen coréen via IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Initiatives d'éducation et de recherche en IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Risques de bulle et volatilité du marché de l'IA]] - concept - veilles/veille-ia-cn-2026-11-22-t5.md
-- [[Veille Chine 2026-11-22  Régulation, éthique et impact sociétal de l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t5.md
+- [[Kakao Cloud]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[NHN Cloud]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[Naver Cloud]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[South Korea State AI Chips]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

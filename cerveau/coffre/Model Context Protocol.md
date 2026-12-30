@@ -43,7 +43,9 @@ tags:
 - [[Veille Outils & code 2026-12-13 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-29  Autres articles]] - `references` [EXTRACTED]
 - [[Vercel]] - `references` [EXTRACTED]
+- [[WEX MCP Gateway]] - `conceptually_related_to` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol

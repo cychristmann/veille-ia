@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t4.md"
 type: "concept"
-community: "Bedrock AgentCore"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bedrock_AgentCore
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Amazon ElastiCache
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bedrock_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

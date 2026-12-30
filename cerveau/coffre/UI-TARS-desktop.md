@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-27-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-19 : Régulation et politique"
+community: "ByteDance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+  - community/ByteDance
 ---
 
 # UI-TARS-desktop
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[CVE-2026-81735]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/ByteDance

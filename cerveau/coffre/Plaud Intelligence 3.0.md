@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "concept"
-community: "Ascend"
+community: "Clark Gable"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Clark_Gable
 ---
 
 # Plaud Intelligence 3.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Plaud]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/Clark_Gable

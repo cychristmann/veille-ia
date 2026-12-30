@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-18-3.md"
+source_file: "veilles/veille-ia-sec-2026-12-14-t2.md"
 type: "concept"
-community: "ARTEX"
+community: "NemesIIS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ARTEX
+  - community/NemesIIS
 ---
 
 # NemesIIS
@@ -20,4 +20,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-13 (Risques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-14  Attaques AI‑driven sur infrastructures gouvernementales]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ARTEX
+#graphify/concept #graphify/EXTRACTED #community/NemesIIS

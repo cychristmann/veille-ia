@@ -1,13 +1,16 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-26-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-30-t2.md"
 type: "concept"
-community: "LlamaFactory"
+community: "Veille Outils & code 2026-12-30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LlamaFactory
+  - community/Veille_Outils__code_2026-12-30
 ---
 
 # Tencent Cloud AI Gateway
 
-#graphify/concept #graphify/EXTRACTED #community/LlamaFactory
+## Connections
+- [[Veille Outils & code 2026-12-30]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-30

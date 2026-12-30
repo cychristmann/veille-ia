@@ -1,30 +1,23 @@
 ---
 type: community
-members: 17
+members: 10
 ---
 
 # Intel
 
-**Members:** 17 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Charles Guillemet]] - concept - dossiers/2026-11-28-2.md
-- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - document - dossiers/2026-11-28-2.md
-- [[Dossier L’IA comme solution à la pénurie de compétences]] - document - dossiers/2026-12-06-3.md
-- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
-- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
-- [[devdiscourse.com]] - document - dossiers/2026-12-06-3.md
-- [[digitaljournal.com]] - document - dossiers/2026-12-06-3.md
-- [[hacked.com]] - concept - dossiers/2026-11-28-2.md
-- [[hr.economictimes.indiatimes.com]] - document - dossiers/2026-12-06-3.md
-- [[kucoin.com]] - concept - dossiers/2026-11-28-2.md
-- [[lemondeinformatique.fr]] - document - dossiers/2026-12-06-3.md
-- [[note.com]] - concept - dossiers/2026-11-28-2.md
-- [[numerama.com]] - concept - dossiers/2026-11-28-2.md
+- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
+- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Intel]] - concept - dossiers/2026-12-19-2.md
+- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
+- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - document - veilles/veille-ia-us-2026-12-23-t3.md
+- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
+- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
+- [[川崎重工 (Kawasaki Heavy Industries)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[鸿海-川崎合资AI机器人企业]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_NIST]]
-- 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-20  Impact sociétal et culturel]]
+- 1 edge to [[_COMMUNITY_AMD]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
 
 ## Top bridge nodes
-- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 3 communities
-- [[Dossier L’IA comme solution à la pénurie de compétences]] - degree 6, connects to 2 communities
+- [[Intel]] - degree 10, connects to 4 communities
+- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - degree 3, connects to 1 community

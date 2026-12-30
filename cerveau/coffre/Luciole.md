@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t2.md"
 type: "concept"
-community: "Windows Photos Gallery"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Windows_Photos_Gallery
+  - community/Veille_France_2026-12-11
 ---
 
 # Luciole
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Ollama]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Windows_Photos_Gallery
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

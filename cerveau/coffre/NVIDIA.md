@@ -190,6 +190,8 @@ tags:
 - [[Veille France 2026-12-23  Financement & marché]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-28]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-29  IA et cybersécurité  menaces]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-03 T8]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-13 (T5)]] - `references` [EXTRACTED]

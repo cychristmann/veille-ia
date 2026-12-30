@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - document - feuilletons/f-0047.md
-- [[Intelligence Artificielle]] - concept - feuilletons/f-0047.md
-- [[LibreOffice]] - concept - veilles/veille-ia-fr-2026-12-12-t3.md
+- [[AI Automation]] - concept - dossiers/2026-11-17-3.md
+- [[Job Market]] - concept - dossiers/2026-11-17-3.md
+- [[Policy Responses]] - concept - dossiers/2026-11-17-3.md
 
 ## Live Query (requires Dataview plugin)
 

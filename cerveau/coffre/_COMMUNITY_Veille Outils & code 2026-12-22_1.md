@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Google FTC Settlement]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
-- [[Nvidia AI Chip Exports]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
-- [[Springfield AI Moratorium]] - concept - veilles/veille-ia-us-2026-12-18-t2.md
-- [[Veille États-Unis 2026-12-18 (Régulation)]] - document - veilles/veille-ia-us-2026-12-18-t1.md
-- [[Veille États-Unis 2026-12-18 (Éducation)]] - document - veilles/veille-ia-us-2026-12-18-t2.md
+- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
+- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
+- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
+- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
+- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 

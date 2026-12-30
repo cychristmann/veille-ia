@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Saviynt
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CHU de Montpellier]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[David Morquin]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[French Tech Bordeaux]] - concept - veilles/veille-ia-fr-2026-11-18-t5.md
-- [[Veille France 2026-11-18 (T5)]] - document - veilles/veille-ia-fr-2026-11-18-t5.md
+- [[Festival IA Pau]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
+- [[Pangram]] - concept - veilles/veille-ia-fr-2026-12-01-t4.md
+- [[Veille France 2026-12-01  Impact sociétal et culturel]] - document - veilles/veille-ia-fr-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -11,7 +11,7 @@ tags:
 # Veille France 2026-12-04 : Sécurité et cyber‑menaces
 
 ## Connections
-- [[AWS]] - `references` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[Azerbaïdjan]] - `references` [EXTRACTED]
 - [[Cryptographie post-quantique]] - `references` [EXTRACTED]
 - [[DoorDash]] - `references` [EXTRACTED]

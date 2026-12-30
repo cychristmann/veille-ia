@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t4.md"
 type: "concept"
-community: "启元 (Qiyuan)"
+community: "Veille Chine 2026-11-22 : Percées scientifiques et mathématiques grâce à l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/启元_Qiyuan
+  - community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA
 ---
 
 # AMD GPU
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[VRAMShare]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/启元_Qiyuan
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-22__Percées_scientifiques_et_mathématiques_grâce_à_lIA

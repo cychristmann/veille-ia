@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Black Falcon"
+community: "Arkestro AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Black_Falcon
+  - community/Arkestro_AI
 ---
 
 # Phillips 66
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Arkestro AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Black_Falcon
+#graphify/concept #graphify/EXTRACTED #community/Arkestro_AI

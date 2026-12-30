@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Bigger coding-agent patches don’t prove over-editing, study finds"
+community: "LlamaFactory"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+  - community/LlamaFactory
 ---
 
 # Arcade
 
-#graphify/concept #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+#graphify/concept #graphify/EXTRACTED #community/LlamaFactory

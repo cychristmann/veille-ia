@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-09-t3.md"
 type: "code"
-community: "Ringleader"
+community: "Suncly"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Ringleader
+  - community/Suncly
 ---
 
 # Louis Perez
 
-#graphify/code #graphify/EXTRACTED #community/Ringleader
+#graphify/code #graphify/EXTRACTED #community/Suncly

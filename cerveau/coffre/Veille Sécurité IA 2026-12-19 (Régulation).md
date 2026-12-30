@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-19-t3.md"
 type: "document"
-community: "NIST"
+community: "NSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NIST
+  - community/NSA
 ---
 
 # Veille Sécurité IA 2026-12-19 (Régulation)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NIST]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NIST
+#graphify/document #graphify/EXTRACTED #community/NSA

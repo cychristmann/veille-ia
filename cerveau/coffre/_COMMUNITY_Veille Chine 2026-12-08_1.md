@@ -27,8 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Azure HorizonDB]]
-- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-08]] - degree 10, connects to 2 communities

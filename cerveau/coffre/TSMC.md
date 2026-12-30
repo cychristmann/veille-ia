@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "SpaceX"
+community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
 ---
 
 # TSMC
@@ -19,4 +19,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t5.md"
 type: "concept"
-community: "Devin"
+community: "NVIDIA MPS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Devin
+  - community/NVIDIA_MPS
 ---
 
 # LLM Training
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA MPS]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Devin
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA_MPS

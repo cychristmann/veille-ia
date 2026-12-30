@@ -1,15 +1,19 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Veille Chine 2026-12-18
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
 - [[2026 年度单词：AI 时代，我们更需要「能动性」]] - concept - veilles/veille-ia-cn-2026-12-18-t3.md
 - [[AI之父：马文·明斯基的传奇人生]] - concept - veilles/veille-ia-cn-2026-12-18-t3.md
+- [[EvoInf]] - concept - veilles/veille-ia-cn-2026-12-18-t2.md
+- [[Hygon]] - concept - dossiers/2026-12-22-1.md
+- [[Infinigence AI]] - concept - veilles/veille-ia-cn-2026-12-18-t2.md
+- [[MetaX]] - concept - dossiers/2026-11-15-1.md
 - [[Poki]] - concept - veilles/veille-ia-cn-2026-12-18-t2.md
 - [[Veille Chine 2026-12-18]] - document - veilles/veille-ia-cn-2026-12-18-t2.md
 - [[Xi-Trump private dinner at G20; Chinese student’s AI solve claim SCMP’s 7 highlights]] - concept - veilles/veille-ia-cn-2026-12-18-t3.md
@@ -24,9 +28,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Ascend_2]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Ascend]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-18]] - degree 9, connects to 4 communities
+- [[Veille Chine 2026-12-18]] - degree 9, connects to 3 communities
+- [[EvoInf]] - degree 5, connects to 2 communities
+- [[MetaX]] - degree 2, connects to 1 community

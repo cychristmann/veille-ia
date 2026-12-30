@@ -17,5 +17,6 @@ tags:
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-30]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Qwen

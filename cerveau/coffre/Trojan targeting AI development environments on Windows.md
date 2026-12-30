@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-28-t3.md"
 type: "concept"
-community: "Huawei Mate 90"
+community: "Veille États-Unis 2026-12-01 : Marché et performance des actions IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei_Mate_90
+  - community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
 ---
 
 # Trojan targeting AI development environments on Windows
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-28  Industrie et marché]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-28  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei_Mate_90
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA

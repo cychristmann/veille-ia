@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-13 : Benchmarks, performances et coûts"
+community: "User Access Reviews"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts
+  - community/User_Access_Reviews
 ---
 
 # Veille Outils & code 2026-12-13 : Benchmarks, performances et coûts
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts
+#graphify/document #graphify/EXTRACTED #community/User_Access_Reviews

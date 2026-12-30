@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Education Week AI Coverage]] - concept - veilles/veille-ia-us-2026-11-16-t3.md
+- [[Dossier Restriction américaine des puces IA pour la Chine]] - document - dossiers/2026-12-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

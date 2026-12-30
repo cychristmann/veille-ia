@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-30-t1.md"
 type: "concept"
 community: "Meta"
 tags:
@@ -13,6 +13,8 @@ tags:
 ## Connections
 - [[AI Cyberattack]] - `conceptually_related_to` [EXTRACTED]
 - [[AI Market Trends]] - `conceptually_related_to` [INFERRED]
+- [[Adam Mosseri]] - `references` [EXTRACTED]
+- [[Alexandr Wang]] - `conceptually_related_to` [EXTRACTED]
 - [[Alexandr Wang]] - `references` [EXTRACTED]
 - [[Apple]] - `conceptually_related_to` [INFERRED]
 - [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
@@ -21,6 +23,8 @@ tags:
 - [[Conductor]] - `references` [EXTRACTED]
 - [[Crux]] - `references` [EXTRACTED]
 - [[DPC Ireland]] - `references` [EXTRACTED]
+- [[Dossier Contournement des garde-fous de sécurité par les grands LLM]] - `references` [EXTRACTED]
+- [[Feuilleton  Accusations de contournement des règles de sécurité par les grands LLM]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Indiana University]] - `references` [EXTRACTED]
 - [[Instinct]] - `references` [EXTRACTED]
@@ -38,8 +42,11 @@ tags:
 - [[Muse Image 2]] - `references` [EXTRACTED]
 - [[Muse Network]] - `references` [EXTRACTED]
 - [[Muse Video 2]] - `references` [EXTRACTED]
+- [[Muse Wonder]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
+- [[Plainte fédérale (16 décembre 2026)]] - `references` [EXTRACTED]
 - [[Skala Technologies]] - `references` [EXTRACTED]
+- [[Stem Fission]] - `references` [EXTRACTED]
 - [[US States]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-17  Marché, financement et régulation]] - `references` [EXTRACTED]
@@ -48,12 +55,16 @@ tags:
 - [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-26  Économie et Médias]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-30  Éthique, gouvernance et impact sociétal]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-17]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-25  Régulation et politique]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-29]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-30]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-30  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Nouveaux modèles et avancées technologiques]] - `references` [EXTRACTED]
@@ -65,6 +76,7 @@ tags:
 - [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-30  Controverses internes et discours des dirigeants]] - `references` [EXTRACTED]
 - [[WhatsApp]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Meta

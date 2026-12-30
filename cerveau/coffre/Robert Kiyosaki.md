@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t4.md"
 type: "concept"
-community: "Veille France 2026-11-26 : Autres articles"
+community: "Veille États-Unis 2026-12-13 (T1)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26__Autres_articles
+  - community/Veille_États-Unis_2026-12-13_T1
 ---
 
 # Robert Kiyosaki
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-26__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1

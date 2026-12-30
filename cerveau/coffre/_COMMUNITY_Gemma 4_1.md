@@ -8,7 +8,7 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[AI Chips]] - concept - veilles/veille-ia-dev-2026-12-19-t3.md
+- [[AI Chips]] - concept - dossiers/2026-11-24-2.md
 - [[Baseten]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
 - [[Bison-1]] - concept - veilles/veille-ia-dev-2026-11-22-t6.md
 - [[EUV Lithography]] - concept - dossiers/2026-11-24-2.md
@@ -26,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Windows Photos Gallery]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
 - 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22  Régulation, fiscalité et gouvernance publique]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
 
 ## Top bridge nodes
 - [[Gemma 4]] - degree 6, connects to 2 communities

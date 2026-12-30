@@ -1,13 +1,16 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "WSJ"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/WSJ
+  - community/Baidu
 ---
 
 # Kunlunxin
 
-#graphify/concept #graphify/EXTRACTED #community/WSJ
+## Connections
+- [[Baidu]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Baidu

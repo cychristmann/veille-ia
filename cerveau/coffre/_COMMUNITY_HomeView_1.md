@@ -25,9 +25,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Baidu_1]]
 - 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Tencent]]
 - 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes

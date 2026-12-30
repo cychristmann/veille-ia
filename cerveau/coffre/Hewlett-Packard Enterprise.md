@@ -11,7 +11,7 @@ tags:
 # Hewlett-Packard Enterprise
 
 ## Connections
-- [[AWS]] - `references` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[Azure]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `shares_data_with` [EXTRACTED]
 - [[Sunway]] - `shares_data_with` [EXTRACTED]

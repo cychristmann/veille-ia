@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "document"
-community: "AI Bill of Rights"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Bill_of_Rights
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Veille États-Unis 2026-11-26 : Applications industrielles
 
-#graphify/document #graphify/EXTRACTED #community/AI_Bill_of_Rights
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

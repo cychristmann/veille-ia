@@ -1,17 +1,18 @@
 ---
-source_file: "dossiers/2026-12-28-2.md"
+source_file: "veilles/veille-ia-fr-2026-12-30-t5.md"
 type: "concept"
-community: "DeepMind"
+community: "Gemini"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepMind
+  - community/Gemini
 ---
 
 # Carbon
 
 ## Connections
 - [[DeepMind]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 - [[Politique d'utilisation interdite de l'IA générative]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepMind
+#graphify/concept #graphify/EXTRACTED #community/Gemini

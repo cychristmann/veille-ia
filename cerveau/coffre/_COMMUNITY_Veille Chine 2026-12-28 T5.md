@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Veille Chine 2026-12-28 T5
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[2026中关村人工智能OPC创业者大会]] - concept - veilles/veille-ia-cn-2026-12-28-t5.md
-- [[AI中国 2026年度画卷]] - concept - veilles/veille-ia-cn-2026-12-28-t5.md
-- [[AI企业出海]] - concept - veilles/veille-ia-cn-2026-12-28-t5.md
-- [[Veille Chine 2026-12-28 T5]] - document - veilles/veille-ia-cn-2026-12-28-t5.md
-- [[上地人工智能创新生态赛场]] - concept - veilles/veille-ia-cn-2026-12-28-t5.md
-- [[印度举国扶持的AI独角兽]] - concept - veilles/veille-ia-cn-2026-12-28-t5.md
-- [[第八届中国董秘峰会]] - concept - veilles/veille-ia-cn-2026-12-28-t5.md
-- [[第四届CSIAM人工智能方法与地球系统科学学术研讨会]] - concept - veilles/veille-ia-cn-2026-12-28-t5.md
+- [[China Mobile]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[DataCanvas]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Physical AI Factory]] - concept - veilles/veille-ia-cn-2026-11-26-t2.md
+- [[Uber]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
+- [[Veille Chine 2026-11-26]] - document - veilles/veille-ia-cn-2026-11-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +20,15 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-28_T5
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 1 edge to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_AMD]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-11-26]] - degree 5, connects to 2 communities
+- [[China Mobile]] - degree 3, connects to 2 communities
+- [[Uber]] - degree 2, connects to 1 community

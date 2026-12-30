@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Pan Gongsheng]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[People's Bank of China (PBOC)]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
-- [[Veille Chine 2026-12-04 Politique et régulation]] - document - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[Goldman Sachs AI Employment Report]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
+- [[Veille France 2026-12-17  Impact sociétal et emploi]] - document - veilles/veille-ia-fr-2026-12-17-t5.md
+- [[YOLO Algorithms]] - concept - veilles/veille-ia-fr-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 

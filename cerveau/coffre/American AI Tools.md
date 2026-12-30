@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0109.md"
 type: "code"
-community: "Dossier: Google TV 100% IA"
+community: "Veille Chine 2026-11-20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Veille_Chine_2026-11-20
 ---
 
 # American AI Tools
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[North Korean Hackers]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-20

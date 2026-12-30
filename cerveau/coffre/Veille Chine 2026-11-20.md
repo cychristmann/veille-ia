@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t7.md"
 type: "document"
-community: "Veille Chine 2026-11-20"
+community: "Veille Chine 2026-12-26 : Industrie, Équipements et Infras"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20
+  - community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras
 ---
 
 # Veille Chine 2026-11-20
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI Chip Redesign Breakthroughs]] - `references` [EXTRACTED]
 - [[SpaceX AI Chip Debt Financing Conflict]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras

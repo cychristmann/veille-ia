@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t1.md"
 type: "concept"
-community: "Veille Chine 2026-11-12 : Régulation, géopolitique et politique"
+community: "Gouvernement chinois"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+  - community/Gouvernement_chinois
 ---
 
 # Gouvernement chinois
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Régulation_géopolitique_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois

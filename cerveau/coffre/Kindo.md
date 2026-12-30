@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t4.md"
 type: "concept"
-community: "米哈游"
+community: "Kindo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/米哈游
+  - community/Kindo
 ---
 
 # Kindo
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-16  Plateformes, marchés et produits IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/米哈游
+#graphify/concept #graphify/EXTRACTED #community/Kindo

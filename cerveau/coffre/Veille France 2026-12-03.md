@@ -1,19 +1,19 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "document"
-community: "Federal Reserve"
+community: "Cloudflare"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Cloudflare
 ---
 
 # Veille France 2026-12-03
 
 ## Connections
-- [[AWS]] - `references` [EXTRACTED]
 - [[Actu.fr]] - `cites` [EXTRACTED]
 - [[ActuaLitté.com]] - `cites` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[Anadolu Ajansı]] - `cites` [EXTRACTED]
 - [[Boursier.com]] - `cites` [EXTRACTED]
 - [[Challenges]] - `cites` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Zonebourse]] - `cites` [EXTRACTED]
 - [[tmgm.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/Cloudflare

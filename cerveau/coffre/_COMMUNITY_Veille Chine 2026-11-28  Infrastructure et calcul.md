@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Exploitation Agent]] - concept - dossiers/2026-11-26-1.md
+- [[HexStrike AI]] - concept - dossiers/2026-12-27-1.md
 
 ## Live Query (requires Dataview plugin)
 

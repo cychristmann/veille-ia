@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-28-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-25 : Recherche et Développement en IA"
+community: "Directive UE sur les images d'abus sexuels générées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
+  - community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
 ---
 
 # Nvidia Chip Security Probe
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-28  Perspectives et marché de la sécurité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-25__Recherche_et_Développement_en_IA
+#graphify/concept #graphify/EXTRACTED #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA

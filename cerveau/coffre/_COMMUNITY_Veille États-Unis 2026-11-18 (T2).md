@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Veille États-Unis 2026-11-18 (T2)
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Applied Materials]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Jabil]] - concept - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Veille États-Unis 2026-11-18 (T2)]] - document - veilles/veille-ia-us-2026-11-18-t2.md
-- [[Veille États-Unis 2026-12-12 T2]] - document - veilles/veille-ia-us-2026-12-12-t2.md
-- [[Visa]] - code - feuilletons/f-0019.md
+- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
+- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
+- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
+- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,14 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-18_T2
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-11-18 (T2)]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-12-12 T2]] - degree 3, connects to 1 community
-- [[Visa]] - degree 2, connects to 1 community

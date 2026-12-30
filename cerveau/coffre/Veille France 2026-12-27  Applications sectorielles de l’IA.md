@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t5.md"
 type: "document"
-community: "METR"
+community: "Shield AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/METR
+  - community/Shield_AI
 ---
 
 # Veille France 2026-12-27 : Applications sectorielles de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[Nikita]] - `references` [EXTRACTED]
 - [[Things (App)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/METR
+#graphify/document #graphify/EXTRACTED #community/Shield_AI

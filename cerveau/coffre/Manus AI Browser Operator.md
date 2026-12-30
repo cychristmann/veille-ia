@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-27-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-19 : Régulation et politique"
+community: "Model 7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+  - community/Model_7
 ---
 
 # Manus AI Browser Operator
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-27 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Model_7

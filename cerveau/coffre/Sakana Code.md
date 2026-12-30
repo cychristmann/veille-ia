@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-28-t3.md"
 type: "code"
-community: "Fugu Max v2"
+community: "Motorola"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fugu_Max_v2
+  - community/Motorola
 ---
 
 # Sakana Code
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Fugu Max v2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fugu_Max_v2
+#graphify/code #graphify/EXTRACTED #community/Motorola

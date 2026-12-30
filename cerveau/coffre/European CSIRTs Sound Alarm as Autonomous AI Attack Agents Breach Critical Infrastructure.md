@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-04 : Infrastructure, gouvernance et sécurité de l’IA"
+community: "Veille Sécurité IA 2026-12-16 : Financement et acquisitions pour la sécurité IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+  - community/Veille_Sécurité_IA_2026-12-16__Financement_et_acquisitions_pour_la_sécurité_IA
 ---
 
 # European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-04__Infrastructure_gouvernance_et_sécurité_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-16__Financement_et_acquisitions_pour_la_sécurité_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-28-2.md"
 type: "concept"
-community: "Huawei"
+community: "Noetra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Noetra
 ---
 
 # HBM4E
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SK Hynix]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Noetra

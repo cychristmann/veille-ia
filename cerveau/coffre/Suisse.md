@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0030.md"
-type: "code"
-community: "Veille Chine 2026-11-18 : Autres articles"
+source_file: "veilles/veille-ia-fr-2026-12-22-t1.md"
+type: "concept"
+community: "Feuilleton: Compromission du Microsoft Agent Framework"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Autres_articles
+  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
 ---
 
 # Suisse
@@ -15,4 +15,4 @@ tags:
 - [[The Hacker News]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework

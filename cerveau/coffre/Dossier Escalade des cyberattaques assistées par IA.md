@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-1.md"
 type: "document"
-community: "AMD"
+community: "Azure HorizonDB"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AMD
+  - community/Azure_HorizonDB
 ---
 
 # Dossier: Escalade des cyberattaques assistées par IA
@@ -19,4 +19,4 @@ tags:
 - [[Trump Federal Cybersecurity Memorandum]] - `references` [EXTRACTED]
 - [[Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AMD
+#graphify/document #graphify/EXTRACTED #community/Azure_HorizonDB

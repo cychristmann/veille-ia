@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Antidote IA Assistant]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[FET Token]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[My Channel]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Ubuntu IA Launcher]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Uttar Pradesh IA Initiative]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - document - veilles/veille-ia-fr-2026-11-26-t5.md
-- [[WikiAgritech Enquêtes]] - concept - veilles/veille-ia-fr-2026-11-26-t5.md
+- [[AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Dario Amodei (Anthropic)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
+- [[Entire Git Forge：面向编码智能体重构 Git 协作方式]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Milwood Hobbs Jr. (Oaktree)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
+- [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - document - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-12-14-t3.md
+- [[智能体 AI 架构：当前挑战与未来机遇]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AI Governance_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26  Recherche, innovation et futur de l’IA]] - degree 7, connects to 1 community
-- [[My Channel]] - degree 2, connects to 1 community
+- [[Dario Amodei (Anthropic)]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - degree 3, connects to 1 community

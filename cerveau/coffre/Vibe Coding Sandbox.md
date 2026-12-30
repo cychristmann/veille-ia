@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0113.md"
 type: "code"
-community: "Mistral AI"
+community: "Doubao"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Doubao
 ---
 
 # Vibe Coding Sandbox
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mistral_AI
+#graphify/code #graphify/EXTRACTED #community/Doubao

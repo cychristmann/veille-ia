@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Deepfake Risks"
+community: "Meshy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Deepfake_Risks
+  - community/Meshy
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/Deepfake_Risks
+#graphify/concept #graphify/EXTRACTED #community/Meshy

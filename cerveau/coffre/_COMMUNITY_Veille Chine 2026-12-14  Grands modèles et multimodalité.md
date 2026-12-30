@@ -1,23 +1,21 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Veille Chine 2026-12-14 : Grands modèles et multimodalité
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
-- [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[DeepSeek V4.1-Flash-1214]] - concept - feuilletons/f-0084.md
-- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
-- [[Interim Measures for the Management of Generative AI Services]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Dossier Projet de loi américain KYC pour les modèles IA open source]] - document - dossiers/2026-12-11-3.md
+- [[Numerama]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Projet de loi américain KYC pour modèles IA]] - concept - dossiers/2026-12-11-3.md
+- [[Ryan Lee]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[SCMP Tech]] - concept - feuilletons/f-0065.md
 - [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - document - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
 - [[skills.sh]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[智东西]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[闲鱼]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[智东西]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
 - [[雷峰网]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -28,17 +26,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
-- 1 edge to [[_COMMUNITY_SCMP Tech_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Contenu et divertissement IA]]
+- 1 edge to [[_COMMUNITY_Cloudflare]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 1 edge to [[_COMMUNITY_IT之家]]
 
 ## Top bridge nodes
-- [[IT之家]] - degree 5, connects to 2 communities
-- [[DeepSeek V4.1-Flash-1214]] - degree 3, connects to 2 communities
-- [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - degree 6, connects to 1 community
+- [[SCMP Tech]] - degree 5, connects to 2 communities
 - [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - degree 4, connects to 1 community
-- [[21财经]] - degree 2, connects to 1 community
+- [[Ryan Lee]] - degree 3, connects to 1 community
+- [[智东西]] - degree 3, connects to 1 community
+- [[雷峰网]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-27-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-27-t5.md"
 type: "document"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "Antigravity"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/Antigravity
 ---
 
 # Veille Chine 2026-12-27
@@ -23,4 +23,4 @@ tags:
 - [[Hubei Daily Media Group]] - `references` [EXTRACTED]
 - [[Princeton and Stanford Proctoring]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/document #graphify/EXTRACTED #community/Antigravity

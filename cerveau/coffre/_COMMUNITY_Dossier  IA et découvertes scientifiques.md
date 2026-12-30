@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
-- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[AI Toys]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[Common Sense Media]] - code - veilles/veille-ia-us-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

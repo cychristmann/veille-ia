@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "concept"
-community: "Department of Energy (DOE)"
+community: "L&T Technology Services"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Department_of_Energy_DOE
+  - community/LT_Technology_Services
 ---
 
 # Laurent Caron
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Institut EuropIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Department_of_Energy_DOE
+#graphify/concept #graphify/EXTRACTED #community/LT_Technology_Services

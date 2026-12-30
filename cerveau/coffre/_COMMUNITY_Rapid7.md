@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Fiorano AI Shield]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
-- [[Metasploit]] - concept - veilles/veille-ia-sec-2026-12-27-t1.md
-- [[Rapid7]] - concept - veilles/veille-ia-sec-2026-12-27-t1.md
-- [[Veille Sécurité IA 2026-12-19 (Solutions)]] - document - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[Applications biomédicales de l'IA]] - concept - feuilletons/f-0095.md
+- [[Feuilleton  Anthropic finance des recherches en biologie moléculaire]] - document - feuilletons/f-0095.md
+- [[Industrie de la bio-fabrication]] - concept - veilles/veille-ia-cn-2026-12-18-t1.md
+- [[Veille Chine 2026-12-18  Modèles fondamentaux et infrastructures]] - document - veilles/veille-ia-cn-2026-12-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Rapid7
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Rapid7]] - degree 3, connects to 1 community

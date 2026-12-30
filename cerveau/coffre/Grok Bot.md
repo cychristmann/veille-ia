@@ -11,6 +11,7 @@ tags:
 # Grok Bot
 
 ## Connections
+- [[Oxtak Watch]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-14]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - `references` [EXTRACTED]

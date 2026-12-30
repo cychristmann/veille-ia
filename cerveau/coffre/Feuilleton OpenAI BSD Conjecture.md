@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0101.md"
 type: "document"
-community: "Veille France 2026-12-28"
+community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-28
+  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
 ---
 
 # Feuilleton: OpenAI BSD Conjecture
@@ -16,4 +16,4 @@ tags:
 - [[Startup Fortune]] - `cites` [EXTRACTED]
 - [[Unite.AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-28
+#graphify/document #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA

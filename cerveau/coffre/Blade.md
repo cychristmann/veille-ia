@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "AI Security"
+community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
 ---
 
 # Blade
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shadow]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Security
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA

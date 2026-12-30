@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t2.md"
 type: "concept"
-community: "Dossier: Failles de chiffrement révélées par les IA"
+community: "Veille Sécurité IA 2026-12-19 (Solutions)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
+  - community/Veille_Sécurité_IA_2026-12-19_Solutions
 ---
 
 # AI+Manufacturing
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13  Industrie et fabrication]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Failles_de_chiffrement_révélées_par_les_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-19_Solutions

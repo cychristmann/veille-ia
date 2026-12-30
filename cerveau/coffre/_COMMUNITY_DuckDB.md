@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[CSIRT européens]] - concept - dossiers/2026-11-27-1.md
+- [[Dossier  Normes IA mondiales]] - document - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 

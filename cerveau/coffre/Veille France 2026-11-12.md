@@ -1,17 +1,17 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "document"
-community: "Shirudo"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Shirudo
+  - community/Veille_France_2026-11-12
 ---
 
 # Veille France 2026-11-12
 
 ## Connections
-- [[Alibaba AI]] - `references` [EXTRACTED]
+- [[Alibaba]] - `references` [EXTRACTED]
 - [[Bitcoin Miners AI]] - `references` [EXTRACTED]
 - [[Cortex]] - `references` [EXTRACTED]
 - [[Gemini Decisions]] - `references` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[Omnii Defense]] - `references` [EXTRACTED]
 - [[United Airlines]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Shirudo
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12

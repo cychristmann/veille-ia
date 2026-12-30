@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0047.md"
 type: "concept"
-community: "Veille France 2026-12-25 : Santé et bien‑être"
+community: "Taotian Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-25__Santé_et_bienêtre
+  - community/Taotian_Group
 ---
 
 # Intelligence Artificielle
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Expériences d'IA désignant des civils comme cibles militaires]] - `references` [EXTRACTED]
 - [[LibreOffice]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-25__Santé_et_bienêtre
+#graphify/concept #graphify/EXTRACTED #community/Taotian_Group

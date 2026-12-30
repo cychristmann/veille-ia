@@ -1,16 +1,22 @@
 ---
 type: community
-members: 3
+members: 9
 ---
 
 # Veille France 2026-11-19 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[IA dans l'éducation]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[Réglementation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-19-t6.md
-- [[Veille France 2026-11-19  Autres articles]] - document - veilles/veille-ia-fr-2026-11-19-t6.md
+- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
+- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
+- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community

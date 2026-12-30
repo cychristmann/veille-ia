@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "document"
-community: "Veille États-Unis 2026-11-13 : Autres articles"
+community: "Feuilleton: OpenAI poursuit Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-13__Autres_articles
+  - community/Feuilleton_OpenAI_poursuit_Apple
 ---
 
 # Feuilleton: OpenAI poursuit Apple
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_OpenAI_poursuit_Apple

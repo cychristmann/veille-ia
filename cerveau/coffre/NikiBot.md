@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t5.md"
 type: "concept"
-community: "METR"
+community: "Shield AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/METR
+  - community/Shield_AI
 ---
 
 # NikiBot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nikita]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/METR
+#graphify/concept #graphify/EXTRACTED #community/Shield_AI

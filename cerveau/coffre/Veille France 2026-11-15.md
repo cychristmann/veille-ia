@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
+source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
 type: "document"
-community: "Copilot"
+community: "AI Regulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/AI_Regulation
 ---
 
 # Veille France 2026-11-15
@@ -30,4 +30,4 @@ tags:
 - [[This Is Unreal (Spectacle)]] - `references` [EXTRACTED]
 - [[Universités britanniques]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/AI_Regulation

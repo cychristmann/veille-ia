@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t4.md"
 type: "document"
-community: "CoreWeave"
+community: "Coinbase"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/Coinbase
 ---
 
 # Veille Outils & code 2026-12-18 : Écosystème des agents et Protocoles
@@ -15,4 +15,4 @@ tags:
 - [[Coinbase]] - `references` [EXTRACTED]
 - [[Model Context Protocol]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CoreWeave
+#graphify/document #graphify/EXTRACTED #community/Coinbase

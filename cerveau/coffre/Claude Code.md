@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-28-t2.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
+type: "concept"
 community: "Claude Code"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -34,6 +34,7 @@ tags:
 - [[Chasseurs d'essaim]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Claude Enterprise]] - `conceptually_related_to` [EXTRACTED]
+- [[Claude Fable 5]] - `conceptually_related_to` [INFERRED]
 - [[Claude Ship]] - `conceptually_related_to` [INFERRED]
 - [[Claude Sonnet]] - `references` [INFERRED]
 - [[Codex]] - `conceptually_related_to` [EXTRACTED]
@@ -53,6 +54,7 @@ tags:
 - [[HProxy]] - `references` [EXTRACTED]
 - [[Haiku 5.5]] - `references` [EXTRACTED]
 - [[Hub]] - `references` [EXTRACTED]
+- [[Hypa (Hunyuan Physical Agent)]] - `references` [EXTRACTED]
 - [[IDrive AI Agents Backup]] - `shares_data_with` [INFERRED]
 - [[Karpathy's Claude Code Maps 31 US Datasets]] - `references` [EXTRACTED]
 - [[L'Opinion.fr]] - `references` [EXTRACTED]
@@ -137,6 +139,9 @@ tags:
 - [[Veille Outils & code 2026-12-26 (T2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-28 (T2)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-29]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-29  Productivité et flux de travail assistés par IA]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-30 (T5)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
@@ -149,4 +154,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

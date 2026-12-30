@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-24-t1.md"
+source_file: "dossiers/2026-12-30-1.md"
 type: "concept"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "Andrej Karpathy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/Andrej_Karpathy
 ---
 
 # SEC
@@ -14,5 +14,6 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Anthropic IPO]] - `references` [EXTRACTED]
+- [[Google]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy

@@ -33,6 +33,7 @@ tags:
 - [[Veille Chine 2026-11-18  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-02]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-30  Infrastructure matérielle et puces IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-28]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-26]] - `references` [EXTRACTED]

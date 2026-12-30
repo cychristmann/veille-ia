@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-16  Gouvernance et politiques publiques]] - document - veilles/veille-ia-cn-2026-12-16-t1.md
+- [[Workiva]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

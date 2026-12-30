@@ -1,40 +1,26 @@
 ---
 type: community
-members: 27
+members: 13
 ---
 
 # Veille Chine 2026-12-02
 
-**Members:** 27 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI Agent Human Approval Threshold]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[AI Omnibus]] - concept - dossiers/2026-12-02-2.md
-- [[Canva GPU Rental Strategy]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[Commission LIBE]] - concept - dossiers/2026-12-08-3.md
-- [[Digital Services Act]] - concept - dossiers/2026-12-08-3.md
-- [[Digital Services Act (DSA)]] - concept - dossiers/2026-12-02-2.md
-- [[Directive européenne de 2024 sur les violences faites aux femmes]] - concept - dossiers/2026-12-02-2.md
-- [[Dossier Impact des nouvelles régulations européennes]] - document - dossiers/2026-12-08-3.md
-- [[EU AI Act]] - concept - dossiers/2026-12-08-3.md
-- [[Gemini 4 Live]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[Gemini 4 Live Translate]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Gemini Live API]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
-- [[Meta-Crux AI TPU Deal]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[NVIDIA GTC]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[OpenAI-SpaceX Cursor Agreement]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[PICO Space Pro]] - concept - veilles/veille-ia-cn-2026-12-02-t6.md
-- [[Qoder]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Quick BI]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[Step 5]] - concept - veilles/veille-ia-us-2026-12-03-t3.md
-- [[Tau Voice v2]] - concept - veilles/veille-ia-cn-2026-12-02-t4.md
-- [[Veille Chine 2026-12-02]] - document - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - document - veilles/veille-ia-dev-2026-12-03-t5.md
-- [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - document - veilles/veille-ia-us-2026-12-03-t3.md
-- [[中旗股份]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[深圳华强]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[瀚海学堂]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
-- [[雅砻江公司]] - concept - veilles/veille-ia-cn-2026-12-02-t3.md
+- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
+- [[Alkaidsemi Technologies Corp.]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Aperia International]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[AppFolio]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[CVA Innovation]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Ecer.com]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Equinix]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Kunlun New Energy]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
+- [[Pékin]] - concept - dossiers/2026-11-12-1.md
+- [[Veille États-Unis 2026-12-28]] - document - veilles/veille-ia-us-2026-12-28-t3.md
+- [[XTX Technology Inc.]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[Youibot]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles_1]]
 
 ## Top bridge nodes
-- [[Commission LIBE]] - degree 6, connects to 4 communities
-- [[Veille Chine 2026-12-02]] - degree 14, connects to 3 communities
-- [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - degree 4, connects to 2 communities
-- [[Gemini 4 Live]] - degree 6, connects to 1 community
+- [[Megaspeed]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-12-28]] - degree 12, connects to 2 communities
+- [[Alice Huang]] - degree 3, connects to 1 community

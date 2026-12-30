@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t2.md"
 type: "concept"
-community: "Cursor"
+community: "Veille France 2026-11-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Veille_France_2026-11-20
 ---
 
 # FileMaker
@@ -16,4 +16,4 @@ tags:
 - [[Cursor]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-02]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-20

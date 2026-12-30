@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-24-t5.md"
+source_file: "veilles/veille-ia-us-2026-12-30-t2.md"
 type: "concept"
 community: "Meta"
 tags:
@@ -11,6 +11,9 @@ tags:
 # Alexandr Wang
 
 ## Connections
+- [[Meta]] - `conceptually_related_to` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-30]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-30  Controverses internes et discours des dirigeants]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Meta

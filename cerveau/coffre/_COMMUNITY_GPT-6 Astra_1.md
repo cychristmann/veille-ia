@@ -1,45 +1,24 @@
 ---
 type: community
-members: 32
+members: 11
 ---
 
 # GPT-6 Astra
 
-**Members:** 32 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Auto-Review]] - code - dossiers/2026-12-21-1.md
-- [[Business Hub]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Claude API]] - concept - veilles/veille-ia-dev-2026-11-14-t1.md
-- [[Dots Agents]] - concept - dossiers/2026-12-01-2.md
-- [[EIM1]] - concept - veilles/veille-ia-fr-2026-12-21-t1.md
-- [[Feuilleton  OpenAI reprend l'utilisation d'une IA expérimentale]] - document - feuilletons/f-0102.md
-- [[GPT-6 Astra]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[GPT-6 Sol]] - code - dossiers/2026-12-21-1.md
-- [[Incident de mariage virtuel]] - concept - feuilletons/f-0102.md
-- [[Jacek Rozenek]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[LLM Evaluation]] - concept - veilles/veille-ia-dev-2026-11-22-t4.md
-- [[Martin Cid Magazine]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Notetaker]] - code - veilles/veille-ia-fr-2026-12-09-t1.md
-- [[Notion]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[Notion AI]] - concept - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[ORONI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[SMART system]] - concept - veilles/veille-ia-us-2026-12-20-t4.md
-- [[Shield]] - concept - veilles/veille-ia-fr-2026-11-14-t2.md
-- [[Surge]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Ubuntu]] - concept - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille France 2026-11-10  Nouveaux modèles et produits IA]] - document - veilles/veille-ia-fr-2026-11-10-t4.md
-- [[Veille France 2026-11-12  Régulation, éthique et impacts sociétaux]] - document - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Veille France 2026-11-19]] - document - veilles/veille-ia-fr-2026-11-19-t4.md
-- [[Veille France 2026-12-21  Expérimentations et contrôles d'OpenAI]] - document - veilles/veille-ia-fr-2026-12-21-t1.md
-- [[Veille IA Dev 2026-12-21 T1]] - document - veilles/veille-ia-dev-2026-12-21-t1.md
-- [[Veille Outils & code 2026-11-12  Coût, tokenomics et optimisation]] - document - veilles/veille-ia-dev-2026-11-12-t3.md
-- [[Veille Outils & code 2026-11-22 (t4)]] - document - veilles/veille-ia-dev-2026-11-22-t4.md
-- [[Veille Outils & code 2026-11-27 (T4)]] - document - veilles/veille-ia-dev-2026-11-27-t4.md
-- [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - document - veilles/veille-ia-dev-2026-12-06-t4.md
-- [[Veille États-Unis 2026-12-20  Applications et innovations]] - document - veilles/veille-ia-us-2026-12-20-t4.md
-- [[Veille États-Unis 2026-12-21  Incidents d'agents OpenAI]] - document - veilles/veille-ia-us-2026-12-21-t1.md
-- [[Yann Le Cun]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Jianying]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
+- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,30 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_ICAID]]
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Fable 5.2]]
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Greenlight]]
-- 1 edge to [[_COMMUNITY_YouTube]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24_1]]
-- 1 edge to [[_COMMUNITY_IA agentique]]
-- 1 edge to [[_COMMUNITY_Gemma 4]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol_1]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
+- 1 edge to [[_COMMUNITY_ByteDance]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Outils et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
 
 ## Top bridge nodes
-- [[GPT-6 Astra]] - degree 22, connects to 10 communities
-- [[EIM1]] - degree 10, connects to 3 communities
-- [[Veille France 2026-11-19]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-11-27 (T4)]] - degree 4, connects to 3 communities
-- [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - degree 4, connects to 2 communities
+- [[Doubao]] - degree 10, connects to 4 communities
+- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - degree 7, connects to 1 community
+- [[Deepal L07]] - degree 2, connects to 1 community
+- [[JD.com]] - degree 2, connects to 1 community

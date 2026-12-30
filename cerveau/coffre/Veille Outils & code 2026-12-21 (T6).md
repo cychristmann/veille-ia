@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t6.md"
 type: "document"
-community: "Claude Code"
+community: "Codex"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Codex
 ---
 
 # Veille Outils & code 2026-12-21 (T6)
@@ -20,4 +20,4 @@ tags:
 - [[Perplexity]] - `cites` [EXTRACTED]
 - [[Smartsheet]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Code
+#graphify/document #graphify/EXTRACTED #community/Codex

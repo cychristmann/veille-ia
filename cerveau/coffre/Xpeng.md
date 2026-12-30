@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-28-t5.md"
 type: "concept"
-community: "Xpeng"
+community: "Veille Sécurité IA 2026-12-20 : Vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Xpeng
+  - community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
 ---
 
 # Xpeng
@@ -24,4 +24,4 @@ tags:
 - [[X-VMC 2.0]] - `references` [EXTRACTED]
 - [[XENITH]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Xpeng
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités

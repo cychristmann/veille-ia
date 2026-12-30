@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[ERIS2]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Novo Nordisk Autonomous AI Lab]] - concept - veilles/veille-ia-us-2026-12-03-t4.md
-- [[Veille États-Unis 2026-12-03  Applications sectorielles et santé]] - document - veilles/veille-ia-us-2026-12-03-t4.md
+- [[Conjecture de Riemann]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Shing-Tung Yau]] - concept - veilles/veille-ia-cn-2026-11-22-t3.md
+- [[Veille Chine 2026-11-22  Percées scientifiques et mathématiques grâce à l'IA]] - document - veilles/veille-ia-cn-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 

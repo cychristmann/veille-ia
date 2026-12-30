@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t3.md"
 type: "concept"
-community: "Tuhao Yingyuan"
+community: "Parallel AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tuhao_Yingyuan
+  - community/Parallel_AI
 ---
 
 # AWS AI productivity tools
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-01  Infrastructure et plateformes cloud IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan
+#graphify/concept #graphify/EXTRACTED #community/Parallel_AI

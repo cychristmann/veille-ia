@@ -1,20 +1,28 @@
 ---
 type: community
-members: 7
+members: 15
 ---
 
 # Veille France 2026-11-17
 
-**Members:** 7 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
-- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Amazon AI Trap for Hackers]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Amazon Alexa (Shopping)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Connected Glasses]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Apple Mac AI Agents]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Box]] - concept - veilles/veille-ia-fr-2026-11-17-t1.md
+- [[Cyberattaque Crédit Mutuel Arkéa]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Cécile Pierrot]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[DORA 2025 Report]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Google Project Zero]] - concept - veilles/veille-ia-fr-2026-11-17-t4.md
+- [[Instinct (AI Agent)]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Monsieur Cuisine Connect]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Mubadala]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Olala mini]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Samsung One UI 9.5]] - concept - veilles/veille-ia-fr-2026-11-17-t3.md
+- [[Veille France 2026-11-17]] - document - veilles/veille-ia-fr-2026-11-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +32,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Hulud]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
+- 1 edge to [[_COMMUNITY_Dossier  Renforcement de l’alliance industrielle européenne d’IA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 2 communities
-- [[Pony.ai]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-17]] - degree 23, connects to 9 communities
+- [[Mubadala]] - degree 3, connects to 2 communities
+- [[Olala mini]] - degree 2, connects to 1 community

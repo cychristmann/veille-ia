@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[AI制作《我爱我家》《爱情公寓》续集，是否涉及侵权？]] - document - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[AI机器人“组团”进商圈 (黄贝街道)]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[AI海报｜黄梅戏文化传承与发展思客会]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[Débat Mo Yan et Liu Zhenyun sur l'IA et la littérature]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[IA dans la production culturelle]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[Veille Chine 2026-12-13  Culture et création artistique]] - document - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[“洋创客”AI在中国]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[第八届海南岛国际电影节AI电影展]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
-- [[陆军《战魂》AI微短剧《白刃格斗英雄连》]] - concept - veilles/veille-ia-cn-2026-12-13-t1.md
+- [[Hassan KOHEN]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Legal 500]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Libération]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Sud Ouest]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[TF1 Info]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[Veille France 2026-12-04  Recherche, santé et société]] - document - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ici.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[ina.fr]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
+- [[l-express.ca]] - concept - veilles/veille-ia-fr-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +24,14 @@ members: 9
 TABLE source_file, type FROM #community/IA_dans_la_production_culturelle
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
+- 1 edge to [[_COMMUNITY_Cloudflare]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-04  Recherche, santé et société]] - degree 12, connects to 3 communities
+- [[Sud Ouest]] - degree 3, connects to 2 communities

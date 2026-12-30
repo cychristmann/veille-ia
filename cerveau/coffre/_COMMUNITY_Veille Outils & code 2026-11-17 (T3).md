@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[Action News Jax Duval County Courts]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[AzerNews Elon Musk challenges rivals]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[BBC German voice actors]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[CNN Arts degrees in China]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[Charleston Gazette-Mail Opinion pieces]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[Complex Serena Williams AI agent]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[Gizmodo AI Found a Nuclear Test]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[KOB 4 AI concerns]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[NBC Los Angeles God GPT]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[PBS 2026 last normal year]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[SCMP Expert interviews]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[The Boston Globe AI upending search]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[The Guardian King Charles AI warning]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[The Guardian Pope Leo AI risks]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[The Harvard Crimson Literature in age of AI]] - document - veilles/veille-ia-us-2026-12-26-t4.md
-- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - document - veilles/veille-ia-us-2026-12-26-t4.md
+- [[ARTEX]] - concept - dossiers/2026-12-05-2.md
+- [[Autumn-27]] - concept - dossiers/2026-11-21-1.md
+- [[Crystal Typhoon]] - concept - dossiers/2026-12-21-2.md
+- [[Dossier Détournement de l’outil de cybersécurité IA ARTEX]] - document - dossiers/2026-12-21-2.md
+- [[European Commission]] - concept - dossiers/2026-11-21-1.md
+- [[Feuilleton L’outil de piratage IA ARTEX survit après suppression sur GitHub]] - document - feuilletons/f-0028.md
+- [[Memorilla]] - concept - veilles/veille-ia-dev-2026-11-15-t5.md
+- [[Microsoft Defender]] - concept - veilles/veille-ia-us-2026-12-22-t3.md
+- [[Microsoft Perception]] - concept - veilles/veille-ia-us-2026-12-22-t3.md
+- [[Microsoft Threat Intelligence]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ODNI]] - concept - dossiers/2026-11-27-1.md
+- [[Onyx Sleet]] - concept - dossiers/2026-12-21-2.md
+- [[Pearl Sleet]] - concept - dossiers/2026-11-27-1.md
+- [[Salt Typhoon]] - concept - dossiers/2026-11-27-1.md
+- [[Sysper]] - concept - dossiers/2026-11-21-1.md
+- [[Veille Outils & code 2026-11-15 (T5)]] - document - veilles/veille-ia-dev-2026-11-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +33,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-26  Avancées technologiques et applications]]
+- 4 edges to [[_COMMUNITY_FBI]]
+- 4 edges to [[_COMMUNITY_PaperCut]]
+- 4 edges to [[_COMMUNITY_NemesIIS]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_AI Hulud]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 2 edges to [[_COMMUNITY_Storm-3358]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
+- 1 edge to [[_COMMUNITY_Dossier Intensification des cyberattaques assistées par IA]]
+- 1 edge to [[_COMMUNITY_Chine]]
+- 1 edge to [[_COMMUNITY_Lenovo_1]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Propriété intellectuelle et IA]]
+- 1 edge to [[_COMMUNITY_ANSSI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-21  Usage malveillant d'outils IA]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Storm-3429]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - degree 16, connects to 1 community
+- [[ARTEX]] - degree 51, connects to 24 communities
+- [[Veille Outils & code 2026-11-15 (T5)]] - degree 3, connects to 1 community
+- [[Microsoft Defender]] - degree 2, connects to 1 community
+- [[Microsoft Perception]] - degree 2, connects to 1 community

@@ -1,13 +1,16 @@
 ---
 source_file: "feuilletons/f-0107.md"
 type: "document"
-community: "Veille France 2026-11-18"
+community: "ByteDance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/ByteDance
 ---
 
 # CSO Online
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-18
+## Connections
+- [[Veille Sécurité IA 2026-12-30  Exploitation de failles IA]] - `cites` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/ByteDance

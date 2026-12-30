@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-22 : Autres articles"
+community: "Veille États-Unis 2026-12-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-22__Autres_articles
+  - community/Veille_États-Unis_2026-12-12
 ---
 
 # New AI Agent Added to Meredith.edu
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-14]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12

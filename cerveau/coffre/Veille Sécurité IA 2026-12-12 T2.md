@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-12-t2.md"
 type: "document"
-community: "Veille Chine 2026-12-22"
+community: "VERIMORPH"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22
+  - community/VERIMORPH
 ---
 
 # Veille Sécurité IA 2026-12-12 T2
@@ -14,4 +14,4 @@ tags:
 - [[Pentera]] - `references` [EXTRACTED]
 - [[VERIMORPH]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22
+#graphify/document #graphify/EXTRACTED #community/VERIMORPH

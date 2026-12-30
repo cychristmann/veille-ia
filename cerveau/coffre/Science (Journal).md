@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-27"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-27
+  - community/Cursor
 ---
 
 # Science (Journal)
@@ -19,4 +19,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-28]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-27
+#graphify/concept #graphify/EXTRACTED #community/Cursor

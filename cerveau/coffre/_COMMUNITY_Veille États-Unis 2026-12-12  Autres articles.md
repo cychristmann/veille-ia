@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Veille États-Unis 2026-12-12 : Autres articles
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
-- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
-- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
-- [[Seneca]] - concept - dossiers/2026-12-12-3.md
-- [[Seneca AX-1 Drone]] - concept - dossiers/2026-12-12-3.md
-- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
-- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
+- [[Académie de Versailles]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[António Guterres]] - concept - feuilletons/f-0043.md
+- [[CNEF]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[CNEF déclaration éthique]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Global AI Safety Framework]] - concept - feuilletons/f-0043.md
+- [[ONU]] - concept - dossiers/2026-12-21-3.md
+- [[ONU IA armement]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Souveraineté cognitive]] - concept - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille France 2026-11-22  Régulation, éthique et société]] - document - veilles/veille-ia-fr-2026-11-22-t4.md
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - document - veilles/veille-ia-us-2026-11-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +25,14 @@ members: 7
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-12__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles_1]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-11-24  Sécurité, Éthique & Régulation]] - degree 3, connects to 2 communities
+- [[António Guterres]] - degree 4, connects to 1 community
+- [[ONU]] - degree 3, connects to 1 community

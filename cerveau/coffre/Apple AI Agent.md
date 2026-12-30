@@ -1,5 +1,5 @@
 ---
-source_file: "feuilletons/f-0035.md"
+source_file: "dossiers/2026-11-20-1.md"
 type: "concept"
 community: "Apple"
 tags:

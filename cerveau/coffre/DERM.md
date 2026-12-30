@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t4.md"
 type: "code"
-community: "UK Regulators"
+community: "Veille États-Unis 2026-12-07 : Autres articles"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UK_Regulators
+  - community/Veille_États-Unis_2026-12-07__Autres_articles
 ---
 
 # DERM
 
-#graphify/code #graphify/EXTRACTED #community/UK_Regulators
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Autres_articles

@@ -27,8 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Governance_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-20  IPO et dynamique du marché de l'IA]]
+- 2 edges to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_AI Cybersecurity and Threats_1]]
 - 1 edge to [[_COMMUNITY_CVE-2026-140097]]
 - 1 edge to [[_COMMUNITY_AI Regulation_1]]
 

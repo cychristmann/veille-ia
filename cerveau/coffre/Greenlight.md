@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t1.md"
 type: "concept"
-community: "Greenlight"
+community: "Veille Outils & code 2026-12-24 : Benchmarks, Tests & Évaluations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Greenlight
+  - community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
 ---
 
 # Greenlight
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-05  Sécurité, fiabilité et conformité IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-06  Gestion des coûts, quotas et gouvernance d’usage]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Greenlight
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations

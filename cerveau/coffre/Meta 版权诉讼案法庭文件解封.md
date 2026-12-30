@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-27-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-26"
+community: "Veille États-Unis 2026-12-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Veille_États-Unis_2026-12-26
 ---
 
 # Meta 版权诉讼案法庭文件解封
@@ -14,4 +14,4 @@ tags:
 - [[Meta AI]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-27  Sécurité et menaces IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-26

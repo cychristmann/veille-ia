@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-22-t3.md"
 type: "document"
-community: "ARTEX"
+community: "Storm-3429"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ARTEX
+  - community/Storm-3429
 ---
 
 # Veille Sécurité IA 2026-12-22 : Abus d’IA par des attaquants
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Storm-3429]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ARTEX
+#graphify/document #graphify/EXTRACTED #community/Storm-3429

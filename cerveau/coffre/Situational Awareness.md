@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "Caixin"
+community: "AI Cheating Scandal"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Caixin
+  - community/AI_Cheating_Scandal
 ---
 
 # Situational Awareness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Citadel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Caixin
+#graphify/concept #graphify/EXTRACTED #community/AI_Cheating_Scandal

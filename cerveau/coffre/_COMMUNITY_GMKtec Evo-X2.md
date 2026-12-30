@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[s2pmag.ch]] - concept - dossiers/2026-12-22-2.md
+- [[Dossier Preuve IA de la conjecture du rang BSD]] - document - dossiers/2026-12-20-3.md
 
 ## Live Query (requires Dataview plugin)
 

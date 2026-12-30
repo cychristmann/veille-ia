@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0058.md"
-type: "concept"
-community: "Claude Ship"
+source_file: "feuilletons/f-0078.md"
+type: "document"
+community: "Veille Outils & code 2026-12-24 : Autres articles"
 tags:
-  - graphify/concept
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Veille_Outils__code_2026-12-24__Autres_articles
 ---
 
 # Les Echos
@@ -13,7 +13,6 @@ tags:
 ## Connections
 - [[Dossier Vers une régulation internationale des IA génératives]] - `references` [EXTRACTED]
 - [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - `cites` [EXTRACTED]
-- [[Feuilleton  Turbulences financières d'OpenAI]] - `cites` [EXTRACTED]
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Ship
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Autres_articles

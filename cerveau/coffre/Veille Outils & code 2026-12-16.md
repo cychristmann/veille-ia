@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-16-t5.md"
+source_file: "veilles/veille-ia-dev-2026-12-16-t1.md"
 type: "document"
 community: "Veille Outils & code 2026-12-16"
 tags:
@@ -18,7 +18,7 @@ tags:
 - [[Coder Workspaces]] - `references` [EXTRACTED]
 - [[Copilot Fusion]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
-- [[DeepSeek V4.1-Flash-1214]] - `references` [EXTRACTED]
+- [[DeepSeek-V4.1-Flash-1214]] - `references` [EXTRACTED]
 - [[Factory Workstreams]] - `references` [EXTRACTED]
 - [[Galileo]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]

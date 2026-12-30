@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "s2pmag.ch"
+community: "Graph Neural Networks"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/s2pmagch
+  - community/Graph_Neural_Networks
 ---
 
 # village-justice.com
 
-#graphify/document #graphify/EXTRACTED #community/s2pmagch
+#graphify/document #graphify/EXTRACTED #community/Graph_Neural_Networks

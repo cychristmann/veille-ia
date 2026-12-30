@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "document"
-community: "AWS Budgets"
+community: "Dictator (Telegram Assistant)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AWS_Budgets
+  - community/Dictator_Telegram_Assistant
 ---
 
 # L'Usine Digitale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Discovery Loop lève 1,2 milliard]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AWS_Budgets
+#graphify/document #graphify/EXTRACTED #community/Dictator_Telegram_Assistant

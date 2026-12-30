@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-1.md"
 type: "document"
-community: "ICAID"
+community: "AI Regulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/AI_Regulation
 ---
 
 # boursorama.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ICAID]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/AI_Regulation

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-27-t8.md"
 type: "concept"
-community: "Cursor"
+community: "Veille Outils & code 2026-12-16 : Évaluations, performances et benchmarks d’agents IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Veille_Outils__code_2026-12-16__Évaluations_performances_et_benchmarks_dagents_IA
 ---
 
 # Moonshot AI
@@ -22,4 +22,4 @@ tags:
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16__Évaluations_performances_et_benchmarks_dagents_IA

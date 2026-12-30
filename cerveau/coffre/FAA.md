@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0098.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-24 : Régulation et politique"
+community: "FAA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-24__Régulation_et_politique
+  - community/FAA
 ---
 
 # FAA
@@ -21,4 +21,4 @@ tags:
 - [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20  Régulation et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-24__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/FAA

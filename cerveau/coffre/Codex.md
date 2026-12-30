@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "concept"
-community: "Claude Code"
+community: "Codex"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Code
+  - community/Codex
 ---
 
 # Codex
@@ -13,9 +13,11 @@ tags:
 ## Connections
 - [[Agent Skills]] - `conceptually_related_to` [INFERRED]
 - [[AgentMon Live]] - `references` [EXTRACTED]
+- [[Bedrock]] - `references` [EXTRACTED]
 - [[ChatGPT Ads]] - `references` [EXTRACTED]
 - [[Cisco]] - `references` [EXTRACTED]
 - [[Claude Code]] - `conceptually_related_to` [EXTRACTED]
+- [[Codex Cloud]] - `conceptually_related_to` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 - [[FileMaker]] - `references` [EXTRACTED]
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
@@ -44,8 +46,10 @@ tags:
 - [[Veille Outils & code 2026-12-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21 (T6)]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21 (T8)]] - `cites` [EXTRACTED]
+- [[Veille Outils & code 2026-12-29]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-29  Productivité et flux de travail assistés par IA]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 - [[e2e]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Codex

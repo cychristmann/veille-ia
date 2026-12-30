@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0013.md"
+source_file: "veilles/veille-ia-fr-2026-11-12-t2.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Veille_France_2026-11-12
 ---
 
 # Cortex
@@ -17,4 +17,4 @@ tags:
 - [[Terra Security]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-12]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12

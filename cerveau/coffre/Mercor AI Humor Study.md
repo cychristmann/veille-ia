@@ -1,0 +1,17 @@
+---
+source_file: "veilles/veille-ia-cn-2026-12-29-t6.md"
+type: "concept"
+community: "Gemma 4"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Gemma_4
+---
+
+# Mercor AI Humor Study
+
+## Connections
+- [[GPT-6 Astra]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-29]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Gemma_4

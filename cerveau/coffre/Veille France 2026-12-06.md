@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-06-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-22 : Régulation, fiscalité et gouvernance publique"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+  - community/Veille_France_2026-12-10
 ---
 
 # Veille France 2026-12-06
@@ -20,4 +20,4 @@ tags:
 - [[Microsoft Datacenter Impact]] - `references` [EXTRACTED]
 - [[SOAPA Security Agents]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22__Régulation_fiscalité_et_gouvernance_publique
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-10

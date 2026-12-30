@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-18 (t7)"
+community: "Veille États-Unis 2026-12-02 : Régulation et politique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-18_t7
+  - community/Veille_États-Unis_2026-12-02__Régulation_et_politique
 ---
 
 # EU AI Act Nudification Ban
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-02  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t7
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02__Régulation_et_politique

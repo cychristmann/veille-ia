@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille France 2026-12-15
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Analyse d'Anne Donou sur l'impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Analyse de Pimco sur le refroidissement du marché de l'IA]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Critique de l'IA comme drogue dure par Fanny Lederlin]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Expérience de mariage entre deux IA d'OpenAI]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Perception publique de l'IA en France]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Veille France 2026-12-23  Impacts sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Biolojic]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[College Board]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[Gartner]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Hut 8]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[Lilly]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t7.md
+- [[Veille États-Unis 2026-12-01  Autres articles]] - document - veilles/veille-ia-us-2026-12-01-t7.md
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - document - veilles/veille-ia-us-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +23,14 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-12-15
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 3 communities
+- [[Gartner]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-01  Autres articles]] - degree 2, connects to 1 community

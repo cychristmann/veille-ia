@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t1.md"
 type: "document"
-community: "AI Governance"
+community: "FBI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/FBI
 ---
 
 # Veille États-Unis 2026-12-10
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI-assisted Cybersecurity Threats]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/FBI

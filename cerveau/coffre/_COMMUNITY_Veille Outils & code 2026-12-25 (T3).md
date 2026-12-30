@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Community Impact]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Daily Herald]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Federal News Network]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Inside Global Tech]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[News 5 Cleveland WEWS]] - concept - veilles/veille-ia-us-2026-11-09-t1.md
-- [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-09-t1.md
+- [[Amazon SageMaker]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Ploy AI Gateway]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[Supermicro]] - concept - veilles/veille-ia-dev-2026-11-20-t3.md
+- [[VAST AI OS]] - concept - veilles/veille-ia-cn-2026-12-01-t3.md
+- [[VAST Data]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[Veille IA Dev 2026-11-20 T3]] - document - veilles/veille-ia-dev-2026-11-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,12 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-12-25_T3
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_2]]
+
+## Top bridge nodes
+- [[Veille IA Dev 2026-11-20 T3]] - degree 5, connects to 2 communities
+- [[Supermicro]] - degree 4, connects to 1 community

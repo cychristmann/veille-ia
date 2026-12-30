@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t1.md"
 type: "concept"
-community: "Brevis Arca AI"
+community: "HPE"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Brevis_Arca_AI
+  - community/HPE
 ---
 
 # Brevis Arca AI
 
-#graphify/concept #graphify/EXTRACTED #community/Brevis_Arca_AI
+#graphify/concept #graphify/EXTRACTED #community/HPE

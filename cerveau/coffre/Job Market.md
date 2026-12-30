@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-17-3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-03 : Applications sectorielles et santé"
+community: "Veille France 2026-12-25 : Santé et bien‑être"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+  - community/Veille_France_2026-12-25__Santé_et_bienêtre
 ---
 
 # Job Market
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Automation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-03__Applications_sectorielles_et_santé
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-25__Santé_et_bienêtre

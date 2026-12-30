@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Axios]] - document - dossiers/2026-12-15-3.md
+- [[BSD Rank Conjecture]] - concept - feuilletons/f-0101.md
+- [[Clay Institute]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - document - dossiers/2026-12-15-3.md
+- [[Feuilleton OpenAI BSD Conjecture]] - document - feuilletons/f-0101.md
+- [[Startup Fortune]] - concept - feuilletons/f-0101.md
+- [[Unite.AI]] - concept - veilles/veille-ia-fr-2026-12-28-t5.md
+- [[techflowpost.com]] - document - dossiers/2026-12-15-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +23,16 @@ members: 5
 TABLE source_file, type FROM #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
+- 1 edge to [[_COMMUNITY_Mistral AI]]
+
+## Top bridge nodes
+- [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - degree 4, connects to 1 community
+- [[Feuilleton OpenAI BSD Conjecture]] - degree 4, connects to 1 community
+- [[Unite.AI]] - degree 3, connects to 1 community
+- [[BSD Rank Conjecture]] - degree 3, connects to 1 community
+- [[Clay Institute]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "NSA (National Security Agency)"
+community: "US Legislation on AI"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/NSA_National_Security_Agency
+  - community/US_Legislation_on_AI
 ---
 
 # Sud global
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Appel à l’action de Bridgetown]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/NSA_National_Security_Agency
+#graphify/concept #graphify/INFERRED #community/US_Legislation_on_AI

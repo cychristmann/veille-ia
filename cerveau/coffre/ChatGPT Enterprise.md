@@ -11,8 +11,8 @@ tags:
 # ChatGPT Enterprise
 
 ## Connections
-- [[AWS]] - `references` [EXTRACTED]
 - [[Amazon]] - `references` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[LVMH]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]

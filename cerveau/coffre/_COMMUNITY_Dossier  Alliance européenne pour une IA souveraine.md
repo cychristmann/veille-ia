@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Dossier : Alliance européenne pour une IA souveraine
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Ghostty]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Mitchell Hashimoto]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Rex]] - concept - veilles/veille-ia-dev-2026-12-05-t3.md
-- [[Veille Outils & code 2026-12-05 (t3)]] - document - veilles/veille-ia-dev-2026-12-05-t3.md
+- [[Anglo-Eastern]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Cybersecurity]] - concept - veilles/veille-ia-us-2026-12-29-t3.md
+- [[Veille États-Unis 2026-12-29  Applications industrielles et sectorielles]] - document - veilles/veille-ia-us-2026-12-29-t3.md
+- [[Veille États-Unis 2026-12-29  Sécurité, confidentialité et risques]] - document - veilles/veille-ia-us-2026-12-29-t4.md
+- [[ZYX Technology]] - concept - veilles/veille-ia-us-2026-12-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t3)]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-12-29  Applications industrielles et sectorielles]] - degree 4, connects to 2 communities
+- [[Veille États-Unis 2026-12-29  Sécurité, confidentialité et risques]] - degree 2, connects to 1 community

@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-22-t2.md"
 type: "concept"
 community: "Qwen"
 tags:
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[AWS Lambda]] - `references` [EXTRACTED]
 - [[Alibaba]] - `references` [EXTRACTED]
+- [[CES 2027]] - `conceptually_related_to` [EXTRACTED]
 - [[Canva]] - `references` [EXTRACTED]
 - [[DaisyRose-27B]] - `references` [EXTRACTED]
 - [[ETA0-27B]] - `references` [EXTRACTED]
@@ -24,6 +25,7 @@ tags:
 - [[Tencent WorkBuddy]] - `references` [EXTRACTED]
 - [[Unsloth Desktop]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-16  Modèles et fondations]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-29  Applications industrielles et commerciales de l'IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16  Sécurité, gouvernance et cadres pour IA autonome]] - `cites` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17 (T3)]] - `references` [EXTRACTED]

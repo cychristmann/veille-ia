@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[SC Media]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
-- [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - document - veilles/veille-ia-us-2026-11-08-t5.md
-- [[tech-insider.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
-- [[vr.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
+- [[Fiorano AI Shield]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[Metasploit]] - concept - veilles/veille-ia-sec-2026-12-27-t1.md
+- [[Rapid7]] - concept - veilles/veille-ia-sec-2026-12-27-t1.md
+- [[Veille Sécurité IA 2026-12-19 (Solutions)]] - document - veilles/veille-ia-sec-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-26__Applications_industrielles_et_commerciales_de_lIA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+
+## Top bridge nodes
+- [[Rapid7]] - degree 3, connects to 1 community

@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # JPMorgan
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS Fargate]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Amazon S3]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
-- [[Deep Insight]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +21,9 @@ members: 3
 TABLE source_file, type FROM #community/JPMorgan
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community

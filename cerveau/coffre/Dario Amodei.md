@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-20-t5.md"
+source_file: "veilles/veille-ia-us-2026-12-30-t1.md"
 type: "concept"
-community: "Sam Altman"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/AI_Governance
 ---
 
 # Dario Amodei
@@ -14,6 +14,7 @@ tags:
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Anthropic Biology Research]] - `references` [EXTRACTED]
 - [[Appel de Paris]] - `references` [EXTRACTED]
+- [[Commission de l'énergie et du commerce (Chambre des représentants)]] - `references` [EXTRACTED]
 - [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - `references` [EXTRACTED]
 - [[IA militaires]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
@@ -22,5 +23,6 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-20  Perception publique et backlash]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-30  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

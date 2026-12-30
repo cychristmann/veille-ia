@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Bailey"
+community: "Crunchbase"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bailey
+  - community/Crunchbase
 ---
 
 # Bank of England
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bailey]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bailey
+#graphify/concept #graphify/EXTRACTED #community/Crunchbase

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-27-t6.md"
 type: "concept"
-community: "Dossier : Gouvernance sécurisée des agents IA en entreprise"
+community: "Antigravity"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+  - community/Antigravity
 ---
 
 # Guotai Junan Securities
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Gouvernance_sécurisée_des_agents_IA_en_entreprise
+#graphify/concept #graphify/EXTRACTED #community/Antigravity

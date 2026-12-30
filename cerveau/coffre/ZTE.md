@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t4.md"
 type: "concept"
-community: "SeedRealtime 1.0"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SeedRealtime_10
+  - community/Veille_France_2026-12-04
 ---
 
 # ZTE
@@ -14,4 +14,4 @@ tags:
 - [[RISC-V]] - `references` [EXTRACTED]
 - [[SeedRealtime 1.0]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/SeedRealtime_10
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04

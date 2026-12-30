@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-19-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-26 : Sécurité, Risques et Éthique"
+community: "Veille Chine 2026-11-26 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-26__Sécurité_Risques_et_Éthique
+  - community/Veille_Chine_2026-11-26__Autres_articles
 ---
 
 # Veille Chine 2026-12-19 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[MiniMax Finance Last Exam Benchmark]] - `references` [EXTRACTED]
 - [[OpenAI Encryption Research Incident]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Sécurité_Risques_et_Éthique
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles

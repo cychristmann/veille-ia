@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "document"
-community: "Cisco"
+community: "RTX Spark"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/RTX_Spark
 ---
 
 # Veille États-Unis 2026-11-23 : Marchés et investissements IA
@@ -19,4 +19,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cisco
+#graphify/document #graphify/EXTRACTED #community/RTX_Spark

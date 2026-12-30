@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Minisforum GX4]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Veille Sécurité IA 2026-12-26 (T3)]] - document - veilles/veille-ia-sec-2026-12-26-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[La percée de 2026 les mathématiques à l’ère de l’IA]] - document - veilles/veille-ia-fr-2026-12-18-t5.md
+- [[Veille Chine 2026-12-03  Marché, investissements et financement]] - document - veilles/veille-ia-cn-2026-12-03-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,32 +1,23 @@
 ---
 type: community
-members: 19
+members: 10
 ---
 
 # Claude Ship
 
-**Members:** 19 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Brief IA]] - concept - feuilletons/f-0058.md
-- [[Business AM]] - concept - feuilletons/f-0058.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Dossier Vers une régulation internationale des IA génératives]] - document - dossiers/2026-12-21-3.md
-- [[Euronews.com]] - document - feuilletons/f-0078.md
-- [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - document - feuilletons/f-0078.md
-- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
-- [[Feuilleton  Turbulences financières d'OpenAI]] - document - feuilletons/f-0058.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[IT Social]] - document - dossiers/2026-12-21-3.md
-- [[La Tribune]] - document - dossiers/2026-12-21-3.md
-- [[Le Monde Informatique]] - concept - feuilletons/f-0058.md
-- [[Le Revenu]] - concept - feuilletons/f-0058.md
-- [[Les Echos]] - concept - feuilletons/f-0058.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - feuilletons/f-0021.md
+- [[Clément Delangue]] - concept - veilles/veille-ia-fr-2026-12-26-t1.md
+- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
+- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hugging Face]] - concept - dossiers/2026-12-01-2.md
+- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
+- [[JFrog]] - concept - veilles/veille-ia-sec-2026-12-25-t2.md
+- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
+- [[OSS Scanner]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
+- [[Veille Sécurité IA 2026-12-26 (T4)]] - document - veilles/veille-ia-sec-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,26 +27,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Federal Reserve_1]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-26_1]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-11]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_PaperCut]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Dossier Intensification des cyberattaques assistées par IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-27]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Federal Reserve]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
+- 1 edge to [[_COMMUNITY_US Legislation on AI_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
 - 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_NSA (National Security Agency)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-05_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
 
 ## Top bridge nodes
-- [[Feuilleton  Turbulences financières d'OpenAI]] - degree 10, connects to 5 communities
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 3 communities
-- [[Brief IA]] - degree 5, connects to 2 communities
-- [[Le Monde Informatique]] - degree 3, connects to 2 communities
-- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - degree 3, connects to 2 communities
+- [[Hugging Face]] - degree 21, connects to 11 communities
+- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[OSS Scanner]] - degree 2, connects to 1 community

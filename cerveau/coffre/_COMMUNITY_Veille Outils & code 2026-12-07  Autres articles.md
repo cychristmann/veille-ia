@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Outils & code 2026-12-07 : Autres articles
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
-- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Lightroom Classic]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Photoshop]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Gigapixel]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Topaz Photo AI]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 

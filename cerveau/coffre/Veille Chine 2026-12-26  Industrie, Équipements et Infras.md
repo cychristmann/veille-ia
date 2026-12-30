@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-26-t2.md"
 type: "document"
-community: "Veille Chine 2026-12-26 : Industrie, Équipements et Infras"
+community: "AI Gateway"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras
+  - community/AI_Gateway
 ---
 
 # Veille Chine 2026-12-26 : Industrie, Équipements et Infras
@@ -17,4 +17,4 @@ tags:
 - [[RayNeo AI Glasses Market]] - `references` [EXTRACTED]
 - [[Suzhou AI Economic Impact]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras
+#graphify/document #graphify/EXTRACTED #community/AI_Gateway

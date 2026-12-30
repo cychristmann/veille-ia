@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Veille Chine 2026-12-10 : Autres articles
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
+- [[Addy Osmani]] - concept - veilles/veille-ia-dev-2026-12-28-t1.md
+- [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Michael Graczyk]] - concept - veilles/veille-ia-dev-2026-12-28-t1.md
+- [[Pay Me First How AI Picks Which Bills Win]] - concept - veilles/veille-ia-us-2026-12-30-t5.md
+- [[Ray Dalio Substack Post]] - concept - veilles/veille-ia-us-2026-12-30-t5.md
+- [[SynthID Detector]] - concept - veilles/veille-ia-us-2026-12-30-t5.md
+- [[Veille Sécurité IA 2026-12-30  Collecte et fuite de données IA]] - document - veilles/veille-ia-sec-2026-12-30-t3.md
+- [[Veille États-Unis 2026-12-30]] - document - veilles/veille-ia-us-2026-12-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_US Legislation on AI]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-27  Autres articles]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 1 community
-- [[Central Economic Work Conference]] - degree 3, connects to 1 community
+- [[Claude Desktop]] - degree 7, connects to 3 communities
+- [[Veille Sécurité IA 2026-12-30  Collecte et fuite de données IA]] - degree 2, connects to 1 community

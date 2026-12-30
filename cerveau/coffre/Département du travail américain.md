@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "Federal Reserve"
+community: "CASRAI"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/CASRAI
 ---
 
 # Département du travail américain
@@ -16,4 +16,4 @@ tags:
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 - [[Stateline]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/code #graphify/EXTRACTED #community/CASRAI

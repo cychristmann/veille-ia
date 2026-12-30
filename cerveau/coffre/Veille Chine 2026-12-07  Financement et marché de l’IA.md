@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t6.md"
 type: "document"
-community: "Martel"
+community: "Noetra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Martel
+  - community/Noetra
 ---
 
 # Veille Chine 2026-12-07 : Financement et marché de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SoftBank]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Martel
+#graphify/document #graphify/EXTRACTED #community/Noetra

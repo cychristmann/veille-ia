@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "concept"
-community: "Elon Musk"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/AI_Governance
 ---
 
 # xAI
@@ -17,7 +17,9 @@ tags:
 - [[Grok]] - `conceptually_related_to` [INFERRED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
+- [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-28]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-29  Financements et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Elon_Musk
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

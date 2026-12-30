@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Veille États-Unis 2026-12-05
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Maddyness]] - concept - feuilletons/f-0022.md
-- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[AI Histology Biomarker Flags Higher Recurrence Risk in BCG-Naive High-Grade NMIBC]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[AI, quantum tech threaten Bitcoin’s cryptographic security]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[ARTEX AI framework]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[CIA and FBI Network Breaches]] - concept - veilles/veille-ia-us-2026-12-05-t1.md
+- [[CME Group]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[Federal Reserve Bank of San Francisco]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[Google DeepMind paper argues AI safety should focus on system design]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[How to Train AI Models on Google Colab Without Losing Your Progress]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Hyatt]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
+- [[NVIDIA says runtime tuning lifts AI output per GPU by up to 2×]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[OpenAI dot pushes a coding theory record]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Orlando Health]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[Researchers link blacklisted Zhipu’s AI training to a cloud firm reliant on Nvidia chips]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[UH Mānoa researchers use AI to measure the surface tension of droplets]] - concept - veilles/veille-ia-us-2026-12-05-t3.md
+- [[Veille États-Unis 2026-12-05]] - document - veilles/veille-ia-us-2026-12-05-t1.md
+- [[Veille États-Unis 2026-12-25  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-12-25-t2.md
+- [[Washington State University]] - concept - veilles/veille-ia-us-2026-12-05-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,20 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-03]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-07  Applications industrielles & sectorielles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
-- 1 edge to [[_COMMUNITY_Zscaler]]
-- 1 edge to [[_COMMUNITY_Libertify]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-28_1]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-27]] - degree 22, connects to 11 communities
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-05]] - degree 20, connects to 6 communities
+- [[ARTEX AI framework]] - degree 4, connects to 1 community
+- [[Orlando Health]] - degree 4, connects to 1 community

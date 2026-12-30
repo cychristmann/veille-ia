@@ -11,7 +11,7 @@ tags:
 # Veille Chine 2026-12-03
 
 ## Connections
-- [[AWS]] - `references` [EXTRACTED]
+- [[Amazon Web Services]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Cowboy Labs]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]

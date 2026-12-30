@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Propriété intellectuelle et IA
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Enhance Lab]] - concept - veilles/veille-ia-fr-2026-12-25-t5.md
-- [[Jean Ponce]] - concept - veilles/veille-ia-fr-2026-12-25-t5.md
-- [[Veille France 2026-12-25 (T5)]] - document - veilles/veille-ia-fr-2026-12-25-t5.md
+- [[AI-powered attacks]] - concept - veilles/veille-ia-us-2026-12-24-t2.md
+- [[Veille États-Unis 2026-12-24  Sécurité et cyberattaques]] - document - veilles/veille-ia-us-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Propriété_intellectuelle_et_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-25 (T5)]] - degree 2, connects to 1 community

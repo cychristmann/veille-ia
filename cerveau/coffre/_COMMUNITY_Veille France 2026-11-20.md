@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Veille France 2026-11-20
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ASM]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Besi]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Earendil]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[IndiGo Ventures]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Kaiser Permanente]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[NuPlay AI]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Pickle]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Third Intelligence]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Veille États-Unis 2026-12-22]] - document - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Veille États-Unis 2026-12-28  Innovations technologiques et applications]] - document - veilles/veille-ia-us-2026-12-28-t4.md
-- [[Zodiem]] - code - veilles/veille-ia-us-2026-12-28-t4.md
+- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[FileMaker]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
+- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Xpeng]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]]
+- 1 edge to [[_COMMUNITY_Antigravity_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-22]] - degree 12, connects to 5 communities
-- [[Veille États-Unis 2026-12-28  Innovations technologiques et applications]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
+- [[FileMaker]] - degree 4, connects to 3 communities
+- [[Varlock]] - degree 2, connects to 1 community

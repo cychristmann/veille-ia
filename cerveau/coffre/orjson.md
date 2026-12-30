@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-12 : Sécurité et conformité des IA"
+community: "Veille France 2026-12-21 : IA dans la société, la culture et l’éducation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
+  - community/Veille_France_2026-12-21__IA_dans_la_société_la_culture_et_léducation
 ---
 
 # orjson
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-12  Sécurité et conformité des IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21__IA_dans_la_société_la_culture_et_léducation
