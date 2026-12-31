@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-20"
+community: "Veille Chine 2026-12-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-20
+  - community/Veille_Chine_2026-12-14
 ---
 
 # Veille Chine 2026-12-14
@@ -17,4 +17,4 @@ tags:
 - [[Wuhan Textile University]] - `references` [EXTRACTED]
 - [[Zhipu Alpha]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-14

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t4.md"
 type: "concept"
-community: "IA dans la production culturelle"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_dans_la_production_culturelle
+  - community/Sam_Altman
 ---
 
 # Legal 500
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-04  Recherche, santé et société]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_dans_la_production_culturelle
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

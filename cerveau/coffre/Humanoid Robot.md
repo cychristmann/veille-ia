@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t1.md"
 type: "concept"
-community: "HomeView"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Sam_Altman
 ---
 
 # Humanoid Robot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Samsung]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HomeView
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

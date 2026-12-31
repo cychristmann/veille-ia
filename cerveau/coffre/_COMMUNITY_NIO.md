@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
-- [[US Legislators]] - concept - feuilletons/f-0064.md
+- [[Hôpitaux de Chartres]] - concept - veilles/veille-ia-fr-2026-12-21-t2.md
+- [[Veille France 2026-12-21  Santé et recherche médicale]] - document - veilles/veille-ia-fr-2026-12-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 

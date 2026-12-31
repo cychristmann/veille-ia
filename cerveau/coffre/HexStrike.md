@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Suncly"
+community: "HexStrike"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suncly
+  - community/HexStrike
 ---
 
 # HexStrike
 
-#graphify/concept #graphify/EXTRACTED #community/Suncly
+#graphify/concept #graphify/EXTRACTED #community/HexStrike

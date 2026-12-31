@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Lenovo
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CSIRT Italia]] - concept - dossiers/2026-11-30-1.md
-- [[Citi]] - code - veilles/veille-ia-us-2026-11-17-t2.md
-- [[Dossier  Explosion des cyberattaques agentiques en Europe et en Suisse]] - document - dossiers/2026-11-30-1.md
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - document - dossiers/2026-11-26-1.md
-- [[IBM]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Le Monde Informatique]] - document - feuilletons/f-0030.md
-- [[Le Temps]] - concept - dossiers/2026-11-26-1.md
-- [[NCSC]] - concept - dossiers/2026-11-18-2.md
-- [[Office fédéral de la cybersécurité (OFCS)]] - concept - dossiers/2026-11-26-1.md
-- [[RevueTech]] - concept - dossiers/2026-11-26-1.md
-- [[Veille États-Unis 2026-11-10  Agents IA et plateformes]] - document - veilles/veille-ia-us-2026-11-10-t3.md
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - document - veilles/veille-ia-us-2026-11-17-t2.md
-- [[lesnumeriques.com]] - concept - dossiers/2026-11-30-1.md
+- [[AI Weekly Pace-quitting]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[AI Reset to Zero 1312]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[Artificial Intelligence]] - concept - veilles/veille-ia-us-2026-12-26-t4.md
+- [[Bloomberg China data rules]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[DoorDash]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
+- [[Phoronix Linux 7.5 AI activity]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[Superpower Daily Shanghai AI support]] - document - veilles/veille-ia-us-2026-12-26-t5.md
+- [[Veille États-Unis 2026-12-26  Avancées technologiques et applications]] - document - veilles/veille-ia-us-2026-12-26-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,20 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_AI Regulation]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-15_1]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Cryptographie post-quantique]]
+- 1 edge to [[_COMMUNITY_T-Head_1]]
 
 ## Top bridge nodes
-- [[IBM]] - degree 9, connects to 4 communities
-- [[Dossier  Intensification des cyberattaques alimentées par l'IA]] - degree 6, connects to 2 communities
-- [[Veille États-Unis 2026-11-17  Marchés et finance]] - degree 4, connects to 2 communities
-- [[Office fédéral de la cybersécurité (OFCS)]] - degree 3, connects to 1 community
-- [[NCSC]] - degree 2, connects to 1 community
+- [[Artificial Intelligence]] - degree 4, connects to 2 communities
+- [[DoorDash]] - degree 3, connects to 2 communities

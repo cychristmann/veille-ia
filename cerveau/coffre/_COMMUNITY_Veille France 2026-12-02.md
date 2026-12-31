@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille France 2026-12-02
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Aolian (Shanghai) Supply Chain Management]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Goertek]] - concept - dossiers/2026-12-11-1.md
-- [[Luxshare]] - concept - dossiers/2026-12-11-1.md
-- [[OAI International]] - concept - dossiers/2026-12-11-1.md
-- [[Stephen Anthony Bonovich]] - concept - dossiers/2026-12-11-1.md
-- [[io Products]] - concept - dossiers/2026-12-11-1.md
+- [[Diaa Elyaacoubi]] - concept - veilles/veille-ia-fr-2026-12-02-t1.md
+- [[Emmanuel Grégoire]] - concept - veilles/veille-ia-fr-2026-12-02-t6.md
+- [[Facebook Dating]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[GaiaSuite]] - concept - veilles/veille-ia-fr-2026-12-02-t1.md
+- [[IA dans les médias, création et droit]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Prime Video]] - concept - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Veille France 2026-11-28  Médias, création et droit]] - document - veilles/veille-ia-fr-2026-11-28-t5.md
+- [[Veille France 2026-12-02]] - document - veilles/veille-ia-fr-2026-12-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
 
 ## Top bridge nodes
-- [[Aolian (Shanghai) Supply Chain Management]] - degree 6, connects to 1 community
+- [[Veille France 2026-12-02]] - degree 10, connects to 6 communities
+- [[Veille France 2026-11-28  Médias, création et droit]] - degree 3, connects to 1 community

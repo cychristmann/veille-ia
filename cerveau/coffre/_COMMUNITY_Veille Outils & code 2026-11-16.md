@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[AI比人贵了…OpenAI：内部Agent开销已达研究员薪酬两倍]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Dario Amodei (Anthropic)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[Entire Git Forge：面向编码智能体重构 Git 协作方式]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Milwood Hobbs Jr. (Oaktree)]] - concept - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[Veille Chine 2026-11-21  Modèles, agents et logiciels IA]] - document - veilles/veille-ia-cn-2026-11-21-t2.md
-- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - document - veilles/veille-ia-fr-2026-12-14-t3.md
-- [[智能体 AI 架构：当前挑战与未来机遇]] - concept - veilles/veille-ia-cn-2026-11-21-t2.md
+- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
+- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
+- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
+- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
+- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
+- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
+- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
+- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Politique & Régulation_1]]
+- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
+- 1 edge to [[_COMMUNITY_IT之家]]
 
 ## Top bridge nodes
-- [[Dario Amodei (Anthropic)]] - degree 3, connects to 1 community
-- [[Veille France 2026-12-14  Régulation, gouvernance et enjeux sociétaux]] - degree 3, connects to 1 community
+- [[US Legislation on AI]] - degree 11, connects to 5 communities

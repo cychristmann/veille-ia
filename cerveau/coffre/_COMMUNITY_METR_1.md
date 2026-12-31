@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # METR
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
-- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[CrewAI]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[DataRobot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Flue]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Google ADK 2.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Haystack 3.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Neo4j]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +21,9 @@ members: 5
 TABLE source_file, type FROM #community/METR
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+
+## Top bridge nodes
+- [[Neo4j]] - degree 6, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
 type: "concept"
-community: "U.S. Department of Justice"
+community: "EDITH Trial"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Department_of_Justice
+  - community/EDITH_Trial
 ---
 
 # Motorola
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Motorola AI Badge]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Department_of_Justice
+#graphify/concept #graphify/EXTRACTED #community/EDITH_Trial

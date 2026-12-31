@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t2.md"
 type: "document"
-community: "Olala mini 7A1B"
+community: "Veille États-Unis 2026-11-18 (T1)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Olala_mini_7A1B
+  - community/Veille_États-Unis_2026-11-18_T1
 ---
 
 # Veille États-Unis 2026-12-20 : Sécurité et risques
@@ -14,4 +14,4 @@ tags:
 - [[AI-powered Hacking]] - `references` [EXTRACTED]
 - [[Rogue AI Agents]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Olala_mini_7A1B
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18_T1

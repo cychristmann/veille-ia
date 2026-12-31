@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-29-3.md"
 type: "document"
-community: "Mistral AI"
+community: "Huawei"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Huawei
 ---
 
 # Dossier: IA résout des conjectures mathématiques et crée des virus numériques
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Huawei

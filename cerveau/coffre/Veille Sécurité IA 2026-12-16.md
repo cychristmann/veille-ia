@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t1.md"
 type: "document"
-community: "Elon Musk"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Elon_Musk
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Veille Sécurité IA 2026-12-16
@@ -15,4 +15,4 @@ tags:
 - [[Hewlett-Packard Enterprise]] - `references` [EXTRACTED]
 - [[Microsoft 365]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Elon_Musk
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

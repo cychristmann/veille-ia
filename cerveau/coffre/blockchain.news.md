@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-14-2.md"
 type: "document"
-community: "HexStrike AI"
+community: "blockchain.news"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HexStrike_AI
+  - community/blockchainnews
 ---
 
 # blockchain.news
 
-#graphify/document #graphify/EXTRACTED #community/HexStrike_AI
+#graphify/document #graphify/EXTRACTED #community/blockchainnews

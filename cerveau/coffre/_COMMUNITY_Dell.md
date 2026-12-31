@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Dell
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Berkeley Center for Law & Technology]] - code - veilles/veille-ia-us-2026-12-27-t3.md
-- [[Ce qui compte c’est le discernement  les plus de 60 ans domptent l’Intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Intelligence artificielle  quand la technique transforme notre manière de penser]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[L’IA a appris ma manière de faire, comme un stagiaire]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[PORTRAIT. Ce n'est pas l'IA qui nous remplacera]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Présidentielle 2027  les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Veille France 2026-11-28  Société et politique]] - document - veilles/veille-ia-fr-2026-11-28-t1.md
-- [[Vincent Joralemon]] - concept - veilles/veille-ia-fr-2026-11-28-t1.md
+- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
+- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
+- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
+- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +26,16 @@ members: 9
 TABLE source_file, type FROM #community/Dell
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Claude_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_ASML_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_2]]
+
+## Top bridge nodes
+- [[Dell]] - degree 12, connects to 7 communities
+- [[Nvidia HGX B300]] - degree 2, connects to 1 community

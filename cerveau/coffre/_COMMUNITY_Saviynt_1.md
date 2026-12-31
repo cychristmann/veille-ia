@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Bionic]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
-- [[LM Link]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
-- [[LM Studio]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
+- [[HandsFree]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
+- [[Today AI]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
+- [[齐俊元]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
 
 ## Live Query (requires Dataview plugin)
 

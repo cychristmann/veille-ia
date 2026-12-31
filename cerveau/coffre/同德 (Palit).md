@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t1.md"
 type: "concept"
-community: "影驰 (GALAX)"
+community: "Claude BugHunter"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/影驰_GALAX
+  - community/Claude_BugHunter
 ---
 
 # 同德 (Palit)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[影驰 (GALAX)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/影驰_GALAX
+#graphify/concept #graphify/EXTRACTED #community/Claude_BugHunter

@@ -1,21 +1,26 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-30-t3.md"
+source_file: "veilles/veille-ia-cn-2026-12-30-t2.md"
 type: "document"
-community: "Gemini"
+community: "Veille Chine 2026-12-30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Veille_Chine_2026-12-30
 ---
 
 # Veille Chine 2026-12-30
 
 ## Connections
-- [[Dodopod]] - `references` [EXTRACTED]
-- [[HandsFree]] - `references` [EXTRACTED]
+- [[Alexandr Wang]] - `references` [EXTRACTED]
+- [[Anthropic]] - `references` [EXTRACTED]
+- [[ByteDance]] - `references` [EXTRACTED]
+- [[Copilot Fusion]] - `references` [EXTRACTED]
+- [[DeepSeek]] - `references` [EXTRACTED]
+- [[Google]] - `references` [EXTRACTED]
+- [[Huawei]] - `references` [EXTRACTED]
 - [[LLaDA3.0-Live]] - `references` [EXTRACTED]
 - [[MAGI-2]] - `references` [EXTRACTED]
-- [[Skydive]] - `references` [EXTRACTED]
-- [[Tipsy Chat]] - `references` [EXTRACTED]
+- [[OpenAI iPhone App Development Feature]] - `references` [EXTRACTED]
+- [[openPangu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-30

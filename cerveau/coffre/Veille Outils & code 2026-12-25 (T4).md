@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-16"
+community: "AI Gateway"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-16
+  - community/AI_Gateway
 ---
 
 # Veille Outils & code 2026-12-25 (T4)
@@ -17,4 +17,4 @@ tags:
 - [[n8n Werk]] - `references` [EXTRACTED]
 - [[vgpu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16
+#graphify/document #graphify/EXTRACTED #community/AI_Gateway

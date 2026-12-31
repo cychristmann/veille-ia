@@ -22,13 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Cisco_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Cisco]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - degree 9, connects to 7 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Veille Outils & code 2026-11-26"
+community: "Qwen"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Qwen
 ---
 
 # Bedrock AgentCore
@@ -21,6 +21,7 @@ tags:
 - [[SWARM]] - `references` [EXTRACTED]
 - [[SailPoint]] - `references` [EXTRACTED]
 - [[SailPoint]] - `references` [EXTRACTED]
+- [[Senpex]] - `references` [EXTRACTED]
 - [[Strands Box]] - `references` [EXTRACTED]
 - [[Strands harness]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - `references` [EXTRACTED]
@@ -32,4 +33,4 @@ tags:
 - [[Veille Outils & code 2026-12-25 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/code #graphify/EXTRACTED #community/Qwen

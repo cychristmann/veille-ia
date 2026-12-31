@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "concept"
-community: "US Legislation on AI"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/ICAID
 ---
 
 # Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/concept #graphify/EXTRACTED #community/ICAID

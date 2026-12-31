@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
-type: "concept"
+source_file: "feuilletons/f-0019.md"
+type: "code"
 community: "ICAID"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/ICAID
 ---
@@ -42,7 +42,6 @@ tags:
 - [[BSD Rank Conjecture]] - `conceptually_related_to` [EXTRACTED]
 - [[Beal Conjecture]] - `references` [EXTRACTED]
 - [[Bill Gates]] - `references` [EXTRACTED]
-- [[Business AM]] - `cites` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[CRITTERZ]] - `references` [EXTRACTED]
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
@@ -58,7 +57,6 @@ tags:
 - [[ChatGPT Wallet]] - `references` [INFERRED]
 - [[ChatGPT for Marketing]] - `references` [EXTRACTED]
 - [[ChatGPTforce]] - `conceptually_related_to` [EXTRACTED]
-- [[Clubic]] - `cites` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 - [[Codex Cloud]] - `references` [EXTRACTED]
 - [[Commerce Partner Playbook]] - `references` [EXTRACTED]
@@ -93,6 +91,7 @@ tags:
 - [[Dots]] - `references` [EXTRACTED]
 - [[Dots Agents]] - `references` [EXTRACTED]
 - [[Dynamic Weird Machine Programming]] - `references` [EXTRACTED]
+- [[EIM-1]] - `conceptually_related_to` [INFERRED]
 - [[EIM-1]] - `references` [EXTRACTED]
 - [[EIM-1 Model]] - `references` [EXTRACTED]
 - [[EIM1]] - `conceptually_related_to` [EXTRACTED]
@@ -106,12 +105,14 @@ tags:
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 - [[Federal AI Regulatory Agency]] - `references` [EXTRACTED]
 - [[Feuilleton 0099 OpenAI Dots Launch]] - `references` [EXTRACTED]
-- [[Feuilleton  Accusations de contournement des règles de sécurité par les grands LLM]] - `references` [EXTRACTED]
+- [[Feuilleton 0121]] - `references` [EXTRACTED]
+- [[Feuilleton 0122]] - `references` [EXTRACTED]
 - [[Feuilleton  Enquête de l’UE sur les fuites d’agents IA d’Anthropic et d’OpenAI]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI affirme avoir réfuté la conjecture de Poincaré 4D lisse]] - `references` [EXTRACTED]
 - [[Feuilleton  OpenAI reprend l'utilisation d'une IA expérimentale]] - `references` [EXTRACTED]
+- [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
+- [[Feuilleton f-0077]] - `references` [EXTRACTED]
 - [[Feuilleton Création de la première filiale OpenAI en Chine]] - `references` [EXTRACTED]
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI BSD Conjecture]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI Skydive sur Windows]] - `references` [EXTRACTED]
 - [[Feuilleton OpenAI et Anthropic découvrent des failles cryptographiques critiques]] - `references` [EXTRACTED]
@@ -171,6 +172,7 @@ tags:
 - [[OpenAI vs Apple Legal Dispute]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
 - [[Oracle]] - `shares_data_with` [EXTRACTED]
+- [[P-256]] - `conceptually_related_to` [INFERRED]
 - [[P-256]] - `references` [EXTRACTED]
 - [[Perplexity]] - `references` [EXTRACTED]
 - [[Perplexity Orchestrator API]] - `references` [EXTRACTED]
@@ -216,7 +218,6 @@ tags:
 - [[Veille Chine 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-25  Innovation technologique et modèles IA]] - `references` [EXTRACTED]
-- [[Veille Chine 2026-12-30  Compétition, marché et financement]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -271,6 +272,7 @@ tags:
 - [[Veille France 2026-12-29]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-30  Régulation et gouvernance]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-31  Cyber‑sécurité et attaques IA]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -313,6 +315,7 @@ tags:
 - [[Veille États-Unis 2026-12-28]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-29  Applications industrielles et sectorielles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-29  Autres articles]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2026-12-31  Marché et investissement]] - `references` [EXTRACTED]
 - [[Web3]] - `conceptually_related_to` [INFERRED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
@@ -320,4 +323,4 @@ tags:
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/code #graphify/EXTRACTED #community/ICAID

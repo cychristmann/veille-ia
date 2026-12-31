@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t5.md"
 type: "document"
-community: "METR"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/METR
+  - community/Lenovo
 ---
 
 # AI: Reset to Zero #1312
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26  Avancées technologiques et applications]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/METR
+#graphify/document #graphify/EXTRACTED #community/Lenovo

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-17 (T3)"
+community: "ARTEX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/ARTEX
 ---
 
 # Microsoft Perception
@@ -14,4 +14,4 @@ tags:
 - [[ARTEX]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/concept #graphify/EXTRACTED #community/ARTEX

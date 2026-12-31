@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t7.md"
 type: "concept"
-community: "AI Cheating Scandal"
+community: "Feuilleton: L’Australie crée un organe de régulation dédié à l’intelligence artificielle"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Cheating_Scandal
+  - community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle
 ---
 
 # Citadel
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Situational Awareness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Cheating_Scandal
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_LAustralie_crée_un_organe_de_régulation_dédié_à_lintelligence_artificielle

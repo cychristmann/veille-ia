@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[OpenAI Math Model]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Sans AI (Font)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
-- [[Veille France 2026-12-12]] - document - veilles/veille-ia-fr-2026-12-12-t3.md
-- [[Zoma (Film)]] - concept - veilles/veille-ia-fr-2026-12-12-t4.md
+- [[IBM Z Atlas]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Sanofi]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Soitec]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Veille France 2026-11-19  Applications sectorielles de l'IA]] - document - veilles/veille-ia-fr-2026-11-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 

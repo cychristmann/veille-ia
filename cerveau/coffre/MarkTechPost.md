@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "DERM"
+community: "MarkTechPost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DERM
+  - community/MarkTechPost
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/DERM
+#graphify/concept #graphify/EXTRACTED #community/MarkTechPost

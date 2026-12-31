@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-3.md"
 type: "concept"
-community: "Cyber Resilience Act"
+community: "Graph Neural Networks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cyber_Resilience_Act
+  - community/Graph_Neural_Networks
 ---
 
 # FDJ United
 
-#graphify/concept #graphify/EXTRACTED #community/Cyber_Resilience_Act
+#graphify/concept #graphify/EXTRACTED #community/Graph_Neural_Networks

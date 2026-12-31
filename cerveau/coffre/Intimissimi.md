@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t4.md"
 type: "concept"
-community: "GemJam"
+community: "Odystoria"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GemJam
+  - community/Odystoria
 ---
 
 # Intimissimi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Lectra]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GemJam
+#graphify/concept #graphify/EXTRACTED #community/Odystoria

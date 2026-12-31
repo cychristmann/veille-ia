@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-24 (T3)"
+community: "SAP"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-24_T3
+  - community/SAP
 ---
 
 # Veille France 2026-12-21 : Régulation et politiques publiques
@@ -15,4 +15,4 @@ tags:
 - [[Elizabeth Warren]] - `references` [EXTRACTED]
 - [[Timothée Chalamet]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T3
+#graphify/document #graphify/EXTRACTED #community/SAP

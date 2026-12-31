@@ -4,16 +4,12 @@
    "Design News": {
     "depuis": "2026-11-22",
     "motif": "en panne 5 nuits d'affilée",
-    "dernier_essai": "2026-12-30 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-31 : toujours inaccessible (HTTPStatusError)"
    },
    "CASRAI": {
     "depuis": "2026-11-27",
     "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
     "reprise_refusee": "2026-12-25"
-   },
-   "InfoWorld": {
-    "depuis": "2026-12-24",
-    "motif": "hors sujet : 5 articles écartés, aucun retenu en 7 nuits"
    },
    "Korben": {
     "depuis": "2026-12-25",
@@ -24,7 +20,7 @@
    "新浪科技": {
     "depuis": "2026-11-21",
     "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
-    "dernier_essai": "2026-12-30 : répond, mais rien publié depuis le 2018-09-23"
+    "dernier_essai": "2026-12-31 : répond, mais rien publié depuis le 2018-09-23"
    },
    "雷峰网": {
     "depuis": "2026-12-27",
@@ -35,12 +31,16 @@
    "The Guardian (IA)": {
     "depuis": "2026-11-26",
     "motif": "en panne 3 nuits d'affilée",
-    "dernier_essai": "2026-12-30 : toujours inaccessible (HTTPStatusError)"
+    "dernier_essai": "2026-12-31 : toujours inaccessible (HTTPStatusError)"
    },
    "24/7 Wall St.": {
     "depuis": "2026-12-01",
     "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
     "reprise_refusee": "2026-12-29"
+   },
+   "Wired": {
+    "depuis": "2026-12-31",
+    "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
    }
   },
   "fr": {
@@ -53,6 +53,10 @@
     "depuis": "2026-12-08",
     "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
     "reprise_refusee": "2026-12-29"
+   },
+   "Blog du Modérateur": {
+    "depuis": "2026-12-31",
+    "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
    }
   },
   "sec": {
@@ -1040,6 +1044,33 @@
    "motif": "seulement 22 articles sur 50 (en panne : Google Actualités)",
    "raison": "Relancer la section Chine pour atteindre les 50 articles attendus.",
    "resultat": "19 articles après relance (encore en panne : Google Actualités)"
+  },
+  {
+   "date": "2026-12-31",
+   "action": "reprendre",
+   "section": "dev",
+   "source": "InfoWorld",
+   "motif": "nouvel essai après 7 jours : répond de nouveau : 11 articles sur l'IA sur 20",
+   "raison": "InfoWorld a de nouveau fourni 11 articles pertinents sur l’IA, il faut donc le reprendre pour enrichir la section Outils & code.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-31",
+   "action": "pause",
+   "section": "fr",
+   "source": "Blog du Modérateur",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Blog du Modérateur (France) ne fournit plus d’articles pertinents depuis 7 nuits, il faut le mettre en pause.",
+   "resultat": ""
+  },
+  {
+   "date": "2026-12-31",
+   "action": "pause",
+   "section": "us",
+   "source": "Wired",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "raison": "Wired (États‑Unis) ne propose plus d’articles IA pertinents, pause recommandée.",
+   "resultat": ""
   }
  ],
  "essais": {

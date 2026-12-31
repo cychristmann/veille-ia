@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-1.md"
 type: "concept"
-community: "Claude Ship"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Elon_Musk
 ---
 
 # July 2026 AI Incident
@@ -14,4 +14,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Ship
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

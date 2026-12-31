@@ -1,21 +1,17 @@
 ---
 type: community
-members: 8
+members: 4
 ---
 
 # Veille France 2026-12-21
 
-**Members:** 8 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ASUS]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Applications d'astrologie]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Jouets dotés de l'IA]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Ministère sud-coréen des Sciences et des TIC]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Nikkei]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Veille France 2026-12-21]] - document - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Veolia]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Web3]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +19,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_France_2026-12-21
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-21]] - degree 12, connects to 5 communities
-- [[Web3]] - degree 2, connects to 1 community

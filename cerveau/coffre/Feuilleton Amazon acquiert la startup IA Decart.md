@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0041.md"
 type: "document"
-community: "DeepSeek V4.1 Pro"
+community: "Feuilleton: Amazon acquiert la startup IA Decart"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek_V41_Pro
+  - community/Feuilleton_Amazon_acquiert_la_startup_IA_Decart
 ---
 
 # Feuilleton: Amazon acquiert la startup IA Decart
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek_V41_Pro
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Amazon_acquiert_la_startup_IA_Decart

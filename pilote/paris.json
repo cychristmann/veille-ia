@@ -3188,7 +3188,7 @@
    "id": "2026-12-28-1",
    "date": "2026-12-28",
    "echeance": "2026-12-31",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Microsoft",
    "sections": [
     "dev"
@@ -3204,13 +3204,15 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 4,
+   "resolu_le": "2026-12-31"
   },
   {
    "id": "2026-12-28-2",
    "date": "2026-12-28",
    "echeance": "2026-12-31",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "Claude Code",
    "sections": [
     "fr",
@@ -3230,13 +3232,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.64,
    "historique": "13/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 13,
+   "resolu_le": "2026-12-31"
   },
   {
    "id": "2026-12-28-3",
    "date": "2026-12-28",
    "echeance": "2026-12-31",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Gemini",
    "sections": [
     "fr",
@@ -3256,7 +3260,9 @@
    "probabilite_ia": 0.62,
    "probabilite_stat": 0.59,
    "historique": "12/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 38,
+   "resolu_le": "2026-12-31"
   },
   {
    "id": "2026-12-29-1",
@@ -3404,6 +3410,84 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-31-1",
+   "date": "2026-12-31",
+   "echeance": "2027-01-03",
+   "statut": "en_cours",
+   "entite": "Claude",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 48,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Claude : au plus 48 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Claude au plus 48 articles (toutes sections) sur les 3 prochains jours – les récentes annonces de mise à jour de Claude et la concurrence accrue suggèrent une légère baisse de l'intérêt, rendant le plafond plausible.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-31-2",
+   "date": "2026-12-31",
+   "echeance": "2027-01-03",
+   "statut": "en_cours",
+   "entite": "Gemini",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 20,
+   "horizon": 3,
+   "probabilite": 0.65,
+   "enonce": "Gemini : au plus 20 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Gemini au plus 20 articles (toutes sections) sur les 3 prochains jours – après le pic de 38 articles observé récemment, on anticipe un repli avant le lancement de la prochaine version, donc le plafond est réaliste.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.71,
+   "probabilite_stat": 0.68,
+   "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2026-12-31-3",
+   "date": "2026-12-31",
+   "echeance": "2027-01-03",
+   "statut": "en_cours",
+   "entite": "GitHub",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 16,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "GitHub : au moins 16 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "GitHub au moins 16 articles (toutes sections) sur les 3 prochains jours – la conférence GitHub Universe et les nouvelles fonctionnalités annoncées devraient générer un regain d'articles, dépassant le seuil minimal.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.73,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
    "methode": "melange"
   }
  ]

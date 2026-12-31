@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Veille Chine 2026-12-15 : Modèles et plateformes IA
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Applications sectorielles de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Fed (Réserve fédérale)]] - concept - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Financement et dette IA]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Géopolitique de l'IA]] - concept - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[IA dans le commerce et la consommation]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA dans le recrutement]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[IA et Responsabilité Sociétale des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Politique IA Allemagne]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Politique IA Russie]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Souveraineté numérique et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille Chine 2026-12-06  Applications sectorielles IA]] - document - veilles/veille-ia-cn-2026-12-06-t5.md
-- [[Veille Chine 2026-12-06  Autres articles]] - document - veilles/veille-ia-cn-2026-12-06-t6.md
-- [[Veille France 2026-11-14  Autres articles]] - document - veilles/veille-ia-fr-2026-11-14-t5.md
-- [[Veille France 2026-11-16  Applications sectorielles et industrielles]] - document - veilles/veille-ia-fr-2026-11-16-t3.md
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - document - veilles/veille-ia-fr-2026-11-26-t4.md
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - document - veilles/veille-ia-fr-2026-11-30-t1.md
-- [[Veille France 2026-12-05  Régulation et souveraineté]] - document - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Événements et compétitions IA]] - concept - veilles/veille-ia-cn-2026-12-06-t5.md
+- [[DFly2]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Hunyuan (AI Model)]] - concept - feuilletons/f-0036.md
+- [[Hy Model]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
+- [[IA-native Strategy]] - concept - dossiers/2026-11-12-2.md
+- [[LG Energy Solution]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
+- [[Samsung SDI]] - concept - veilles/veille-ia-cn-2026-11-15-t6.md
+- [[Sanmina]] - concept - veilles/veille-ia-us-2026-11-10-t6.md
+- [[Stream3D-VLM]] - concept - veilles/veille-ia-us-2026-12-29-t6.md
+- [[Tencent]] - concept - feuilletons/f-0014.md
+- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-11-15-t6.md
+- [[Veille Chine 2026-11-20  Finances & Investissements]] - document - veilles/veille-ia-cn-2026-11-20-t3.md
+- [[Veille États-Unis 2026-11-10  Marché, concurrence et tendances]] - document - veilles/veille-ia-us-2026-11-10-t6.md
+- [[Yuanbao AI App]] - concept - veilles/veille-ia-cn-2026-11-19-t2.md
+- [[Zhejiang University]] - concept - veilles/veille-ia-us-2026-12-29-t6.md
+- [[元宝 (Yuanbao)]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
+- [[小微 (Xiaowei)]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +33,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Robbyant]]
+- 1 edge to [[_COMMUNITY_Lenovo]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Antigravity]]
+- 1 edge to [[_COMMUNITY_ByteDance]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-31]]
+- 1 edge to [[_COMMUNITY_ASML_2]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-22]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-26  Impact sociétal et économique]] - degree 6, connects to 2 communities
-- [[Géopolitique de l'IA]] - degree 3, connects to 1 community
-- [[Veille France 2026-11-30  Marché et finance de l'IA]] - degree 2, connects to 1 community
+- [[Tencent]] - degree 28, connects to 17 communities
+- [[Veille Chine 2026-11-15  Politiques publiques et gouvernance de l’IA]] - degree 4, connects to 1 community

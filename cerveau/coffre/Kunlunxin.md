@@ -1,16 +1,13 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "Baidu"
+community: "AI Bill of Rights"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/AI_Bill_of_Rights
 ---
 
 # Kunlunxin
 
-## Connections
-- [[Baidu]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Baidu
+#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[AI in Healthcare]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Impact of AI on Labor Market]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Robert Kiyosaki]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - document - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +19,3 @@ members: 4
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-13_T1
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community

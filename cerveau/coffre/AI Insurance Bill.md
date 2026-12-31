@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "NIO"
+community: "GemJam"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NIO
+  - community/GemJam
 ---
 
 # AI Insurance Bill
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislators]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NIO
+#graphify/concept #graphify/EXTRACTED #community/GemJam

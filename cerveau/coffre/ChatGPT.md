@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
 type: "concept"
-community: "ChatGPT"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/SpaceX
 ---
 
 # ChatGPT
@@ -47,6 +47,8 @@ tags:
 - [[Veille France 2026-12-15]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-22  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-31  Autres articles]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-31  IA générative et contenus]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
@@ -55,4 +57,4 @@ tags:
 - [[Visa]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

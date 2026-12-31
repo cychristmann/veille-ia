@@ -1,28 +1,23 @@
 ---
 type: community
-members: 15
+members: 10
 ---
 
 # Veille États-Unis 2026-12-30 : Sécurité et cyberattaques liées à l’IA
 
-**Members:** 15 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[CNBC]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[Futurism]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
-- [[PYMNTS.com]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[SC Media]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
-- [[San Francisco Unified School District]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
-- [[SiliconANGLE]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[The Wall Street Journal]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[USA Today]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
-- [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - document - veilles/veille-ia-us-2026-11-08-t5.md
-- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - document - veilles/veille-ia-us-2026-12-12-t3.md
-- [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - document - veilles/veille-ia-us-2026-12-30-t3.md
-- [[Westborough Public Schools]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
-- [[tech-insider.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
-- [[vr.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
+- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Veille Chine 2026-12-29  Modèles, recherche et performances IA]] - document - veilles/veille-ia-cn-2026-12-29-t5.md
+- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
-- 1 edge to [[_COMMUNITY_CASRAI_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-27]]
+- 1 edge to [[_COMMUNITY_Antigravity]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - degree 9, connects to 3 communities
-- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - degree 6, connects to 2 communities
-- [[CNBC]] - degree 4, connects to 1 community
+- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
+- [[iFlytek (科大讯飞)]] - degree 3, connects to 1 community

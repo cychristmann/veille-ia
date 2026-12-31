@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-12-t1.md"
 type: "concept"
-community: "Claude Sheets"
+community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Sheets
+  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
 ---
 
 # Claude Sheets
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Sheets
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-29-t4.md"
 type: "document"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/DeepMind
 ---
 
 # Veille États-Unis 2026-12-29 : Sécurité, confidentialité et risques
@@ -14,4 +14,4 @@ tags:
 - [[Cybersecurity]] - `references` [INFERRED]
 - [[DeepMind]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/document #graphify/EXTRACTED #community/DeepMind

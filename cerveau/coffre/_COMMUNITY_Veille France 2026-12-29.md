@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Veille France 2026-12-29
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[GEARSMITH (Jeu vidéo)]] - concept - veilles/veille-ia-fr-2026-12-29-t5.md
-- [[Hearts]] - concept - veilles/veille-ia-fr-2026-12-29-t6.md
-- [[IA et rétrogaming]] - concept - veilles/veille-ia-fr-2026-12-29-t5.md
-- [[IA pour la conception d'enzymes artificielles]] - concept - veilles/veille-ia-fr-2026-12-29-t5.md
-- [[IA, résolution mathématique et risques de sécurité]] - concept - veilles/veille-ia-fr-2026-12-29-t5.md
-- [[Kakao]] - concept - veilles/veille-ia-fr-2026-12-29-t6.md
-- [[Tencent Video]] - concept - veilles/veille-ia-fr-2026-12-29-t6.md
-- [[Veille France 2026-12-29]] - document - veilles/veille-ia-fr-2026-12-29-t6.md
+- [[AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Agentic Ecommerce Commons]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Google Samsung Smart Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Huawei Star River AI]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Kunlun Wanwei SkyAudio]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[McKinsey AI Report]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-10]] - document - veilles/veille-ia-cn-2026-12-10-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-29]] - degree 11, connects to 5 communities
+- [[Veille Chine 2026-12-10]] - degree 7, connects to 1 community
+- [[AI Glasses]] - degree 3, connects to 1 community

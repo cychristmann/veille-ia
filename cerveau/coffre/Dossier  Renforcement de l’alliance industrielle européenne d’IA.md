@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "document"
-community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+  - community/Intel
 ---
 
 # Dossier : Renforcement de l’alliance industrielle européenne d’IA
@@ -22,4 +22,4 @@ tags:
 - [[Shadow]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+#graphify/document #graphify/EXTRACTED #community/Intel

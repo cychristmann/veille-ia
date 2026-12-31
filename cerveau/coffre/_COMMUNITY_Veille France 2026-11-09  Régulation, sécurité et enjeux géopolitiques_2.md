@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Fortytwo Engine]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Sean Duffy]] - concept - dossiers/2026-12-20-1.md
 
 ## Live Query (requires Dataview plugin)
 

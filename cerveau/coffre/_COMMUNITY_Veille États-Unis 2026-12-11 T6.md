@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
-- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
-- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
+- [[AMD GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[Nvidia GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[VRAMShare]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

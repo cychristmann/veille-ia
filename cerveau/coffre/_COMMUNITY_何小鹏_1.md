@@ -28,9 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
 - 1 edge to [[_COMMUNITY_AI Gateway]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Xpeng]]
+- 1 edge to [[_COMMUNITY_VLA]]
 
 ## Top bridge nodes
 - [[何小鹏]] - degree 4, connects to 1 community

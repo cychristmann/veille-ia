@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t4.md"
 type: "concept"
-community: "CVE-2025-3248"
+community: "Surveillance des risques IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CVE-2025-3248
+  - community/Surveillance_des_risques_IA
 ---
 
 # Women’s College Hospital
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Canadian Medical Association]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVE-2025-3248
+#graphify/concept #graphify/EXTRACTED #community/Surveillance_des_risques_IA

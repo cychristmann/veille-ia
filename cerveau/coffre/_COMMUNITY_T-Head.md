@@ -10,7 +10,7 @@ members: 5
 ## Members
 - [[Feuilleton T‑Head d’Alibaba prépare son introduction en bourse à Hong Kong]] - document - feuilletons/f-0008.md
 - [[JL280NJL380NJL681N]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
-- [[T-Head]] - concept - dossiers/2026-12-22-1.md
+- [[T-Head]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 - [[Veille Chine 2026-11-10  AI芯片与算力]] - document - veilles/veille-ia-cn-2026-11-10-t1.md
 - [[杰理科技 (Jieli Technology)]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 
@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Alibaba]]
+- 2 edges to [[_COMMUNITY_Alibaba_1]]
 - 1 edge to [[_COMMUNITY_AMD]]
 
 ## Top bridge nodes

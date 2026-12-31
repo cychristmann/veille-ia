@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0013.md"
 type: "document"
-community: "AI Chatbot Toys"
+community: "UK Regulators"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Chatbot_Toys
+  - community/UK_Regulators
 ---
 
 # Feuilleton: Snowflake lance Cortex IA générative
 
-#graphify/document #graphify/EXTRACTED #community/AI_Chatbot_Toys
+#graphify/document #graphify/EXTRACTED #community/UK_Regulators

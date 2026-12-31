@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t6.md"
 type: "concept"
-community: "Veille France 2026-11-19 : Autres articles"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-19__Autres_articles
+  - community/JPMorgan
 ---
 
 # OpenAI Federal Regulatory Agency Proposal
@@ -14,4 +14,4 @@ tags:
 - [[Stanford AI Lab Accountability Proposal]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-16  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

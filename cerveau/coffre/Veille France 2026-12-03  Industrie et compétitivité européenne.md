@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t1.md"
 type: "document"
-community: "ASML"
+community: "Alliance européenne de l'IA industrielle"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Alliance_européenne_de_lIA_industrielle
 ---
 
 # Veille France 2026-12-03 : Industrie et compétitivité européenne
@@ -18,4 +18,4 @@ tags:
 - [[Mistral AI]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ASML
+#graphify/document #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle

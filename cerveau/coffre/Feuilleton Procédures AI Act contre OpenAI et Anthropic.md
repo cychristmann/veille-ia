@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0061.md"
 type: "document"
-community: "Hôpital Émile-Muller"
+community: "Feuilleton: Procédures AI Act contre OpenAI et Anthropic"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hôpital_Émile-Muller
+  - community/Feuilleton_Procédures_AI_Act_contre_OpenAI_et_Anthropic
 ---
 
 # Feuilleton: Procédures AI Act contre OpenAI et Anthropic
 
-#graphify/document #graphify/EXTRACTED #community/Hôpital_Émile-Muller
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Procédures_AI_Act_contre_OpenAI_et_Anthropic

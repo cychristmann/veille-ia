@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "code"
-community: "启元 (Qiyuan)"
+community: "Microsoft Outlook Outage"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/启元_Qiyuan
+  - community/Microsoft_Outlook_Outage
 ---
 
 # OSTA O1 Pro
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei Mate 90]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/启元_Qiyuan
+#graphify/code #graphify/EXTRACTED #community/Microsoft_Outlook_Outage

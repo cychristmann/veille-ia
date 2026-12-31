@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0010.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-24"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-24
+  - community/ASML
 ---
 
 # GPT-6.2 Sol
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-24
+#graphify/concept #graphify/EXTRACTED #community/ASML

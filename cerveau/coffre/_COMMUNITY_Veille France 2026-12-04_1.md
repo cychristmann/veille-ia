@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Veille France 2026-12-04
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI Traffic Light Project]] - code - veilles/veille-ia-us-2026-12-27-t4.md
-- [[AI impact on law vs math]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[AI impact on work]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[AI over-compliance]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[AI slop on X]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[CMG AI broadcasting]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Cartoonist AI truck]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[China AI microdramas]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Chinese AI detector VIP]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Cyberattack on AI ARTEX]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Hong Kong AI agents]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Japan AI suicide prevention]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Japan automakers AI driving systems]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[North Korean hackers FaceStealer]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Pope Leo XIV AI encyclical]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Seoul biologist Claude incident]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Veille États-Unis 2026-12-27]] - document - veilles/veille-ia-us-2026-12-27-t5.md
+- [[America.gov chatbot]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
+- [[BBVA]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
+- [[Cloudflare]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[Cloudflare Search for Agents]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Datacenter IA emissions study (MITCarbon Mapper)]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
+- [[Harvey C. Jones]] - concept - dossiers/2026-11-12-1.md
+- [[Israel]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
+- [[Jean-Noël Barrot]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
+- [[Nebius]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Pfizer]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Synopsys]] - concept - dossiers/2026-11-12-1.md
+- [[Veesion]] - concept - veilles/veille-ia-fr-2026-12-23-t6.md
+- [[Veille France 2026-12-23]] - document - veilles/veille-ia-fr-2026-12-23-t3.md
+- [[Veille États-Unis 2026-12-09  Investissements et marchés]] - document - veilles/veille-ia-us-2026-12-09-t2.md
+- [[Zhong An Intelligent Living]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,7 +32,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
 - 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Satya Nadella]]
 
 ## Top bridge nodes
-- [[AI Traffic Light Project]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-23]] - degree 12, connects to 5 communities
+- [[Cloudflare]] - degree 7, connects to 4 communities
+- [[Nebius]] - degree 5, connects to 1 community
+- [[Harvey C. Jones]] - degree 2, connects to 1 community

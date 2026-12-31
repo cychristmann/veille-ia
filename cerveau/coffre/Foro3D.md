@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-27-t3.md"
-type: "document"
+source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
+type: "concept"
 community: "Veille France 2026-12-26"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Veille_France_2026-12-26
 ---
@@ -18,4 +18,4 @@ tags:
 - [[Veille France 2026-12-26]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-26

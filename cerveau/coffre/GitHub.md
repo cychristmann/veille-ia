@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-28-1.md"
 type: "concept"
-community: "Cursor"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Claude_Code
 ---
 
 # GitHub
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-12-15]] - `cites` [EXTRACTED]
 - [[Vibe]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

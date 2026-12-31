@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t2.md"
 type: "document"
-community: "NSA"
+community: "Cryptographie post-quantique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NSA
+  - community/Cryptographie_post-quantique
 ---
 
 # Veille France 2026-12-04 : Sécurité et cyber‑menaces
@@ -19,4 +19,4 @@ tags:
 - [[NSA]] - `references` [EXTRACTED]
 - [[RSA 2048 bits]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NSA
+#graphify/document #graphify/EXTRACTED #community/Cryptographie_post-quantique

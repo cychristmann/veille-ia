@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-1.md"
 type: "document"
-community: "AI Regulation"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Regulation
+  - community/ICAID
 ---
 
 # lefigaro.fr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Banque de France]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Regulation
+#graphify/document #graphify/EXTRACTED #community/ICAID

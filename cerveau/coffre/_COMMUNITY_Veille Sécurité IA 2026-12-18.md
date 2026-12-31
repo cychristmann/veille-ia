@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI-Driven Hiring Freeze]] - concept - veilles/veille-ia-us-2026-12-16-t5.md
-- [[Veille États-Unis 2026-12-16  Sécurité et gouvernance de l’IA]] - document - veilles/veille-ia-us-2026-12-16-t5.md
+- [[Ce que l’IA change dans le métier d’expert en cybersécurité]] - concept - veilles/veille-ia-sec-2026-12-18-t4.md
+- [[Veille Sécurité IA 2026-12-18]] - document - veilles/veille-ia-sec-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

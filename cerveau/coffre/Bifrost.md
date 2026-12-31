@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA"
+community: "Top AI Tools to Learn in 2027, Ranked by Return on Your Time"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
+  - community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time
 ---
 
 # Bifrost
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Top_AI_Tools_to_Learn_in_2027_Ranked_by_Return_on_Your_Time

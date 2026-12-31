@@ -1,24 +1,17 @@
 ---
 type: community
-members: 11
+members: 4
 ---
 
 # Veille Outils & code 2026-12-19 T4
 
-**Members:** 11 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Counterpoint]] - concept - dossiers/2026-11-26-2.md
-- [[Critical Holdings]] - concept - dossiers/2026-11-26-2.md
-- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - document - dossiers/2026-12-02-1.md
-- [[Décret d'État n° 837]] - concept - dossiers/2026-12-02-1.md
-- [[IA  la Chine bloque la fuite de ses cerveaux et de ses capitaux]] - document - dossiers/2026-12-02-1.md
-- [[Les géant chinois augmentent leur budget 2027 pour acheter des puces chinoises, loin de NVIDIA]] - document - dossiers/2026-12-02-1.md
-- [[Les restrictions américaines sur les puces d'IA menacent l'essor des centres de données en Asie du Sud-Est ; les actions s'effondrent]] - document - dossiers/2026-12-02-1.md
-- [[MN Holdings]] - concept - dossiers/2026-11-26-2.md
-- [[NDRC (National Development and Reform Commission)]] - concept - dossiers/2026-12-02-1.md
-- [[Saxo]] - concept - dossiers/2026-11-26-2.md
-- [[YTL Power]] - concept - dossiers/2026-11-26-2.md
+- [[Azure]] - concept - veilles/veille-ia-us-2026-12-10-t2.md
+- [[Maia 300]] - concept - dossiers/2026-11-27-2.md
+- [[Veille Outils & code 2026-12-19 T4]] - document - veilles/veille-ia-dev-2026-12-19-t4.md
+- [[ai-inventory]] - concept - veilles/veille-ia-dev-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +21,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Codex]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_ByteDance]]
-- 1 edge to [[_COMMUNITY_Tencent]]
 
 ## Top bridge nodes
-- [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - degree 12, connects to 4 communities
+- [[Veille Outils & code 2026-12-19 T4]] - degree 7, connects to 5 communities
+- [[Azure]] - degree 5, connects to 2 communities

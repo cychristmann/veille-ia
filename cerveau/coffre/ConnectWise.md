@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-16-1.md"
 type: "concept"
-community: "Dossier: L'IA menace la cryptographie"
+community: "CNRS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/CNRS
 ---
 
 # ConnectWise
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/concept #graphify/EXTRACTED #community/CNRS

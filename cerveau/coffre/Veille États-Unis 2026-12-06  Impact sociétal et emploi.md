@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-06-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-13 (T1)"
+community: "HomeView"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13_T1
+  - community/HomeView
 ---
 
 # Veille États-Unis 2026-12-06 : Impact sociétal et emploi
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Robert Kiyosaki]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1
+#graphify/document #graphify/EXTRACTED #community/HomeView

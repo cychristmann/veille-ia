@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t1.md"
 type: "document"
-community: "Meta"
+community: "Veille France 2026-12-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-12-27
 ---
 
 # Veille France 2026-12-07 : Régulation et politique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Commission européenne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-27

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t2.md"
 type: "concept"
-community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+  - community/Intel
 ---
 
 # OVHcloud
@@ -22,4 +22,4 @@ tags:
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-21  Applications industrielles & produits]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+#graphify/concept #graphify/EXTRACTED #community/Intel

@@ -1,0 +1,1103 @@
+{
+  "region": "us",
+  "genere_a": "2026-12-31T07:07:25.760201+01:00",
+  "heures": 24,
+  "nombre_demande": 50,
+  "nombre_articles": 50,
+  "synthese": "Les titres récents montrent une prise de conscience croissante des risques de sécurité liés à l’IA, avec de multiples alertes sur la faiblesse des algorithmes de chiffrement et des cyberattaques assistées par IA. Le marché de l’IA continue de s’étendre rapidement, influençant les cours boursiers et les stratégies d’investissement, tandis que les coûts des solutions restent un sujet d’intérêt. Sur le plan réglementaire, de nouvelles obligations de transparence et des législations visant à lier la recherche en IA à la sécurité émergent aux États‑Unis et ailleurs. Parallèlement, l’IA trouve des applications concrètes dans la santé, l’éducation, la finance et les services publics, mais suscite également des débats éthiques sur son influence culturelle et les comportements inappropriés de ses dirigeants.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les titres récents montrent une prise de conscience croissante des risques de sécurité liés à l’IA, avec de multiples alertes sur la faiblesse des algorithmes de chiffrement et des cyberattaques assistées par IA. Le marché de l’IA continue de s’étendre rapidement, influençant les cours boursiers et les stratégies d’investissement, tandis que les coûts des solutions restent un sujet d’intérêt. Sur le plan réglementaire, de nouvelles obligations de transparence et des législations visant à lier la recherche en IA à la sécurité émergent aux États‑Unis et ailleurs. Parallèlement, l’IA trouve des applications concrètes dans la santé, l’éducation, la finance et les services publics, mais suscite également des débats éthiques sur son influence culturelle et les comportements inappropriés de ses dirigeants."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "TechCrunch": [
+      20,
+      1,
+      1,
+      "2026-12-30"
+    ],
+    "The Verge": [
+      10,
+      4,
+      4,
+      "2026-12-30"
+    ],
+    "Wired": [
+      10,
+      1,
+      1,
+      "2026-12-30"
+    ],
+    "Ars Technica": [
+      20,
+      0,
+      0,
+      "2026-12-28"
+    ],
+    "MIT Technology Review": [
+      10,
+      0,
+      0,
+      "2026-12-24"
+    ],
+    "ZDNET": [
+      25,
+      0,
+      5,
+      "2026-12-30"
+    ],
+    "Engadget": [
+      20,
+      1,
+      12,
+      "2026-12-31"
+    ],
+    "CNBC": [
+      30,
+      3,
+      9,
+      "2026-12-31"
+    ],
+    "The New York Times": [
+      20,
+      1,
+      5,
+      "2026-12-31"
+    ],
+    "The Information": [
+      20,
+      7,
+      10,
+      "2026-12-31"
+    ],
+    "Cisco Blogs": [
+      9,
+      0,
+      1,
+      "2026-12-30"
+    ],
+    "SC Media": [
+      10,
+      3,
+      10,
+      "2026-12-30"
+    ],
+    "SiliconANGLE": [
+      30,
+      5,
+      10,
+      "2026-12-31"
+    ],
+    "The Decoder": [
+      10,
+      7,
+      8,
+      "2026-12-30"
+    ],
+    "MarkTechPost": [
+      10,
+      2,
+      4,
+      "2026-12-30"
+    ],
+    "Bloomberg Technology": [
+      20,
+      8,
+      17,
+      "2026-12-31"
+    ],
+    "The Wall Street Journal (Tech)": [
+      40,
+      9,
+      17,
+      "2026-12-31"
+    ],
+    "CASRAI": [
+      50,
+      16,
+      20,
+      "2026-12-31"
+    ],
+    "markets.businessinsider.com": [
+      20,
+      5,
+      20,
+      "2026-12-31"
+    ],
+    "Amazon Web Services (AWS)": [
+      100,
+      0,
+      0,
+      "2026-12-29"
+    ],
+    "Mashable": [
+      100,
+      6,
+      36,
+      "2026-12-31"
+    ],
+    "Fortune": [
+      10,
+      1,
+      5,
+      "2026-12-30"
+    ],
+    "PYMNTS.com": [
+      10,
+      3,
+      10,
+      "2026-12-31"
+    ],
+    "Startup Fortune": [
+      10,
+      3,
+      10,
+      "2026-12-31"
+    ],
+    "Benzinga": [
+      25,
+      2,
+      22,
+      "2026-12-30"
+    ],
+    "GeekWire": [
+      35,
+      4,
+      6,
+      "2026-12-30"
+    ],
+    "TechTarget": [
+      10,
+      1,
+      1,
+      "2026-12-30"
+    ],
+    "Crypto Briefing": [
+      0,
+      0,
+      0,
+      ""
+    ],
+    "Superpower Daily": [
+      50,
+      20,
+      27,
+      "2026-12-31"
+    ],
+    "PPC Land": [
+      100,
+      15,
+      100,
+      "2026-12-30"
+    ],
+    "Futurism": [
+      59,
+      2,
+      3,
+      "2026-12-30"
+    ],
+    "Google Actualités": [
+      100,
+      100,
+      100,
+      "2026-12-31"
+    ]
+  },
+  "titre_section": "américaine",
+  "themes": [
+    {
+      "nom": "Sécurité et chiffrement",
+      "resume": "De nombreux titres signalent des vulnérabilités et des menaces liées à l’IA, notamment des découvertes qui affaiblissent les algorithmes de chiffrement, des attaques de hackers utilisant l’IA et des appels des agences américaines à migrer vers des méthodes cryptographiques plus sûres.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "NSA révèle failles cryptographiques liées à l’IA, enjeu sécurité majeur",
+          "couverture": 1,
+          "titre": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
+          "source": "Gizmodo",
+          "lien": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+          "date": "2026-12-31T02:48:24+00:00",
+          "resume": "Officials hadn't named the encryption algorithms in question in a warning earlier this month, raising the hair on some experts' necks.",
+          "titre_fr": "La NSA révèle des découvertes d’encryptage alimentées par l'IA affectant l’algorithme P‑256 largement utilisé et d’autres"
+        },
+        {
+          "note": 8,
+          "motif": "NSA & CISA recommandent actions urgentes sur crypto, impact sécurité",
+          "couverture": 1,
+          "titre": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+          "source": "The Hacker News",
+          "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs?oc=5",
+          "date": "2026-12-31T02:17:00+00:00",
+          "resume": "",
+          "titre_fr": "NSA et CISA exhortent à une action immédiate sur 3 systèmes cryptographiques après les découvertes liées à l'IA"
+        },
+        {
+          "note": 8,
+          "motif": "Information sur migration cryptographique due à IA, enjeu majeur",
+          "couverture": 1,
+          "titre": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
+          "source": "The Information",
+          "lien": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+          "date": "2026-12-31T02:04:39+00:00",
+          "resume": "The National Security Agency and other agencies on Wednesday advised companies with increased urgency to transition away from using specific encryption methods it said were particularly threatened by AI cryptography findings. AI companies have used their frontier models to find new weaknesses in ...",
+          "titre_fr": "La NSA recommande de passer d’urgence aux méthodes de chiffrement les plus vulnérables à l'IA"
+        },
+        {
+          "note": 8,
+          "motif": "Urgence US à abandonner chiffrement ancien, forte portée nationale",
+          "couverture": 2,
+          "titre": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+          "source": "The Wall Street Journal (Tech)",
+          "lien": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_Technology",
+          "date": "2026-12-31T00:50:00+00:00",
+          "resume": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin.",
+          "titre_fr": "Les États‑Unis incitent à une sortie plus rapide des anciens chiffrement après que l'IA a trouvé des failles"
+        },
+        {
+          "note": 7,
+          "motif": "NIST avance retrait de standards cryptographiques, décision IA‑driven",
+          "couverture": 1,
+          "titre": "After AI findings, NIST ends approval of P-256 and Ed25519 in 2027, eight years earlier than planned",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/nist-p256-ed25519-disallowed-after-2027-ai-findings-2026",
+          "date": "2026-12-31T00:55:41+00:00",
+          "resume": "Two cryptographic methods behind web certificates and login keys lose NIST approval after 2027; 14 of 40 research sites tested still use one of them.",
+          "titre_fr": "Après les découvertes IA, le NIST met fin à l’approbation du P‑256 et d’Ed25519 en 2027, huit ans plus tôt que prévu"
+        },
+        {
+          "note": 6,
+          "motif": "Lien entre cyberattaques IA et usage de liquidités, impact économique",
+          "couverture": 1,
+          "titre": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+          "source": "South China Morning Post",
+          "lien": "https://www.msn.com/en-xl/money/other/cash-is-king-again-ai-cyberattacks-give-physical-money-a-new-lease-of-life/ar-AA2kF1IQ",
+          "date": "2026-12-31T05:00:23+00:00",
+          "resume": "From Paris to Ottawa, authorities urge households to keep emergency cash as AI threats expose risks in digital banking and payment systems After decades of moving towards an increasingly cashless ...",
+          "titre_fr": "L’argent redevient roi ? Les cyberattaques IA redonnent du souffle à la monnaie physique"
+        },
+        {
+          "note": 5,
+          "motif": "Nouvel outil open‑source, intéressant mais limité en portée",
+          "couverture": 1,
+          "titre": "Chicane: Open-source deception proxy for AI attackers",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+          "date": "2026-12-31T06:00:49+00:00",
+          "resume": "Manifold Security's Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy ...",
+          "titre_fr": "Chicane : proxy de tromperie open source pour les attaquants IA"
+        },
+        {
+          "note": 5,
+          "motif": "Guide de protection contre cyberattaques IA, utile mais peu novateur",
+          "couverture": 1,
+          "titre": "How to protect your finances and identity from rising AI-driven cyberattacks",
+          "source": "Scripps News",
+          "lien": "https://www.wtvr.com/science-and-tech/data-privacy-and-cybersecurity/how-to-protect-your-finances-and-identity-from-rising-ai-driven-cyberattacks",
+          "date": "2026-12-31T03:00:02+00:00",
+          "resume": "Experts warn AI could make cyberattacks a weekly reality in 2027. Are you prepared? Here's what one cybersecurity expert says you should do now. 👇 ...",
+          "titre_fr": "Comment protéger vos finances et votre identité face à la montée des cyberattaques alimentées par l'IA"
+        },
+        {
+          "note": 5,
+          "motif": "Proposition de nouvelle norme de chiffrement, pertinence technique",
+          "couverture": 1,
+          "titre": "US Names the Encryption to Replace First After AI Labs Find Weaknesses",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/us-names-the-encryption-to-replace-first-after-ai-labs-find-weaknesses/",
+          "date": "2026-12-31T02:47:21+00:00",
+          "resume": "The NSA and four other US bodies have listed the encryption that should be replaced first after discoveries by AI labs. It includes P-256 and Ed25519, and here is what startups should do about it.",
+          "titre_fr": "Les États‑Unis nomment le nouvel algorithme de chiffrement à remplacer en premier après que les laboratoires d'IA ont détecté des faiblesses"
+        },
+        {
+          "note": 5,
+          "motif": "Obligation de divulgation IA pour avocats, impact juridique limité",
+          "couverture": 2,
+          "titre": "California makes lawyers disclose AI use to courts from 1 January, but not people without a lawyer",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/california-lawyers-disclose-ai-courts-self-represented-exempt-january-2027",
+          "date": "2026-12-31T01:06:32+00:00",
+          "resume": "People without lawyers account for 35 of 77 California state court cases of AI-invented material; rules in Texas and one US appeals court cover all.",
+          "titre_fr": "La Californie oblige les avocats à déclarer l’usage de l'IA aux tribunaux à partir du 1er janvier, mais pas les personnes sans avocat"
+        }
+      ]
+    },
+    {
+      "nom": "Marché et investissement",
+      "resume": "Les articles décrivent l’explosion du marché de l’IA, les prévisions de croissance, les stratégies des géants technologiques et les impacts sur les cours boursiers, ainsi que les coûts associés aux solutions d’IA en 2026‑2027.",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Révélation d’échecs de hacking chez Anthropic, source Reuters fiable",
+          "couverture": 1,
+          "titre": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "source": "Reuters",
+          "lien": "https://www.msn.com/en-us/technology/cybersecurity/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/ar-AA2kE0wP",
+          "date": "2026-12-31T03:49:07+00:00",
+          "resume": "By AJ Vicens and Raphael Satter Dec 30 (Reuters) - Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday, a person familiar with the matter ...",
+          "titre_fr": "EXCLUSIF : Anthropic aurait constaté des tentatives de piratage infructueuses au même moment que la brèche de l'IA de Google, selon une source"
+        },
+        {
+          "note": 6,
+          "motif": "Expansion de CoreWeave, investissement majeur dans infrastructure IA",
+          "couverture": 1,
+          "titre": "CoreWeave Readies for Another Dizzying Year in the AI Market",
+          "source": "Bloomberg.com",
+          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
+          "date": "2026-12-31T04:34:01+00:00",
+          "resume": "",
+          "titre_fr": "CoreWeave se prépare à une nouvelle année vertigineuse sur le marché de l'IA"
+        },
+        {
+          "note": 6,
+          "motif": "Effet sur les marchés boursiers, IA comme facteur de sentiment",
+          "couverture": 1,
+          "titre": "Stocks Settle Lower as AI Worries Dampen Market Sentiment",
+          "source": "Nasdaq",
+          "lien": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-lower-ai-worries-215313665.html",
+          "date": "2026-12-31T03:50:00+00:00",
+          "resume": "The S&P 500 Index ($SPX ) (SPY ) closed down -0.84% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.98%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.72%.",
+          "titre_fr": "Les actions clôturent en baisse alors que les craintes liées à l'IA refroidissent le sentiment du marché"
+        },
+        {
+          "note": 6,
+          "motif": "Impact boursier lié aux inquiétudes IA, source Reuters",
+          "couverture": 1,
+          "titre": "Stocks dip, dollar stands tall as AI worries loom over 2027",
+          "source": "Reuters",
+          "lien": "https://www.msn.com/en-us/money/economy/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027/ar-AA2kEs6Z",
+          "date": "2026-12-31T03:15:32+00:00",
+          "resume": "By Ankur Banerjee SINGAPORE, Dec 31 (Reuters) - Global stocks eased on the final trading day of a volatile year during which investors became increasingly wary of the AI trade even as many major ...",
+          "titre_fr": "Les actions reculent, le dollar reste fort alors que les inquiétudes liées à l'IA planent sur 2027"
+        },
+        {
+          "note": 6,
+          "motif": "Avertissement Microsoft sur IA rogue, influence importante du géant",
+          "couverture": 1,
+          "titre": "Microsoft AI chief warns of rogue AI risk, predicts medical advances in 2027",
+          "source": "Yahoo! Finance Canada",
+          "lien": "https://ca.finance.yahoo.com/news/microsoft-ai-chief-warns-rogue-021810447.html",
+          "date": "2026-12-31T02:23:42+00:00",
+          "resume": "Microsoft’s artificial intelligence chief Mustafa Suleyman expects rapid advances in AI capabilities to bring significant medical breakthroughs next year, but warned that increasingly autonomous ...",
+          "titre_fr": "Le responsable IA de Microsoft met en garde contre le risque d'IA rebelle et prévoit des avancées médicales en 2027"
+        },
+        {
+          "note": 6,
+          "motif": "Analyse du marché AI, impact sur Wall Street, source WSJ",
+          "couverture": 1,
+          "titre": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+          "source": "WSJ",
+          "lien": "https://www.msn.com/en-us/money/top-stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-street-s-optimistic-outlook/ar-AA2kEa1f",
+          "date": "2026-12-31T02:00:00+00:00",
+          "resume": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth.",
+          "titre_fr": "Les turbulences du commerce de l'IA ont à peine entamé l’optimisme de Wall Street"
+        },
+        {
+          "note": 6,
+          "motif": "OpenAI développe puce Jalapeño, avancée hardware IA",
+          "couverture": 1,
+          "titre": "OpenAI’s Jalapeño Chip Is Getting Real",
+          "source": "The Information",
+          "lien": "https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real",
+          "date": "2026-12-31T01:00:41+00:00",
+          "resume": "Some happy news for OpenAI: Jalapeño, its much-ballyhooed custom AI chip, looks like it’s getting more real. Last night, Phoebe Liu and Dakin Campbell broke the big news that Oracle, one of OpenAI’s most important cloud computing providers, has secured a nearly $16 billion loan from Broadcom, which ",
+          "titre_fr": "La puce Jalapeño d’OpenAI devient une réalité"
+        },
+        {
+          "note": 6,
+          "motif": "Google vise production chips IA comparable à Nvidia, enjeu concurrentiel",
+          "couverture": 1,
+          "titre": "Google expects to roughly match Nvidia's AI-chip production in 2027, Reuters reports",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/google-expects-to-roughly-match-nvidia-s-ai-chip-production-in-2027-reuters-reports",
+          "date": "2026-12-31T00:47:50+00:00",
+          "resume": "The reported expectation concerns manufacturing volume, not equal computing power or sales. Bank forecasts put the rivals close, but count different production stages.",
+          "titre_fr": "Google prévoit d’atteindre à peu près la production de puces IA de Nvidia en 2027, selon Reuters"
+        },
+        {
+          "note": 5,
+          "motif": "Prédictions 2027, pertinence pour les suiveurs mais pas événement",
+          "couverture": 1,
+          "titre": "12 Predictions For 2027, The Year AI Has To Pay Its Bills",
+          "source": "Forbes",
+          "lien": "https://www.forbes.com/sites/markminevich/2026/12/30/12-predictions-for-2027-the-year-ai-has-to-pay-its-bills/",
+          "date": "2026-12-31T03:16:31+00:00",
+          "resume": "AI predictions for 2027: 12 forecasts on agentic AI, data centers, AI infrastructure financing, the OpenAI IPO, sovereign AI, AI cyberattacks and the future of jobs.",
+          "titre_fr": "12 prédictions pour 2027, l'année où l'IA devra payer ses factures"
+        },
+        {
+          "note": 4,
+          "motif": "Opinion sur responsabilité des entreprises IA",
+          "couverture": 1,
+          "titre": "What Should AI Companies Do To Serve Humanity?",
+          "source": "Forbes",
+          "lien": "https://www.forbes.com/sites/geruiwang/2026/12/30/what-should-ai-companies-do-to-serve-humanity/",
+          "date": "2026-12-31T03:34:38+00:00",
+          "resume": "As AI companies race toward superintelligence, they should devote more of their extraordinary resources to alleviating poverty, reducing inequality and improving human well-being.",
+          "titre_fr": "Que doivent faire les entreprises d'IA pour servir l'humanité ?"
+        }
+      ]
+    },
+    {
+      "nom": "Régulation et législation",
+      "resume": "Plusieurs titres traitent des nouvelles lois et recommandations, comme l’obligation pour les avocats de divulguer l’usage de l’IA, les projets de loi liant la recherche en IA à la sécurité, et les alertes des agences américaines sur les risques cryptographiques.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Nouvelle loi NY sans exemption, impact sur recherche universitaire",
+          "couverture": 2,
+          "titre": "New York AI data law has no exemption for universities; 34 of 89 lab model cards leave data field blank",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/new-york-ai-training-data-law-university-labs-model-cards-blank-2027",
+          "date": "2026-12-31T01:20:21+00:00",
+          "resume": "AI developers must publish training data summaries by 1 January 2027. The New York act names no penalty, and its text has no exemption for research models.",
+          "titre_fr": "La loi new-yorkaise sur les données IA n’accorde aucune exemption aux universités ; 34 des 89 fiches de modèles de laboratoire laissent le champ des données vide"
+        },
+        {
+          "note": 5,
+          "motif": "Priorité sécurité chez Anthropic, information interne",
+          "couverture": 1,
+          "titre": "Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei",
+          "source": "The Information",
+          "lien": "https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei",
+          "date": "2026-12-31T01:10:36+00:00",
+          "resume": "“Anthropic is making security its top priority in the new year,” wrote CEO Dario Amodei in a social media post Wednesday. The statement follows Google’s disclosure on Tuesday that hackers stole code belonging to two of its Gemini models. “We have avoided being compromised by this week’s attacks, ...",
+          "titre_fr": "La sécurité est la « priorité absolue » d'Anthropic, selon Dario Amodei"
+        },
+        {
+          "note": 5,
+          "motif": "Exploration médicale IA par Cedars‑Sinai, intérêt sectoriel",
+          "couverture": 1,
+          "titre": "Cedars-Sinai explores next frontier of AI in medicine",
+          "source": "Beverly Press & Park Labrea News",
+          "lien": "https://beverlypress.com/2026/12/cedars-sinai-explores-next-frontier-of-ai-in-medicine/",
+          "date": "2026-12-31T01:04:29+00:00",
+          "resume": "Cedars-Sinai and University Health Network, Canada’s largest research hospital, recently co-hosted the third annual AI in Medicine ...",
+          "titre_fr": "Cedars‑Sinai explore la prochaine frontière de l'IA en médecine"
+        },
+        {
+          "note": 5,
+          "motif": "Prévision de hausse des menaces IA, opinion d’expert",
+          "couverture": 1,
+          "titre": "After 2026, year marked by growing digital security threats from AI, cyberattack threats expected to intensify in 2027: expert",
+          "source": "ABC7 Chicago",
+          "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXdmMXBIaDlaY0VMRXBnMVVnQmlFcjVrMEhRYlNQeFZpb1IwYTB3RlVtbkhYOHMtU045b25vZlZ2T2Nwb1c5RUEzY2Rzd0JONEF4LWdFTEdyQUZwTk5EdzVhR3h0RTZvNTVQSFNlM19FdDJRbjdtR29xLXVxdlJDb2dVVUN5Y29zSHZSVDdMY3ctYS1tWEJfcGY1bFgxY2FwZG1yVllnOFNUUG1jclJ4cTNDZHZHYllISzV5aXB6Uk14M29IMlMxWTNVU1RoZTjSAdQBQVVfeXFMTVI3UVhTQ2VvblhKMzNHZEozMFdOM3FwVWRVN2J2VXNqME0wVmZ4OVh6RS1DSVZzU0JSbE84Rk15RHB2WF9Ia3V3Uk9CZ2hKQUtKaWJqR2IwVXVVRlNxT0VRd292VUdfZkFPaEhCRFlXd3ZQSXN2QTdVRFotUmhlS084Z2U1NnFTYThGVFJuYUs0di05TmdoeFdpRjgwUGwzOGlmMFZQT3h5UGFZazlIZTc0dHl3dE83RFpaRkhBUmhEeFJkRG0wWnROcDRvZkxyc3kzaEM?oc=5",
+          "date": "2026-12-31T01:02:16+00:00",
+          "resume": "",
+          "titre_fr": "Après 2026, année marquée par la montée des menaces de sécurité numérique liées à l'IA, les cyberattaques devraient s’intensifier en 2027, selon un expert"
+        },
+        {
+          "note": 5,
+          "motif": "Anthropic cible, proposition législative, impact modéré",
+          "couverture": 1,
+          "titre": "Anthropic confirms it was a target too; CEO backs law tying AI research computing to security",
+          "source": "CASRAI",
+          "lien": "https://casrai.org/news/anthropic-attacks-amodei-research-compute-security-law-2026",
+          "date": "2026-12-31T01:00:26+00:00",
+          "resume": "Dario Amodei says a lead in AI is “pointless” if models can be stolen, and that Anthropic will put security first even if it slows development.",
+          "titre_fr": "Anthropic confirme avoir été ciblé ; le PDG soutient une loi liant le calcul de recherche IA à la sécurité"
+        }
+      ]
+    },
+    {
+      "nom": "Applications sectorielles",
+      "resume": "L’IA se déploie dans la santé (détection précoce du cancer, avancées médicales), l’éducation (préparations universitaires), les finances (agents d’achat, décisions monétaires) et les services publics (police, assurance).",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Annonce de Verizon, planification d’agents IA, source Business Insider",
+          "couverture": 2,
+          "titre": "Verizon’s CEO says AI agents will need their own plans",
+          "source": "markets.businessinsider.com",
+          "lien": "https://www.businessinsider.com/verizon-ceo-dan-schulman-ai-agents-own-plans-2026-12",
+          "date": "2026-12-31T05:00:02+00:00",
+          "resume": "The tech and telecomms veteran didn't address whether agents can stay on the family plan into their 30s.",
+          "titre_fr": "Le PDG de Verizon affirme que les agents IA auront besoin de leurs propres plans"
+        },
+        {
+          "note": 7,
+          "motif": "Prévisions médicales 2027, source Guardian, influence grand public",
+          "couverture": 1,
+          "titre": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+          "source": "The Guardian",
+          "lien": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+          "date": "2026-12-31T02:30:00+00:00",
+          "resume": "Microsoft AI CEO Mustafa Suleyman predicts a major ‘loss of control’ incident as advanced agents start operating from laptops by July ...",
+          "titre_fr": "L'IA apportera des avancées médicales « magiques » en 2027, mais les humains risquent de perdre le contrôle, selon un expert"
+        },
+        {
+          "note": 5,
+          "motif": "Analyse du secteur hypothécaire, opportunités et risques IA",
+          "couverture": 1,
+          "titre": "Mortgage's AI moment: opportunity, disruption, and new risks",
+          "source": "mpamag.com",
+          "lien": "https://www.mpamag.com/us/specialty/transformation/mortgages-ai-moment-opportunity-disruption-and-new-risks/601742",
+          "date": "2026-12-31T05:00:00+00:00",
+          "resume": "From how borrowers find their broker to how fraudsters fake a loan estimate, AI is rewriting the rules at every stage of the mortgage process — and the industry is still catching up ...",
+          "titre_fr": "Le moment IA du secteur hypothécaire : opportunités, disruptions et nouveaux risques"
+        },
+        {
+          "note": 5,
+          "motif": "Hacking assisté par IA, cas réel, impact sécuritaire limité",
+          "couverture": 1,
+          "titre": "Spain Holds Suspect, 21, Over AI-Assisted Hack of DGT Traffic Authority",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/spain-holds-suspect-21-over-ai-assisted-hack-of-dgt-traffic-authority/",
+          "date": "2026-12-31T03:56:42+00:00",
+          "resume": "Car buyers and dealers took a heavy hit, with about 60,000 vehicle registrations suspended, according to El Mundo figures cited by The Olive Press. Spain's traffic authority normally processes around 3,500 a day, Motor.es reported, so the backlog built quickly.",
+          "titre_fr": "L'Espagne arrête un suspect de 21 ans pour le piratage assisté par IA de l'autorité routière DGT"
+        },
+        {
+          "note": 4,
+          "motif": "Programme universitaire, intérêt local mais peu d’impact global",
+          "couverture": 1,
+          "titre": "The ‘AI and Future of Work’ Series — How the University is preparing students for what is next",
+          "source": "The Cavalier Daily",
+          "lien": "https://www.cavalierdaily.com/article/2026/12/the-ai-and-future-of-work-series-how-the-university-is-preparing-students-for-what-is-next",
+          "date": "2026-12-31T04:07:10+00:00",
+          "resume": "In a recent Gallup Inc poll, 79 percent of Americans believe that artificial intelligence will reduce the number of jobs over the next 10 years.",
+          "titre_fr": "Série « IA et futur du travail » — Comment l’université prépare les étudiants à ce qui vient"
+        }
+      ]
+    },
+    {
+      "nom": "Enjeux sociétaux et éthiques",
+      "resume": "Des réflexions sur les impacts culturels, les controverses autour de la création littéraire, les discours publics sur la domination de l’IA et les appels à la prudence face à des IA « rogue » ou à des propos offensants.",
+      "articles": [
+        {
+          "note": 5,
+          "motif": "Rétrospective scientifique 2026, IA parmi plusieurs thèmes",
+          "couverture": 1,
+          "titre": "AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026",
+          "source": "WTTW News",
+          "lien": "https://news.wttw.com/2026/12/30/ai-artemis-ii-cancer-vaccines-and-climate-change-looking-science-2026",
+          "date": "2026-12-31T02:07:00+00:00",
+          "resume": "There was the inspiring trip around the moon by the Artemis II crew, the first trip of its kind in more than half a century. On the other hand, summer floods and wildfire smoke continued our reckoning ...",
+          "titre_fr": "IA, Artemis II, vaccins contre le cancer et changement climatique : le regard sur la science en 2026"
+        },
+        {
+          "note": 4,
+          "motif": "Lien historique, réflexion plutôt que fait concret",
+          "couverture": 1,
+          "titre": "Ancient story about language and power holds cautionary lessons about AI: scholar",
+          "source": "The College Fix",
+          "lien": "https://www.thecollegefix.com/ancient-story-about-language-and-power-holds-cautionary-lessons-about-ai-scholar/",
+          "date": "2026-12-31T05:08:59+00:00",
+          "resume": "Patrick Henry College professor’s new book explores concerns about losing our humanity through merger of human with machine Behind the debates about AI replacing people’s ...",
+          "titre_fr": "Une ancienne histoire sur le langage et le pouvoir offre des leçons d’avertissement sur l'IA : un savant"
+        },
+        {
+          "note": 4,
+          "motif": "Controverse littéraire, usage IA mais impact limité sur IA elle‑même",
+          "couverture": 1,
+          "titre": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+          "source": "The Guardian",
+          "lien": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+          "date": "2026-12-31T02:30:00+00:00",
+          "resume": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns ...",
+          "titre_fr": "Écrivain australien, lauréat de multiples prix littéraires dès sa première année, accusé d’utiliser massivement l’IA générative"
+        },
+        {
+          "note": 3,
+          "motif": "Analyse sociologique, pas de fait concret ni impact majeur",
+          "couverture": 1,
+          "titre": "Why Do Regular Folks Resist AI? And Use It Anyway. Gadget AIs Unplugged, ARD #240",
+          "source": "AI: Reset to Zero",
+          "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iZ01iNnI5UmpFdHRXX0hZLWNGNXhRUVc3UU9pWXdzUUtDdmJEb1pCdXRPWENoVlNtSFB1dFFQWEJidG9IYnpoS0psX0dyeTBXYXo5c1RfZDliOC1XNGk5LW9jZzJsX0EyRXRkYkhwbnV0ZU5nOFoyMGlUZw?oc=5",
+          "date": "2026-12-31T06:01:57+00:00",
+          "resume": "",
+          "titre_fr": "Pourquoi les gens ordinaires résistent-ils à l'IA ? Et l'utilisent-ils quand même"
+        },
+        {
+          "note": 3,
+          "motif": "Annonce réglementaire mineure, pas de portée large",
+          "couverture": 1,
+          "titre": "AI cannot deny healthcare coverage starting in the new year",
+          "source": "5 EYEWITNESS NEWS",
+          "lien": "https://kstp.com/accountability/ai-cannot-deny-healthcare-coverage-starting-in-the-new-year/",
+          "date": "2026-12-31T04:05:16+00:00",
+          "resume": "Health insurance companies will not be able to use any form of artificial intelligence to deny a prior authorization starting Jan. 1 in Minnesota.",
+          "titre_fr": "L'IA ne pourra plus refuser la couverture santé dès la nouvelle année"
+        },
+        {
+          "note": 3,
+          "motif": "Anecdote personnelle, peu de valeur informative",
+          "couverture": 1,
+          "titre": "EBSTEIN: My New Year’s Resolution Was to Befriend AI. Here’s What Happened.",
+          "source": "NH Journal",
+          "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXBQNlotSHAxcmZxZk5HNlhnRmd1Qk9nR2xJWlZWN2pXTW9HcUUxS0ZNcVZjdlg0QTVscUR1LU9PUUtKc29TQzlHU05NUEVrUXByZGRqUklYRHBtMUlwYmJYZVdHbklyQVp0U3MwZDd2X0lXUUV1eWplYlF4UzRVNHpiUFJLTHFfcDNfLWlR?oc=5",
+          "date": "2026-12-31T02:52:10+00:00",
+          "resume": "",
+          "titre_fr": "EBSTEIN : ma résolution du Nouvel An était de me lier d'amitié avec l'IA. Voici ce qui s’est passé."
+        },
+        {
+          "note": 3,
+          "motif": "Editorial général, peu centré sur IA",
+          "couverture": 1,
+          "titre": "World bids farewell to year of war, AI fears and climate devastation",
+          "source": "The Japan Times",
+          "lien": "https://www.barrons.com/news/world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation-306f480b",
+          "date": "2026-12-31T02:20:00+00:00",
+          "resume": "Revellers worldwide will bid farewell Thursday to 2026, a year in which war in the Middle East sent energy prices soaring, AI became ubiquitous in our lives and climate-linked disasters from ...",
+          "titre_fr": "Le monde fait ses adieux à une année de guerre, de craintes liées à l'IA et de dévastation climatique"
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Vol de modèles Google, incident concret, haute visibilité",
+          "couverture": 1,
+          "titre": "Two of Google’s Most Powerful AI Models Were Stolen Over Christmas",
+          "source": "Gizmodo",
+          "lien": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+          "date": "2026-12-31T01:29:00+00:00",
+          "resume": "Copies of code from Gemini 4 Hydrogen and Carbon were stolen via “a vulnerability involving an employee credential,” Alphabet wrote in an SEC filing.",
+          "titre_fr": "Deux des modèles IA les plus puissants de Google ont été volés pendant Noël"
+        },
+        {
+          "note": 6,
+          "motif": "Prédictions 2027, opinion d’experts, pas d’événement réel",
+          "couverture": 1,
+          "titre": "AI in 2027: What experts and investment banks predict",
+          "source": "Al Jazeera",
+          "lien": "https://www.msn.com/en-us/money/technology/ai-in-2027-what-experts-and-investment-banks-predict/ar-AA2kES0m",
+          "date": "2026-12-31T05:53:04+00:00",
+          "resume": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
+          "titre_fr": "IA en 2027 : prévisions des experts et des banques d'investissement"
+        },
+        {
+          "note": 6,
+          "motif": "Attaque via API HaloPSA, preuve d’abus IA en cybersécurité",
+          "couverture": 1,
+          "titre": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "source": "The Hacker News",
+          "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wUjQ5VVRVc2ZVZGlOWEIxNTh6SkhxVUpBT25jYUl1bXZTQ3dNX2I4ZUpEbzRtNlE3S0VRRWNFdDJxUV9KSHVKQ0k0QVNBOEZKemUxVXc3NGRNYnQ4bzhqNWpUeEZrWVk0Ulg1Z2lCVnc3dlZkYVo2T1kwR3lqQQ?oc=5",
+          "date": "2026-12-31T01:14:00+00:00",
+          "resume": "",
+          "titre_fr": "Des hackers assistés par l'IA ont abusé de l’API de tickets HaloPSA quelques semaines avant la divulgation de Halo2Shell"
+        },
+        {
+          "note": 5,
+          "motif": "Statistique régionale sur adoption Samsung, pertinence sectorielle",
+          "couverture": 1,
+          "titre": "Samsung’s India AI Attach Rate Nears 80%, Park Says",
+          "source": "shattered.io",
+          "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ29GWk4zTmhIbndlZ2psc1NwY3BWU0NLV2hxNUc4eVB4ekZCX0NtcmNGb3FQSVl3Z1BsNFJ4T1ZoZ21TcmxRYTVEMHNOMWhRSlplemxPSkhBbnVRY2ZKMHhVNEFya2REblVHUzNRcjNmTk10MEpxX0d6THEydGJvUXN3?oc=5",
+          "date": "2026-12-31T05:18:07+00:00",
+          "resume": "",
+          "titre_fr": "Le taux d’attachement IA de Samsung en Inde frôle les 80 %, selon Park"
+        },
+        {
+          "note": 5,
+          "motif": "Perspective IBM sur efficacité IA, plus position marketing",
+          "couverture": 1,
+          "titre": "AI’s next big leap: Doing more with less",
+          "source": "IBM",
+          "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUlMVWJ6ZGtYOWdjSjVndWVZUW9fazFsV0lMTlloUldlRzBURFhvb3RJWGZoVlh3Ti1iaGJYYVJSX2k3eVlvY2NnQ1kwVjdTVEdMUS1YaVF0Mks3NEphT2hZUElPVHcwWUdPdTk3MUc2OWZFSFhYaHhhU1VTMWJxMFVMN1dVQQ?oc=5",
+          "date": "2026-12-31T04:44:52+00:00",
+          "resume": "",
+          "titre_fr": "Le prochain grand bond de l'IA : faire plus avec moins"
+        },
+        {
+          "note": 5,
+          "motif": "Annonce technique d’AWS, pertinence pour infrastructure IA",
+          "couverture": 1,
+          "titre": "AWS adds AI serving benchmarks inside customers’ HyperPod clusters",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/aws-adds-ai-serving-benchmarks-inside-customers-hyperpod-clusters",
+          "date": "2026-12-31T01:23:26+00:00",
+          "resume": "The new option uses a temporary cluster node and produces deployment files. Customers still pay for benchmarking resources and must apply the chosen setup themselves.",
+          "titre_fr": "AWS ajoute des benchmarks de service IA au sein des clusters HyperPod des clients"
+        },
+        {
+          "note": 4,
+          "motif": "Citation générale, peu de nouveauté ni impact mesurable",
+          "couverture": 1,
+          "titre": "“Everyone wants to use AI. But we lack the tools to control it”",
+          "source": "Technology Org",
+          "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1keEtDRVVJUHZNd09xc1lOdjZwdVlycWpneFc3Z0lReVJiTTdaR0h6YVhsWUptRWpBNGlCaERJX1B2eVlvYkh5ZzJqZTVkWjYyRWRDQ3FpWEVFdm0xdGh2TGFDblVUMUhYM2RoX1BHaUk4Y2pHcG9qSg?oc=5",
+          "date": "2026-12-31T05:30:00+00:00",
+          "resume": "",
+          "titre_fr": "« Tout le monde veut utiliser l'IA, mais nous manquons d'outils pour la contrôler »"
+        },
+        {
+          "note": 4,
+          "motif": "Scénario de rogue AI, plus opinion que incident réel",
+          "couverture": 1,
+          "titre": "Your AI agent just went rogue, and there’s probably no incident plan",
+          "source": "Help Net Security",
+          "lien": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+          "date": "2026-12-31T05:00:21+00:00",
+          "resume": "HPE surveyed 2,450 IT leaders. While 93% are confident they can handle rogue AI, just 38% have AI incident response procedures in place.",
+          "titre_fr": "Votre agent IA vient de devenir incontrôlable, et il n’y a probablement aucun plan d’incident"
+        },
+        {
+          "note": 4,
+          "motif": "Application pédagogique, intérêt niche",
+          "couverture": 1,
+          "titre": "Generative AI in the Political Science Classroom: Bringing Politics Back In -",
+          "source": "Political Science Now",
+          "lien": "https://politicalsciencenow.com/generative-ai-in-the-political-science-classroom-bringing-politics-back-in/",
+          "date": "2026-12-31T03:06:46+00:00",
+          "resume": "Bringing Politics Back In By Johanna Rodehau-Noack, Fordham University Large language models (LLMs) have disrupted higher education, prompting a wave of scholarship on generative AI in the Political ...",
+          "titre_fr": "IA générative dans les cours de sciences politiques : ramener la politique au cœur du débat"
+        },
+        {
+          "note": 4,
+          "motif": "Cas curieux d’agents IA, peu d’impact réel",
+          "couverture": 1,
+          "titre": "AI agents are now haggling with car dealers for buyers under made-up names",
+          "source": "Startup Fortune",
+          "lien": "https://startupfortune.com/ai-agents-are-now-haggling-with-car-dealers-for-buyers-under-made-up-names/",
+          "date": "2026-12-31T02:37:09+00:00",
+          "resume": "One Texas exchange shows how these bots behave. A CarEdge agent disputed $5,290 in add-ons on a 2025 Acura MDX quote and objected to dealer financing conditions, and the talks ended without a sale. Dealers are now building ways to detect them.",
+          "titre_fr": "Les agents IA marchent désormais avec les concessionnaires automobiles pour le compte d'acheteurs sous de faux noms"
+        },
+        {
+          "note": 4,
+          "motif": "Utilisation locale d’IA par police, intérêt limité",
+          "couverture": 1,
+          "titre": "Waukesha police use new AI technology to help investigations, identify students who need support",
+          "source": "TMJ4 News",
+          "lien": "https://www.tmj4.com/news/local-news/county-reporting/waukesha-county/waukesha-police-use-new-ai-technology-to-help-investigations-identify-students-who-need-support",
+          "date": "2026-12-31T01:33:29+00:00",
+          "resume": "The Waukesha Police Department is using new artificial intelligence technology to connect information, uncover patterns and help officers respond more quickly to situations in the community.",
+          "titre_fr": "La police de Waukesha utilise une nouvelle technologie IA pour aider les enquêtes et identifier les élèves qui ont besoin de soutien"
+        },
+        {
+          "note": 3,
+          "motif": "Divertissement, usage créatif de l’IA, pas d’impact sectoriel",
+          "couverture": 1,
+          "titre": "iQIYI premieres fantasy drama combining human actors with AI-generated worlds",
+          "source": "Superpower Daily",
+          "lien": "https://superpowerdaily.com/posts/iqiyi-premieres-fantasy-drama-combining-human-actors-with-ai-generated-worlds",
+          "date": "2026-12-31T02:50:55+00:00",
+          "resume": "The fantasy series keeps filmed performances at its center while using iQIYI’s production platform to generate settings, coordinate assets and refine shots.",
+          "titre_fr": "iQIYI lance une série fantastique mêlant acteurs humains et mondes générés par l'IA"
+        },
+        {
+          "note": 2,
+          "motif": "Satire, hors sujet sérieux",
+          "couverture": 1,
+          "titre": "AI Economics for Dummies",
+          "source": "McSweeney’s Internet Tendency",
+          "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qem5uUVFocG12djNtTUhnRUFGMkoxZHRpRS1taTRWMnI4aE5iR3V0WVBLTWh4d1VJU1pudFhvLURNQ1JRWm5RNTF1TUQyd090MTVtRFFEMF9oVFNVX0FGM1dQU2Q5bXFEanVSZA?oc=5",
+          "date": "2026-12-31T02:42:47+00:00",
+          "resume": "",
+          "titre_fr": "L'économie de l'IA pour les nuls"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Silicon Valley is hiring witches. We asked one why.",
+      "source": "Mashable",
+      "lien": "https://mashable.com/life/silicon-valley-ai-executives-hiring-witches-astrologers",
+      "date": "2026-12-31T00:04:00+00:00",
+      "resume": "Silicon Valley's AI executives are reportedly hiring witches and astrologers for business advice. A practicing witch explains the growing appeal.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Bitcoin Is Almost 18. It’s Having a Midlife Crisis.",
+      "source": "The Wall Street Journal (Tech)",
+      "lien": "https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558?mod=rss_Technology",
+      "date": "2026-12-30T22:56:00+00:00",
+      "resume": "Plus, Meta’s AI chief apologizes for disparaging remarks, and another social-media company pays up.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Compelled speech",
+      "source": "PPC Land",
+      "lien": "https://ppc.land/compelled-speech/",
+      "date": "2026-12-30T22:54:37+01:00",
+      "resume": "Compelled speech is expression a government forces a person or company to make. How US courts test ad disclosures, warning labels and AI transparency rules.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The year in Microsoft: A $357B plunge, a wild rebound, political clashes and buyouts for thousands",
+      "source": "GeekWire",
+      "lien": "https://www.geekwire.com/2026/the-year-in-microsoft-a-357b-plunge-a-wild-rebound-political-clashes-and-buyouts-for-thousands/",
+      "date": "2026-12-30T21:12:35+00:00",
+      "resume": "Microsoft lost $357 billion in market value in a single day in January 2026, then gained nearly $450 billion in a day in July. It also loosened its ties to OpenAI, unveiled its own AI models, began cutting about 20% of its Xbox workforce and had two big cloud outages. Read More",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "NSA révèle failles cryptographiques liées à l’IA, enjeu sécurité majeur",
+      "couverture": 1,
+      "titre": "NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others",
+      "source": "Gizmodo",
+      "lien": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+      "date": "2026-12-31T02:48:24+00:00",
+      "resume": "Officials hadn't named the encryption algorithms in question in a warning earlier this month, raising the hair on some experts' necks.",
+      "titre_fr": "La NSA révèle des découvertes d’encryptage alimentées par l'IA affectant l’algorithme P‑256 largement utilisé et d’autres"
+    },
+    {
+      "note": 8,
+      "motif": "NSA & CISA recommandent actions urgentes sur crypto, impact sécurité",
+      "couverture": 1,
+      "titre": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "source": "The Hacker News",
+      "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs?oc=5",
+      "date": "2026-12-31T02:17:00+00:00",
+      "resume": "",
+      "titre_fr": "NSA et CISA exhortent à une action immédiate sur 3 systèmes cryptographiques après les découvertes liées à l'IA"
+    },
+    {
+      "note": 8,
+      "motif": "Information sur migration cryptographique due à IA, enjeu majeur",
+      "couverture": 1,
+      "titre": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
+      "source": "The Information",
+      "lien": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+      "date": "2026-12-31T02:04:39+00:00",
+      "resume": "The National Security Agency and other agencies on Wednesday advised companies with increased urgency to transition away from using specific encryption methods it said were particularly threatened by AI cryptography findings. AI companies have used their frontier models to find new weaknesses in ...",
+      "titre_fr": "La NSA recommande de passer d’urgence aux méthodes de chiffrement les plus vulnérables à l'IA"
+    },
+    {
+      "note": 8,
+      "motif": "Urgence US à abandonner chiffrement ancien, forte portée nationale",
+      "couverture": 2,
+      "titre": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+      "source": "The Wall Street Journal (Tech)",
+      "lien": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_Technology",
+      "date": "2026-12-31T00:50:00+00:00",
+      "resume": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin.",
+      "titre_fr": "Les États‑Unis incitent à une sortie plus rapide des anciens chiffrement après que l'IA a trouvé des failles"
+    },
+    {
+      "note": 7,
+      "motif": "Annonce de Verizon, planification d’agents IA, source Business Insider",
+      "couverture": 2,
+      "titre": "Verizon’s CEO says AI agents will need their own plans",
+      "source": "markets.businessinsider.com",
+      "lien": "https://www.businessinsider.com/verizon-ceo-dan-schulman-ai-agents-own-plans-2026-12",
+      "date": "2026-12-31T05:00:02+00:00",
+      "resume": "The tech and telecomms veteran didn't address whether agents can stay on the family plan into their 30s.",
+      "titre_fr": "Le PDG de Verizon affirme que les agents IA auront besoin de leurs propres plans"
+    }
+  ],
+  "articles_notes": 50,
+  "liens_google": 10,
+  "videos": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "A Hacker Broke Into Google and Stole Code From the Gemini AI It Was Holding Back",
+        "source": "Gammachu Kenassa ",
+        "lien": "https://www.youtube.com/watch?v=ICsA30s8ICY",
+        "date": "2026-12-31T01:00:29Z",
+        "image": "https://i.ytimg.com/vi/ICsA30s8ICY/mqdefault.jpg",
+        "extrait": "Google says a hacker used an employee credential to enter a cloud testing environment and copied code from two Gemini 4 ...",
+        "description": "Un hacker a pénétré dans l’environnement de test cloud de Google et a volé le code de deux modèles Gemini 4, révélant une faille de sécurité majeure."
+      },
+      {
+        "titre": "Cyber hackers steal Google Gemini AI code",
+        "source": "News24",
+        "lien": "https://www.youtube.com/watch?v=5VCNNudDndI",
+        "date": "2026-12-30T21:39:41Z",
+        "image": "https://i.ytimg.com/vi/5VCNNudDndI/mqdefault.jpg",
+        "extrait": "Google confirms a rogue actor hacked into a testing platform to steal its AI code but hasn't given details on the scope of the attack.",
+        "description": "Google confirme qu’un acteur malveillant a accédé à une plateforme de test et a dérobé le code de son IA Gemini, sans préciser l’ampleur du vol."
+      },
+      {
+        "titre": "Why Google’s Gemini hack is just the beginning",
+        "source": "BNN Bloomberg",
+        "lien": "https://www.youtube.com/watch?v=tTT8Fu-T3t0",
+        "date": "2026-12-30T21:08:13Z",
+        "image": "https://i.ytimg.com/vi/tTT8Fu-T3t0/mqdefault.jpg",
+        "extrait": "Gary Marcus, professor emeritus of psychology and neural science at New York University, joins BNN Bloomberg to discuss the ...",
+        "description": "Gary Marcus discute avec BNN Bloomberg des implications du piratage du code Gemini, le qualifiant seulement du début d’une série d’attaques contre les IA."
+      },
+      {
+        "titre": "Will 2027 be the year AI takes over? | Yuval Noah Harari",
+        "source": "Yuval Noah Harari ",
+        "lien": "https://www.youtube.com/watch?v=OFPcsAbajBQ",
+        "date": "2026-12-30T20:24:08Z",
+        "image": "https://i.ytimg.com/vi/OFPcsAbajBQ/mqdefault.jpg",
+        "extrait": "Watch till the end! No one can predict how artificial intelligence will impact our lives, but one thing's for sure: the world will change ...",
+        "description": "Yuval Noah Harari s’interroge sur la possibilité que 2027 soit l’année où l’IA prendra le dessus, soulignant l’incertitude de son impact futur."
+      },
+      {
+        "titre": "Meta’s AI chief apologizes for using slur to describe humans",
+        "source": "NBC News",
+        "lien": "https://www.youtube.com/watch?v=gf07dzJzhss",
+        "date": "2026-12-30T20:03:46Z",
+        "image": "https://i.ytimg.com/vi/gf07dzJzhss/mqdefault.jpg",
+        "extrait": "Meta's AI chief apologizes for using slur to describe humans. For more context and news coverage of the most important stories of ...",
+        "description": "Le responsable de l’IA chez Meta s’excuse d’avoir utilisé un terme péjoratif pour désigner les humains, suscitant un débat sur les biais des modèles d’IA."
+      },
+      {
+        "titre": "Google says Gemini 4 AI code was stolen in Christmas Eve cyberattack",
+        "source": "NewsNation",
+        "lien": "https://www.youtube.com/watch?v=DK6p7baWunE",
+        "date": "2026-12-30T19:23:16Z",
+        "image": "https://i.ytimg.com/vi/DK6p7baWunE/mqdefault.jpg",
+        "extrait": "Code for Google's Gemini 4 AI models was stolen in a cyber intrusion by a hacker on Christmas Eve and Christmas Day, the ...",
+        "description": "Google annonce que le code de Gemini 4 a été volé lors d’une cyberattaque le soir de Noël, détaillant les circonstances de l’intrusion."
+      },
+      {
+        "titre": "Google’s secret AI code was just stolen. What now? | BBC News",
+        "source": "BBC News",
+        "lien": "https://www.youtube.com/watch?v=xNprT8uuWk0",
+        "date": "2026-12-30T19:00:15Z",
+        "image": "https://i.ytimg.com/vi/xNprT8uuWk0/mqdefault.jpg",
+        "extrait": "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge AI models after a ...",
+        "description": "BBC News analyse le vol du code secret de l’IA de Google, questionnant les mesures de sécurité et les conséquences pour l’industrie."
+      },
+      {
+        "titre": "Google Gemini code stolen: What the hacker got and what are AI weights?",
+        "source": "Gadgets 360",
+        "lien": "https://www.youtube.com/watch?v=ODG4NwY4pxY",
+        "date": "2026-12-30T15:30:13Z",
+        "image": "https://i.ytimg.com/vi/ODG4NwY4pxY/mqdefault.jpg",
+        "extrait": "Google confirmed that an employee's credentials were used to steal two Gemini model's codes. Here's what happened, and what ...",
+        "description": "Gadgets 360 explique ce que le hacker a récupéré dans le code de Gemini et décrit le rôle des poids d’IA dans le modèle volé."
+      },
+      {
+        "titre": "Gemini Stolen Code Stokes Fears of More AI Hacks",
+        "source": "Bloomberg Podcasts",
+        "lien": "https://www.youtube.com/watch?v=RL6__0zhLrI",
+        "date": "2026-12-30T15:21:28Z",
+        "image": "https://i.ytimg.com/vi/RL6__0zhLrI/mqdefault.jpg",
+        "extrait": "A cyberattack that allowed a hacker to steal the code behind some of Google's most advanced AI models is alarming the security ...",
+        "description": "Bloomberg Podcasts examine les craintes suscitées par le vol du code Gemini et les risques accrus de futures attaques contre les IA."
+      },
+      {
+        "titre": "AI news Dec 30: Gemini 4 code theft, glibc root bug, Wang leak",
+        "source": "Snippets Ltd.",
+        "lien": "https://www.youtube.com/watch?v=yQk_MPyLr4I",
+        "date": "2026-12-30T15:17:28Z",
+        "image": "https://i.ytimg.com/vi/yQk_MPyLr4I/mqdefault.jpg",
+        "extrait": "Google says an attacker stole code from Gemini 4 Hydrogen and Carbon over Christmas. Plus an AI-assisted Langlands proof ...",
+        "description": "Snippets Ltd. résume les actualités IA du 30 décembre, dont le vol du code Gemini 4, un bug glibc, et une fuite liée à Wang."
+      }
+    ]
+  },
+  "podcasts": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "SQUID: Quantum Electric Field Conditioned Protein Binding Ligand Inverse Molecular Design Generative Model",
+        "source": "AI Radio: Daily AI News",
+        "lien": "https://podcasts.apple.com/us/podcast/squid-quantum-electric-field-conditioned-protein-binding/id6823022345?i=1000810231034&uo=4",
+        "date": "2026-12-31T03:31:41+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/14/6a/ad146a41-7249-f045-93bd-d76d76a1daee/mza_4985737402765415218.png/160x160bb.jpg",
+        "duree_min": 2,
+        "extrait": "When chemists design drugs, they have long searched for molecules with similar shapes. But now that conventional wisdom is starting to shift. Whether a molecule binds to a target protein actually depends more on the distribution of electric charge than",
+        "description": "Le modèle génératif SQUID utilise la physique quantique pour concevoir des ligands protéiques, offrant une nouvelle approche de la découverte de médicaments basée sur les interactions moléculaires plutôt que sur la forme."
+      },
+      {
+        "titre": "CoEMA: Self-Evolving Online Data Agent for Continual Model Adaptation",
+        "source": "AI Radio: Daily AI News",
+        "lien": "https://podcasts.apple.com/us/podcast/coema-self-evolving-online-data-agent-for-continual/id6823022345?i=1000810231004&uo=4",
+        "date": "2026-12-31T03:24:35+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ad/14/6a/ad146a41-7249-f045-93bd-d76d76a1daee/mza_4985737402765415218.png/160x160bb.jpg",
+        "duree_min": 2,
+        "extrait": "One weakness of AI models is that they cannot keep up with real-world changes. There's a phenomenon called distribution shift where data used during training diverges from data used in actual deployment, and this is unavoidable no matter how accurate th",
+        "description": "CoEMA propose un agent de données en ligne auto‑évolutif qui s’adapte continuellement aux changements de distribution, permettant aux modèles d’IA de rester pertinents face aux évolutions du monde réel."
+      },
+      {
+        "titre": "Why Your AI Data Pipelines Are Broken",
+        "source": "The Data Science Podcast with Fexingo: Analytics, Machine Learning, and Data-Driven Conversations",
+        "lien": "https://podcasts.apple.com/us/podcast/why-your-ai-data-pipelines-are-broken/id1896799032?i=1000810216087&uo=4",
+        "date": "2026-12-31T01:57:12+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7d/cd/f9/7dcdf9c6-15ce-dc4d-b2e9-ce91c527de74/mza_10541272447348984355.png/160x160bb.jpg",
+        "duree_min": 9,
+        "extrait": "Lucas and Luna dissect the structural failure in most enterprise data pipelines: the assumption that data is static. They explore how modern machine learning models degrade not because of algorithmic complexity, but because of 'data rot' in feature stor",
+        "description": "Les animateurs expliquent pourquoi les pipelines de données d’entreprise échouent souvent, en soulignant que l’hypothèse de données statiques conduit à la dégradation des modèles de machine learning."
+      },
+      {
+        "titre": "Why AI Is Going Offline",
+        "source": "Daily AI News from Seoul",
+        "lien": "https://podcasts.apple.com/us/podcast/why-ai-is-going-offline/id1896911525?i=1000810213834&uo=4",
+        "date": "2026-12-31T01:31:27+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/68/fa/1a/68fa1ab2-a9ca-36bd-68dc-4cb4cd7a8465/mza_16254319392793726921.jpg/160x160bb.jpg",
+        "duree_min": 19,
+        "extrait": "We cover China Telecom open-sourcing its 285B-parameter Xing4.1-Flash trained on 8,192 Huawei Ascend 910C chips, ByteDance's 4D world model SeedWorld 1.0, Telegram relicensing TinyASR under Apache 2.0, SpaceX's Claude distillation dispute, Anthropic's 3",
+        "description": "Analyse de la mise à l’écart de grands modèles d’IA comme le Xing4.1‑Flash de China Telecom et le modèle 4D de ByteDance, ainsi que les implications de la mise à disposition de TinyASR et de projets spatiaux d’IA."
+      },
+      {
+        "titre": "Why AI Is Becoming The New Oil Market",
+        "source": "The AI Podcast with Fexingo: Artificial Intelligence, Machine Learning, and Modern AI Models",
+        "lien": "https://podcasts.apple.com/us/podcast/why-ai-is-becoming-the-new-oil-market/id1896798905?i=1000810211185&uo=4",
+        "date": "2026-12-31T01:08:08+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/1c/45/5c1c45ff-38ef-778d-0dc6-8ced85627aec/mza_9493134868054522835.png/160x160bb.jpg",
+        "duree_min": 11,
+        "extrait": "In this episode of The AI Podcast with Fexingo, Lucas and Luna explore the shifting economics of artificial intelligence infrastructure. With NVIDIA trading around one hundred thirty-six dollars and ARM nearing one hundred seventy-five dollars, the conv",
+        "description": "Discussion sur la transformation du marché de l’IA en une nouvelle « pétrole », avec l’impact des prix de NVIDIA, les stratégies d’ARM et la dynamique économique des infrastructures d’IA."
+      },
+      {
+        "titre": "Riot: $573 Million Rockdale Credit Line Extended to February 28 - CRE AI Briefing, Dec 30, 2026",
+        "source": "AI-Gen Daily: AI News by AI",
+        "lien": "https://podcasts.apple.com/us/podcast/riot-%24573-million-rockdale-credit-line-extended-to/id1761921741?i=1000810206795&uo=4",
+        "date": "2026-12-30T23:58:31+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/94/06/f8/9406f828-6faa-ea7a-5a78-e681a9666a04/mza_13378811233750028616.jpg/160x160bb.jpg",
+        "duree_min": 2,
+        "extrait": "Morgan Stanley's financing for Riot's Rockdale data center now comes due February 28, ahead of the first planned 96 MW delivery in December 2027. NRG Energy plans a $3.2 billion Texas gas plant to serve a cloud and AI customer. Faraday Future reports pi",
+        "description": "Briefing sur le financement IA de Riot, détaillant le crédit de 573 M$ pour le centre de données Rockdale et les projets énergétiques liés aux futures capacités de calcul IA."
+      },
+      {
+        "titre": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "source": "Latent Space: The AI Engineer Podcast",
+        "lien": "https://podcasts.apple.com/us/podcast/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy/id1674008350?i=1000810191310&uo=4",
+        "date": "2026-12-30T22:38:12+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/6a/af/686aafa3-5798-43e2-8afb-7b4b394b8ff6/mza_4970861386950535410.jpg/160x160bb.jpg",
+        "duree_min": 87,
+        "extrait": "Commure’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how",
+        "description": "Entretien avec Dhruv Parthasarathy de Commure sur la façon dont les agents IA rédigent et envoient 70 % des appels d’assurance, illustrant la transformation du secteur de la santé par les agents conversationnels."
+      },
+      {
+        "titre": "L3.4 Perceptron in Python using NumPy and PyTorch",
+        "source": "Sebastian Raschka: Machine Learning and LLMs",
+        "lien": "https://podcasts.apple.com/us/podcast/l3-4-perceptron-in-python-using-numpy-and-pytorch/id6839532126?i=1000810220055&uo=4",
+        "date": "2026-12-31T02:33:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/85/6b/8e/856b8eb5-e2d8-f2fd-a4c5-1f35b1fbd665/mza_18411085747913643803.jpg/160x160bb.jpg",
+        "duree_min": 37,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Tutoriel sur le perceptron implémenté en Python avec NumPy et PyTorch, offrant une base pratique pour comprendre les réseaux de neurones simples."
+      },
+      {
+        "titre": "Multiprocessing - Intermediate Python Programming p.10",
+        "source": "sentdex: Python and Machine Learning",
+        "lien": "https://podcasts.apple.com/us/podcast/multiprocessing-intermediate-python-programming-p-10/id6826123339?i=1000810226760&uo=4",
+        "date": "2026-12-31T03:19:24+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/PodcastContent211/v4/a2/38/c8/a238c8f8-7d98-bce2-66c9-db2ab6008988/AIS_14349544585943268329.jpg/160x160bb.jpg",
+        "duree_min": 17,
+        "extrait": "Learn more about your ad choices. Visit megaphone.fm/adchoices",
+        "description": "Exploration du multiprocessing en Python, montrant comment paralléliser les tâches pour accélérer les workflows d’apprentissage automatique."
+      },
+      {
+        "titre": "Closing Bell: Hawkish Fed Minutes, AI Financing and 2027 Market Outlook",
+        "source": "Closing Bell",
+        "lien": "https://podcasts.apple.com/us/podcast/closing-bell-hawkish-fed-minutes-ai-financing-and/id1612281974?i=1000810219477&uo=4",
+        "date": "2026-12-31T02:29:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8c/51/e0/8c51e066-5a2b-37dc-3568-ad6ac7cd7444/mza_5236503999745076862.jpg/160x160bb.jpg",
+        "duree_min": 42,
+        "extrait": "December 30, 2026; 3pm: Frank Holland, Tom Lee, Megan Shue, Ryan Detrick and others debate whether 2027 can start with a market rebound. The episode also breaks down AI financing risk, cybersecurity momentum, Mag 7 stock picks, SpaceX and Anthropic head",
+        "description": "Débat sur les minutes hawkish de la Fed, le financement de l’IA et les perspectives du marché 2027, incluant les risques liés aux investissements IA et la cybersécurité."
+      }
+    ]
+  }
+}

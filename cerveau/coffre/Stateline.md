@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "CASRAI"
+community: "Veille Outils & code 2026-12-15 : Modèles et performances"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
 ---
 
 # Stateline
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Département du travail américain]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CASRAI
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances

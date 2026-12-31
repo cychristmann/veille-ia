@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-29-t3.md"
 type: "document"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/DeepMind
 ---
 
 # Veille États-Unis 2026-12-29 : Applications industrielles et sectorielles
@@ -16,4 +16,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[ZYX Technology]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/document #graphify/EXTRACTED #community/DeepMind

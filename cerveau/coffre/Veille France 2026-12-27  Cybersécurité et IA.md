@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t1.md"
 type: "document"
-community: "PaperCut"
+community: "ARTEX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PaperCut
+  - community/ARTEX
 ---
 
 # Veille France 2026-12-27 : Cybersécurité et IA
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Cyberattaques assistées par IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PaperCut
+#graphify/document #graphify/EXTRACTED #community/ARTEX

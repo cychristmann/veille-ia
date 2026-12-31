@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-24 : Médias, contenu et éducation"
+community: "Recursive Self-Improvement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-24__Médias_contenu_et_éducation
+  - community/Recursive_Self-Improvement
 ---
 
 # Veille Chine 2026-12-24 : Médias, contenu et éducation
@@ -15,4 +15,4 @@ tags:
 - [[WPS AI]] - `references` [EXTRACTED]
 - [[面壁智能]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-24__Médias_contenu_et_éducation
+#graphify/document #graphify/EXTRACTED #community/Recursive_Self-Improvement

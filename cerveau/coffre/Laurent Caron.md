@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "concept"
-community: "L&T Technology Services"
+community: "OpenFrogNano-4B"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LT_Technology_Services
+  - community/OpenFrogNano-4B
 ---
 
 # Laurent Caron
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Institut EuropIA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LT_Technology_Services
+#graphify/concept #graphify/EXTRACTED #community/OpenFrogNano-4B

@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Feuilleton : Intensification des cyberattaques et pannes majeures assistées par IA"
+community: "Veille France 2026-11-22 : Industrie et infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Intensification_des_cyberattaques_et_pannes_majeures_assistées_par_IA
+  - community/Veille_France_2026-11-22__Industrie_et_infrastructure
 ---
 
 # Feuilleton : Intensification des cyberattaques et pannes majeures assistées par IA
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Intensification_des_cyberattaques_et_pannes_majeures_assistées_par_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-22__Industrie_et_infrastructure

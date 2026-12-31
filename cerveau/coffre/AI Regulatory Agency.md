@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0087.md"
 type: "concept"
-community: "AI Governance"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Sam_Altman
 ---
 
 # AI Regulatory Agency
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

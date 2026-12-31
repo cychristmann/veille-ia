@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Doppel]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
+- [[Bolt]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

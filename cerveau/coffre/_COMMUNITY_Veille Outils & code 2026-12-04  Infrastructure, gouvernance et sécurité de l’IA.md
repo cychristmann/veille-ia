@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Coopérative U]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
-- [[Strava]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
-- [[Veille France 2026-12-20  Adoption industrielle & économique]] - document - veilles/veille-ia-fr-2026-12-20-t5.md
+- [[Ateliers IA pour recherche d'emploi]] - concept - veilles/veille-ia-fr-2026-12-28-t3.md
+- [[Optimisation des urgences SickKids par IA]] - concept - veilles/veille-ia-fr-2026-12-28-t3.md
+- [[Veille France 2026-12-28  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 

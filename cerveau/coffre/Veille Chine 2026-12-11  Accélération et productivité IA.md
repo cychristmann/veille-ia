@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t1.md"
 type: "document"
-community: "Veille France 2026-11-25 : Médias, divertissement et communication"
+community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25__Médias_divertissement_et_communication
+  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
 ---
 
 # Veille Chine 2026-12-11 : Accélération et productivité IA
@@ -17,4 +17,4 @@ tags:
 - [[Beyond Human Labs Telepath]] - `references` [EXTRACTED]
 - [[DoorDash LLM Search Cost Reduction]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25__Médias_divertissement_et_communication
+#graphify/document #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-17-t4.md"
 type: "document"
-community: "启元 (Qiyuan)"
+community: "Microsoft Outlook Outage"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/启元_Qiyuan
+  - community/Microsoft_Outlook_Outage
 ---
 
 # Veille Chine 2026-11-17 (T4)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Huawei Mate 90]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/启元_Qiyuan
+#graphify/document #graphify/EXTRACTED #community/Microsoft_Outlook_Outage

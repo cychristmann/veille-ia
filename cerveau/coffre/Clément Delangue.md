@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t1.md"
 type: "concept"
-community: "Claude Ship"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Claude_Ship
+  - community/Elon_Musk
 ---
 
 # Clément Delangue
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Claude_Ship
+#graphify/concept #graphify/INFERRED #community/Elon_Musk

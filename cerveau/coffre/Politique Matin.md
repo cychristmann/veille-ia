@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-22-t1.md"
 type: "concept"
-community: "Feuilleton: Compromission du Microsoft Agent Framework"
+community: "Moonshot AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+  - community/Moonshot_AI
 ---
 
 # Politique Matin
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-22  Régulation et fiscalité]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+#graphify/concept #graphify/EXTRACTED #community/Moonshot_AI

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-28-t1.md"
 type: "concept"
-community: "AI Hulud"
+community: "IA agentique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Hulud
+  - community/IA_agentique
 ---
 
 # Dataiku
@@ -14,4 +14,4 @@ tags:
 - [[Cyberattaque]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-28]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Hulud
+#graphify/concept #graphify/EXTRACTED #community/IA_agentique

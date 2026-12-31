@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
+source_file: "feuilletons/f-0077.md"
 type: "concept"
 community: "Donald Trump"
 tags:
@@ -12,7 +12,8 @@ tags:
 
 ## Connections
 - [[Donald Trump]] - `references` [EXTRACTED]
-- [[Feuilleton Débat intensifié et divergences internationales sur le contrôle de l'IA]] - `references` [EXTRACTED]
+- [[Feuilleton f-0077]] - `references` [EXTRACTED]
+- [[G20]] - `conceptually_related_to` [EXTRACTED]
 - [[Trump]] - `references` [EXTRACTED]
 - [[WAIC 2026]] - `references` [EXTRACTED]
 

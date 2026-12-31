@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t4.md"
 type: "concept"
-community: "Veille France 2026-12-28 : Régulation et législation"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-28__Régulation_et_législation
+  - community/Veille_France_2026-12-11
 ---
 
 # Expérience de mariage entre deux IA d'OpenAI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-23  Impacts sociétaux et éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-28__Régulation_et_législation
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11

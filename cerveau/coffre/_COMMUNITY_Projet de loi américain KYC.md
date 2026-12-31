@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Projet de loi américain KYC]] - concept - feuilletons/f-0079.md
-- [[Projet de loi américain KYC pour modèles IA open source]] - document - feuilletons/f-0079.md
-- [[Secteur IA chinois]] - concept - feuilletons/f-0079.md
+- [[European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators]] - concept - veilles/veille-ia-us-2026-11-27-t5.md
+- [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - document - veilles/veille-ia-us-2026-11-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 

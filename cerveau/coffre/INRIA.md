@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Alibaba"
+community: "ANSSI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/ANSSI
 ---
 
 # INRIA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[PANAME]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/ANSSI

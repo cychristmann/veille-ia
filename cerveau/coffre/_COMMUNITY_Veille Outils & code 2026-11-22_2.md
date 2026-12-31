@@ -1,37 +1,29 @@
 ---
 type: community
-members: 24
+members: 16
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 24 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Agent Compute Engine]] - concept - veilles/veille-ia-us-2026-11-22-t1.md
-- [[Agorapulse]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Archie]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Claude Code LLM]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
-- [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
-- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-11-22-t1.md
-- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
-- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
+- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
+- [[Charles Guillemet]] - concept - dossiers/2026-11-28-2.md
+- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - document - dossiers/2026-11-28-2.md
+- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
+- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
+- [[RSA]] - concept - dossiers/2026-11-28-2.md
+- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
+- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
+- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
+- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
+- [[hacked.com]] - concept - dossiers/2026-11-28-2.md
+- [[kucoin.com]] - concept - dossiers/2026-11-28-2.md
+- [[note.com]] - concept - dossiers/2026-11-28-2.md
+- [[numerama.com]] - concept - dossiers/2026-11-28-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,21 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-24]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
+- 1 edge to [[_COMMUNITY_Cryptographie post-quantique]]
+- 1 edge to [[_COMMUNITY_NIST]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 6 communities
-- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - degree 3, connects to 2 communities
-- [[Amazon SageMaker HyperPod]] - degree 4, connects to 1 community
-- [[Archie]] - degree 3, connects to 1 community
-- [[Agent Compute Engine]] - degree 3, connects to 1 community
+- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 3 communities
+- [[Hypothèse de Riemann]] - degree 7, connects to 3 communities
+- [[RSA]] - degree 2, connects to 1 community
+- [[Isabelle Gallagher]] - degree 2, connects to 1 community

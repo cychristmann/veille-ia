@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Beijing AI Agent Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t6.md
-- [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - document - veilles/veille-ia-cn-2026-12-14-t6.md
+- [[Alexis Duquenoy]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Odile AI]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

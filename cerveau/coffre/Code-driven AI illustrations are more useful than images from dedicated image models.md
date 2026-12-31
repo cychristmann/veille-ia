@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
 type: "document"
-community: "Figma Multiplayer Agent Platform"
+community: "Veille Outils & code 2026-12-14 : SaaS"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Figma_Multiplayer_Agent_Platform
+  - community/Veille_Outils__code_2026-12-14__SaaS
 ---
 
 # Code-driven AI illustrations are more useful than images from dedicated image models
 
-#graphify/document #graphify/EXTRACTED #community/Figma_Multiplayer_Agent_Platform
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__SaaS

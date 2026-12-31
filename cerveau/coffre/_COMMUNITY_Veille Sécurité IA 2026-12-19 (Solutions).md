@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI+Manufacturing]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[IA et création de contenus courts]] - concept - veilles/veille-ia-cn-2026-11-13-t2.md
-- [[Veille Chine 2026-11-13  Industrie et fabrication]] - document - veilles/veille-ia-cn-2026-11-13-t2.md
+- [[Groupe de travail IA Maison Blanche]] - concept - veilles/veille-ia-fr-2026-12-29-t4.md
+- [[Projet de loi IA Chine]] - concept - veilles/veille-ia-fr-2026-12-29-t4.md
+- [[Veille France 2026-12-29  Régulation, législation et gouvernance IA]] - document - veilles/veille-ia-fr-2026-12-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

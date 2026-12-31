@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Ming-Chi Kuo]] - concept - dossiers/2026-11-13-1.md
+- [[全球化智库 (CCG)]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
 
 ## Live Query (requires Dataview plugin)
 

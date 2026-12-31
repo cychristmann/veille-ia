@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Genesis Molecular AI]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Gilead Sciences]] - code - veilles/veille-ia-us-2026-12-02-t2.md
+- [[Odystoria]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[William Mocaër]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

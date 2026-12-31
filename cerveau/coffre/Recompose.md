@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "HomeView"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/HomeView
+  - community/Sam_Altman
 ---
 
 # Recompose
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Samsung]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/HomeView
+#graphify/concept #graphify/INFERRED #community/Sam_Altman

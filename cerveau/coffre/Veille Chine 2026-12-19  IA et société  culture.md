@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-19-t4.md"
 type: "document"
-community: "Retail VR"
+community: "AWS Budgets"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Retail_VR
+  - community/AWS_Budgets
 ---
 
 # Veille Chine 2026-12-19 : IA et société / culture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nature NeurIPS AI Research Analysis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Retail_VR
+#graphify/document #graphify/EXTRACTED #community/AWS_Budgets

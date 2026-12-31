@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t3.md"
 type: "document"
-community: "PRISM Benchmark"
+community: "LeaderboardCoup"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PRISM_Benchmark
+  - community/LeaderboardCoup
 ---
 
 # Veille États-Unis 2026-12-14 : Régulation, éthique et société
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Global observatory for AI-enabled biological threats]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PRISM_Benchmark
+#graphify/document #graphify/EXTRACTED #community/LeaderboardCoup

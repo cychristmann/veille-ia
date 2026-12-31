@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Veille États-Unis 2026-12-06
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
 - [[AI Stocks]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
@@ -14,10 +14,8 @@ members: 11
 - [[Empreinte environnementale]] - concept - dossiers/2026-11-15-2.md
 - [[Feuilleton Effondrement du boom IA et crise des data‑centers]] - document - feuilletons/f-0024.md
 - [[Géants technologiques (Alphabet, Amazon, Microsoft, Meta)]] - concept - dossiers/2026-11-15-2.md
-- [[Marvell]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
 - [[NSF]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Tesla]] - concept - veilles/veille-ia-us-2026-12-06-t3.md
-- [[Tower Semiconductor]] - concept - dossiers/2026-11-27-2.md
+- [[Tesla]] - concept - veilles/veille-ia-us-2026-11-26-t3.md
 - [[Veille États-Unis 2026-12-06]] - document - veilles/veille-ia-us-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
@@ -29,21 +27,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_HomeView]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 - 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_何小鹏]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Grandes modèles et recherche IA]]
+- 1 edge to [[_COMMUNITY_Xpeng]]
+- 1 edge to [[_COMMUNITY_FBI_1]]
+- 1 edge to [[_COMMUNITY_PaperCut]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Marvell]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-06]] - degree 11, connects to 6 communities
+- [[Veille États-Unis 2026-12-06]] - degree 11, connects to 7 communities
 - [[Data Centers]] - degree 6, connects to 2 communities
 - [[Tesla]] - degree 4, connects to 2 communities
-- [[Marvell]] - degree 3, connects to 1 community
-- [[Tower Semiconductor]] - degree 2, connects to 1 community

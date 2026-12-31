@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-30-1.md"
 type: "document"
-community: "Lenovo"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/IBM
 ---
 
 # Dossier : Explosion des cyberattaques agentiques en Europe et en Suisse
@@ -17,4 +17,4 @@ tags:
 - [[Office fédéral de la cybersécurité (OFCS)]] - `references` [EXTRACTED]
 - [[lesnumeriques.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lenovo
+#graphify/document #graphify/EXTRACTED #community/IBM

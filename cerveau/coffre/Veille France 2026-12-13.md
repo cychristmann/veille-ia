@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-13-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-17 : IA dans l’éducation, la recherche et le secteur public"
+community: "Veille France 2026-12-13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public
+  - community/Veille_France_2026-12-13
 ---
 
 # Veille France 2026-12-13
@@ -20,4 +20,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[SAP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-13

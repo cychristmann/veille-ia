@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t3.md"
 type: "document"
-community: "CASRAI"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CASRAI
+  - community/Veille_France_2026-12-04
 ---
 
 # Veille États-Unis 2026-12-24
@@ -18,4 +18,4 @@ tags:
 - [[Pampa Energía]] - `references` [EXTRACTED]
 - [[SK Hynix]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CASRAI
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04

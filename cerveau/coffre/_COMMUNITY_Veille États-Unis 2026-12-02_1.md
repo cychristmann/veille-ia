@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Sécurité IA 2026-12-29 (Opérationnel)]] - document - veilles/veille-ia-sec-2026-12-29-t2.md
+- [[Blue J]] - concept - veilles/veille-ia-us-2026-11-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 

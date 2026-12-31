@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t7.md"
 type: "concept"
-community: "Mistral AI"
+community: "Huawei"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Huawei
 ---
 
 # MONAI Label
@@ -14,4 +14,4 @@ tags:
 - [[Cairn Framework]] - `shares_data_with` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Huawei

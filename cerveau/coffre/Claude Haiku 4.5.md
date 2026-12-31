@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Examen crucial en Corée du Sud en plein scandale de triche à l'IA"
+community: "Dossier : Preuve assistée par IA de l’hypothèse de Riemann"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Examen_crucial_en_Corée_du_Sud_en_plein_scandale_de_triche_à_lIA
+  - community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann
 ---
 
 # Claude Haiku 4.5
 
-#graphify/concept #graphify/EXTRACTED #community/Examen_crucial_en_Corée_du_Sud_en_plein_scandale_de_triche_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Preuve_assistée_par_IA_de_lhypothèse_de_Riemann

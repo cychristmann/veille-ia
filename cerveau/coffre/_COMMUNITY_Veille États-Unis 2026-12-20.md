@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Veille États-Unis 2026-12-20
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Axa]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
-- [[Denis Villeneuve]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
-- [[Dune 3]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
-- [[Veille États-Unis 2026-12-20]] - document - veilles/veille-ia-us-2026-12-20-t6.md
-- [[World AI Cooperation Organization]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Bay (start-up)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Feuilleton Infineon mise sur la croissance des data‑centres IA malgré la contestation]] - document - feuilletons/f-0007.md
+- [[Feuilleton Levée de fonds de 50 M$ pour la start‑up israélienne de cybersécurité IA Bay]] - document - feuilletons/f-0004.md
+- [[Infineon]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[T-Head (Alibaba)]] - concept - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Veille France 2026-11-10  Financement, marchés et IPO]] - document - veilles/veille-ia-fr-2026-11-10-t2.md
+- [[Veille États-Unis 2026-11-10  Infrastructure et data‑centers]] - document - veilles/veille-ia-us-2026-11-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +25,6 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27_1]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-20]] - degree 7, connects to 4 communities
-- [[World AI Cooperation Organization]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-10  Financement, marchés et IPO]] - degree 4, connects to 1 community

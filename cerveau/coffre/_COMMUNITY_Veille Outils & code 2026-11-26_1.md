@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Veille Outils & code 2026-11-26
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
-- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Bedrock AgentCore]] - code - feuilletons/f-0076.md
-- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
-- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Model Context Protocol (MCP) Gateway]] - concept - veilles/veille-ia-dev-2026-12-30-t2.md
-- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[SailPoint]] - code - feuilletons/f-0076.md
-- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
-- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
+- [[Jianying]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
+- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Martel]]
-- 1 edge to [[_COMMUNITY_Skydive]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-24]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Antigravity_1]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 1 edge to [[_COMMUNITY_AI Hulud]]
+- 1 edge to [[_COMMUNITY_Nscale]]
+- 1 edge to [[_COMMUNITY_Antigravity]]
+- 1 edge to [[_COMMUNITY_ByteDance]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
 
 ## Top bridge nodes
-- [[Bedrock AgentCore]] - degree 20, connects to 9 communities
+- [[Doubao]] - degree 10, connects to 4 communities
+- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - degree 7, connects to 1 community
+- [[Deepal L07]] - degree 2, connects to 1 community
+- [[JD.com]] - degree 2, connects to 1 community

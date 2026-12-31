@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-21 : Applications et produits"
+community: "AI Act"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-21__Applications_et_produits
+  - community/AI_Act
 ---
 
 # All in AI，产业再造——中欧创业营15期正式启航
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-23  Politiques, tendances et perspectives sectorielles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Applications_et_produits
+#graphify/concept #graphify/EXTRACTED #community/AI_Act

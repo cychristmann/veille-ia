@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+source_file: "dossiers/2026-12-30-1.md"
 type: "concept"
 community: "Gemini"
 tags:

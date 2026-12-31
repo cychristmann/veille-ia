@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[National Computer Virus Emergency Response Center (CVERC)]] - concept - veilles/veille-ia-cn-2026-12-28-t3.md
-- [[Trojan targeting AI development environments on Windows]] - concept - veilles/veille-ia-cn-2026-12-28-t3.md
-- [[Veille Chine 2026-12-28  Industrie et marché]] - document - veilles/veille-ia-cn-2026-12-28-t2.md
-- [[Veille Chine 2026-12-28  Sécurité et risques]] - document - veilles/veille-ia-cn-2026-12-28-t3.md
+- [[Bertrand Gaufryau]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Rapport IET sur l'ingénierie]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Veille France 2026-12-06  Éducation, emploi et société]] - document - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Étude Ifop pour OpenAI]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
 
 ## Live Query (requires Dataview plugin)
 

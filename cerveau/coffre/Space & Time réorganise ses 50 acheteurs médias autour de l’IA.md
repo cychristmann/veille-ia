@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t6.md"
 type: "concept"
-community: "AI Hulud"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Hulud
+  - community/Cursor
 ---
 
 # Space & Time réorganise ses 50 acheteurs médias autour de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Hulud
+#graphify/concept #graphify/EXTRACTED #community/Cursor

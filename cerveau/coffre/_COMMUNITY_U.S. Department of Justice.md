@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Motorola]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Motorola AI Badge]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
+- [[NemesIIS Vulnerability]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
+- [[U.S. Department of Justice]] - concept - veilles/veille-ia-sec-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

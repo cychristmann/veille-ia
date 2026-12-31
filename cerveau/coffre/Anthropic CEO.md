@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t5.md"
 type: "concept"
-community: "Akko"
+community: "Barry Clarke"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Akko
+  - community/Barry_Clarke
 ---
 
 # Anthropic CEO
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Akko
+#graphify/concept #graphify/EXTRACTED #community/Barry_Clarke

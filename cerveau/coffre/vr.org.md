@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-30 : Sécurité et cyberattaques liées à l’IA"
+community: "Veille Outils & code 2026-12-18 (t6)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-30__Sécurité_et_cyberattaques_liées_à_lIA
+  - community/Veille_Outils__code_2026-12-18_t6
 ---
 
 # vr.org
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-30__Sécurité_et_cyberattaques_liées_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t6

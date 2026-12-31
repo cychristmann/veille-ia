@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t1.md"
 type: "document"
-community: "Model 7"
+community: "Veille États-Unis 2026-12-13 : Société, Éducation et Culture"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Model_7
+  - community/Veille_États-Unis_2026-12-13__Société_Éducation_et_Culture
 ---
 
 # Anthropic Risk Report (August)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Model 7]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Model_7
+#graphify/document #graphify/INFERRED #community/Veille_États-Unis_2026-12-13__Société_Éducation_et_Culture

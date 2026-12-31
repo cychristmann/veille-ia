@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Addy Osmani]] - concept - veilles/veille-ia-dev-2026-12-28-t1.md
-- [[Claude Desktop]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Michael Graczyk]] - concept - veilles/veille-ia-dev-2026-12-28-t1.md
-- [[Pay Me First How AI Picks Which Bills Win]] - concept - veilles/veille-ia-us-2026-12-30-t5.md
-- [[Ray Dalio Substack Post]] - concept - veilles/veille-ia-us-2026-12-30-t5.md
-- [[SynthID Detector]] - concept - veilles/veille-ia-us-2026-12-30-t5.md
-- [[Veille Sécurité IA 2026-12-30  Collecte et fuite de données IA]] - document - veilles/veille-ia-sec-2026-12-30-t3.md
-- [[Veille États-Unis 2026-12-30]] - document - veilles/veille-ia-us-2026-12-30-t5.md
+- [[Faire la guerre avec l’IA  Pour l’Ukraine, un cas de conscience moral et politique]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Gemini 4 Hydrogène]] - concept - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Kitesurf  Cloudflare libère le code source de son navigateur pour agents IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[La IA generativa divide a los desarrolladores]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[OT Montlouis-Vouvray chatbot sans IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[SambaNova associe les GPU Intel au SN50]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Veille France 2026-11-16]] - document - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Wotton Kearney déploie l’IA juridique Harvey]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-27  Autres articles]]
+- 1 edge to [[_COMMUNITY_Apple]]
 
 ## Top bridge nodes
-- [[Claude Desktop]] - degree 7, connects to 3 communities
-- [[Veille Sécurité IA 2026-12-30  Collecte et fuite de données IA]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-16]] - degree 8, connects to 1 community

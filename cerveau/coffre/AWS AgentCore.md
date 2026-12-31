@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t4.md"
 type: "concept"
-community: "Impact sociétal de l'IA"
+community: "AWS AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Impact_sociétal_de_lIA
+  - community/AWS_AgentCore
 ---
 
 # AWS AgentCore
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Agents IA et automatisation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore

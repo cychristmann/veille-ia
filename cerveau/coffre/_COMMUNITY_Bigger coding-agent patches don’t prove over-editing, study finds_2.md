@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Bigger coding-agent patches don’t prove over-editing, study finds]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille Chine 2026-12-19  Politiques, régulation et standards IA]] - document - veilles/veille-ia-cn-2026-12-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 

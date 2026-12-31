@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Dianli ETF Jingshun (159158)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[JinJing XinNeng (01783)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[Shengmei Semiconductor]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
-- [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - document - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[Anthropic findings add urgency to post-quantum crypto migration plans]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Nebula UND pilot program]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Opinion  An AI ban is a terrible idea. Just look at Dune.]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Veille États-Unis 2026-12-15]] - document - veilles/veille-ia-us-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

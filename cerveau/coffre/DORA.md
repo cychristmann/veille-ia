@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "blockchain.news"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blockchainnews
+  - community/DORA
 ---
 
 # DORA
 
-#graphify/concept #graphify/EXTRACTED #community/blockchainnews
+#graphify/concept #graphify/EXTRACTED #community/DORA

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-12-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-12-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-21 : Modèles, agents et logiciels IA"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA
+  - community/GPT-63_Astra
 ---
 
 # Veille Outils & code 2026-12-12
@@ -19,4 +19,4 @@ tags:
 - [[Qwen-SVG]] - `references` [EXTRACTED]
 - [[aiXcoder Open-Sources aiXdecision-4B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21__Modèles_agents_et_logiciels_IA
+#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra

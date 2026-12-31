@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-11-30  Applications industrielles et santé]] - document - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Veille Chine 2026-12-03  Marché, investissements et financement]] - document - veilles/veille-ia-cn-2026-12-03-t4.md
 
 ## Live Query (requires Dataview plugin)
 

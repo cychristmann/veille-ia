@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t3.md"
 type: "concept"
-community: "Antigravity"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/AI_Governance
 ---
 
 # FacturCheck MCP
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-22 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Antigravity
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

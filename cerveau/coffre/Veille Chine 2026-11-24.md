@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t2.md"
 type: "document"
-community: "Filiale OpenAI Chine"
+community: "Andrej Karpathy"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Filiale_OpenAI_Chine
+  - community/Andrej_Karpathy
 ---
 
 # Veille Chine 2026-11-24
@@ -18,4 +18,4 @@ tags:
 - [[Qualcomm]] - `references` [EXTRACTED]
 - [[Tuya Smart]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Filiale_OpenAI_Chine
+#graphify/document #graphify/EXTRACTED #community/Andrej_Karpathy

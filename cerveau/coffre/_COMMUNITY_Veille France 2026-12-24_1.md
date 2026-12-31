@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Veille France 2026-12-24
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[2026 Was the Year More People Stood Up to Big Tech and Pushed Back Against AI Proliferation]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Indian AI Funding $399M in 9 Rounds, 87% to Sarvam]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Is VGT an AI Bubble Waiting to Pop]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Recent AI Attacks Are Exposing a Chronic Issue in Our Unemployment Systems]] - concept - veilles/veille-ia-us-2026-12-19-t5.md
-- [[Veille États-Unis 2026-12-19  Financement et marché]] - document - veilles/veille-ia-us-2026-12-19-t5.md
+- [[DaisyRose-27B]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Foundry IQ]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Gemini for Mac]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Liquid AI d1.2]] - concept - veilles/veille-ia-dev-2026-11-19-t3.md
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - document - veilles/veille-ia-dev-2026-11-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +20,15 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-12-24
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - degree 6, connects to 2 communities
+- [[DaisyRose-27B]] - degree 3, connects to 2 communities
+- [[Foundry IQ]] - degree 3, connects to 2 communities

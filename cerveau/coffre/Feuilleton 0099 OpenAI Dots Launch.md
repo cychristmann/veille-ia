@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0099.md"
 type: "document"
-community: "Muse"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Muse
+  - community/ICAID
 ---
 
 # Feuilleton 0099: OpenAI Dots Launch
@@ -15,4 +15,4 @@ tags:
 - [[Dots]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Muse
+#graphify/document #graphify/EXTRACTED #community/ICAID

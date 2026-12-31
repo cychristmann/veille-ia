@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-11-t4.md"
 type: "document"
-community: "WitnessAI"
+community: "BigGo Finance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/WitnessAI
+  - community/BigGo_Finance
 ---
 
 # Veille Sécurité IA 2026-12-11 T4
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Pentera Apps]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/WitnessAI
+#graphify/document #graphify/EXTRACTED #community/BigGo_Finance

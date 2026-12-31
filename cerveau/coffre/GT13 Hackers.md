@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-28-t3.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Veille Outils & code 2026-11-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Veille_Outils__code_2026-11-22
 ---
 
 # GT13 Hackers
@@ -14,4 +14,4 @@ tags:
 - [[Agentic AI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-28  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22

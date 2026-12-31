@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Risques et dysfonctionnements liés à l'IA"
+community: "LeaderboardCoup"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Risques_et_dysfonctionnements_liés_à_lIA
+  - community/LeaderboardCoup
 ---
 
 # Blaze AutoPose 2.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Blender]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA
+#graphify/concept #graphify/EXTRACTED #community/LeaderboardCoup

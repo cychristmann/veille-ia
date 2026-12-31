@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "concept"
-community: "DeepSeek"
+community: "Veille Outils & code 2026-12-11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DeepSeek
+  - community/Veille_Outils__code_2026-12-11
 ---
 
 # ZAYA1.5 Diffusion
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
 - [[vLLM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11

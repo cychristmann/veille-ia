@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "JPMorgan"
+community: "Taotian Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Taotian_Group
 ---
 
 # Microduck Obstacle Avoidance
@@ -14,4 +14,4 @@ tags:
 - [[Isaac Lab]] - `references` [EXTRACTED]
 - [[Newton]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/Taotian_Group

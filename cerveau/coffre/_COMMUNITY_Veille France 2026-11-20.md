@@ -1,25 +1,20 @@
 ---
 type: community
-members: 12
+members: 7
 ---
 
 # Veille France 2026-11-20
 
-**Members:** 12 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AWS Context]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[AWS DevSecOps AI Agents]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Anthropic Claude On-Prem]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Basking Advisor]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Celonis Enterprise AI]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Cloudflare Kitesurf]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[ElizaOS]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[FileMaker]] - concept - veilles/veille-ia-dev-2026-12-02-t2.md
-- [[KERNEL]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[MolmoWeb 2]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Varlock]] - concept - veilles/veille-ia-dev-2026-12-02-t1.md
-- [[Veille Outils & code 2026-12-02]] - document - veilles/veille-ia-dev-2026-12-02-t1.md
+- [[AI app builders Anything, Rocket shut down]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Florida Supreme Court seeks 24 more judges, citing added work from AI filings]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Google Analytics shows AI search clicks]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Guns, Cash and Air Filters AI Doom Prep Widens Beyond Tech Super Rich]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[NYC’s “housefishing” crackdown turns up scrutiny on AI in real estate]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[OpenAI’s revenue grew 3% from October to November]] - concept - veilles/veille-ia-us-2026-12-12-t7.md
+- [[Veille États-Unis 2026-12-12  Autres articles]] - document - veilles/veille-ia-us-2026-12-12-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,16 +22,3 @@ members: 12
 TABLE source_file, type FROM #community/Veille_France_2026-11-20
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]]
-- 1 edge to [[_COMMUNITY_Antigravity_1]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-02]] - degree 15, connects to 4 communities
-- [[FileMaker]] - degree 4, connects to 3 communities
-- [[Varlock]] - degree 2, connects to 1 community

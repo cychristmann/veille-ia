@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0106.md"
 type: "document"
-community: "Feuilleton : Le Japon déploie son modèle d'IA Noetra optimisé"
+community: "Trust3 AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton__Le_Japon_déploie_son_modèle_dIA_Noetra_optimisé
+  - community/Trust3_AI
 ---
 
 # Feuilleton : Le Japon déploie son modèle d'IA Noetra optimisé
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton__Le_Japon_déploie_son_modèle_dIA_Noetra_optimisé
+#graphify/document #graphify/EXTRACTED #community/Trust3_AI

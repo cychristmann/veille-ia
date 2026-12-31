@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-12 : Sécurité et conformité des IA"
+community: "People's Bank of China (PBOC)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
+  - community/Peoples_Bank_of_China_PBOC
 ---
 
 # Veille Chine 2026-12-04: Politique et régulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[People's Bank of China (PBOC)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
+#graphify/document #graphify/EXTRACTED #community/Peoples_Bank_of_China_PBOC

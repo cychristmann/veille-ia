@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton L’IA aide les chimistes à concevoir la prochaine génération d’enzymes artificielles]] - document - feuilletons/f-0116.md
+- [[Feuilleton Snowflake lance Cortex IA générative]] - document - feuilletons/f-0013.md
 
 ## Live Query (requires Dataview plugin)
 

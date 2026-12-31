@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Veille Chine 2026-12-08
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AlphaFold]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[BlueForge Marketing]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Democrat and Chronicle]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[EdTech Innovation Hub]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Kottke.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Kurzgesagt]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Medical Xpress]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[OpenAI Foundation]] - concept - veilles/veille-ia-us-2026-11-15-t5.md
-- [[Phys.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Times Higher Education]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
-- [[Veille États-Unis 2026-11-15  Régulation, sécurité et éthique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t5.md
-- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - document - veilles/veille-ia-us-2026-12-04-t4.md
+- [[AI Xiangban]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Changcheng Life]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[CrowdStrike AI Attack Report]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Hong Kong AI Hub Strategy]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Japan AI Adoption Targets]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[NATO Encryption Risk]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[OPC Entrepreneurship Model]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[US vs China AI Ecosystem Comparison]] - concept - veilles/veille-ia-cn-2026-12-08-t5.md
+- [[Veille Chine 2026-12-08]] - document - veilles/veille-ia-cn-2026-12-08-t2.md
+- [[Zhike]] - concept - veilles/veille-ia-cn-2026-12-08-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community
+- [[Veille Chine 2026-12-08]] - degree 10, connects to 2 communities

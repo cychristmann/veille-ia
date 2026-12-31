@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[UNISOC]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Neutrino-2]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

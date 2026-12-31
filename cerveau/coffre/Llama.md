@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t4.md"
 type: "concept"
-community: "AI Security"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/Veille_France_2026-11-12
 ---
 
 # Llama
@@ -14,4 +14,4 @@ tags:
 - [[NIH]] - `references` [EXTRACTED]
 - [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Security
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-12

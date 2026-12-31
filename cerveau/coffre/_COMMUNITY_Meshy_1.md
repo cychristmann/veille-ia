@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[BigGo Finance]] - concept - feuilletons/f-0025.md
+- [[AI-powered cyberattacks]] - concept - dossiers/2026-12-16-3.md
 
 ## Live Query (requires Dataview plugin)
 

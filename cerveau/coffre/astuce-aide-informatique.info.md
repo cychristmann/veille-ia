@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-06-1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T6"
+community: "Dossier: Poursuites des États américains contre les géants de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T6
+  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
 ---
 
 # astuce-aide-informatique.info
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Failles de chiffrement révélées par les IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA

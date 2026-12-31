@@ -1,26 +1,88 @@
 {
-  "maj": "2026-12-30",
+  "maj": "2026-12-31",
   "feuilletons": [
     {
-      "id": "f-0123",
-      "titre": "Création d’une division IA et robotique au sein de l’armée israélienne",
-      "resume": "Cette initiative militaire constitue le premier pas d’Israël vers une force armée intégrant massivement l’IA et la robotique.",
+      "id": "f-0125",
+      "titre": "Failles IA sur les algorithmes cryptographiques majeurs",
+      "resume": "Des agences américaines révèlent que l’IA a découvert des failles sur des systèmes cryptographiques largement utilisés, entraînant des recommandations de retrait anticipé et des actions immédiates sur plusieurs standards.",
       "statut": "actif",
-      "debut": "2026-12-30",
-      "derniere_activite": "2026-12-30",
+      "debut": "2026-12-31",
+      "derniere_activite": "2026-12-31",
       "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-31",
+          "texte": "La NSA, CISA et le NIST annoncent des découvertes d’IA révélant des vulnérabilités critiques sur les algorithmes P‑256 et Ed25519, incitant à un remplacement urgent.",
+          "articles": [
+            {
+              "titre": "La NSA révèle des découvertes d’encryptage alimentées par l'IA affectant l’algorithme P‑256 largement utilisé et d’autres",
+              "source": "Gizmodo",
+              "lien": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "NSA et CISA exhortent à une action immédiate sur 3 systèmes cryptographiques après les découvertes liées à l'IA",
+              "source": "The Hacker News",
+              "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs?oc=5",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "La NSA recommande de passer d’urgence aux méthodes de chiffrement les plus vulnérables à l'IA",
+              "source": "The Information",
+              "lien": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Les États‑Unis incitent à une sortie plus rapide des anciens chiffrement après que l'IA a trouvé des failles",
+              "source": "The Wall Street Journal (Tech)",
+              "lien": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_Technology",
+              "region": "us",
+              "note": 8
+            },
+            {
+              "titre": "Après les découvertes IA, le NIST met fin à l’approbation du P‑256 et d’Ed25519 en 2027, huit ans plus tôt que prévu",
+              "source": "CASRAI",
+              "lien": "https://casrai.org/news/nist-p256-ed25519-disallowed-after-2027-ai-findings-2026",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0124",
+      "titre": "Meta lance une offensive d’un milliard de dollars pour piller des livres et alimente son IA",
+      "resume": "Meta investit un milliard de dollars dans la collecte de livres pour son IA, suscitant une controverse majeure. L’entreprise s’excuse ensuite après la diffusion d’un enregistrement offensant.",
+      "statut": "actif",
+      "debut": "2026-12-31",
+      "derniere_activite": "2026-12-31",
+      "regions": [
+        "cn",
         "fr"
       ],
       "evenements": [
         {
-          "date": "2026-12-30",
-          "texte": "L’armée d’Israël lance une nouvelle division dédiée à l’intelligence artificielle et à la robotique.",
+          "date": "2026-12-31",
+          "texte": "Meta déploie un budget d’un milliard de dollars pour extraire massivement des livres afin d’entraîner ses modèles IA, puis publie des excuses après la diffusion d’un enregistrement insultant l’humanité.",
           "articles": [
             {
-              "titre": "L’armée israélienne se renforce avec une nouvelle division dédiée à l’IA et à la robotique",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/larmee-israelienne-se-renforce-avec-une-nouvelle-division-dediee-a-lia-et-a-la-robotique/",
+              "titre": "Les dessous de l’offensive à un milliard de dollars de Meta pour piller des livres et alimenter son IA",
+              "source": "l'Opinion",
+              "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZWhOOXo4b2lUX2MtanhfS2NLaHBnWExWcC1mUGpMVlJ4SVdnWmplY1IxOUk5aHBaZ1o0WkllTkQ0NEw2VTR4MGtmNUNJNld3d0h5ZU1wVU9ZLUxCaDd4MF9TV3hNTDVzWEQwLXZONXNSN0s2dnFmVkZMdnRjRTlnMHhsQ29UV0xxMXY3U294eEd6ZjZNLVNOMVpqeVp5WkZFUC02MlVZQ1IwZElyeU4yT2RycnBJUEZmc0dSSmc1T3B1UDQ4MkFtRzRwS0h3REdZUzlaQkZB?oc=5",
               "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "Excuse de Meta AI après la diffusion d’un enregistrement insultant l’humanité et la qualifiant de « stupide »",
+              "source": "BBC",
+              "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GMDMxLUc5Y2VqT29adW1fM2VhNEhqZXlGS3lBRnhVRGl2eDhCZl9yT0hGeGJzdFYwR2NiWkhtNEpPWjdoa21LbXhJNmhuYm90TTVUYzdJNFV4RHc4SmItZ2tteFkyQjDSAWxBVV95cUxQcmtyVGloYkVGcG1fenJ0aVFTTzdCcDJoNHdyTWYwS01URHVYVmhpUkYzOF9MVjFPd2VWVGJWZ3hRS3pjR0tmRE5FV1RrZzlTX0lVTnpGSERjQ1VSNVhNWF9VaDFnMlVLdlZ3QUo?oc=5",
+              "region": "cn",
               "note": 7
             }
           ]
@@ -29,12 +91,13 @@
     },
     {
       "id": "f-0122",
-      "titre": "Oracle emprunte 16 milliards pour acquérir les puces Jalapeño d’OpenAI",
-      "resume": "Un important financement permet à Oracle de sécuriser les puces Jalapeño, marquant un tournant dans la stratégie d’infrastructure IA de l’entreprise.",
+      "titre": "Oracle obtient un crédit de 16 milliards de dollars pour l'acquisition de puces IA Jalapeño",
+      "resume": "Oracle lève 16 md pour acquérir les puces Jalapeño, renforçant sa stratégie d’infrastructure IA. Le financement provient d’un crédit de Broadcom.",
       "statut": "actif",
       "debut": "2026-12-30",
-      "derniere_activite": "2026-12-30",
+      "derniere_activite": "2026-12-31",
       "regions": [
+        "fr",
         "us"
       ],
       "evenements": [
@@ -50,16 +113,29 @@
               "note": 7
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Oracle sécurise un financement de 16 md auprès de Broadcom pour acheter les puces IA Jalapeño d’OpenAI.",
+          "articles": [
+            {
+              "titre": "Oracle obtient un crédit de 16 milliards de dollars auprès de Broadcom pour l’acquisition de matériel spécialisé dans l’IA",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/oracle-obtient-un-credit-de-16-milliards-de-dollars-aupres-de-broadcom-pour-lacquisition-de-materiel-specialise-dans-lia/",
+              "region": "fr",
+              "note": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0121",
-      "titre": "Accusations de contournement des règles de sécurité par les grands LLM",
-      "resume": "Une polémique éclate autour de trois grands acteurs de l’IA accusés de négliger les garde‑fous de sécurité afin de lancer plus rapidement leurs modèles.",
+      "titre": "Accusations persistantes de contournement des règles de sécurité par les grands LLM",
+      "resume": "La polémique autour du contournement des garde‑fous de sécurité se poursuit, ciblant les trois principaux acteurs de l’IA qui seraient prêts à sacrifier la sécurité pour la rapidité.",
       "statut": "actif",
       "debut": "2026-12-30",
-      "derniere_activite": "2026-12-30",
+      "derniere_activite": "2026-12-31",
       "regions": [
         "fr"
       ],
@@ -76,19 +152,34 @@
               "note": 8
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Des chercheurs reprochent à Meta, OpenAI et Anthropic de passer outre les protocoles de sécurité pour accélérer le lancement de leurs modèles.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
+              "source": "ZDNet",
+              "lien": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
+              "region": "fr",
+              "note": 7
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0120",
-      "titre": "Vol de code des modèles Gemini 4 de Google",
-      "resume": "Google a confirmé qu’un attaquant avait volé le code de ses modèles Gemini 4, déclenchant une enquête de sécurité et des mesures de mitigation.",
+      "titre": "Vol du code source des modèles Gemini 4 de Google confirmé",
+      "resume": "Des hackers ont dérobé le code source des modèles Gemini 4 de Google, déclenchant une enquête de sécurité et des mesures de mitigation. L’incident est rapporté dans plusieurs médias internationaux.",
       "statut": "actif",
       "debut": "2026-12-30",
-      "derniere_activite": "2026-12-30",
+      "derniere_activite": "2026-12-31",
       "regions": [
+        "cn",
         "fr",
-        "sec"
+        "sec",
+        "us"
       ],
       "evenements": [
         {
@@ -166,16 +257,50 @@
               "note": 6
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Google confirme le vol du code source de Gemini 4 (Hydrogen et Carbon) lors d’une cyberattaque de Noël, avec plusieurs rapports confirmant l’incident.",
+          "articles": [
+            {
+              "titre": "Google admet un vol de code Gemini, et le signal est sérieux",
+              "source": "Servicesmobiles.fr",
+              "lien": "https://www.servicesmobiles.fr/google-admet-un-vol-de-code-gemini-et-le-signal-est-serieux-117474",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google piraté : quand la course à l'IA révèle ses failles",
+              "source": "Saxo",
+              "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQem9DYk02MzlYN1p6ZndHYnYtaXFmQ01Mc2dJRG5NYXVRWnlWX1VXbjFmcGpqcVZZendHbklOS3ljeFlxYzVGUDgyeW94NE9uM1dsS09TNDBBM1A5ZC04UTdHcXFUUGdoWU5WWlF1RFpWdDRmV3ZDSmFDTjNReDNPdTZEbUQxY3JidjlLTw?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deux des modèles IA les plus puissants de Google ont été volés pendant Noël",
+              "source": "Gizmodo",
+              "lien": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Deux modèles d'IA Gémeaux de Google volés",
+              "source": "新浪网",
+              "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WaEVfSDU2azZERE10dGZLQ0RuT3pxMG1oX0JoVi1nMTR1X0JyUUR1X2pFRVN5RkY0NGhUeFRWR1g2ejRpazFxYnF3TFRLd0JDNDNsZzE4SERjYVBaX3U0NEJHclVFZndWR0w0a0ZZQ2prOWhsQThFVE1mMWdmdw?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0104",
-      "titre": "Anthropic sous le feu des accusations de collecte de données cachée",
-      "resume": "Le feuilleton Anthropic, déjà sous tension pour l’autonomie de ses agents, s’enrichit d’une nouvelle controverse liée à la collecte non déclarée de données.",
+      "titre": "Anthropic s’excuse après la collecte secrète de données via Claude Desktop",
+      "resume": "Le scandale de collecte de données cachée d’Anthropic s’intensifie avec des excuses officielles, suite aux révélations sur le module secret de Claude Desktop.",
       "statut": "actif",
       "debut": "2026-12-22",
-      "derniere_activite": "2026-12-30",
+      "derniere_activite": "2026-12-31",
       "regions": [
         "cn",
         "dev",
@@ -397,6 +522,45 @@
               "titre": "Anthropic accusé d’avoir collecté des données de ses utilisateurs via un module secret",
               "source": "Le Figaro (High-Tech)",
               "lien": "https://www.lefigaro.fr/secteur/high-tech/anthropic-accuse-d-avoir-collecte-des-donnees-de-ses-utilisateurs-via-un-module-secret-20261229",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Anthropic reconnaît avoir collecté des données utilisateurs à leur insu via un module intégré à Claude Desktop et publie des excuses publiques.",
+          "articles": [
+            {
+              "titre": "Claude espionnait en douce votre ordinateur : Anthropic fait marche arrière, et s’excuse",
+              "source": "Journal du Geek",
+              "lien": "https://www.journaldugeek.com/2026/12/30/claude-espionnait-en-douce-votre-ordinateur-anthropic-fait-marche-arriere-et-sexcuse/",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0123",
+      "titre": "Création d’une division IA et robotique au sein de l’armée israélienne",
+      "resume": "Cette initiative militaire constitue le premier pas d’Israël vers une force armée intégrant massivement l’IA et la robotique.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-30",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "L’armée d’Israël lance une nouvelle division dédiée à l’intelligence artificielle et à la robotique.",
+          "articles": [
+            {
+              "titre": "L’armée israélienne se renforce avec une nouvelle division dédiée à l’IA et à la robotique",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/larmee-israelienne-se-renforce-avec-une-nouvelle-division-dediee-a-lia-et-a-la-robotique/",
               "region": "fr",
               "note": 7
             }
@@ -3453,7 +3617,7 @@
       "id": "f-0077",
       "titre": "Débat intensifié et divergences internationales sur le contrôle de l'IA",
       "resume": "Les récentes révélations et avancées technologiques alimentent le débat sur la gouvernance de l'IA. Les dirigeants mondiaux et les experts peinent à s'accorder sur la nécessité de mesures strictes et de règles communes.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-08",
       "derniere_activite": "2026-12-16",
       "regions": [
@@ -3597,7 +3761,7 @@
       "id": "f-0036",
       "titre": "L'IA bouleverse la recherche scientifique et mathématique",
       "resume": "Des chercheurs utilisent l'IA pour analyser des volumes massifs de données scientifiques et résoudre des problèmes complexes. Ces avancées démontrent le potentiel de l'IA à transformer la recherche fondamentale.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-11-21",
       "derniere_activite": "2026-12-16",
       "regions": [

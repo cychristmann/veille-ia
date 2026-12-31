@@ -11,6 +11,7 @@ tags:
 # Bambu Studio
 
 ## Connections
+- [[Jarvis]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Skydive

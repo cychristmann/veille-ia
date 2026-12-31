@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "concept"
-community: "Veille Chine 2026-12-14 : Grands modèles et multimodalité"
+community: "SCMP Tech"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-14__Grands_modèles_et_multimodalité
+  - community/SCMP_Tech
 ---
 
 # SCMP Tech
@@ -17,4 +17,4 @@ tags:
 - [[Sanxingdui Future Past]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-14__Grands_modèles_et_multimodalité
+#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech

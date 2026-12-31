@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0106.md"
 type: "concept"
-community: "Noetra"
+community: "何小鹏"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Noetra
+  - community/何小鹏
 ---
 
 # Japon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Noetra]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Noetra
+#graphify/concept #graphify/EXTRACTED #community/何小鹏

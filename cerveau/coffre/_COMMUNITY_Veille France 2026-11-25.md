@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Veille France 2026-11-25
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[Tactical Route Planner]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Thales]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[UVB-76]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
+- [[Veille France 2026-12-10  IA militaire et défense]] - document - veilles/veille-ia-fr-2026-12-10-t1.md
+- [[Veille France 2026-12-14  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-14-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,8 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17  Industrie et financement]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 2 communities
+- [[Veille France 2026-12-14  Applications sectorielles]] - degree 5, connects to 3 communities
+- [[Thales]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-10  IA militaire et défense]] - degree 2, connects to 1 community

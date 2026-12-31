@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
-- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
-- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
-- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
-- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
-- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
+- [[AI Chip Export Regulation]] - concept - veilles/veille-ia-us-2026-12-28-t1.md
+- [[Export Controls Modernization Act de 2026]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Politique SDAIA 'L'intelligence artificielle d'abord']] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Projet de loi chinois sur l'IA]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Veille France 2026-12-28  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Veille États-Unis 2026-12-28  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-12-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

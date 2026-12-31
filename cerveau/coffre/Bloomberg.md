@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-19-2.md"
 type: "document"
-community: "Veille États-Unis 2026-11-20 : Impact sociétal et culturel"
+community: "Veille Chine 2026-11-15 : Contenu et divertissement IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+  - community/Veille_Chine_2026-11-15__Contenu_et_divertissement_IA
 ---
 
 # Bloomberg
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Désactivation à distance des puces IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Contenu_et_divertissement_IA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "document"
-community: "AI Hulud"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Hulud
+  - community/Cursor
 ---
 
 # Veille France 2026-11-30
@@ -24,4 +24,4 @@ tags:
 - [[Space & Time réorganise ses 50 acheteurs médias autour de l’IA]] - `references` [EXTRACTED]
 - [[Utiliser Gemini ou Antigravity lui a coûté tout son compte Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Hulud
+#graphify/document #graphify/EXTRACTED #community/Cursor

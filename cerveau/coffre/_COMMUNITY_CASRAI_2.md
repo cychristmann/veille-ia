@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # CASRAI
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AP News]] - document - feuilletons/f-0030.md
-- [[Département du travail américain]] - code - feuilletons/f-0030.md
-- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Los Angeles Times]] - document - feuilletons/f-0030.md
-- [[Quartz en Français]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Stateline]] - document - feuilletons/f-0030.md
+- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +21,3 @@ members: 7
 TABLE source_file, type FROM #community/CASRAI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Cloudflare]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
-
-## Top bridge nodes
-- [[Quartz en Français]] - degree 4, connects to 2 communities

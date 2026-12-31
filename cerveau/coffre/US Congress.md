@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-27"
+community: "Donald Trump"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-27
+  - community/Donald_Trump
 ---
 
 # US Congress
@@ -32,4 +32,4 @@ tags:
 - [[Veille États-Unis 2026-12-22  Régulation et législation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-30  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27
+#graphify/concept #graphify/EXTRACTED #community/Donald_Trump

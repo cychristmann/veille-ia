@@ -30,13 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Alibaba]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
+- 2 edges to [[_COMMUNITY_Alibaba_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-26  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
+- 1 edge to [[_COMMUNITY_Chine]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - degree 7, connects to 2 communities

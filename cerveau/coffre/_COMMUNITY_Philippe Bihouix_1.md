@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Philippe Bihouix]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
-- [[Techno-prophètes]] - concept - veilles/veille-ia-fr-2026-11-29-t1.md
+- [[GemJam]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
+- [[Google Creative Lab]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 

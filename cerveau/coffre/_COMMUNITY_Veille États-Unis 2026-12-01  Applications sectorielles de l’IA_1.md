@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Sécurité IA 2026-12-26 (T3)]] - document - veilles/veille-ia-sec-2026-12-26-t3.md
+- [[Veille Sécurité IA 2026-12-29 (Opérationnel)]] - document - veilles/veille-ia-sec-2026-12-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 

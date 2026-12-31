@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[AI in Agriculture (New Farmers)]] - concept - veilles/veille-ia-cn-2026-12-26-t3.md
-- [[Hunan AI Education Policy]] - concept - veilles/veille-ia-cn-2026-12-26-t3.md
-- [[Ke Jie on AI Impact]] - concept - veilles/veille-ia-cn-2026-12-26-t3.md
-- [[South Korea AI Cheating Investigation]] - concept - veilles/veille-ia-cn-2026-12-26-t3.md
-- [[Veille Chine 2026-12-26  Éducation et Société]] - document - veilles/veille-ia-cn-2026-12-26-t3.md
+- [[12月首批，广东启动“AI智能体应用师人才培训计划”]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[Veille Chine 2026-11-29  IA appliquée à la santé, à l’éducation et aux services publics]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[广西开展婴幼儿食品抽查 从源头使用AI监管质量]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[聚焦AI赋能文艺评论：市评协携手四川轻化工大学培养新媒体创作人才]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
+- [[蔚来开始用AI改造自己，这笔经济账怎么算？]] - document - veilles/veille-ia-cn-2026-11-29-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t4.md"
 type: "concept"
-community: "MoE Lightup"
+community: "Agensh 1.5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MoE_Lightup
+  - community/Agensh_15
 ---
 
 # ThinkingStreams
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Informotion]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MoE_Lightup
+#graphify/concept #graphify/EXTRACTED #community/Agensh_15

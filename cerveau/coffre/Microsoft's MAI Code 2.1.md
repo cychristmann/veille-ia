@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t6.md"
 type: "concept"
-community: "Dossier : Alliance européenne pour une IA souveraine"
+community: "Veille Outils & code 2026-12-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+  - community/Veille_Outils__code_2026-12-22
 ---
 
 # Microsoft's MAI Code 2.1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-10 (T6)]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-22

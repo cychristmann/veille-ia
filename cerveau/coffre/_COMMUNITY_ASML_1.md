@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # ASML
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
-- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
-- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[ASML]] - concept - dossiers/2026-12-25-1.md
+- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Christophe Fouquet]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Doctolib]] - code - dossiers/2026-12-24-3.md
+- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Netherlands]] - concept - dossiers/2026-12-22-1.md
+- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Terafab]] - concept - dossiers/2026-11-24-2.md
+- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Zeiss]] - concept - dossiers/2026-11-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +30,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
+- 5 edges to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Broadcom]]
+- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-22]]
+- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_NSA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities
+- [[ASML]] - degree 18, connects to 11 communities
+- [[Veille France 2026-12-04]] - degree 17, connects to 8 communities
+- [[Doctolib]] - degree 2, connects to 1 community

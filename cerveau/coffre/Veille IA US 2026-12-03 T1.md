@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-23 : Applications et usages sectoriels"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-23__Applications_et_usages_sectoriels
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # Veille IA US 2026-12-03 T1
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-23__Applications_et_usages_sectoriels
+#graphify/document #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

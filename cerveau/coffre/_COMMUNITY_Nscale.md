@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Nscale
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Andrew Sutherland]] - concept - dossiers/2026-11-22-1.md
-- [[Fable 5.2]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
-- [[MIT]] - concept - dossiers/2026-12-09-3.md
-- [[Mayo Clinic]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
-- [[Nolan Koblischke]] - concept - dossiers/2026-12-09-3.md
-- [[Rubin Observatory]] - concept - dossiers/2026-12-09-3.md
-- [[Télescope TESS]] - concept - dossiers/2026-12-09-3.md
-- [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - document - veilles/veille-ia-us-2026-12-09-t4.md
+- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[DeepSeek V4 Pro]] - concept - dossiers/2026-12-13-2.md
+- [[Dossier Jeux vidéo comme déflecteurs contre les agents IA malveillants]] - document - dossiers/2026-12-14-3.md
+- [[GPT-5.6 Cyber]] - concept - dossiers/2026-12-14-3.md
+- [[Kimi]] - concept - dossiers/2026-12-14-3.md
+- [[La sécurisation des données pour l'IA reste un coût indésirable]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Meta FAIR]] - concept - veilles/veille-ia-dev-2026-11-20-t4.md
+- [[NetHack]] - concept - dossiers/2026-12-14-3.md
+- [[Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Qwen 3.8 Max]] - concept - dossiers/2026-12-14-3.md
+- [[Tracebit]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Veille France 2026-12-14  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Veille IA Dev 2026-11-20 T4]] - document - veilles/veille-ia-dev-2026-11-20-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +30,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude]]
-- 2 edges to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]]
 
 ## Top bridge nodes
-- [[Fable 5.2]] - degree 14, connects to 9 communities
-- [[Andrew Sutherland]] - degree 2, connects to 1 community
+- [[Kimi]] - degree 11, connects to 9 communities
+- [[Tracebit]] - degree 10, connects to 4 communities
+- [[DeepSeek V4 Pro]] - degree 4, connects to 2 communities
+- [[Veille IA Dev 2026-11-20 T4]] - degree 2, connects to 1 community

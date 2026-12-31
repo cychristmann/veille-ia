@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0097.md"
 type: "concept"
-community: "Antigravity"
+community: "AI Governance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/AI_Governance
 ---
 
 # Gemini Hydrogen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini Helium]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Antigravity
+#graphify/concept #graphify/EXTRACTED #community/AI_Governance

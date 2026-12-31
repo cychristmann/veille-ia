@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-26-t3.md"
 type: "concept"
-community: "Loi américaine KYC sur l'IA open source"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Loi_américaine_KYC_sur_lIA_open_source
+  - community/DORA
 ---
 
 # Claude BugHunter
 
-#graphify/concept #graphify/EXTRACTED #community/Loi_américaine_KYC_sur_lIA_open_source
+#graphify/concept #graphify/EXTRACTED #community/DORA

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-29-t1.md"
 type: "document"
-community: "Gemma 4"
+community: "Robbyant"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/Robbyant
 ---
 
 # Veille France 2026-12-29 : Financements et investissements IA
@@ -15,4 +15,4 @@ tags:
 - [[Robbyant]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemma_4
+#graphify/document #graphify/EXTRACTED #community/Robbyant

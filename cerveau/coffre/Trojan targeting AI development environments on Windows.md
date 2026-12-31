@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-28-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-01 : Marché et performance des actions IA"
+community: "Trojan targeting AI development environments on Windows"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
+  - community/Trojan_targeting_AI_development_environments_on_Windows
 ---
 
 # Trojan targeting AI development environments on Windows
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-28  Industrie et marché]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-28  Sécurité et risques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Marché_et_performance_des_actions_IA
+#graphify/concept #graphify/EXTRACTED #community/Trojan_targeting_AI_development_environments_on_Windows

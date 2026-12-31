@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t6.md"
 type: "concept"
-community: "AI Hulud"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Hulud
+  - community/Cursor
 ---
 
 # Utiliser Gemini ou Antigravity lui a coûté tout son compte Google
@@ -15,4 +15,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Hulud
+#graphify/concept #graphify/EXTRACTED #community/Cursor

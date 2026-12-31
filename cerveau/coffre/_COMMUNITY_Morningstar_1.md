@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Anthropic Claude Agents]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
+- [[Inspect]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
 
 ## Live Query (requires Dataview plugin)
 

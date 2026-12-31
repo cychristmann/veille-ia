@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-28-t6.md"
 type: "concept"
-community: "Veille France 2026-11-27 : Autres articles"
+community: "Veille France 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-27__Autres_articles
+  - community/Veille_France_2026-12-24
 ---
 
 # San Francisco Tribune
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-28]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-27__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-24

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0024.md"
 type: "concept"
-community: "HomeView"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Sam_Altman
 ---
 
 # Samsung
@@ -27,4 +27,4 @@ tags:
 - [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HomeView
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

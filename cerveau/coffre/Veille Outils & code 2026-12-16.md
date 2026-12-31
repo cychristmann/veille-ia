@@ -18,7 +18,7 @@ tags:
 - [[Coder Workspaces]] - `references` [EXTRACTED]
 - [[Copilot Fusion]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
-- [[DeepSeek-V4.1-Flash-1214]] - `references` [EXTRACTED]
+- [[DeepSeek V4.1-Flash-1214]] - `references` [EXTRACTED]
 - [[Factory Workstreams]] - `references` [EXTRACTED]
 - [[Galileo]] - `references` [EXTRACTED]
 - [[Harbor]] - `references` [EXTRACTED]

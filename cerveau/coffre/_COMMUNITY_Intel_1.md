@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Intel
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - concept - dossiers/2026-12-19-2.md
-- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - document - veilles/veille-ia-us-2026-12-23-t3.md
-- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
-- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
-- [[川崎重工 (Kawasaki Heavy Industries)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
-- [[鸿海-川崎合资AI机器人企业]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[3 ways to use AI tools to improve literacy skills]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Gender Bias]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI Missed The Women Fighting Climate Change. These Founders Didn’t]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI and Literacy]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[AI is changing what it means to be educated. Schools need to catch up]] - document - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Impact of AI on Education]] - concept - veilles/veille-ia-us-2026-12-09-t5.md
+- [[Veille États-Unis 2026-12-09  Éducation et société]] - document - veilles/veille-ia-us-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +22,3 @@ members: 10
 TABLE source_file, type FROM #community/Intel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-20  Impact sociétal et culturel]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-
-## Top bridge nodes
-- [[Intel]] - degree 10, connects to 4 communities
-- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - degree 3, connects to 1 community

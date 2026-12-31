@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0083.md"
 type: "concept"
-community: "AI Hulud"
+community: "IA agentique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Hulud
+  - community/IA_agentique
 ---
 
 # Seneca AX-1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA agentique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Hulud
+#graphify/concept #graphify/EXTRACTED #community/IA_agentique

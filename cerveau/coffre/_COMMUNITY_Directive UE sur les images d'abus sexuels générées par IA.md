@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Groupe de travail IA Maison Blanche]] - concept - veilles/veille-ia-fr-2026-12-29-t4.md
-- [[Projet de loi IA Chine]] - concept - veilles/veille-ia-fr-2026-12-29-t4.md
-- [[Veille France 2026-12-29  Régulation, législation et gouvernance IA]] - document - veilles/veille-ia-fr-2026-12-29-t4.md
+- [[Directive UE sur les images d'abus sexuels générées par IA]] - concept - dossiers/2026-12-15-2.md
+- [[Dossier  Criminalisation par l'UE des images d'abus sexuels générées par IA]] - document - dossiers/2026-12-15-2.md
+- [[Interdiction des deepfakes intimes non consentis]] - concept - dossiers/2026-12-15-2.md
 
 ## Live Query (requires Dataview plugin)
 

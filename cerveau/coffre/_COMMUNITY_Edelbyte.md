@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[InfoQ]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
+- [[Feuilleton Patrons de l’IA appelés à témoigner]] - document - feuilletons/f-0087.md
 
 ## Live Query (requires Dataview plugin)
 

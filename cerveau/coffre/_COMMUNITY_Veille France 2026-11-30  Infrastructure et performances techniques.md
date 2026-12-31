@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[Bitcoin at $50,000 Is AI a Real Threat to Its Encryption]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[How AI could affect your holiday return refunds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[Milan Becomes Europe’s First Agentic-AI City Testbed]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[So I Hired an AI Wife]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[Social Media Is Filling Up with Bizarre AI Content of Jacky Liang]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
-- [[Veille États-Unis 2026-12-12  Perception publique et culture]] - document - veilles/veille-ia-us-2026-12-12-t6.md
-- [[‘AI brain fry’ is real—and it’s making workers more exhausted, not more productive, study finds]] - concept - veilles/veille-ia-us-2026-12-12-t6.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1 Drone]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 

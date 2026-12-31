@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t6.md"
 type: "document"
-community: "Veille France 2026-11-26"
+community: "Veille France 2026-12-08 : Industrie & Infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/Veille_France_2026-12-08__Industrie__Infrastructure
 ---
 
 # Veille États-Unis 2026-12-23
@@ -33,4 +33,4 @@ tags:
 - [[Trump says, 'We'll see' when asked if he will sign AI chips export control bill]] - `references` [EXTRACTED]
 - [[Who Decides What A.I. Music Is]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-08__Industrie__Infrastructure

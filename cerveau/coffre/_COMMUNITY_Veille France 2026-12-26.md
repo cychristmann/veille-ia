@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Veille France 2026-12-26
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[America.gov chatbot]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
-- [[BBVA]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
-- [[Cloudflare]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Cloudflare Search for Agents]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
-- [[Datacenter IA emissions study (MITCarbon Mapper)]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
-- [[Harvey C. Jones]] - concept - dossiers/2026-11-12-1.md
-- [[Israel]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
-- [[Jean-Noël Barrot]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
-- [[Nebius]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
-- [[Pfizer]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
-- [[Synopsys]] - concept - veilles/veille-ia-us-2026-12-09-t2.md
-- [[Veesion]] - concept - veilles/veille-ia-fr-2026-12-23-t6.md
-- [[Veille France 2026-12-23]] - document - veilles/veille-ia-fr-2026-12-23-t5.md
-- [[Veille États-Unis 2026-12-09  Investissements et marchés]] - document - veilles/veille-ia-us-2026-12-09-t2.md
-- [[Zhong An Intelligent Living]] - concept - veilles/veille-ia-fr-2026-12-23-t5.md
+- [[AI对青年作家叙述方式的影响]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[AI滥用广告宣传]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[AI生成内容溯源问题]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[AI短剧制作]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[GLM-5.3]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[Horizon Robotics (地平线)]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[Meta AI主管泄露录音事件]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[Veille Chine 2026-12-19]] - document - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[Veille Chine 2026-12-31  Contenu, médias et impact sociétal de l’IA]] - document - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[WorkBuddy]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
+- [[喜马拉雅AI漫剧改编]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[平安产险AI创新]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[李涛 (APUS AI董事长兼CEO)]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,19 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Noetra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_2]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
-- 1 edge to [[_COMMUNITY_agence de sécurité nationale]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Modèles et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Nscale]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Dossier Intensification des cyberattaques assistées par IA]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-23]] - degree 12, connects to 5 communities
-- [[Cloudflare]] - degree 7, connects to 4 communities
-- [[Nebius]] - degree 5, connects to 1 community
-- [[Harvey C. Jones]] - degree 2, connects to 1 community
+- [[WorkBuddy]] - degree 8, connects to 5 communities
+- [[Veille Chine 2026-12-19]] - degree 5, connects to 3 communities
+- [[GLM-5.3]] - degree 4, connects to 3 communities

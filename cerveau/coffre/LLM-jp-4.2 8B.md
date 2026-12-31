@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-27-t3.md"
 type: "concept"
-community: "Model 7"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_7
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # LLM-jp-4.2 8B
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-27 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_7
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

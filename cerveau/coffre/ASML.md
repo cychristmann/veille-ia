@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
+source_file: "dossiers/2026-12-25-1.md"
 type: "concept"
 community: "ASML"
 tags:

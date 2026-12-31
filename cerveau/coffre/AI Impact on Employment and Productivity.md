@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-26-t6.md"
 type: "concept"
-community: "Arvica Cloud"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arvica_Cloud
+  - community/DORA
 ---
 
 # AI Impact on Employment and Productivity
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-26  Travail et Efficacité]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arvica_Cloud
+#graphify/concept #graphify/EXTRACTED #community/DORA

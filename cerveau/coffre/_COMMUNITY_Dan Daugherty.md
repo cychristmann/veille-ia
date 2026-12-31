@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Agent Risk and Misbehavior]] - concept - veilles/veille-ia-us-2026-12-23-t2.md
-- [[Veille États-Unis 2026-12-23  Risques et comportements des agents IA]] - document - veilles/veille-ia-us-2026-12-23-t2.md
+- [[Beijing AI Agent Conference]] - concept - veilles/veille-ia-cn-2026-12-14-t6.md
+- [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - document - veilles/veille-ia-cn-2026-12-14-t6.md
 
 ## Live Query (requires Dataview plugin)
 

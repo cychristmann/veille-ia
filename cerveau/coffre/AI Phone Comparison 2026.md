@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-27-t5.md"
 type: "concept"
-community: "Antigravity"
+community: "Devin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/Devin
 ---
 
 # AI Phone Comparison 2026
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-27]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Antigravity
+#graphify/concept #graphify/EXTRACTED #community/Devin

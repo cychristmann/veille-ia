@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "UT Health San Antonio"
+community: "AI in Health and Medicine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UT_Health_San_Antonio
+  - community/AI_in_Health_and_Medicine
 ---
 
 # CPRIT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[UT Health San Antonio]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/UT_Health_San_Antonio
+#graphify/concept #graphify/EXTRACTED #community/AI_in_Health_and_Medicine

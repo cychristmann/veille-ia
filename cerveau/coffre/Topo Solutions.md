@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Veille France 2026-11-23 : Adoption industrielle et entreprises"
+community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
 ---
 
 # Topo Solutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bureau Veritas]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-23__Adoption_industrielle_et_entreprises
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA

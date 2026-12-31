@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t3.md"
 type: "document"
-community: "Antigravity"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/AI_Governance
 ---
 
 # Veille Outils & code 2026-12-22 (T3)
@@ -19,4 +19,4 @@ tags:
 - [[Nanbeige4.3-3B]] - `references` [EXTRACTED]
 - [[edama-petit-0.1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Antigravity
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

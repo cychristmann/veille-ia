@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Veille France 2026-12-04
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[ZTE]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Global Funds Bet on ‘New India’ in Search of Growth Beyond AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Global education leaders gather at UH Mānoa to explore AI‘s impact]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[KU pursues its first AI bachelor’s degree]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Kaiser nurses plan holiday strike at California hospitals over AI use]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Retail AI Done Right Balancing Smart Automation with Human Connection]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Saint Mary’s joins Indiana colleges in $30.2 million AI initiative]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Should AI chatbots be integrated into children's toys]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[The AI Elite Are Preparing for Eternal Life, While Writing Off Yours]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[USI Alumnus Combines Computer Science, AI and Entrepreneurship to Build Financial Literacy App for Kids]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - document - veilles/veille-ia-us-2026-12-19-t4.md
+- [[What Will It Take to Trust AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +29,3 @@ members: 9
 TABLE source_file, type FROM #community/Veille_France_2026-12-04
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-
-## Top bridge nodes
-- [[SeedRealtime 1.0]] - degree 4, connects to 1 community
-- [[RISC-V]] - degree 3, connects to 1 community

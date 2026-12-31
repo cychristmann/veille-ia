@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Japan's draft budget for robot AI]] - concept - veilles/veille-ia-us-2026-12-25-t6.md
-- [[Veille États-Unis 2026-12-25]] - document - veilles/veille-ia-us-2026-12-25-t6.md
+- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

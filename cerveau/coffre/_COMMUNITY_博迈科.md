@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Tessl]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Brevis Arca AI]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

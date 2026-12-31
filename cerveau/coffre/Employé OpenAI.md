@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0102.md"
 type: "concept"
-community: "Zhao Liying"
+community: "Employé OpenAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Zhao_Liying
+  - community/Employé_OpenAI
 ---
 
 # Employé OpenAI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Surveillance de la sécurité IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Zhao_Liying
+#graphify/concept #graphify/EXTRACTED #community/Employé_OpenAI

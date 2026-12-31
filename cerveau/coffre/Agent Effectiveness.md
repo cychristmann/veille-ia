@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Agent Effectiveness"
+community: "Veille Sécurité IA 2026-12-11 T4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agent_Effectiveness
+  - community/Veille_Sécurité_IA_2026-12-11_T4
 ---
 
 # Agent Effectiveness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DX]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agent_Effectiveness
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-11_T4

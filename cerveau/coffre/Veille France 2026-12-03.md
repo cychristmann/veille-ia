@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t5.md"
 type: "document"
-community: "Cloudflare"
+community: "Veille Outils & code 2026-12-15 : Modèles et performances"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cloudflare
+  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
 ---
 
 # Veille France 2026-12-03
@@ -28,4 +28,4 @@ tags:
 - [[Zonebourse]] - `cites` [EXTRACTED]
 - [[tmgm.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cloudflare
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances

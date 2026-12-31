@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Verda]] - concept - dossiers/2026-11-19-3.md
+- [[UK Regulators]] - concept - veilles/veille-ia-us-2026-12-08-t1.md
 
 ## Live Query (requires Dataview plugin)
 

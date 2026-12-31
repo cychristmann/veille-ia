@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-14-t5.md"
 type: "concept"
-community: "Coinbase"
+community: "AI Agents"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Coinbase
+  - community/AI_Agents
 ---
 
 # Coinbase
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-18  Écosystème des agents et Protocoles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Politique, Régulation et Sécurité]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Coinbase
+#graphify/concept #graphify/EXTRACTED #community/AI_Agents

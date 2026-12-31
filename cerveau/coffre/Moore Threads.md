@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-30-t2.md"
+source_file: "veilles/veille-ia-cn-2026-11-24-t4.md"
 type: "concept"
 community: "Alibaba"
 tags:
@@ -18,6 +18,5 @@ tags:
 - [[NVIDIA]] - `references` [INFERRED]
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-29  Matériel, puces et infrastructure IA]] - `references` [EXTRACTED]
-- [[Veille Chine 2026-12-30  Infrastructure matérielle et puces IA]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Alibaba

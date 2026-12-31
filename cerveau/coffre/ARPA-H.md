@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-09-t4.md"
 type: "concept"
-community: "Veille France 2026-12-05"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-05
+  - community/YouTube
 ---
 
 # ARPA-H
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Oura]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-05
+#graphify/concept #graphify/EXTRACTED #community/YouTube

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-27-t6.md"
 type: "concept"
-community: "Antigravity"
+community: "Devin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/Devin
 ---
 
 # Hubei Daily Media Group
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-27]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Antigravity
+#graphify/concept #graphify/EXTRACTED #community/Devin

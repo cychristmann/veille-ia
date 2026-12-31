@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-05-2.md"
-type: "concept"
-community: "Veille Outils & code 2026-11-17 (T3)"
+source_file: "feuilletons/f-0076.md"
+type: "code"
+community: "ARTEX"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/ARTEX
 ---
 
 # ARTEX
@@ -63,4 +63,4 @@ tags:
 - [[Veille États-Unis 2026-12-28  Sécurité et cyber‑menaces liées à l’IA]] - `references` [EXTRACTED]
 - [[美国佛罗里达州医疗机构 Orlando Health 遭黑客利用 ARTEX 攻击]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/code #graphify/EXTRACTED #community/ARTEX

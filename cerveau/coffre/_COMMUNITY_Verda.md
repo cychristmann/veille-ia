@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Software Analyst Cyber Research (SACR)]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
+- [[Veille États-Unis 2026-12-28  Enjeux sociétaux et éthiques]] - document - veilles/veille-ia-us-2026-12-28-t5.md
 
 ## Live Query (requires Dataview plugin)
 

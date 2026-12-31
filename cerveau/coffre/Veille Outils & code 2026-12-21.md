@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t5.md"
 type: "document"
-community: "Antigravity"
+community: "AI Governance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/AI_Governance
 ---
 
 # Veille Outils & code 2026-12-21
@@ -23,4 +23,4 @@ tags:
 - [[OpenPhysics-Bench]] - `references` [EXTRACTED]
 - [[Ory]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Antigravity
+#graphify/document #graphify/EXTRACTED #community/AI_Governance

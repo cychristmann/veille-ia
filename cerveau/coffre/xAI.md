@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t6.md"
 type: "concept"
-community: "AI Governance"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/SpaceX
 ---
 
 # xAI
@@ -22,4 +22,4 @@ tags:
 - [[Veille France 2026-12-28]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-29  Financements et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

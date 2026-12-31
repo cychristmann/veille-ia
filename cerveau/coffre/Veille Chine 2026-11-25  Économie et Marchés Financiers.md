@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t2.md"
 type: "document"
-community: "Veille France 2026-11-10"
+community: "Dell"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10
+  - community/Dell
 ---
 
 # Veille Chine 2026-11-25 : Économie et Marchés Financiers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dell]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10
+#graphify/document #graphify/EXTRACTED #community/Dell

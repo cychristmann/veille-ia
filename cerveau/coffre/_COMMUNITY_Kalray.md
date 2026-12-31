@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Kalray]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Feuilleton L’IA résout des problèmes mathématiques et invente des virus en 2026]] - document - feuilletons/f-0117.md
 
 ## Live Query (requires Dataview plugin)
 

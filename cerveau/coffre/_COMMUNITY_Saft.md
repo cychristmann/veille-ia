@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Deepfake Scams]] - concept - veilles/veille-ia-sec-2026-12-24-t5.md
-- [[Veille Sécurité IA 2026-12-24  Deepfake et ingénierie sociale]] - document - veilles/veille-ia-sec-2026-12-24-t5.md
+- [[12th China Entrepreneur Summit & AI New Entry Point Summit]] - concept - veilles/veille-ia-cn-2026-12-24-t6.md
+- [[Veille Chine 2026-12-24  Autres articles]] - document - veilles/veille-ia-cn-2026-12-24-t6.md
 
 ## Live Query (requires Dataview plugin)
 

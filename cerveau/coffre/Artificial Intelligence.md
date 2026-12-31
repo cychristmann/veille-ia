@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t4.md"
 type: "concept"
-community: "METR"
+community: "Lenovo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/METR
+  - community/Lenovo
 ---
 
 # Artificial Intelligence
@@ -16,4 +16,4 @@ tags:
 - [[Veille États-Unis 2026-12-26  Avancées technologiques et applications]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/METR
+#graphify/concept #graphify/EXTRACTED #community/Lenovo

@@ -8,7 +8,7 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[AI Act]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
+- [[AI Act]] - concept - dossiers/2026-11-16-3.md
 - [[AI Act  de l’obligation de transparence à la déstabilisation de la preuve]] - document - dossiers/2026-12-01-1.md
 - [[Arthur Mensch]] - concept - feuilletons/f-0022.md
 - [[Article 27]] - concept - dossiers/2026-11-17-1.md
@@ -24,7 +24,7 @@ members: 24
 - [[Formal]] - concept - dossiers/2026-12-18-3.md
 - [[Gravitee]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
 - [[Informatiquenews.fr]] - concept - dossiers/2026-12-09-2.md
-- [[Journal du Net]] - document - dossiers/2026-11-18-1.md
+- [[Journal du Net]] - concept - dossiers/2026-12-09-2.md
 - [[Journaldunet]] - concept - dossiers/2026-11-17-1.md
 - [[L'AI Act durcit les règles pour ChatGPT, Gemini et Claude]] - document - dossiers/2026-12-01-1.md
 - [[Mokhtar Bacha]] - concept - veilles/veille-ia-fr-2026-12-09-t2.md
@@ -42,23 +42,23 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_AI Hulud]]
-- 2 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Cursor]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-27]]
 - 2 edges to [[_COMMUNITY_Technical Marking_1]]
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]]
+- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Greenlight]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Formal Verification]]
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_European Union]]
+- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
 - 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
-- 1 edge to [[_COMMUNITY_IA dans la production culturelle]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_Sam Altman_1]]
+- 1 edge to [[_COMMUNITY_Anthropic IPO]]
 
 ## Top bridge nodes
 - [[AI Act]] - degree 24, connects to 10 communities

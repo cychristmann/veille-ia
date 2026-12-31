@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Amazon Australia]] - code - veilles/veille-ia-us-2026-12-24-t5.md
+- [[AI Bill of Rights]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

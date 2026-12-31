@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t1.md"
 type: "concept"
-community: "Exploitation Agent"
+community: "Oaktree"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exploitation_Agent
+  - community/Oaktree
 ---
 
 # Bolt
 
-#graphify/concept #graphify/EXTRACTED #community/Exploitation_Agent
+#graphify/concept #graphify/EXTRACTED #community/Oaktree

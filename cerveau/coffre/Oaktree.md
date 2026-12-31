@@ -1,13 +1,16 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Oaktree"
+community: "Federal AI Agency"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Oaktree
+  - community/Federal_AI_Agency
 ---
 
 # Oaktree
 
-#graphify/concept #graphify/EXTRACTED #community/Oaktree
+## Connections
+- [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Federal_AI_Agency

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Clark Gable
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Plaud]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[Plaud Intelligence 3.0]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[Clark Gable]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

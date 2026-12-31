@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-05"
+community: "T-Head"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-05
+  - community/T-Head
 ---
 
 # Veille États-Unis 2026-12-26 : Impact sociétal et culturel
@@ -28,4 +28,4 @@ tags:
 - [[The Guardian Pope Leo AI risks]] - `cites` [EXTRACTED]
 - [[The Harvard Crimson Literature in age of AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/T-Head

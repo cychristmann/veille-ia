@@ -24,7 +24,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - degree 4, connects to 2 communities

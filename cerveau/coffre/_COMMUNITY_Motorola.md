@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Fugu Max v2]] - code - veilles/veille-ia-dev-2026-12-28-t3.md
-- [[Sakana Code]] - code - veilles/veille-ia-dev-2026-12-28-t3.md
+- [[Cohere]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
+- [[North Code]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

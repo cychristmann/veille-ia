@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Siri"
+community: "Hetzner"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Siri
+  - community/Hetzner
 ---
 
 # Hetzner Inference API
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hetzner]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Siri
+#graphify/concept #graphify/EXTRACTED #community/Hetzner

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-18-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-11-12 : IA dans l'éducation et la société"
+community: "Charta Health"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société
+  - community/Charta_Health
 ---
 
 # Veille France 2026-12-18
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-12__IA_dans_léducation_et_la_société
+#graphify/document #graphify/EXTRACTED #community/Charta_Health

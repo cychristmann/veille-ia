@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t4.md"
 type: "code"
-community: "CAC 40"
+community: "Feuilleton: Snowflake lance Cortex IA générative"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CAC_40
+  - community/Feuilleton_Snowflake_lance_Cortex_IA_générative
 ---
 
 # Buncha.ai
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[boristsr]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CAC_40
+#graphify/code #graphify/EXTRACTED #community/Feuilleton_Snowflake_lance_Cortex_IA_générative

@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Shield AI
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Maven Pet]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[NikiBot]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Nikita]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Things (App)]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Veille France 2026-12-27  Applications sectorielles de l’IA]] - document - veilles/veille-ia-fr-2026-12-27-t5.md
+- [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - document - dossiers/2026-12-24-2.md
+- [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - document - feuilletons/f-0093.md
+- [[Maison Blanche]] - concept - feuilletons/f-0093.md
+- [[Sommet du G20 à Doral]] - concept - dossiers/2026-12-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +19,12 @@ members: 5
 TABLE source_file, type FROM #community/Shield_AI
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+
+## Top bridge nodes
+- [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - degree 3, connects to 2 communities
+- [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - degree 3, connects to 1 community

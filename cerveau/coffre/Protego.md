@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-20-t1.md"
 type: "concept"
-community: "AWS AgentCore"
+community: "Veille Sécurité IA 2026-12-20 : Formations"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AgentCore
+  - community/Veille_Sécurité_IA_2026-12-20__Formations
 ---
 
 # Protego
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-20  Formations]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Formations

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
-- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[Anaconda]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[Fiorano]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[Upwind]] - concept - veilles/veille-ia-sec-2026-12-20-t3.md
+- [[Veille Sécurité IA 2026-12-20  Défenses]] - document - veilles/veille-ia-sec-2026-12-20-t3.md
 
 ## Live Query (requires Dataview plugin)
 

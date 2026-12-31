@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t4.md"
 type: "document"
-community: "Epic Games"
+community: "Veille France 2026-12-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Veille_France_2026-12-27
 ---
 
 # Veille France 2026-12-27
@@ -17,4 +17,4 @@ tags:
 - [[PlayStation Privacy Policy]] - `references` [EXTRACTED]
 - [[SenseNova-Decision-4B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Epic_Games
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-27

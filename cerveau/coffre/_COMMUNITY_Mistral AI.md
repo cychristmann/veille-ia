@@ -1,24 +1,29 @@
 ---
 type: community
-members: 11
+members: 16
 ---
 
 # Mistral AI
 
-**Members:** 11 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Cairn Framework]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[David Fincher]] - concept - veilles/veille-ia-us-2026-11-21-t6.md
-- [[Dossier IA résout des conjectures mathématiques et crée des virus numériques]] - document - dossiers/2026-12-29-3.md
-- [[Kevin Buzzard]] - concept - dossiers/2026-11-22-1.md
-- [[Lean 4]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
-- [[Levent Alpöge]] - concept - veilles/veille-ia-fr-2026-12-20-t4.md
-- [[MONAI Label]] - concept - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Riemann Hypothesis]] - concept - dossiers/2026-12-29-3.md
-- [[Veille France 2026-11-22  Mathématiques et IA]] - document - veilles/veille-ia-fr-2026-11-22-t6.md
-- [[Veille États-Unis 2026-11-21  Autres articles]] - document - veilles/veille-ia-us-2026-11-21-t7.md
-- [[Veille États-Unis 2026-11-21  Impact sociétal, éthique et culture]] - document - veilles/veille-ia-us-2026-11-21-t6.md
+- [[AI Development Lab]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[Airia Control Plane]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
+- [[Claude Constitution]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[Daybreak Program]] - concept - dossiers/2026-12-23-3.md
+- [[Daybreak Red]] - concept - dossiers/2026-12-22-2.md
+- [[ExploitBench Plus]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
+- [[Feuilleton Déploiement et capacités du modèle GPT-6.2 Cyber d'OpenAI]] - document - feuilletons/f-0103.md
+- [[GPT-6.2 Cyber]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[Kimi K3.2 Flash]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[LangChain]] - concept - veilles/veille-ia-sec-2026-12-23-t3.md
+- [[Le Big Data]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[Veille France 2026-12-22]] - document - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - document - veilles/veille-ia-sec-2026-12-22-t4.md
+- [[Veille Sécurité IA 2026-12-23 (T3)]] - document - veilles/veille-ia-sec-2026-12-23-t3.md
+- [[Voxtral 3.1]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[freee]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,22 +33,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Claude]]
-- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Nscale]]
-- 2 edges to [[_COMMUNITY_Hypothèse de Riemann]]
-- 1 edge to [[_COMMUNITY_FBI]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 1 edge to [[_COMMUNITY_Federal AI Agency]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Alibaba_1]]
 - 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_METR]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-22  Marchés et finance]]
 
 ## Top bridge nodes
-- [[Riemann Hypothesis]] - degree 12, connects to 6 communities
-- [[Levent Alpöge]] - degree 12, connects to 6 communities
-- [[Lean 4]] - degree 8, connects to 4 communities
-- [[Dossier IA résout des conjectures mathématiques et crée des virus numériques]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-22]] - degree 9, connects to 4 communities
+- [[GPT-6.2 Cyber]] - degree 10, connects to 2 communities
+- [[Kimi K3.2 Flash]] - degree 4, connects to 2 communities
+- [[Veille Sécurité IA 2026-12-22  Nouveaux modèles IA et risques de sécurité]] - degree 3, connects to 2 communities
+- [[Daybreak Red]] - degree 2, connects to 1 community

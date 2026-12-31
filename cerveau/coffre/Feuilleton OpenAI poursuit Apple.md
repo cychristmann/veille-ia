@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0051.md"
 type: "document"
-community: "Feuilleton: OpenAI poursuit Apple"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_OpenAI_poursuit_Apple
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Feuilleton: OpenAI poursuit Apple
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_OpenAI_poursuit_Apple
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[QuiverAI Arrow 2.5]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Airtable]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 

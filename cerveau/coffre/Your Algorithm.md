@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "concept"
-community: "AI Bill of Rights"
+community: "Pong"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Bill_of_Rights
+  - community/Pong
 ---
 
 # Your Algorithm
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights
+#graphify/concept #graphify/EXTRACTED #community/Pong

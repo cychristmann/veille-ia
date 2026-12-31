@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-12-2.md"
 type: "concept"
-community: "Google"
+community: "NIST"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/NIST
 ---
 
 # ECDSA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Chrome]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/NIST

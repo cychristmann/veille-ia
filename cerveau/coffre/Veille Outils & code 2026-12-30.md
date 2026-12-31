@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-30-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-30-t3.md"
 type: "document"
 community: "Veille Outils & code 2026-12-30"
 tags:
@@ -15,12 +15,12 @@ tags:
 - [[GWM-Elysium-v1]] - `references` [EXTRACTED]
 - [[Gemini agents for Oracle databases]] - `references` [EXTRACTED]
 - [[Google Cloud Antigravity]] - `references` [EXTRACTED]
-- [[Huawei openPangu]] - `references` [EXTRACTED]
 - [[MSI EdgeMesa N AI+]] - `references` [EXTRACTED]
 - [[Marlin-4B]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Reuse Layer]] - `references` [EXTRACTED]
 - [[Tencent Cloud AI Gateway]] - `references` [EXTRACTED]
 - [[TinyASR]] - `references` [EXTRACTED]
+- [[openPangu]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-30

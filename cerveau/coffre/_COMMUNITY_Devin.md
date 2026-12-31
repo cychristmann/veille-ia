@@ -1,17 +1,24 @@
 ---
 type: community
-members: 4
+members: 11
 ---
 
 # Devin
 
-**Members:** 4 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[BAIC]] - code - veilles/veille-ia-us-2026-12-29-t2.md
-- [[DeepRoute.ai]] - code - veilles/veille-ia-us-2026-12-29-t2.md
-- [[Veille États-Unis 2026-12-29  Financement et investissements]] - document - veilles/veille-ia-us-2026-12-29-t2.md
-- [[VinFast]] - code - veilles/veille-ia-us-2026-12-29-t2.md
+- [[AI Cheating Prevention]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[AI Phone Comparison 2026]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[AI Rumor Liability]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[CCTV AI Media Innovation]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[China AI Wearables Growth]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[David Baker Paper Review]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[Ec19 Strain Research]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[Guotai Junan Securities]] - concept - veilles/veille-ia-cn-2026-12-27-t6.md
+- [[Hubei Daily Media Group]] - concept - veilles/veille-ia-cn-2026-12-27-t6.md
+- [[Princeton and Stanford Proctoring]] - concept - veilles/veille-ia-cn-2026-12-27-t5.md
+- [[Veille Chine 2026-12-27]] - document - veilles/veille-ia-cn-2026-12-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
-- 1 edge to [[_COMMUNITY_Gemma 4]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-29  Financement et investissements]] - degree 5, connects to 4 communities
+- [[Veille Chine 2026-12-27]] - degree 11, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-29-t7.md"
 type: "document"
-community: "Gemma 4"
+community: "Robbyant"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/Robbyant
 ---
 
 # Veille Chine 2026-12-29
@@ -16,4 +16,4 @@ tags:
 - [[Mercor AI Humor Study]] - `references` [EXTRACTED]
 - [[Robbyant]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemma_4
+#graphify/document #graphify/EXTRACTED #community/Robbyant

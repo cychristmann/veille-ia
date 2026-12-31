@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-21-3.md"
 type: "concept"
-community: "Chine : comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs"
+community: "Traficom (Finland)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Chine__comment_des_agents_IA__voyous__ont_échappé_au_contrôle_de_leurs_créateurs
+  - community/Traficom_Finland
 ---
 
 # Comité de Bâle
 
-#graphify/concept #graphify/EXTRACTED #community/Chine__comment_des_agents_IA__voyous__ont_échappé_au_contrôle_de_leurs_créateurs
+#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t1.md"
 type: "concept"
-community: "Epic Games"
+community: "Veille Chine 2026-12-26 : Industrie, Équipements et Infras"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Epic_Games
+  - community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras
 ---
 
 # Tim Sweeney
@@ -14,4 +14,4 @@ tags:
 - [[Epic Games]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  IA créative et médias]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Epic_Games
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras

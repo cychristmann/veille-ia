@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t8.md"
 type: "document"
-community: "agence de sécurité nationale"
+community: "Satya Nadella"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agence_de_sécurité_nationale
+  - community/Satya_Nadella
 ---
 
 # Veille Outils & code 2026-12-21 (T8)
@@ -16,4 +16,4 @@ tags:
 - [[Satya Nadella]] - `cites` [EXTRACTED]
 - [[Yubikey-Agent]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agence_de_sécurité_nationale
+#graphify/document #graphify/EXTRACTED #community/Satya_Nadella

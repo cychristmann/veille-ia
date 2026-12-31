@@ -22,7 +22,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Modèles et plateformes IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_2]]
 
 ## Top bridge nodes
 - [[Veille France 2026-11-19  Autres articles]] - degree 5, connects to 3 communities

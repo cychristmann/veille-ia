@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Chine 2026-12-27 : Éthique, régulation et société IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Veille Chine 2026-12-27  Éthique, régulation et société IA]] - document - veilles/veille-ia-cn-2026-12-27-t4.md
-- [[兰德报告：人工智能分布式生态的治理挑战]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
-- [[多家期刊声明AI使用规范]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
+- [[CWG]] - code - veilles/veille-ia-us-2026-12-28-t6.md
+- [[Model parameters]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
+- [[The Southern AI Business Summit]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
+- [[Veille États-Unis 2026-12-28  Autres articles]] - document - veilles/veille-ia-us-2026-12-28-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-23-2.md"
 type: "document"
-community: "Veille Outils & code 2026-12-27"
+community: "Donald Trump"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-27
+  - community/Donald_Trump
 ---
 
 # Dossier: Guerre technologique et restrictions puces IA
@@ -17,4 +17,4 @@ tags:
 - [[miamiherald.com]] - `cites` [EXTRACTED]
 - [[sixactualites.fr]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27
+#graphify/document #graphify/EXTRACTED #community/Donald_Trump

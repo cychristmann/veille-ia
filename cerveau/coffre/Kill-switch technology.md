@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-19-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-20 : Impact sociétal et culturel"
+community: "Veille Chine 2026-11-15 : Contenu et divertissement IA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+  - community/Veille_Chine_2026-11-15__Contenu_et_divertissement_IA
 ---
 
 # Kill-switch technology
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Désactivation à distance des puces IA]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-11-20__Impact_sociétal_et_culturel
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-15__Contenu_et_divertissement_IA

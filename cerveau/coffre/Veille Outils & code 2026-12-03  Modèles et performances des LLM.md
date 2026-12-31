@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "document"
-community: "Abstract Agentic Detection and Response"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Abstract_Agentic_Detection_and_Response
+  - community/Veille_France_2026-12-21
 ---
 
 # Veille Outils & code 2026-12-03 : Modèles et performances des LLM
@@ -15,4 +15,4 @@ tags:
 - [[StepFun Step 5]] - `references` [EXTRACTED]
 - [[Ultralytics VLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Abstract_Agentic_Detection_and_Response
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-21

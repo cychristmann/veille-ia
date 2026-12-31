@@ -1,29 +1,21 @@
 ---
 type: community
-members: 16
+members: 8
 ---
 
 # Veille Chine 2026-11-20 : Régulation, Sécurité & Société
 
-**Members:** 16 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[18 Jobs ‘A Recession Can’t Kill & Artificial Intelligence Can’t Take’]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[A Layman Thinks About AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[AI roadmap for ecology foundation models, Nov 2026]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Barzilay and Collins Win the 2026 Pritzker Prize for AI in Science Research Excellence]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[CEO Talks Rémy Baume on Using Customer Insights and AI to Drive Growth at Printemps]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Future of AI brain models sparks debate]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[How AI Security Models Are Redefining Banking Resilience]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Japan's Atlas raises $626K for relationship-building AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[LightSite AI Reports Gaps in Website Answers to AI Agent Requests]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta Expands Instagram AI Age Checks Worldwide]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Meta's AI Bot Won’t Revolutionize Your Finances]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Microsoft's $5,899 AI Laptop Is Here, and You Should Absolutely Not Buy It]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[PODCAST Anthropic heads for the ultimate AI benchmark]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[US and China are failing the same AI race, only differently]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
-- [[Veille États-Unis 2026-11-12]] - document - veilles/veille-ia-us-2026-11-12-t7.md
+- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +23,9 @@ members: 16
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-06]] - degree 8, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t5.md"
 type: "document"
-community: "METR"
+community: "Lenovo"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/METR
+  - community/Lenovo
 ---
 
 # Veille États-Unis 2026-12-26 : Avancées technologiques et applications
@@ -18,4 +18,4 @@ tags:
 - [[Phoronix Linux 7.5 AI activity]] - `cites` [EXTRACTED]
 - [[Superpower Daily Shanghai AI support]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/METR
+#graphify/document #graphify/EXTRACTED #community/Lenovo

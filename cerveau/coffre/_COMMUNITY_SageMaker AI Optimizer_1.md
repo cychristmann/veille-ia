@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier Restriction américaine des puces IA pour la Chine]] - document - dossiers/2026-12-26-2.md
+- [[NCCN]] - code - veilles/veille-ia-us-2026-12-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 

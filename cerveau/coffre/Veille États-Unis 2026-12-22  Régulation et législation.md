@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-27"
+community: "Donald Trump"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-27
+  - community/Donald_Trump
 ---
 
 # Veille États-Unis 2026-12-22 : Régulation et législation
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27
+#graphify/document #graphify/EXTRACTED #community/Donald_Trump

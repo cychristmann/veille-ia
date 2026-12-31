@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AWS credsd daemon]] - concept - veilles/veille-ia-dev-2026-12-05-t6.md
-- [[Veille Outils & code 2026-12-05  Applications IA spécifiques]] - document - veilles/veille-ia-dev-2026-12-05-t6.md
+- [[AI-powered attacks]] - concept - veilles/veille-ia-us-2026-12-24-t2.md
+- [[Veille États-Unis 2026-12-24  Sécurité et cyberattaques]] - document - veilles/veille-ia-us-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 

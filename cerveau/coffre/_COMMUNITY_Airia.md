@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Airia]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
-- [[Governance Action Center]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
 
 ## Live Query (requires Dataview plugin)
 

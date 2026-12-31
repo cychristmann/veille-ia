@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille France 2026-11-25 : Médias, divertissement et communication
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[APT38]] - concept - dossiers/2026-12-27-2.md
+- [[American AI Tools]] - code - feuilletons/f-0109.md
+- [[Binance]] - concept - dossiers/2026-12-27-2.md
+- [[BlueNoroff]] - concept - dossiers/2026-12-27-2.md
+- [[FaceStealer]] - concept - dossiers/2026-12-27-2.md
+- [[North Korean Hackers]] - code - feuilletons/f-0109.md
+- [[Sapphire Sleet]] - concept - dossiers/2026-12-27-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +22,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-25__Médias_divertissement_et_communication
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_FBI_1]]
+
+## Top bridge nodes
+- [[FaceStealer]] - degree 6, connects to 1 community

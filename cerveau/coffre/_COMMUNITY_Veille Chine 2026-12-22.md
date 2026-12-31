@@ -24,9 +24,9 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_Baidu_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-28 T5]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-14_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25  Société, éthique et éducation]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-22]] - degree 8, connects to 6 communities

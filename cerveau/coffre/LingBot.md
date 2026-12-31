@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-29-2.md"
 type: "concept"
-community: "Gemma 4"
+community: "Robbyant"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/Robbyant
 ---
 
 # LingBot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Robbyant]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemma_4
+#graphify/concept #graphify/EXTRACTED #community/Robbyant

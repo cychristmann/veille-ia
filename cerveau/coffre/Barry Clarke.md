@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t4.md"
 type: "concept"
-community: "Barry Clarke"
+community: "CyberStrikeAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Barry_Clarke
+  - community/CyberStrikeAI
 ---
 
 # Barry Clarke
 
-#graphify/concept #graphify/EXTRACTED #community/Barry_Clarke
+#graphify/concept #graphify/EXTRACTED #community/CyberStrikeAI

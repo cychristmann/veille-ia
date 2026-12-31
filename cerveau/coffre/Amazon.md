@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
 community: "Amazon"
 tags:
@@ -35,7 +35,7 @@ tags:
 - [[Google Pixel 11]] - `references` [EXTRACTED]
 - [[Inferentia]] - `references` [EXTRACTED]
 - [[MGM]] - `references` [EXTRACTED]
-- [[Meta AI]] - `conceptually_related_to` [EXTRACTED]
+- [[Meta]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA NeMo Switchyard]] - `conceptually_related_to` [EXTRACTED]

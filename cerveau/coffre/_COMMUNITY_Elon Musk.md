@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Elon Musk
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
-- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[Clément Delangue]] - concept - veilles/veille-ia-fr-2026-12-26-t1.md
+- [[GLM 5.2]] - concept - dossiers/2026-11-18-2.md
+- [[Georgi Gerganov]] - concept - veilles/veille-ia-fr-2026-12-03-t4.md
+- [[Harness Adapters]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Hugging Face]] - concept - dossiers/2026-12-01-2.md
+- [[Irene Solaiman]] - concept - veilles/veille-ia-us-2026-11-10-t2.md
+- [[JFrog]] - concept - veilles/veille-ia-sec-2026-12-25-t2.md
+- [[July 2026 AI Incident]] - concept - dossiers/2026-11-23-1.md
+- [[OSS Scanner]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
+- [[Veille Sécurité IA 2026-12-26 (T4)]] - document - veilles/veille-ia-sec-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +27,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_European Union]]
+- 1 edge to [[_COMMUNITY_Azure HorizonDB]]
+- 1 edge to [[_COMMUNITY_SAP_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-03  Applications sectorielles et santé]]
+- 1 edge to [[_COMMUNITY_Ollama]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
-- [[Legora]] - degree 2, connects to 1 community
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - degree 2, connects to 1 community
+- [[Hugging Face]] - degree 21, connects to 11 communities
+- [[July 2026 AI Incident]] - degree 2, connects to 1 community
+- [[OSS Scanner]] - degree 2, connects to 1 community

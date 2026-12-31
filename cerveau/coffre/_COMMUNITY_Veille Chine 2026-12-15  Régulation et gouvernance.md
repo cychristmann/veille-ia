@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[State Administration for Market Regulation (SAMR)]] - concept - veilles/veille-ia-cn-2026-12-15-t3.md
-- [[Veille Chine 2026-12-15  Régulation et gouvernance]] - document - veilles/veille-ia-cn-2026-12-15-t3.md
-- [[Xue Lan]] - concept - veilles/veille-ia-cn-2026-12-15-t3.md
+- [[MiniMax Finance Last Exam Benchmark]] - concept - veilles/veille-ia-cn-2026-12-19-t5.md
+- [[OpenAI Encryption Research Incident]] - concept - veilles/veille-ia-cn-2026-12-19-t5.md
+- [[Veille Chine 2026-12-19  Autres articles]] - document - veilles/veille-ia-cn-2026-12-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 

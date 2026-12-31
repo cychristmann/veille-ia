@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-22-2.md"
 type: "concept"
-community: "itsocial.fr"
+community: "Barracuda"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/itsocialfr
+  - community/Barracuda
 ---
 
 # itsocial.fr
 
-#graphify/concept #graphify/EXTRACTED #community/itsocialfr
+#graphify/concept #graphify/EXTRACTED #community/Barracuda

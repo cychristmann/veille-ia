@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t2.md"
 type: "document"
-community: "HomeView"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Sam_Altman
 ---
 
 # Veille Chine 2026-11-15 : IA industrielle et technologique
@@ -20,4 +20,4 @@ tags:
 - [[Shanghai Universities]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HomeView
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

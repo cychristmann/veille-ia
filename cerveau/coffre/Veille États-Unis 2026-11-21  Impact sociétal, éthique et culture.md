@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t6.md"
 type: "document"
-community: "Mistral AI"
+community: "Huawei"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Huawei
 ---
 
 # Veille États-Unis 2026-11-21 : Impact sociétal, éthique et culture
@@ -14,4 +14,4 @@ tags:
 - [[David Fincher]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mistral_AI
+#graphify/document #graphify/EXTRACTED #community/Huawei

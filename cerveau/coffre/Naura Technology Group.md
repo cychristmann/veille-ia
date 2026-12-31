@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-26-2.md"
 type: "concept"
-community: "Veille Chine 2026-12-04 : Finance, crypto et marché"
+community: "同花顺财经"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-04__Finance_crypto_et_marché
+  - community/同花顺财经
 ---
 
 # Naura Technology Group
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-04__Finance_crypto_et_marché
+#graphify/concept #graphify/EXTRACTED #community/同花顺财经

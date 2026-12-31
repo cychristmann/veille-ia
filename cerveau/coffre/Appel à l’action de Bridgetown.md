@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-1.md"
 type: "document"
-community: "US Legislation on AI"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Legislation_on_AI
+  - community/ICAID
 ---
 
 # Appel à l’action de Bridgetown
@@ -14,4 +14,4 @@ tags:
 - [[Sommet spécial de Bridgetown]] - `references` [EXTRACTED]
 - [[Sud global]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Legislation_on_AI
+#graphify/document #graphify/EXTRACTED #community/ICAID

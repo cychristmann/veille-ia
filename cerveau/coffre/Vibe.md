@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-28-1.md"
+source_file: "veilles/veille-ia-fr-2026-12-28-t1.md"
 type: "concept"
-community: "Cursor"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Vibe
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-27 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

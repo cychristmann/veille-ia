@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-29-t2.md"
 type: "document"
-community: "Lightroom Classic"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lightroom_Classic
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # Veille Chine 2026-11-29 : IA industrielle et robotique
@@ -15,4 +15,4 @@ tags:
 - [[芯海科技 K7 系列车规 ASIL-D MCU]] - `references` [EXTRACTED]
 - [[银河航天智能 SAR 卫星 (Galaxy Space SAR Satellites)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lightroom_Classic
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

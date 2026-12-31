@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-27-1.md"
 type: "concept"
-community: "Meshy"
+community: "DERM"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meshy
+  - community/DERM
 ---
 
 # Clarence
 
-#graphify/concept #graphify/EXTRACTED #community/Meshy
+#graphify/concept #graphify/EXTRACTED #community/DERM

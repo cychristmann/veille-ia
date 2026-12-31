@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # 启元 (Qiyuan)
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[HarmonyOS 7]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
-- [[Huawei Mate 90]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
-- [[OSTA O1 Pro]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
-- [[Veille Chine 2026-11-17 (T4)]] - document - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[Barron's]] - document - feuilletons/f-0059.md
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - document - feuilletons/f-0059.md
+- [[GeekWire]] - document - feuilletons/f-0059.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/启元_Qiyuan
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Amazon]]
+
+## Top bridge nodes
+- [[Feuilleton Amazon lève 13 milliards de dollars]] - degree 3, connects to 1 community

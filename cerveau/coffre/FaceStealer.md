@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-27-2.md"
 type: "concept"
-community: "Veille Chine 2026-11-20"
+community: "Veille France 2026-11-25 : Médias, divertissement et communication"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20
+  - community/Veille_France_2026-11-25__Médias_divertissement_et_communication
 ---
 
 # FaceStealer
@@ -18,4 +18,4 @@ tags:
 - [[North Korean Hackers]] - `references` [EXTRACTED]
 - [[Sapphire Sleet]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25__Médias_divertissement_et_communication

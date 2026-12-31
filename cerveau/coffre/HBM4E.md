@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-28-2.md"
 type: "concept"
-community: "Noetra"
+community: "何小鹏"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Noetra
+  - community/何小鹏
 ---
 
 # HBM4E
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SK Hynix]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Noetra
+#graphify/concept #graphify/EXTRACTED #community/何小鹏

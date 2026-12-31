@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Dossier : IA et découvertes scientifiques
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AI Toys]] - code - veilles/veille-ia-us-2026-12-27-t3.md
-- [[Common Sense Media]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[Cyber Shield]] - concept - dossiers/2026-11-18-2.md
 
 ## Live Query (requires Dataview plugin)
 

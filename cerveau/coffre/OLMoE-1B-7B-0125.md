@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Veille Chine 2026-12-26 : Travail et Efficacité"
+community: "Rongshu Investment"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-26__Travail_et_Efficacité
+  - community/Rongshu_Investment
 ---
 
 # OLMoE-1B-7B-0125
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MoE Lightup]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Travail_et_Efficacité
+#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t2.md"
 type: "concept"
-community: "Qwen"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # OpenCode
@@ -19,4 +19,4 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

@@ -1,19 +1,18 @@
 ---
-source_file: "feuilletons/f-0058.md"
-type: "document"
-community: "Cursor"
+source_file: "feuilletons/f-0034.md"
+type: "concept"
+community: "Storm-3358"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Storm-3358
 ---
 
 # Clubic
 
 ## Connections
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `cites` [EXTRACTED]
-- [[OpenAI]] - `cites` [EXTRACTED]
 - [[Science (Journal)]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-26]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Storm-3358

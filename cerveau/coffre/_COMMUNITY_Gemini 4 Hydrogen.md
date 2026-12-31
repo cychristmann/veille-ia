@@ -24,7 +24,7 @@ members: 24
 - [[Relevance Of Software Engineering In Web Apps (Vibe Coding)]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
 - [[The Reconnection Storm How Naive WebSocket Retry Loops Trigger Thundering Herds]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
 - [[The Top 10 Best AI Coding Assistants In The World 2026]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
-- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t1.md
+- [[Veille Outils & code 2026-11-12]] - document - veilles/veille-ia-dev-2026-11-12-t7.md
 - [[Veille Outils & code 2026-11-12  Outils et frameworks divers]] - document - veilles/veille-ia-dev-2026-11-12-t6.md
 - [[Veille Outils & code 2026-11-13]] - document - veilles/veille-ia-dev-2026-11-13-t1.md
 - [[Veille Outils & code 2026-11-13 (T5)]] - document - veilles/veille-ia-dev-2026-11-13-t5.md
@@ -42,24 +42,25 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Antigravity_1]]
-- 2 edges to [[_COMMUNITY_Copilot]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
 - 2 edges to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
 - 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Copilot]]
 - 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-18 (t6)]]
+- 1 edge to [[_COMMUNITY_Formal Verification]]
+- 1 edge to [[_COMMUNITY_ASML_2]]
+- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[Gemini 4 Hydrogen]] - degree 16, connects to 8 communities
+- [[Gemini 4 Hydrogen]] - degree 16, connects to 9 communities
 - [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
 - [[Veille Outils & code 2026-11-12]] - degree 13, connects to 2 communities
 - [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities

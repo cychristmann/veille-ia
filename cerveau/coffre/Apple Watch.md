@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
 type: "concept"
-community: "Muse"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Muse
+  - community/ICAID
 ---
 
 # Apple Watch
@@ -16,4 +16,4 @@ tags:
 - [[Feuilleton 0099 OpenAI Dots Launch]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Muse
+#graphify/concept #graphify/EXTRACTED #community/ICAID

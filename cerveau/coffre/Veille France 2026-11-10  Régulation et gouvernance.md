@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t1.md"
 type: "document"
-community: "Formal Verification"
+community: "Veille Sécurité IA 2026-12-20 : Vulnérabilités"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Formal_Verification
+  - community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
 ---
 
 # Veille France 2026-11-10 : Régulation et gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Loi Darcos]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Formal_Verification
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités

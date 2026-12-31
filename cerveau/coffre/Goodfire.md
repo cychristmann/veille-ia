@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-20 : Développements industriels et économiques"
+community: "Cisco"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques
+  - community/Cisco
 ---
 
 # Goodfire
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-16  Financements et investissements IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques
+#graphify/concept #graphify/EXTRACTED #community/Cisco

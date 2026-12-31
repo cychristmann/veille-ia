@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Salesforce AI Research"
+community: "Dossier: L'IA menace la cryptographie"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Salesforce_AI_Research
+  - community/Dossier_LIA_menace_la_cryptographie
 ---
 
 # Cheops Technology
 
-#graphify/code #graphify/EXTRACTED #community/Salesforce_AI_Research
+#graphify/code #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t4.md"
 type: "concept"
-community: "Claude Ship"
+community: "Elon Musk"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Elon_Musk
 ---
 
 # Georgi Gerganov
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Ship
+#graphify/concept #graphify/EXTRACTED #community/Elon_Musk

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[IBM Z Atlas]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
-- [[Sanofi]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
-- [[Soitec]] - concept - veilles/veille-ia-fr-2026-11-19-t2.md
-- [[Veille France 2026-11-19  Applications sectorielles de l'IA]] - document - veilles/veille-ia-fr-2026-11-19-t2.md
+- [[Google DeepMind Gemini (CarbonNeon)]] - concept - veilles/veille-ia-dev-2026-12-29-t3.md
+- [[IBM Bob 2.0]] - concept - veilles/veille-ia-dev-2026-12-29-t3.md
+- [[NB3 Pixel Craft]] - concept - veilles/veille-ia-dev-2026-12-29-t3.md
+- [[Veille Outils & code 2026-12-29  Sécurité, gouvernance et risques des agents IA]] - document - veilles/veille-ia-dev-2026-12-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

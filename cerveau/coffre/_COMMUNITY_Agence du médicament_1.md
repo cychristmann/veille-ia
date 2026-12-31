@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Mythic Vanguard]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Veille Outils & code 2026-12-17  Sécurité et gouvernance]] - document - veilles/veille-ia-dev-2026-12-17-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Agentic Commerce Measurement"
+community: "Phai-E1"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agentic_Commerce_Measurement
+  - community/Phai-E1
 ---
 
 # NIQ and Similarweb
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic Commerce Measurement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Agentic_Commerce_Measurement
+#graphify/concept #graphify/EXTRACTED #community/Phai-E1

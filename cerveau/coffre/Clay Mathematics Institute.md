@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-22-1.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Fable_52
 ---
 
 # Clay Mathematics Institute
@@ -14,4 +14,4 @@ tags:
 - [[BSD Conjecture]] - `references` [EXTRACTED]
 - [[Hypothèse de Riemann]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t2.md"
 type: "document"
-community: "AI Governance"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/SpaceX
 ---
 
 # Veille France 2026-12-27 : Régulation, gouvernance et éthique de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/SpaceX

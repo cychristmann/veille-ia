@@ -1,16 +1,13 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "document"
-community: "Claude"
+community: "RailCall"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/RailCall
 ---
 
 # Feuilleton : L'IA bouleverse la recherche scientifique et mathématique
 
-## Connections
-- [[Claude]] - `references` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/RailCall

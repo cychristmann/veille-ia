@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24 : Benchmarks, Tests & Évaluations"
+community: "Greenlight"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
+  - community/Greenlight
 ---
 
 # Seed3D 3.0
@@ -14,4 +14,4 @@ tags:
 - [[Infrastructure IA Chine]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-12-14  Infrastructure et plateformes IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
+#graphify/concept #graphify/EXTRACTED #community/Greenlight

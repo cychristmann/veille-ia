@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Veille Sécurité IA 2026-12-20 : Vulnérabilités
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AI Co-pilot]] - concept - feuilletons/f-0049.md
-- [[Apple at Work Event]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[Feuilleton 0049]] - document - feuilletons/f-0049.md
-- [[JOYNEXT]] - code - veilles/veille-ia-us-2026-12-28-t4.md
-- [[SENIOR]] - code - veilles/veille-ia-us-2026-12-28-t4.md
-- [[System 0 (Instinct)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[System 1 (Cerebellum)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[System 2 (Brain)]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[Turing Architecture]] - concept - feuilletons/f-0049.md
-- [[VLA]] - concept - feuilletons/f-0049.md
-- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
-- [[XENITH]] - code - veilles/veille-ia-us-2026-12-28-t4.md
-- [[Xpeng]] - concept - veilles/veille-ia-fr-2026-12-28-t5.md
-- [[三顿半 (Saturnbird Coffee)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[哈啰 (Hello Bike)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
-- [[汪氏皮影 (Wang's Shadow Puppetry)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[Australia AI Regulator]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Business AM]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[Dossier Vers une régulation internationale des IA génératives]] - document - dossiers/2026-12-21-3.md
+- [[Emmanuel Macron]] - concept - dossiers/2026-11-24-3.md
+- [[Euronews.com]] - document - feuilletons/f-0078.md
+- [[Feuilleton  Emmanuel Macron appelle l'armée et l'Europe à adapter la défense à l'ère de l'IA]] - document - feuilletons/f-0078.md
+- [[IT Social]] - document - dossiers/2026-12-21-3.md
+- [[Intelligence Artificielle Militaire]] - concept - feuilletons/f-0078.md
+- [[La Tribune]] - document - dossiers/2026-12-21-3.md
+- [[Les Echos]] - document - feuilletons/f-0078.md
+- [[Loi Darcos]] - concept - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[Mirage 2000]] - concept - feuilletons/f-0078.md
+- [[Protection de l'enfance]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Sommet Tech Creators]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Ursula von der Leyen]] - concept - veilles/veille-ia-fr-2026-12-02-t2.md
+- [[Veille France 2026-11-10  Régulation et gouvernance]] - document - veilles/veille-ia-fr-2026-11-10-t1.md
+- [[École de guerre]] - concept - veilles/veille-ia-fr-2026-12-10-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,13 +34,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_何小鹏_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-10]]
+- 1 edge to [[_COMMUNITY_HomeView]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
+- 1 edge to [[_COMMUNITY_Claude Ship]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
+- 1 edge to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
 
 ## Top bridge nodes
-- [[Xpeng]] - degree 12, connects to 4 communities
-- [[VLA]] - degree 6, connects to 1 community
-- [[Apple at Work Event]] - degree 5, connects to 1 community
+- [[Emmanuel Macron]] - degree 17, connects to 11 communities
+- [[Les Echos]] - degree 3, connects to 1 community
+- [[Business AM]] - degree 2, connects to 1 community
+- [[La Tribune]] - degree 2, connects to 1 community

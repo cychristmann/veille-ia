@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-28-t6.md"
 type: "document"
-community: "Martel"
+community: "Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Martel
+  - community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
 ---
 
 # Veille Chine 2026-12-28 T6
@@ -22,4 +22,4 @@ tags:
 - [[保定校区人工智能赋能工作效率提升培训]] - `references` [EXTRACTED]
 - [[物业与AI搭子]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Martel
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre

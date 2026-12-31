@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-26"
+community: "DeepMind"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-26
+  - community/DeepMind
 ---
 
 # Veille États-Unis 2026-12-26
@@ -17,10 +17,10 @@ tags:
 - [[Banks face surge in cyberattacks powered by artificial intelligence]] - `references` [EXTRACTED]
 - [[DeepMind]] - `references` [EXTRACTED]
 - [[Hyperliquid]] - `references` [EXTRACTED]
-- [[Meta AI]] - `references` [EXTRACTED]
+- [[Meta]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[OpenAI's Sam Altman warns AI has reached turning point]] - `references` [EXTRACTED]
 - [[SentinelOne]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-26
+#graphify/document #graphify/EXTRACTED #community/DeepMind

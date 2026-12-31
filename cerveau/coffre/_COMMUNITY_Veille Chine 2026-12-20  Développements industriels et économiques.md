@@ -1,18 +1,16 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Veille Chine 2026-12-20 : Développements industriels et économiques
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Goodfire]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
-- [[Irregular]] - concept - veilles/veille-ia-us-2026-12-16-t3.md
-- [[Kiyomi]] - code - veilles/veille-ia-sec-2026-12-16-t3.md
-- [[Veille Sécurité IA 2026-12-16  Financement et acquisitions pour la sécurité IA]] - document - veilles/veille-ia-sec-2026-12-16-t3.md
-- [[Veille États-Unis 2026-12-16  Financements et investissements IA]] - document - veilles/veille-ia-us-2026-12-16-t3.md
+- [[APT45]] - concept - dossiers/2026-12-27-1.md
+- [[OpenClaw]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[UNC5673]] - concept - dossiers/2026-12-27-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +18,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-20__Développements_industriels_et_économiques
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Cisco_1]]
-
-## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-16  Financement et acquisitions pour la sécurité IA]] - degree 3, connects to 1 community
-- [[Goodfire]] - degree 2, connects to 1 community

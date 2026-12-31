@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-22-t5.md"
+source_file: "veilles/veille-ia-cn-2026-12-09-t4.md"
 type: "concept"
 community: "Alibaba"
 tags:
@@ -21,6 +21,7 @@ tags:
 - [[RayNeo]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]
 - [[T-Head]] - `references` [EXTRACTED]
+- [[Tipsy Chat]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-13]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-19  Marché, Financement & Valorisation IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-20  Industrie & Fabrication]] - `references` [EXTRACTED]
@@ -30,7 +31,6 @@ tags:
 - [[Veille Chine 2026-12-08  Modèles et plateformes IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-09  Applications sectorielles]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-09  Infrastructure et industrie]] - `references` [EXTRACTED]
-- [[Veille Chine 2026-12-30  Infrastructure matérielle et puces IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-12]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]

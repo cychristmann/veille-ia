@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t5.md"
 type: "concept"
-community: "HomeView"
+community: "Siri"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Siri
 ---
 
 # Rabbit R1
@@ -14,4 +14,4 @@ tags:
 - [[Rabbit OS3]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-25]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HomeView
+#graphify/concept #graphify/EXTRACTED #community/Siri

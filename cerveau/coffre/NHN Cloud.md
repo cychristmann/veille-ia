@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-08 : Autres articles"
+community: "South Korea State AI Chips"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_États-Unis_2026-11-08__Autres_articles
+  - community/South_Korea_State_AI_Chips
 ---
 
 # NHN Cloud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[South Korea State AI Chips]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_États-Unis_2026-11-08__Autres_articles
+#graphify/concept #graphify/INFERRED #community/South_Korea_State_AI_Chips

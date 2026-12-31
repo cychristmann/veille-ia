@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-20-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-18 (T1)"
+community: "Beijing AI Agent Conference"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18_T1
+  - community/Beijing_AI_Agent_Conference
 ---
 
 # Odile AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alexis Duquenoy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18_T1
+#graphify/concept #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference

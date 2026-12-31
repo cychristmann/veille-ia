@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-09-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t2.md"
 type: "concept"
 community: "Veille Outils & code 2026-12-09"
 tags:
@@ -15,6 +15,7 @@ tags:
 - [[Claude Code]] - `conceptually_related_to` [INFERRED]
 - [[Copilot]] - `references` [EXTRACTED]
 - [[Terminal-Bench 4.1]] - `references` [EXTRACTED]
+- [[Veille Chine 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-09]] - `references` [EXTRACTED]

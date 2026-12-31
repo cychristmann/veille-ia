@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "AlphaProof Code"
+community: "Bland"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlphaProof_Code
+  - community/Bland
 ---
 
 # Apache Kafka
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KubeMQ]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlphaProof_Code
+#graphify/code #graphify/EXTRACTED #community/Bland

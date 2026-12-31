@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
 type: "concept"
-community: "SpaceX and Anthropic listings flip the US stock supply story"
+community: "London Stock Exchange Group"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
+  - community/London_Stock_Exchange_Group
 ---
 
 # ALC01
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[启元 (Qiyuan)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX_and_Anthropic_listings_flip_the_US_stock_supply_story
+#graphify/concept #graphify/EXTRACTED #community/London_Stock_Exchange_Group

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19 T4"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-12-19_T4
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # MN Holdings
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[Saxo]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-12-19_T4
+#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-11-24_T4

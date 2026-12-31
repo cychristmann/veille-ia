@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t5.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-16 : Financement et acquisitions pour la sécurité IA"
+community: "Projet de loi américain KYC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-16__Financement_et_acquisitions_pour_la_sécurité_IA
+  - community/Projet_de_loi_américain_KYC
 ---
 
 # Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-16__Financement_et_acquisitions_pour_la_sécurité_IA
+#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC

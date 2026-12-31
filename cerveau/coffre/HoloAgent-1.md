@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t5.md"
 type: "concept"
-community: "Cisco"
+community: "Dossier: Intensification des cyberattaques assistées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cisco
+  - community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
 ---
 
 # HoloAgent-1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cisco
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA

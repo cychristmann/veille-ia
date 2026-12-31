@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-08-3.md"
-type: "code"
-community: "AI Governance"
+source_file: "veilles/veille-ia-cn-2026-12-20-t4.md"
+type: "concept"
+community: "SpaceX"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/SpaceX
 ---
 
 # Grok
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

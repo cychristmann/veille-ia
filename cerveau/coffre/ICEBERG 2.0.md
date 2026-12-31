@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t6.md"
 type: "concept"
-community: "Barracuda"
+community: "CloudOffix"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Barracuda
+  - community/CloudOffix
 ---
 
 # ICEBERG 2.0
 
-#graphify/concept #graphify/EXTRACTED #community/Barracuda
+#graphify/concept #graphify/EXTRACTED #community/CloudOffix

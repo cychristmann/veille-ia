@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # AirPlus
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AirPlus]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[1X]] - concept - veilles/veille-ia-us-2026-12-30-t4.md
+- [[Neo Robot]] - concept - veilles/veille-ia-us-2026-12-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 

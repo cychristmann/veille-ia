@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-2.md"
 type: "concept"
-community: "AI Hulud"
+community: "IA agentique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Hulud
+  - community/IA_agentique
 ---
 
 # Chiffrement post‑quantique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Cyberattaque]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Hulud
+#graphify/concept #graphify/EXTRACTED #community/IA_agentique

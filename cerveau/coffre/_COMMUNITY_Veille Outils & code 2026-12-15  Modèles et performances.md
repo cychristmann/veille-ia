@@ -1,21 +1,30 @@
 ---
 type: community
-members: 8
+members: 17
 ---
 
 # Veille Outils & code 2026-12-15 : Modèles et performances
 
-**Members:** 8 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Beal's Conjecture Paper]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Kumo-Labs Tabular Language Prediction]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Nemotron 3.5 Decision]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Signal House SMS Plugin]] - concept - veilles/veille-ia-dev-2026-12-16-t2.md
-- [[Veille Outils & code 2026-12-15  Modèles et performances]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[AP News]] - document - feuilletons/f-0030.md
+- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Département du travail américain]] - code - feuilletons/f-0030.md
+- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
+- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Los Angeles Times]] - document - feuilletons/f-0030.md
+- [[Quartz en Français]] - document - feuilletons/f-0030.md
+- [[Stateline]] - document - feuilletons/f-0030.md
+- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
-- 1 edge to [[_COMMUNITY_Tencent WorkBuddy]]
-- 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_Sam Altman_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-15  Modèles et performances]] - degree 7, connects to 3 communities
-- [[Signal House SMS Plugin]] - degree 3, connects to 2 communities
+- [[Veille France 2026-12-03]] - degree 16, connects to 7 communities
+- [[Quartz en Français]] - degree 4, connects to 1 community

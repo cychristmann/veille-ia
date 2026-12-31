@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Veille France 2026-12-08 : Autres articles"
+community: "Bigger coding-agent patches don’t prove over-editing, study finds"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-08__Autres_articles
+  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
 ---
 
 # Gusto
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds

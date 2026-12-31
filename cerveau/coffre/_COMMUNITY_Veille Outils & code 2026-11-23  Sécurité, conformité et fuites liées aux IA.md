@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Australie]] - code - feuilletons/f-0030.md
-- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
-- [[Bureau of Industry and Security (BIS)]] - concept - feuilletons/f-0065.md
-- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Reuters]] - document - dossiers/2026-12-15-1.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Cyberattaques dopées à l’IA]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA au Stade Brestois]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA autonome et cybersécurité]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA dans les élections espagnoles]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA et travail]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[IA norvégienne]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[International Energy Agency]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[ShellBench]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Tidal IA ban]] - concept - veilles/veille-ia-fr-2026-11-25-t5.md
+- [[Veille France 2026-11-25]] - document - veilles/veille-ia-fr-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,19 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles_1]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-22  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_CASRAI_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-14  Grands modèles et multimodalité]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26  Impact sociétal et économique]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-13]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Reuters]] - degree 7, connects to 4 communities
-- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
-- [[Bloomberg Technology]] - degree 3, connects to 1 community
-- [[The Korea Herald]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-25]] - degree 14, connects to 5 communities

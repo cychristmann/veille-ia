@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Veille France 2026-12-11
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AIR Security]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Amazon Mobile AI Devices]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Apple HomeView Software 27.3]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[ChatGPT Health]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[Décret californien sur la sécurité de l’IA]] - concept - feuilletons/f-0081.md
-- [[Feuilleton Décret californien sur la sécurité de l’IA]] - document - feuilletons/f-0081.md
-- [[Gavin Newsom]] - concept - feuilletons/f-0081.md
-- [[Hangzhou Pipiivo Technology]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[Nscale Anthropic Datacenter Project]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[PettiChat]] - concept - veilles/veille-ia-fr-2026-12-11-t6.md
-- [[SAFE AI Act]] - concept - veilles/veille-ia-us-2026-12-11-t1.md
-- [[SAS AI Predictions 2027]] - concept - veilles/veille-ia-fr-2026-12-11-t1.md
-- [[Veille France 2026-12-11]] - document - veilles/veille-ia-fr-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-11-t1.md
+- [[18 Jobs ‘A Recession Can’t Kill & Artificial Intelligence Can’t Take’]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[A Layman Thinks About AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[AI roadmap for ecology foundation models, Nov 2026]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Barzilay and Collins Win the 2026 Pritzker Prize for AI in Science Research Excellence]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[CEO Talks Rémy Baume on Using Customer Insights and AI to Drive Growth at Printemps]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Future of AI brain models sparks debate]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[How AI Security Models Are Redefining Banking Resilience]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Human Performance and AI in Sports Analytics Minor Combines Practical Skills with Data Analysis]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Japan's Atlas raises $626K for relationship-building AI]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[LightSite AI Reports Gaps in Website Answers to AI Agent Requests]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Meta Expands Instagram AI Age Checks Worldwide]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Meta's AI Bot Won’t Revolutionize Your Finances]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Microsoft's $5,899 AI Laptop Is Here, and You Should Absolutely Not Buy It]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[PODCAST Anthropic heads for the ultimate AI benchmark]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[US and China are failing the same AI race, only differently]] - concept - veilles/veille-ia-us-2026-11-12-t7.md
+- [[Veille États-Unis 2026-11-12]] - document - veilles/veille-ia-us-2026-11-12-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,20 +31,3 @@ members: 14
 TABLE source_file, type FROM #community/Veille_France_2026-12-11
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21  Modèles, agents et logiciels IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Formal Verification]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-11]] - degree 17, connects to 9 communities
-- [[Veille États-Unis 2026-12-11  Régulation et gouvernance]] - degree 3, connects to 1 community
-- [[ChatGPT Health]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Veille Outils & code 2026-11-26"
+community: "Qwen"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-26
+  - community/Qwen
 ---
 
 # SailPoint
@@ -14,4 +14,4 @@ tags:
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26
+#graphify/code #graphify/EXTRACTED #community/Qwen

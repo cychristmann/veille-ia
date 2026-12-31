@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille France 2026-12-27
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[The New York Times]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
-- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
+- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
+- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
+- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
+- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
+- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
+- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
 
 ## Top bridge nodes
-- [[The New York Times]] - degree 4, connects to 3 communities
-- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community
+- [[Commission européenne]] - degree 8, connects to 5 communities
+- [[Dossier Escalade des cyber-attaques assistées par IA]] - degree 6, connects to 1 community

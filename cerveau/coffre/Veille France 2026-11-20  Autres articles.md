@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t6.md"
 type: "document"
-community: "Dan Daugherty"
+community: "CVE-2025-3248"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dan_Daugherty
+  - community/CVE-2025-3248
 ---
 
 # Veille France 2026-11-20 : Autres articles
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Risques et dysfonctionnements liés à l'IA]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dan_Daugherty
+#graphify/document #graphify/EXTRACTED #community/CVE-2025-3248

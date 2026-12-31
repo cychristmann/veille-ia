@@ -1,16 +1,19 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Veille France 2026-12-26
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[Buttondown]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[Carnegie Mellon]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[Disney]] - concept - veilles/veille-ia-fr-2026-11-09-t5.md
 - [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
-- [[Foro3D]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[FlashCUA]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
+- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
 - [[Futura]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
 - [[Hellofresh]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
 - [[Le Figaro]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
@@ -31,27 +34,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-26  Autres articles]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
-- 1 edge to [[_COMMUNITY_Cloudflare]]
-- 1 edge to [[_COMMUNITY_IA dans la production culturelle]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
-- 1 edge to [[_COMMUNITY_Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27_1]]
-- 1 edge to [[_COMMUNITY_Formal Verification]]
-- 1 edge to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Régulation & Gouvernance IA]]
 - 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-30]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
+- 1 edge to [[_COMMUNITY_Sam Altman_1]]
+- 1 edge to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA_1]]
+- 1 edge to [[_COMMUNITY_Storm-3358]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_SAP]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-26]] - degree 15, connects to 8 communities
-- [[Le Figaro]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-26]] - degree 15, connects to 7 communities
 - [[Foro3D]] - degree 6, connects to 2 communities
+- [[Le Figaro]] - degree 5, connects to 2 communities
+- [[Disney]] - degree 3, connects to 2 communities
 - [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - degree 6, connects to 1 community
-- [[Futura]] - degree 3, connects to 1 community

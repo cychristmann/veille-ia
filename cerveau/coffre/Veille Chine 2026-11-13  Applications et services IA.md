@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t5.md"
 type: "document"
-community: "Aolian (Shanghai) Supply Chain Management"
+community: "Ascend"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Aolian_Shanghai_Supply_Chain_Management
+  - community/Ascend
 ---
 
 # Veille Chine 2026-11-13 : Applications et services IA
@@ -17,4 +17,4 @@ tags:
 - [[Orphan AI Agents Management]] - `references` [EXTRACTED]
 - [[PPIO OpenDesign]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management
+#graphify/document #graphify/EXTRACTED #community/Ascend

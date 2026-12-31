@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI Agent Security Evolution]] - concept - veilles/veille-ia-sec-2026-12-28-t3.md
-- [[Nvidia Chip Security Probe]] - concept - veilles/veille-ia-sec-2026-12-28-t3.md
-- [[Veille Sécurité IA 2026-12-28  Perspectives et marché de la sécurité IA]] - document - veilles/veille-ia-sec-2026-12-28-t3.md
+- [[Character.AI Chat Auction Opens Tuesday]] - document - veilles/veille-ia-us-2026-11-30-t4.md
+- [[SpaceX and Anthropic listings flip the US stock supply story]] - document - veilles/veille-ia-us-2026-11-30-t4.md
+- [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - document - veilles/veille-ia-us-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +18,9 @@ members: 3
 TABLE source_file, type FROM #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+
+## Top bridge nodes
+- [[SpaceX and Anthropic listings flip the US stock supply story]] - degree 2, connects to 1 community

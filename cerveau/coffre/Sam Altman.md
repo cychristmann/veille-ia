@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "concept"
-community: "AI Governance"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Sam_Altman
 ---
 
 # Sam Altman
@@ -35,4 +35,4 @@ tags:
 - [[Veille États-Unis 2026-12-25 T1]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-30  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

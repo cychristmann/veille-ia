@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t3.md"
 type: "document"
-community: "Federal Reserve"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_Reserve
+  - community/Comité_dexperts_français
 ---
 
 # Veille Outils & code 2026-11-25 : Sécurité et gouvernance des IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_Reserve
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français

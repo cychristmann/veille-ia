@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
-type: "concept"
+source_file: "feuilletons/f-0076.md"
+type: "code"
 community: "CVE-2026-140097"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/CVE-2026-140097
 ---
@@ -15,4 +15,4 @@ tags:
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CVE-2026-140097
+#graphify/code #graphify/EXTRACTED #community/CVE-2026-140097

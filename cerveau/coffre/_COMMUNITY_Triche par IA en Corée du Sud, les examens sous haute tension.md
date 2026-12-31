@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Triche par IA en Corée du Sud, les examens sous haute tension
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[36Kr]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
+- [[Japan's draft budget for robot AI]] - concept - veilles/veille-ia-us-2026-12-25-t6.md
+- [[Veille États-Unis 2026-12-25]] - document - veilles/veille-ia-us-2026-12-25-t6.md
 
 ## Live Query (requires Dataview plugin)
 

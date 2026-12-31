@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t6.md"
 type: "concept"
-community: "Veille France 2026-12-02"
+community: "NVIDIA MPS"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-02
+  - community/NVIDIA_MPS
 ---
 
 # Collège de France
@@ -14,4 +14,4 @@ tags:
 - [[Algos]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/NVIDIA_MPS

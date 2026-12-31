@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-01"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Salesforce
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Applications industrielles et technologiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

@@ -1,14 +1,14 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Ascend
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Ascend]] - concept - veilles/veille-ia-cn-2026-12-18-t2.md
+- [[Ascend]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
 - [[CUDA]] - concept - dossiers/2026-11-30-2.md
 - [[GLM]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
 - [[Harbor]] - code - veilles/veille-ia-dev-2026-12-17-t4.md
@@ -16,7 +16,12 @@ members: 9
 - [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
 - [[Telecom Star]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
 - [[Terminal Bench]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
+- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
 - [[iFlytek Spark]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
+- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,17 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_AI Gateway_1]]
 - 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_Nscale]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-18]]
 
 ## Top bridge nodes
-- [[Ascend]] - degree 11, connects to 6 communities
+- [[Ascend]] - degree 12, connects to 6 communities
 - [[Harbor]] - degree 3, connects to 2 communities
 - [[CUDA]] - degree 2, connects to 1 community

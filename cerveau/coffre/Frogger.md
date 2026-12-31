@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "Studocu Ace"
+community: "Gusto"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Studocu_Ace
+  - community/Gusto
 ---
 
 # Frogger
 
-#graphify/concept #graphify/EXTRACTED #community/Studocu_Ace
+#graphify/concept #graphify/EXTRACTED #community/Gusto

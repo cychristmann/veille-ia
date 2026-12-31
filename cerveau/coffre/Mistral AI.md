@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-30-1.md"
 type: "concept"
-community: "Doubao"
+community: "Claude Ship"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doubao
+  - community/Claude_Ship
 ---
 
 # Mistral AI
@@ -38,10 +38,11 @@ tags:
 - [[Veille France 2026-12-18  Industrie & Applications Business]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-27  Recherche, langage et impacts sociétaux de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-28]] - `references` [EXTRACTED]
+- [[Veille France 2026-12-31  Cyber‑sécurité et attaques IA]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-29 (Entreprises)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-30  Violations de sécurité chez les fournisseurs IA]] - `references` [EXTRACTED]
 - [[Vibe]] - `references` [EXTRACTED]
 - [[Vibe Coding Sandbox]] - `references` [EXTRACTED]
 - [[Vibe Sandboxes]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Doubao
+#graphify/concept #graphify/EXTRACTED #community/Claude_Ship

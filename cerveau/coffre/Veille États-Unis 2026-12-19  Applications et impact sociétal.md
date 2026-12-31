@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t4.md"
 type: "document"
-community: "Cursor"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Veille_France_2026-12-04
 ---
 
 # Veille États-Unis 2026-12-19 : Applications et impact sociétal
@@ -25,4 +25,4 @@ tags:
 - [[Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan]] - `references` [EXTRACTED]
 - [[You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04

@@ -22,7 +22,6 @@ tags:
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Qwen4-35B-A3B]] - `conceptually_related_to` [EXTRACTED]
 - [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - `references` [EXTRACTED]
-- [[Tencent WorkBuddy]] - `references` [EXTRACTED]
 - [[Unsloth Desktop]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-16  Modèles et fondations]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-29  Applications industrielles et commerciales de l'IA]] - `references` [EXTRACTED]
@@ -33,6 +32,7 @@ tags:
 - [[Veille Outils & code 2026-11-30  Autres articles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05]] - `references` [EXTRACTED]
 - [[Vercel]] - `references` [EXTRACTED]
+- [[WorkBuddy]] - `references` [EXTRACTED]
 - [[llm.asm]] - `conceptually_related_to` [EXTRACTED]
 - [[古茗 (Guming)]] - `references` [EXTRACTED]
 

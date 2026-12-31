@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-15-1.md"
+source_file: "veilles/veille-ia-cn-2026-12-18-t2.md"
 type: "concept"
 community: "Veille Chine 2026-12-18"
 tags:

@@ -1,0 +1,16 @@
+---
+source_file: "veilles/veille-ia-dev-2026-12-31-t1.md"
+type: "concept"
+community: "Qwen"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Qwen
+---
+
+# Senpex
+
+## Connections
+- [[Bedrock AgentCore]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Qwen

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t5.md"
 type: "document"
-community: "AI Governance"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Sam_Altman
 ---
 
 # Veille États-Unis 2026-12-20 : Perception publique et backlash
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dario Amodei]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Veille France 2026-11-30 : Infrastructure et performances techniques
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Ericsson]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Infrastructure et Technique IA]] - concept - veilles/veille-ia-fr-2026-11-30-t2.md
-- [[Surveillance et interprétabilité des modèles d'IA]] - concept - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-20  Infrastructure, technologie et performance]] - document - veilles/veille-ia-fr-2026-11-20-t5.md
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - document - veilles/veille-ia-fr-2026-11-30-t2.md
+- [[Adoption IA en entreprise]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Afep-Medef]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Chine  78 normes internationales IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Google-Agent]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[IA et relation humaine]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Impact IA sur l'information locale]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Protection des données personnelles avec IA]] - concept - veilles/veille-ia-fr-2026-11-25-t4.md
+- [[Veille France 2026-11-25  Société, éthique et éducation]] - document - veilles/veille-ia-fr-2026-11-25-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +23,3 @@ members: 5
 TABLE source_file, type FROM #community/Veille_France_2026-11-30__Infrastructure_et_performances_techniques
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-30  Infrastructure et performances techniques]] - degree 4, connects to 2 communities

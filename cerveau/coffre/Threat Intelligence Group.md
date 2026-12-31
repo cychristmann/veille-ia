@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-18-t5.md"
+source_file: "dossiers/2026-12-27-1.md"
 type: "concept"
-community: "Google"
+community: "Veille Outils & code 2026-12-20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Google
+  - community/Veille_Outils__code_2026-12-20
 ---
 
 # Threat Intelligence Group
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [INFERRED]
 - [[exploit_agent]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Google
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20

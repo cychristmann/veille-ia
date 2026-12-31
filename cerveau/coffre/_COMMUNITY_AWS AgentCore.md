@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Abstract Agentic Detection and Response]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Astro AI]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Veille Sécurité IA 2026-12-23 (T2)]] - document - veilles/veille-ia-sec-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

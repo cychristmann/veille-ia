@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t6.md"
 type: "document"
-community: "Model Context Protocol"
+community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
 ---
 
 # Veille États-Unis 2026-11-27 : Autres articles
@@ -28,4 +28,4 @@ tags:
 - [[Transcript BigDeal Interview with AI Expert Guillermo Rauch You’re Using AI Wrong]] - `references` [EXTRACTED]
 - [[Zip Forward New York Finding Flow in the Age of Agentic AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/document #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques

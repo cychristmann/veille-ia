@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "LlamaFactory"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LlamaFactory
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Arcade
 
-#graphify/concept #graphify/EXTRACTED #community/LlamaFactory
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

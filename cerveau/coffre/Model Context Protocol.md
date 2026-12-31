@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-18-t1.md"
+type: "concept"
 community: "Model Context Protocol"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Model_Context_Protocol
 ---
@@ -30,6 +30,7 @@ tags:
 - [[HProxy]] - `references` [EXTRACTED]
 - [[MoEngage Merlin AI]] - `references` [EXTRACTED]
 - [[PostHog]] - `references` [EXTRACTED]
+- [[SpannerCG]] - `references` [EXTRACTED]
 - [[Things 3.26]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T5]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-26]] - `references` [EXTRACTED]
@@ -48,4 +49,4 @@ tags:
 - [[WEX MCP Gateway]] - `conceptually_related_to` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol

@@ -1,16 +1,16 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "concept"
-community: "Hypothèse de Riemann"
+community: "Huawei"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Hypothèse_de_Riemann
+  - community/Huawei
 ---
 
 # Shing-Tong Yau
 
 ## Connections
-- [[Hypothèse de Riemann]] - `references` [EXTRACTED]
+- [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Hypothèse_de_Riemann
+#graphify/concept #graphify/EXTRACTED #community/Huawei

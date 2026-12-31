@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-18-t4.md"
 type: "concept"
-community: "Satya Nadella"
+community: "Dossier: Course à l'IA entre États‑Unis et Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Satya_Nadella
+  - community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine
 ---
 
 # VMFS USA
@@ -14,4 +14,4 @@ tags:
 - [[NEO AI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Satya_Nadella
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Course_à_lIA_entre_ÉtatsUnis_et_Chine

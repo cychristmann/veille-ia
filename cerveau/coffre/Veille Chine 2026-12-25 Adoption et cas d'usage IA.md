@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t1.md"
 type: "document"
-community: "Dossier: Google TV 100% IA"
+community: "Veille Chine 2026-11-30 : Applications sectorielles de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Google_TV_100_IA
+  - community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA
 ---
 
 # Veille Chine 2026-12-25: Adoption et cas d'usage IA
@@ -15,4 +15,4 @@ tags:
 - [[InfoQ.cn]] - `cites` [EXTRACTED]
 - [[ThePaper.cn]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Google_TV_100_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-30__Applications_sectorielles_de_lIA

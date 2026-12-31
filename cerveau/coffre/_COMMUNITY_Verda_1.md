@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Telegent]] - concept - veilles/veille-ia-dev-2026-12-13-t2.md
+- [[兰州大学]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-30-t1.md"
 type: "concept"
-community: "Arcade"
+community: "Veille Outils & code 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arcade
+  - community/Veille_Outils__code_2026-12-08
 ---
 
 # Jules Agent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Project Jitro]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arcade
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08

@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
-type: "concept"
+source_file: "feuilletons/f-0076.md"
+type: "code"
 community: "Claude Code"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -142,6 +142,7 @@ tags:
 - [[Veille Outils & code 2026-12-29]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-29  Productivité et flux de travail assistés par IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-30 (T5)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-31]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
@@ -154,4 +155,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

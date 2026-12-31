@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-21 : Économie et marché"
+community: "Mistral"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-21__Économie_et_marché
+  - community/Mistral
 ---
 
 # Taylor Finley
@@ -14,4 +14,4 @@ tags:
 - [[Gist LLM Defects]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Économie_et_marché
+#graphify/concept #graphify/EXTRACTED #community/Mistral

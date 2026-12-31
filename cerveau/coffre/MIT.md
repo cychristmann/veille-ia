@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-09-3.md"
-type: "concept"
-community: "Nscale"
+source_file: "dossiers/2026-11-21-3.md"
+type: "code"
+community: "Fable 5.2"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Nscale
+  - community/Fable_52
 ---
 
 # MIT
@@ -15,4 +15,4 @@ tags:
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Applications scientifiques et santé]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nscale
+#graphify/code #graphify/EXTRACTED #community/Fable_52

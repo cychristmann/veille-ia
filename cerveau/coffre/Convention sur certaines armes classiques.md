@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-25-1.md"
 type: "concept"
-community: "États-Unis"
+community: "Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/États-Unis
+  - community/Chine
 ---
 
 # Convention sur certaines armes classiques
@@ -14,4 +14,4 @@ tags:
 - [[Russie]] - `references` [EXTRACTED]
 - [[États-Unis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/États-Unis
+#graphify/concept #graphify/EXTRACTED #community/Chine

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-29-t1.md"
 type: "document"
-community: "IA et Cybersécurité"
+community: "Cryptographie post-quantique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IA_et_Cybersécurité
+  - community/Cryptographie_post-quantique
 ---
 
 # Veille Chine 2026-12-29: Sécurité et risques liés à l'IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA et Cybersécurité]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IA_et_Cybersécurité
+#graphify/document #graphify/EXTRACTED #community/Cryptographie_post-quantique

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-30-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-10 : Autres articles"
+community: "Claude Desktop"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Autres_articles
+  - community/Claude_Desktop
 ---
 
 # Veille Sécurité IA 2026-12-30 : Collecte et fuite de données IA
@@ -14,4 +14,4 @@ tags:
 - [[Anthropic]] - `references` [EXTRACTED]
 - [[Claude Desktop]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Claude_Desktop

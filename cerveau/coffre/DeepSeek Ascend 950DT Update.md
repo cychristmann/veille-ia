@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t2.md"
 type: "concept"
-community: "Abstract Agentic Detection and Response"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Abstract_Agentic_Detection_and_Response
+  - community/Veille_France_2026-12-21
 ---
 
 # DeepSeek Ascend 950DT Update
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Abstract_Agentic_Detection_and_Response
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21

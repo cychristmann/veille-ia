@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t1.md"
 type: "document"
-community: "Technical Marking"
+community: "Veille France 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Marking
+  - community/Veille_France_2026-11-16
 ---
 
 # Veille Chine 2026-12-15 : Modèles et plateformes IA
@@ -16,4 +16,4 @@ tags:
 - [[SenseNova 6.9 Flash]] - `references` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Marking
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-16

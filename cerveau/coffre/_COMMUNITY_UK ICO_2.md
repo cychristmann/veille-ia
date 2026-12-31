@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[EVA-Bench]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[La percée de 2026 les mathématiques à l’ère de l’IA]] - document - veilles/veille-ia-fr-2026-12-18-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-24-t2.md"
 type: "concept"
-community: "Noetra"
+community: "Veille France 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Noetra
+  - community/Veille_France_2026-12-24
 ---
 
 # Biwin
@@ -14,4 +14,4 @@ tags:
 - [[Biwin M350A]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-24]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Noetra
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-24

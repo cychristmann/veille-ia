@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t2.md"
 type: "concept"
-community: "JPMorgan"
+community: "Federal AI Agency"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/JPMorgan
+  - community/Federal_AI_Agency
 ---
 
 # Federal AI Agency
@@ -21,4 +21,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[Ted Cruz]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/JPMorgan
+#graphify/concept #graphify/EXTRACTED #community/Federal_AI_Agency

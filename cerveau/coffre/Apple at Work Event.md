@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-20 : Vulnérabilités"
+community: "Xpeng"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
+  - community/Xpeng
 ---
 
 # Apple at Work Event
@@ -17,4 +17,4 @@ tags:
 - [[哈啰 (Hello Bike)]] - `references` [EXTRACTED]
 - [[汪氏皮影 (Wang's Shadow Puppetry)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
+#graphify/concept #graphify/EXTRACTED #community/Xpeng

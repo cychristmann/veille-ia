@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Discovery Loop lève 1,2 milliard]] - document - feuilletons/f-0072.md
-- [[L'Usine Digitale]] - document - feuilletons/f-0072.md
+- [[Feuilleton Faire la guerre avec l’IA  le cas de l’Ukraine]] - document - feuilletons/f-0027.md
+- [[IA dans le conflit ukrainien]] - concept - feuilletons/f-0027.md
 
 ## Live Query (requires Dataview plugin)
 

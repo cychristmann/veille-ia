@@ -9,7 +9,7 @@ members: 9
 
 ## Members
 - [[AI Photonic Chips]] - concept - feuilletons/f-0038.md
-- [[AMD]] - concept - dossiers/2026-12-19-2.md
+- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 - [[Feuilleton 0038]] - document - feuilletons/f-0038.md
 - [[Li Feifei]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
@@ -27,16 +27,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-20  Impact sociétal et culturel]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-28 T5]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Orange]]
 - 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Contenu et divertissement IA]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Broadcom]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
 - 1 edge to [[_COMMUNITY_Goldman Sachs]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08]]
-- 1 edge to [[_COMMUNITY_Intel_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Intel]]
+- 1 edge to [[_COMMUNITY_Huawei_1]]
 
 ## Top bridge nodes
 - [[AMD]] - degree 14, connects to 8 communities

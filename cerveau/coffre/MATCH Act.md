@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-27"
+community: "Donald Trump"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-27
+  - community/Donald_Trump
 ---
 
 # MATCH Act
@@ -17,4 +17,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27
+#graphify/concept #graphify/EXTRACTED #community/Donald_Trump

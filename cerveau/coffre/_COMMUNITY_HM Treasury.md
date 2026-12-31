@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # HM Treasury
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Fiorano AI Shield]] - concept - veilles/veille-ia-sec-2026-12-19-t2.md
+- [[Metasploit]] - concept - veilles/veille-ia-sec-2026-12-27-t1.md
+- [[Rapid7]] - concept - veilles/veille-ia-sec-2026-12-27-t1.md
+- [[Veille Sécurité IA 2026-12-19 (Solutions)]] - document - veilles/veille-ia-sec-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[UNESCO]] - degree 3, connects to 1 community
-- [[Fiji]] - degree 2, connects to 1 community
+- [[Rapid7]] - degree 3, connects to 1 community

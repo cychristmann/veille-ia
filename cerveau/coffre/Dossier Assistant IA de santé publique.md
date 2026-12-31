@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-29-1.md"
 type: "document"
-community: "Assistant IA de santé publique"
+community: "Veille États-Unis 2026-12-19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Assistant_IA_de_santé_publique
+  - community/Veille_États-Unis_2026-12-19
 ---
 
 # Dossier: Assistant IA de santé publique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Assurance Maladie]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Assistant_IA_de_santé_publique
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19

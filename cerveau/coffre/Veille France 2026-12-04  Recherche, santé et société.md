@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t4.md"
 type: "document"
-community: "IA dans la production culturelle"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/IA_dans_la_production_culturelle
+  - community/Sam_Altman
 ---
 
 # Veille France 2026-12-04 : Recherche, santé et société
@@ -24,4 +24,4 @@ tags:
 - [[ina.fr]] - `cites` [EXTRACTED]
 - [[l-express.ca]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/IA_dans_la_production_culturelle
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

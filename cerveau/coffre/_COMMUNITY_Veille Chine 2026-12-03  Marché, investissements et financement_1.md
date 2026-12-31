@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Archon]] - concept - veilles/veille-ia-dev-2026-12-03-t1.md
+- [[Veille Outils & code 2026-12-09  Sécurité et conformité des agents IA]] - document - veilles/veille-ia-dev-2026-12-09-t4.md
 
 ## Live Query (requires Dataview plugin)
 

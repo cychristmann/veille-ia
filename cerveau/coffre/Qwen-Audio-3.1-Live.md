@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "SSHush"
+community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SSHush
+  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
 ---
 
 # Qwen-Audio-3.1-Live
 
-#graphify/concept #graphify/EXTRACTED #community/SSHush
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités

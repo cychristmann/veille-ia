@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Insurers]] - concept - veilles/veille-ia-sec-2026-12-25-t3.md
-- [[Veille Sécurité IA 2026-12-25 T3]] - document - veilles/veille-ia-sec-2026-12-25-t3.md
+- [[Perfect Corp]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
+- [[YouCam Apps]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 

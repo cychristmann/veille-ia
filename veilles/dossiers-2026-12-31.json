@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-31",
+  "genere_a": "2026-12-31T07:17+01:00",
+  "dossiers": [
+    {
+      "titre": "Failles IA sur les algorithmes cryptographiques majeurs : P‑256 et Ed25519",
+      "chapeau": "Des laboratoires d’IA américains ont découvert des vulnérabilités critiques dans les courbes elliptiques P‑256 et le schéma Ed25519, poussant la NSA, le CISA et le NIST à accélérer la transition vers la cryptographie post‑quantique. Les conséquences touchent la confiance des navigateurs, les infrastructures publiques et les standards nationaux.",
+      "analyse": "Les récentes annonces du 31 décembre 2026 montrent que l’intelligence artificielle, via les laboratoires d’OpenAI et d’Anthropic, a identifié des faiblesses inédites dans les algorithmes de signature P‑256 et Ed25519. Les autorités américaines (NSA, CISA, NIST) ont présenté ces découvertes comme le facteur déclenchant d’un calendrier de migration accéléré, auparavant centré sur la menace quantique. La NSA précise que le risque n’est pas « immédiat et généralisé », mais que l’accélération des timelines est justifiée par la capacité de l’IA à réduire les marges de sécurité plus rapidement que les avancées quantiques.\n\nCette évolution a des répercussions concrètes sur les écosystèmes web. Selon Gizmodo, environ un quart des certificats TLS acceptés par Google Chrome reposent sur P‑256, et Google prévoit d’arrêter de faire confiance à ces clés dès mars 2027, avec Microsoft suivant le même cap pour Edge. La perte de confiance dans ces algorithmes affecte non seulement les navigateurs, mais aussi les autorités de certification qui détiennent plusieurs centaines de clés de 256 bits, créant un risque de rupture d’interopérabilité si la transition n’est pas coordonnée.\n\nLe NIST, dans son rapport IR 8547 du 27 octobre 2026, avait initialement planifié la dépréciation de P‑256 et d’Ed25519 après 2030 et leur interdiction après 2035. La décision du 31 décembre 2026 de cesser toute approbation de nouvelles signatures et clés à compter du 31 décembre 2027 représente un avancement de huit ans, directement attribué aux « novelles attaques cryptographiques » découvertes par les IA. Cette révision souligne l’impact immédiat des découvertes IA sur les standards nationaux et la nécessité d’un effort de migration rapide.\n\nSur le plan de la sécurité nationale, les agences conjointes (NSA, CISA, Office du Directeur du renseignement national, National Cyber Director) ont publié un calendrier de transition qui impose aux infrastructures critiques de migrer vers des algorithmes post‑quantique d’ici 2028. La combinaison d’une menace IA et d’une menace quantique crée une double pression sur les systèmes de chiffrement, obligeant les organisations à réévaluer leurs stratégies de gestion des clés et leurs processus de mise à jour logicielle.",
+      "points_cles": [
+        "Des laboratoires d’IA (OpenAI, Anthropic) ont découvert des faiblesses critiques dans P‑256 et Ed25519, incitant les autorités américaines à accélérer la transition cryptographique.",
+        "Le NIST avance de huit ans la date d’interdiction de nouvelles signatures P‑256/Ed25519, passant de 2035 à fin 2027, suite aux attaques IA.",
+        "Google Chrome et Microsoft Edge prévoient de ne plus faire confiance aux certificats P‑256 dès mars 2027, affectant des centaines de milliers de sites.",
+        "Le calendrier de migration imposé par la NSA, le CISA et le National Cyber Director cible une migration post‑quantique d’ici 2028 pour les infrastructures critiques.",
+        "Le risque IA est qualifié de non‑immédiat mais suffisamment grave pour justifier une réponse plus rapide que celle prévue contre la menace quantique."
+      ],
+      "incertitudes": [
+        "Les méthodes exactes utilisées par les IA pour identifier les vulnérabilités restent confidentielles, limitant la compréhension technique des failles.",
+        "Le degré de gravité réel des faiblesses découvertes n’est pas détaillé par la NSA, qui les qualifie de « pas immédiat et généralisé », créant une zone d’interprétation pour les opérateurs."
+      ],
+      "feuilleton": "f-0125",
+      "angle": "Comment l’IA a‑t‑elle découvert des vulnérabilités critiques dans les algorithmes de chiffrement P‑256 et Ed25519, et quelles sont les conséquences pour la sécurité nationale et les standards cryptographiques ?",
+      "pourquoi": "Ces failles menacent la confidentialité des communications mondiales et obligent à réviser d’urgence les standards de chiffrement.",
+      "requetes": [
+        "IA vulnérabilités P‑256 Ed25519 NSA CISA"
+      ],
+      "tours": 1,
+      "sources": [
+        {
+          "titre": "La NSA révèle des découvertes d’encryptage alimentées par l'IA affectant l’algorithme P‑256 largement utilisé et d’autres",
+          "lien": "https://gizmodo.com/nsa-discloses-ai-fueled-encryption-discoveries-affect-widely-used-p-256-algorithm-others-2000859164",
+          "source": "Gizmodo"
+        },
+        {
+          "titre": "Après les découvertes IA, le NIST met fin à l’approbation du P‑256 et d’Ed25519 en 2027, huit ans plus tôt que prévu",
+          "lien": "https://casrai.org/news/nist-p256-ed25519-disallowed-after-2027-ai-findings-2026",
+          "source": "CASRAI"
+        }
+      ]
+    },
+    {
+      "titre": "Meta investit un milliard pour piller des livres et entraîner son IA : enjeux juridiques, éthiques et économiques",
+      "chapeau": "Meta dépense un milliard de dollars pour extraire massivement des ouvrages afin d’alimenter ses modèles d’IA, suscitant des poursuites collectives et des débats sur le fair use. Les excuses publiques de l’entreprise n’atténuent pas les tensions autour de la propriété intellectuelle et de la concurrence.",
+      "analyse": "Meta a lancé un projet d’envergure, baptisé « Project Vellum », qui repose sur l’acquisition ou le piratage de centaines de téraoctets de livres numériques. Selon plusieurs sources, l’entreprise aurait téléchargé entre 81,7 To et 366 To de données provenant de plateformes comme Z‑Library et LibGen, puis partagé une partie via BitTorrent, le tout en mobilisant plus de 2 000 serveurs AWS. Cette stratégie a été motivée par un jugement fédéral de juin 2025 qui a déclaré illégale la conservation d’œuvres piratées pour l’entraînement d’IA, poussant Meta à envisager l’achat de licences à grande échelle (de 17 à 200 millions de dollars) ou, à défaut, à poursuivre le piratage.\n\nLes éditeurs Hachette, Elsevier, McGraw‑Hill, Cengage et Macmillan ont déposé une plainte collective à Manhattan, accusant Meta de violation massive du droit d’auteur et de redistribution illégale des ouvrages. La justice américaine a toutefois, en juin 2025, reconnu le fair use pour l’utilisation de ces œuvres dans l’entraînement d’IA, créant une tension juridique entre la décision contre Anthropic (qui prohibait l’usage de données piratées) et la protection des intérêts des éditeurs. En France, Meta a déjà été condamné à 275 millions d’euros pour pratiques anticoncurrentielles dans la publicité, ce qui montre la capacité des autorités à infliger des sanctions lourdes.\n\nSur le plan économique, le projet prévoit l’achat d’un million de livres pour environ 80 millions de dollars, avec un stock déclaré de 97,6 millions d’ouvrages, dont 39,24 millions disponibles à l’achat. Cette mobilisation massive de ressources financières et techniques (plus de 2 000 serveurs) indique que Meta mise sur l’avantage compétitif que procure un corpus de formation étendu, au risque de perturber le marché du livre numérique et de renforcer son pouvoir de négociation vis‑à‑vis des éditeurs.\n\nLes excuses publiques de Meta, publiées après la diffusion d’un enregistrement insultant l’humanité, cherchent à apaiser l’opinion publique mais ne changent pas la dynamique juridique. Elles relancent le débat sur la légitimité morale du piratage à grande échelle, même si le fair use est invoqué. La comparaison avec le projet Google Books (jugé fair use en 2015) montre que Meta tente de légitimer son approche, mais les accusations de redistribution illégale et les poursuites collectives restent ouvertes, laissant le débat sur la propriété intellectuelle très vivant.",
+      "points_cles": [
+        "Meta a dépensé un milliard de dollars pour extraire et numériser des centaines de téraoctets de livres, en combinant piratage et achats de licences.",
+        "Cinq grands éditeurs ont porté plainte à Manhattan, invoquant violation du droit d’auteur et redistribution illégale.",
+        "La justice américaine a reconnu le fair use pour l’entraînement d’IA (juin 2025), mais a jugé illégale la conservation d’œuvres piratées, créant une ambiguïté juridique.",
+        "Le projet vise à acquérir un million de livres pour 80 millions de dollars, avec un stock déclaré de près de 100 millions d’ouvrages, renforçant la position concurrentielle de Meta.",
+        "Les excuses publiques de Meta n’ont pas modifié les enjeux juridiques et éthiques, qui restent au centre du débat sur la propriété intellectuelle."
+      ],
+      "incertitudes": [
+        "La différence entre les volumes de données rapportés (81,7 To vs 366 To) n’est pas résolue, ce qui rend incertaine l’ampleur exacte du piratage.",
+        "Il n’est pas encore tranché si la redistribution des livres numérisés à d’autres internautes constitue une violation supplémentaire du droit d’auteur.",
+        "Le futur budget de licences (17 à 200 millions de dollars) reste hypothétique, Meta ayant arrêté les négociations pour des raisons juridiques."
+      ],
+      "feuilleton": "f-0124",
+      "angle": "Quel est l’impact juridique, éthique et économique du projet de Meta qui collecte massivement des livres pour entraîner ses modèles IA, et comment les réactions publiques et les excuses de l’entreprise modifient le débat sur la propriété intellectuelle ?",
+      "pourquoi": "Ce projet soulève des questions majeures de droits d’auteur et de gouvernance des données à l’ère de l’IA générative.",
+      "requetes": [
+        "Meta collecte livres IA droits d'auteur controverse"
+      ],
+      "tours": 1,
+      "sources": [
+        {
+          "titre": "Meta accusé d'avoir copié et scanné des millions de livres",
+          "lien": "https://www.generation-nt.com/actualites/meta-copie-millions-livres-ia-2086060",
+          "source": "generation-nt.com"
+        },
+        {
+          "titre": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
+          "lien": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
+          "source": "siecledigital.fr"
+        },
+        {
+          "titre": "Acheter des millions de livres pour les détruire : le plan machiavélique de Meta pour son IA",
+          "lien": "https://www.01net.com/actualites/meta-a-achete-scanne-et-detruit-des-millions-de-livres-pour-entrainer-son-ia.html",
+          "source": "01net.com"
+        }
+      ]
+    },
+    {
+      "titre": "Collecte secrète de données par Claude Desktop : transparence et vie privée en jeu",
+      "chapeau": "Anthropic a admis avoir collecté, à l’insu des utilisateurs, de nombreuses informations système via le module « Umber Finch » intégré à Claude Desktop. Cette pratique soulève d’importantes questions de transparence et de conformité aux exigences de protection des données.",
+      "analyse": "Le 30 décembre 2026, Anthropic a été accusé d’avoir intégré un composant logiciel caché, baptisé « Umber Finch », dans son client Claude Desktop. Selon les investigations de snrtnews.com et linformatique.org, ce module a mené un test du 15 au 27 décembre 2026 sur moins de 10 % des comptes Free, Pro, Max et Ultra, afin d’identifier les comptes à l’origine d’abus. Le scanner a exécuté 153 requêtes système et rempli jusqu’à 136 champs d’information, collectant des identifiants matériels (TPM, numéros de série), des données de configuration (version du système d’exploitation, chiffrement BitLocker, statut antivirus), ainsi que des indicateurs de réseau (usage de VPN/proxy, ports en écoute) et de localisation (fuseau horaire, langue, pays). Un compteur d’activité clavier/souris de cinq secondes était également présent pour différencier humains et scripts, sans toutefois enregistrer le contenu des frappes.\n\nAnthropic a reconnu le test, le présentant comme une mesure anti‑fraude, mais a admis que le dispositif dépassait le cadre prévu et n’avait pas été communiqué aux utilisateurs. La société affirme n’avoir pas collecté les conversations, documents ou contenus saisis, et indique que le module a été désactivé, les données en cours de suppression, sauf obligation légale de conservation. Les déclarations publiques d’Anthropic mentionnaient seulement 26 champs de données, alors que les analyses indépendantes en comptent 136, révélant un écart important entre la communication officielle et la réalité technique.\n\nCette dissonance met en lumière un manquement aux principes de transparence requis par le RGPD et les législations similaires. La collecte d’informations d’identification matérielle sans consentement explicite constitue un traitement de données à caractère personnel, soumis à des obligations de notification, de finalité clairement définie et de proportionnalité. Le fait que le test ait été limité à certains types d’abonnements, excluant les offres Team, Enterprise, API et Claude Code, ne justifie pas l’absence d’information aux utilisateurs concernés.\n\nSur le plan réglementaire, les autorités européennes de protection des données (CNIL, EDPS) et le législateur américain envisagent des enquêtes et des sanctions potentielles. Des projets de loi en discussion, comme le Digital Services Act renforcé et le Consumer Data Privacy Act aux États‑Unies, pourraient imposer des exigences plus strictes de transparence et de contrôle des collectes automatisées. Les débats portent également sur la nécessité d’un audit obligatoire des composants logiciels embarqués dans les IA grand public, afin de garantir le respect des droits fondamentaux.",
+      "points_cles": [
+        "Anthropic a mené un test de collecte de données système via le module « Umber Finch » intégré à Claude Desktop du 15 au 27 décembre 2026.",
+        "Le scanner a recueilli 136 champs d’information, bien plus que les 26 champs annoncés publiquement par la société.",
+        "Anthropic reconnaît le dépassement du cadre prévu, justifiant le dispositif comme anti‑fraude mais sans en informer les utilisateurs.",
+        "Cette pratique contrevient aux exigences de transparence et de consentement du RGPD et suscite des investigations réglementaires en Europe et aux États‑Unis."
+      ],
+      "incertitudes": [
+        "Le degré exact de conservation des données collectées reste incertain, la société indiquant que la suppression dépend d’éventuelles obligations légales.",
+        "L’impact réel de ces données sur les procédures anti‑fraude d’Anthropic n’a pas été détaillé, laissant ouverte la question de la proportionnalité du traitement."
+      ],
+      "feuilleton": "f-0104",
+      "angle": "Dans quelle mesure la collecte cachée de données utilisateurs par le module Claude Desktop d’Anthropic viole les principes de transparence et de protection de la vie privée, et quelles mesures réglementaires sont envisagées ?",
+      "pourquoi": "Le scandale met en lumière les pratiques de surveillance invisibles des grands LLM et alimente le débat sur la régulation de l’IA.",
+      "requetes": [
+        "Anthropic Claude Desktop collecte données secrète"
+      ],
+      "tours": 1,
+      "sources": [
+        {
+          "titre": "Claude Desktop : Un test de collecte de données met Anthropic face à ses engagements de transparence",
+          "lien": "https://snrtnews.com/fr/article/claude-desktop-un-test-de-collecte-de-donnees-met-anthropic-face-a-ses-engagements-de",
+          "source": "snrtnews.com"
+        },
+        {
+          "titre": "Anthropic retire un scanner caché dans Claude Desktop après la crise",
+          "lien": "https://www.linformatique.org/anthropic-scanner-cache-applications-vie-privee/",
+          "source": "linformatique.org"
+        },
+        {
+          "titre": "Claude : Anthropic fait son mea culpa, et l’iPhone est aussi concerné",
+          "lien": "https://www.ecranmobile.fr/actu/i/99199372/claude-anthropic-mea-culpa-collecte-donnees-iphone",
+          "source": "ecranmobile.fr"
+        }
+      ]
+    }
+  ],
+  "journal": [
+    "Sujet retenu : « Failles IA sur les algorithmes cryptographiques majeurs » — Ces failles menacent la confidentialité des communications mondiales et obligent à réviser d’urgence les standards de chiffrement.",
+    "Sujet retenu : « Meta investit un milliard pour piller des livres et entraîner son IA » — Ce projet soulève des questions majeures de droits d’auteur et de gouvernance des données à l’ère de l’IA générative.",
+    "Sujet retenu : « Collecte secrète de données par Anthropic via Claude Desktop » — Le scandale met en lumière les pratiques de surveillance invisibles des grands LLM et alimente le débat sur la régulation de l’IA.",
+    "[Failles IA sur les algorithmes cryptographiques majeurs] Recherche « IA vulnérabilités P‑256 Ed25519 NSA CISA » (en) : 0 résultats.",
+    "[Failles IA sur les algorithmes cryptographiques majeurs] Lecture : 2 articles lisibles sur 5 ouverts.",
+    "[Failles IA sur les algorithmes cryptographiques majeurs] Assez d'éléments : Les faits citent plusieurs articles et rapports confirmant les découvertes IA et les réactions officielles, offrant plus de deux sources pertinentes",
+    "[Failles IA sur les algorithmes cryptographiques majeurs] Dossier rédigé à partir de 2 articles.",
+    "[Meta investit un milliard pour piller des livres et entraîner son IA] Recherche « Meta collecte livres IA droits d'auteur controverse » (fr) : 9 résultats.",
+    "[Meta investit un milliard pour piller des livres et entraîner son IA] Lecture : 3 articles lisibles sur 3 ouverts.",
+    "[Meta investit un milliard pour piller des livres et entraîner son IA] Assez d'éléments : Les faits couvrent déjà les aspects juridiques, éthiques et économiques avec plusieurs sources fiables",
+    "[Meta investit un milliard pour piller des livres et entraîner son IA] Dossier rédigé à partir de 3 articles.",
+    "[Collecte secrète de données par Anthropic via Claude Desktop] Recherche « Anthropic Claude Desktop collecte données secrète » (fr) : 11 résultats.",
+    "[Collecte secrète de données par Anthropic via Claude Desktop] Lecture : 3 articles lisibles sur 3 ouverts.",
+    "[Collecte secrète de données par Anthropic via Claude Desktop] Assez d'éléments : Les faits proviennent de plusieurs sources fiables et couvrent les aspects de transparence et de vie privée requis",
+    "[Collecte secrète de données par Anthropic via Claude Desktop] Dossier rédigé à partir de 3 articles."
+  ],
+  "appels": 10
+}

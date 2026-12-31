@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA"
+community: "Veille États-Unis 2026-11-17 : Autres articles"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+  - community/Veille_États-Unis_2026-11-17__Autres_articles
 ---
 
 # Australie
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Reuters]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles

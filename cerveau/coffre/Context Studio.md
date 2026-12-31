@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "Context Studio"
+community: "EnBW Energie Baden-Württemberg AG"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Context_Studio
+  - community/EnBW_Energie_Baden-Württemberg_AG
 ---
 
 # Context Studio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Starburst]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Context_Studio
+#graphify/concept #graphify/INFERRED #community/EnBW_Energie_Baden-Württemberg_AG

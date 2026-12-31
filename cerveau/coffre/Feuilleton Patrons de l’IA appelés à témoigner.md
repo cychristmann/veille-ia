@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0087.md"
 type: "document"
-community: "Gemini Spark"
+community: "Edelbyte"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini_Spark
+  - community/Edelbyte
 ---
 
 # Feuilleton: Patrons de l’IA appelés à témoigner
 
-#graphify/document #graphify/EXTRACTED #community/Gemini_Spark
+#graphify/document #graphify/EXTRACTED #community/Edelbyte

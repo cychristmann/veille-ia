@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t2.md"
 type: "concept"
-community: "I-TRACING"
+community: "Sun Junhan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/I-TRACING
+  - community/Sun_Junhan
 ---
 
 # I-TRACING
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agentic VOC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/I-TRACING
+#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan

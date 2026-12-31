@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t1.md"
 type: "concept"
-community: "ChatGPT"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/SpaceX
 ---
 
 # Shangguan News
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-20]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ChatGPT
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

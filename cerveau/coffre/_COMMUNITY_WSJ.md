@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-28 (T3)]] - document - veilles/veille-ia-dev-2026-12-28-t3.md
+- [[Veille Sécurité IA 2026-12-13 (Scans)]] - document - veilles/veille-ia-sec-2026-12-13-t1.md
 
 ## Live Query (requires Dataview plugin)
 

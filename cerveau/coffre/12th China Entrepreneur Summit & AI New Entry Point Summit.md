@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t6.md"
 type: "concept"
-community: "Context Studio"
+community: "Saft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Context_Studio
+  - community/Saft
 ---
 
 # 12th China Entrepreneur Summit & AI New Entry Point Summit
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Context_Studio
+#graphify/concept #graphify/EXTRACTED #community/Saft

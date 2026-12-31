@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Tuhao Yingyuan
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI in Urban Governance]] - concept - veilles/veille-ia-cn-2026-12-02-t1.md
-- [[Veille Chine 2026-12-02 Gouvernance et services publics]] - document - veilles/veille-ia-cn-2026-12-02-t1.md
+- [[Alilo Smart AI Bunny]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Contixo Pixie Paw Plush Cat]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Macy's]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

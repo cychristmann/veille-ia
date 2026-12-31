@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Oku Dating Platform]] - concept - veilles/veille-ia-dev-2026-11-16-t6.md
-- [[Veille Outils & code 2026-11-16  Autres articles]] - document - veilles/veille-ia-dev-2026-11-16-t6.md
+- [[OpenFrogNano-4B]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
+- [[Qwen3.5-4]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

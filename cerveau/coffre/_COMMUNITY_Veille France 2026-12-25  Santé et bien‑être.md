@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI Automation]] - concept - dossiers/2026-11-17-3.md
-- [[Job Market]] - concept - dossiers/2026-11-17-3.md
-- [[Policy Responses]] - concept - dossiers/2026-11-17-3.md
+- [[Régulation de l'IA en Chine]] - concept - veilles/veille-ia-cn-2026-12-24-t2.md
+- [[Veille Chine 2026-12-24  Régulation et éthique]] - document - veilles/veille-ia-cn-2026-12-24-t2.md
+- [[广州市人工智能发展促进条例]] - concept - veilles/veille-ia-cn-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 

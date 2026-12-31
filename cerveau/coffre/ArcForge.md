@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Black Falcon"
+community: "Risques et dysfonctionnements liés à l'IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Black_Falcon
+  - community/Risques_et_dysfonctionnements_liés_à_lIA
 ---
 
 # ArcForge
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARC Mesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Black_Falcon
+#graphify/code #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA

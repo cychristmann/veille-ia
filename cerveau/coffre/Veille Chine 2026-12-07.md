@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t7.md"
 type: "document"
-community: "ASML"
+community: "Veille États-Unis 2026-11-19 : Régulation et politique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Veille_États-Unis_2026-11-19__Régulation_et_politique
 ---
 
 # Veille Chine 2026-12-07
@@ -23,4 +23,4 @@ tags:
 - [[VLAI Robotics]] - `references` [EXTRACTED]
 - [[Xiaomi AI Glasses Pro]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ASML
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Régulation_et_politique

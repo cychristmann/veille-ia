@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Dossier: L’essor de l’IA agentique dans les cyber‑attaques
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[ChannelNews]] - document - dossiers/2026-12-20-2.md
-- [[Dossier  Fracture IA entre l’Occident et la Chine]] - document - dossiers/2026-11-28-3.md
 - [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - document - dossiers/2026-12-18-3.md
-- [[Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]] - document - dossiers/2026-12-20-2.md
 - [[Jérémy Voisin]] - concept - dossiers/2026-12-18-3.md
+- [[NemesIIS]] - concept - dossiers/2026-12-18-3.md
 - [[PHP2shell]] - concept - dossiers/2026-12-18-3.md
-- [[Rapport IBM & Ponemon 2026]] - document - dossiers/2026-12-20-2.md
+- [[Teleport]] - concept - veilles/veille-ia-sec-2026-12-13-t2.md
 - [[Unit 42]] - concept - dossiers/2026-12-18-3.md
+- [[Veille Sécurité IA 2026-12-13 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-13-t3.md
+- [[Veille Sécurité IA 2026-12-13 (Risques)]] - document - veilles/veille-ia-sec-2026-12-13-t2.md
+- [[Veille Sécurité IA 2026-12-14  Attaques AI‑driven sur infrastructures gouvernementales]] - document - veilles/veille-ia-sec-2026-12-14-t2.md
 - [[channelnews.fr]] - concept - dossiers/2026-12-18-3.md
 - [[hackernoon.com]] - concept - dossiers/2026-12-18-3.md
-- [[journaldunet.com]] - document - dossiers/2026-11-28-3.md
-- [[rts.ch]] - document - dossiers/2026-11-28-3.md
-- [[zdnet.fr]] - document - dossiers/2026-11-28-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_ARTEX]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-31  Cyber‑sécurité et attaques IA]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 - 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Zscaler]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
 - 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
-- 1 edge to [[_COMMUNITY_NemesIIS]]
-- 1 edge to [[_COMMUNITY_AI Hulud]]
 
 ## Top bridge nodes
 - [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - degree 9, connects to 3 communities
-- [[Explosion des cyber‑attaques assistées par l’IA aux États‑Unis]] - degree 5, connects to 1 community
-- [[journaldunet.com]] - degree 4, connects to 1 community
+- [[NemesIIS]] - degree 8, connects to 3 communities
+- [[Veille Sécurité IA 2026-12-13 (Risques)]] - degree 4, connects to 2 communities
+- [[Veille Sécurité IA 2026-12-13 (Attaques)]] - degree 2, connects to 1 community

@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Cursor
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Claude Opus 4.7]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
-- [[Clubic]] - document - feuilletons/f-0058.md
-- [[Cornell Weill Medical College]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - document - feuilletons/f-0035.md
-- [[GPT-5.5]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
-- [[Gemini 3.1]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
-- [[Gizmodo]] - document - feuilletons/f-0035.md
-- [[Haier Consumer Finance]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
-- [[Harvard Medical School]] - concept - veilles/veille-ia-cn-2026-12-28-t4.md
-- [[Mac4Ever]] - document - feuilletons/f-0035.md
-- [[MacGeneration]] - document - feuilletons/f-0035.md
-- [[Nacionale]] - document - feuilletons/f-0035.md
-- [[Science (Journal)]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
-- [[Veille Chine 2026-12-28]] - document - veilles/veille-ia-cn-2026-12-28-t4.md
-- [[新浪财经_金融信息服务商]] - document - feuilletons/f-0035.md
+- [[Cline]] - concept - veilles/veille-ia-dev-2026-11-19-t5.md
+- [[Cursor]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[Fireworks]] - concept - veilles/veille-ia-dev-2026-11-18-t3.md
+- [[Fireworks AI]] - concept - veilles/veille-ia-fr-2026-11-12-t4.md
+- [[IDrive AI Agents Backup]] - concept - veilles/veille-ia-dev-2026-11-19-t4.md
+- [[Jira]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Linear]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Malicious Claude Code Extension]] - concept - veilles/veille-ia-dev-2026-11-15-t1.md
+- [[Microsoft Teams]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Obsidian]] - concept - veilles/veille-ia-fr-2026-11-11-t2.md
+- [[Slack]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[SpaceX AI Unit]] - concept - feuilletons/f-0068.md
+- [[Veille Outils & code 2026-11-15  Sécurité des outils IA]] - document - veilles/veille-ia-dev-2026-11-15-t1.md
+- [[Veille Outils & code 2026-11-19  Autres articles]] - document - veilles/veille-ia-dev-2026-11-19-t5.md
+- [[Veille Outils & code 2026-11-19  Sécurité et défense des agents IA]] - document - veilles/veille-ia-dev-2026-11-19-t4.md
+- [[Veille États-Unis 2026-11-21  Régulation & Géopolitique]] - document - veilles/veille-ia-us-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +33,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 7 edges to [[_COMMUNITY_Claude Code]]
+- 4 edges to [[_COMMUNITY_SpaceX_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 3 edges to [[_COMMUNITY_Codex]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Nscale]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Moonshot AI]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17]]
 
 ## Top bridge nodes
-- [[Science (Journal)]] - degree 7, connects to 3 communities
-- [[Clubic]] - degree 4, connects to 2 communities
-- [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - degree 7, connects to 1 community
-- [[Gizmodo]] - degree 2, connects to 1 community
+- [[Cursor]] - degree 33, connects to 14 communities
+- [[Obsidian]] - degree 5, connects to 4 communities
+- [[IDrive AI Agents Backup]] - degree 6, connects to 2 communities
+- [[Veille Outils & code 2026-11-19  Autres articles]] - degree 5, connects to 2 communities
+- [[Fireworks AI]] - degree 3, connects to 1 community

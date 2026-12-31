@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t1.md"
 type: "document"
-community: "Donald Trump"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/Sam_Altman
 ---
 
 # Veille États-Unis 2026-12-25 T1
@@ -16,4 +16,4 @@ tags:
 - [[National Policing Institute]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Donald_Trump
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

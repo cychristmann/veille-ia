@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-22 : Régulation, politique et éthique"
+community: "Veille Sécurité IA 2026-12-28 : Menaces et attaques contre l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
+  - community/Veille_Sécurité_IA_2026-12-28__Menaces_et_attaques_contre_lIA
 ---
 
 # Can Google win the AI race without killing its cash cow?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-22  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Régulation_politique_et_éthique
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-28__Menaces_et_attaques_contre_lIA

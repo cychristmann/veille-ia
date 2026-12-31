@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
-type: "concept"
+source_file: "veilles/veille-ia-dev-2026-12-28-t3.md"
+type: "code"
 community: "Copilot"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Copilot
 ---
@@ -65,9 +65,10 @@ tags:
 - [[Veille Outils & code 2026-12-15  Intégrations et SDK]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-26 (T2)]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-31]] - `references` [EXTRACTED]
 - [[Windows Photos Gallery]] - `calls` [EXTRACTED]
 - [[Xcode]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 - [[Xcode 27.3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/code #graphify/EXTRACTED #community/Copilot

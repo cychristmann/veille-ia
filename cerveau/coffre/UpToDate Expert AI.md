@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t5.md"
 type: "concept"
-community: "DATAW.AI"
+community: "Solana"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/DATAWAI
+  - community/Solana
 ---
 
 # UpToDate Expert AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-25  Santé et médecine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/DATAWAI
+#graphify/concept #graphify/EXTRACTED #community/Solana

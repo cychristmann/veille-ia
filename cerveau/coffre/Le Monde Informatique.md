@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0030.md"
+source_file: "dossiers/2026-11-20-2.md"
 type: "document"
-community: "Lenovo"
+community: "IBM"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lenovo
+  - community/IBM
 ---
 
 # Le Monde Informatique
@@ -14,4 +14,4 @@ tags:
 - [[ARTEX]] - `cites` [EXTRACTED]
 - [[IBM]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lenovo
+#graphify/document #graphify/EXTRACTED #community/IBM

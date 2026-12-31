@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-30 : Sécurité et cyberattaques liées à l’IA"
+community: "Veille États-Unis 2026-11-16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-30__Sécurité_et_cyberattaques_liées_à_lIA
+  - community/Veille_États-Unis_2026-11-16
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
@@ -18,4 +18,4 @@ tags:
 - [[USA Today]] - `cites` [EXTRACTED]
 - [[Westborough Public Schools]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-30__Sécurité_et_cyberattaques_liées_à_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-16

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-03-t1.md"
-type: "concept"
-community: "Martel"
+source_file: "veilles/veille-ia-us-2026-12-24-t4.md"
+type: "code"
+community: "Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Martel
+  - community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
 ---
 
 # Amazon Web Services
@@ -21,6 +21,7 @@ tags:
 - [[Hewlett-Packard Enterprise]] - `references` [EXTRACTED]
 - [[Microsoft]] - `conceptually_related_to` [INFERRED]
 - [[OUTSCALE]] - `shares_data_with` [EXTRACTED]
+- [[Project Vellum]] - `references` [EXTRACTED]
 - [[Tracebit]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-03]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-28 T6]] - `references` [EXTRACTED]
@@ -31,4 +32,4 @@ tags:
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Martel
+#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
