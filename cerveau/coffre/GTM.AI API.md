@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-21-t3.md"
 type: "concept"
-community: "Qualified"
+community: "Veille France 2026-11-18 (T5)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qualified
+  - community/Veille_France_2026-11-18_T5
 ---
 
 # GTM.AI API
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ZoomInfo]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qualified
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18_T5

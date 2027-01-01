@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-10 : Autres articles"
+community: "IA et Cybersécurité"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Autres_articles
+  - community/IA_et_Cybersécurité
 ---
 
 # Veille France 2026-11-16
@@ -20,4 +20,4 @@ tags:
 - [[SambaNova associe les GPU Intel au SN50]] - `references` [EXTRACTED]
 - [[Wotton Kearney déploie l’IA juridique Harvey]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/IA_et_Cybersécurité

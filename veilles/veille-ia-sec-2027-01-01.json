@@ -1,0 +1,319 @@
+{
+  "region": "sec",
+  "genere_a": "2027-01-01T07:47:52.177456+01:00",
+  "heures": 48,
+  "nombre_demande": 10,
+  "nombre_articles": 10,
+  "synthese": "Les récentes publications montrent une intensification des menaces liées à l'intelligence artificielle, avec plusieurs attaques ciblant les modèles d'Anthropic et des tentatives de vol de code. Les cybercriminels exploitent l'IA pour lancer des ransomware et d'autres attaques, comme en témoigne la déclaration d'état d'urgence en Virginie. Parallèlement, les autorités américaines alertent sur la vulnérabilité des algorithmes cryptographiques face aux capacités de l'IA. Enfin, les experts insistent sur la mise en place de garde‑fous pour les agents IA afin de prévenir les abus dans les systèmes d'entreprise.",
+  "verification": {
+    "problemes": [],
+    "synthese_originale": "Les récentes publications montrent une intensification des menaces liées à l'intelligence artificielle, avec plusieurs attaques ciblant les modèles d'Anthropic et des tentatives de vol de code. Les cybercriminels exploitent l'IA pour lancer des ransomware et d'autres attaques, comme en témoigne la déclaration d'état d'urgence en Virginie. Parallèlement, les autorités américaines alertent sur la vulnérabilité des algorithmes cryptographiques face aux capacités de l'IA. Enfin, les experts insistent sur la mise en place de garde‑fous pour les agents IA afin de prévenir les abus dans les systèmes d'entreprise."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "The Hacker News": [
+      50,
+      4,
+      14,
+      "2027-01-01"
+    ],
+    "BleepingComputer": [
+      15,
+      3,
+      13,
+      "2026-12-31"
+    ],
+    "SecurityWeek": [
+      10,
+      4,
+      9,
+      "2026-12-31"
+    ],
+    "Dark Reading": [
+      50,
+      2,
+      4,
+      "2027-02-09"
+    ],
+    "The Register (sécurité)": [
+      50,
+      1,
+      2,
+      "2026-12-31"
+    ],
+    "Help Net Security": [
+      10,
+      3,
+      3,
+      "2026-12-31"
+    ],
+    "CSO Online": [
+      20,
+      1,
+      3,
+      "2026-12-31"
+    ],
+    "Schneier on Security": [
+      10,
+      0,
+      1,
+      "2026-12-31"
+    ],
+    "UnderNews": [
+      20,
+      0,
+      0,
+      "2026-12-28"
+    ],
+    "Google Actualités": [
+      100,
+      43,
+      43,
+      "2027-01-01"
+    ]
+  },
+  "titre_section": "sécurité IA",
+  "themes": [
+    {
+      "nom": "Attaques contre modèles IA",
+      "resume": "Plusieurs titres rapportent des tentatives d'attaques contre les modèles d'Anthropic, y compris des cyberattaques avortées et des tentatives de vol de code, ainsi que des mesures de protection renforcées.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Anthropic confirme des cyberattaques échouées en lien avec la brèche Google.",
+          "couverture": 1,
+          "titre": "Anthropic confirms failed cyberattacks amid Google AI breach",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+          "date": "2026-12-31T11:14:11-05:00",
+          "resume": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+          "titre_fr": "Anthropic confirme des cyberattaques échouées lors de la brèche de Google AI"
+        },
+        {
+          "note": 7,
+          "motif": "Anthropic refond ses mesures de sécurité face aux préoccupations croissantes.",
+          "couverture": 1,
+          "titre": "Anthropic To Overhaul Privacy Safeguards Amid Growing AI Security Concerns",
+          "source": "BusinessToday Malaysia",
+          "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGdjNGs1N09MbHhuTk1HS0MwenliR19SVGVFZkZoOHQ1QlktSFk1RmFwWW9vVGNWSEFXYmZGZFdMRml5MUNqdVRUbEJCZnVoX0RMM0hocHRURlREQzdLYkhkNVhnOW9xcklVcVAtOVptV3U0aVpVUHNZN2VsbE9haUc5TTc0dHhTMGY1ay1IbjhwRlFVVThPdkFxblBkNFU1NnVzcXM5Ukt1a2dZUkgwemF4ejd1RzNZd0pN?oc=5",
+          "date": "2027-01-01T05:15:34+00:00",
+          "resume": "",
+          "titre_fr": "Anthropic va revoir ses mesures de protection de la vie privée face aux préoccupations croissantes en matière de sécurité de l'IA"
+        },
+        {
+          "note": 7,
+          "motif": "Détails sur la cyberattaque subie par Anthropic similaire à celle de Google.",
+          "couverture": 1,
+          "titre": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "date": "2026-12-31T14:21:31+05:30",
+          "resume": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There",
+          "titre_fr": "Anthropic a également subi une cyberattaque similaire à celle qui a conduit au vol de code de Gemini 4 de Google"
+        },
+        {
+          "note": 6,
+          "motif": "Résumé hebdomadaire incluant les cyberattaques déjouées contre Anthropic.",
+          "couverture": 1,
+          "titre": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+          "date": "2026-12-31T10:47:21+00:00",
+          "resume": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWee",
+          "titre_fr": "À la une : Anthropic déjoue des cyberattaques, piratage de Starlink à 100 000 $, porte dérobée Linux"
+        }
+      ]
+    },
+    {
+      "nom": "IA utilisée par les attaquants",
+      "resume": "Des incidents montrent l'usage croissant de l'IA par les cybercriminels, comme les ransomwares pilotés par IA et l'escalade d'attaques en Virginie, ainsi qu'un outil open‑source de leurres pour les assaillants IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "La Virginie déclare l'état d'urgence suite à des cyberattaques par IA.",
+          "couverture": 1,
+          "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
+          "source": "BleepingComputer",
+          "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+          "date": "2026-12-31T15:56:54-05:00",
+          "resume": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+          "titre_fr": "La Virginie décrète l’état d’urgence en raison de l’escalade des cyberattaques basées sur l'IA"
+        },
+        {
+          "note": 5,
+          "motif": "Tour d'horizon sécuritaire incluant le ransomware piloté par l'IA.",
+          "couverture": 1,
+          "titre": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+          "source": "The Hacker News",
+          "lien": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+          "date": "2027-01-01T07:33:26+05:30",
+          "resume": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI ",
+          "titre_fr": "ThreatsDay : fuite de données du FBI, record de correctifs OpenSSH, ransomware piloté par l'IA et 17 autres actualités"
+        }
+      ]
+    },
+    {
+      "nom": "Failles cryptographiques liées à l'IA",
+      "resume": "Le NSA et le gouvernement américain signalent que l'IA affaiblit certains algorithmes cryptographiques, menaçant la sécurité des systèmes qui s'appuient sur ces primitives.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "La NSA liste les algorithmes cryptographiques fragilisés par l'IA.",
+          "couverture": 1,
+          "titre": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+          "source": "The Register (sécurité)",
+          "lien": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+          "date": "2026-12-31T18:17:01+01:00",
+          "resume": "Sorry, security teams: You've got a lot of work to do",
+          "titre_fr": "La NSA identifie les algorithmes cryptographiques affaiblis par l'IA, bouleversant les plans du Nouvel An partout"
+        },
+        {
+          "note": 8,
+          "motif": "Le gouvernement américain identifie les cryptos menacées par les découvertes de l'IA.",
+          "couverture": 1,
+          "titre": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+          "source": "SecurityWeek",
+          "lien": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+          "date": "2026-12-31T08:33:19+00:00",
+          "resume": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+          "titre_fr": "Le gouvernement américain désigne les algorithmes cryptographiques menacés par les découvertes de l'IA"
+        }
+      ]
+    },
+    {
+      "nom": "Sécurité des agents IA et garde‑fous",
+      "resume": "Des analyses mettent en garde contre les risques des agents IA dans les systèmes de vente et de gestion, soulignant la nécessité de garde‑fous et de contrôles avant d'accorder l'accès.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Analyse sur la sécurité des systèmes d'agents IA autonomes.",
+          "couverture": 1,
+          "titre": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+          "source": "Dark Reading",
+          "lien": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+          "date": "2026-12-31T14:30:54+00:00",
+          "resume": "",
+          "titre_fr": "Votre système Quote‑to‑Cash est le pire endroit pour apprendre la sécurité de l'IA agentive"
+        },
+        {
+          "note": 5,
+          "motif": "Tribune sur la nécessité de sécuriser l'accès des agents IA financiers.",
+          "couverture": 1,
+          "titre": "Why Revenue Agents Need Guardrails Before Access",
+          "source": "Dark Reading",
+          "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmxRQzJhdHdzSDlraXRoTEstWjh4WFFMc2tHTFAzbDV6NHNUOXhnVUh4Sm1IZVBYc2RXenU2UzdHQVR2UURiVy0yWWRZdFdZYlhZVzIteUZ4blZTRFgtN1VYeng3S1l3Y2t3REdsR2lwcll0Qmg3bmFBbDFOMUh6MEpNRU5KWXBIN2hHQ0tEWjVzRWpwSUVNaFAzYVh5MWVSUnF2eFkwV2ZGLWVMRDE0MA?oc=5",
+          "date": "2026-12-31T14:30:24+00:00",
+          "resume": "",
+          "titre_fr": "Pourquoi les agents de revenus ont besoin de garde‑fous avant d’accéder aux données"
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "F5 (FFIV) Could Be 6% Overvalued Following Its AI Security Narrative",
+      "source": "Simply Wall St",
+      "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTHVXSFZJY1pudF9Ja09VSENndHY5RGNTdWpiY2lYcjFWeWs2NU12YXctSDVXQUhPY0R6QnB2M0dmaWd6Q29wZEtpcnhnYWZ2cGU1OG45X0hPZlBlVnNtdzExcnNTekVhRFFxUzVsT3htN2xIc3R1ajNBSmpWZ0NFZmpWeUFUcnlsOXNlQUtoS244OU9wb2tLQ1ZLVlNCaG9NVlNHNjVYZmFINmxMMXRqMmF5WUxramlVc1J2T3JR0gHDAUFVX3lxTE83X1BDUHNCOGozbzEwMjZKWnhiNnpoQTZtcHUwNUdOVVVGaVQyM0xVVjBGZjdlR09hY2pydFpvVG5NeDJKSnc2Q1MwSkNERFFveWgxSWNUNnM5UkNmTkVIaWhjaFpaTHM2V0ZpV3JYd3ZvY0RCbGQ3RU1MaFlJUkt4ZVNTZ21PNTF0Z1h1YmZWbmo5WUNoTnpWYzNXUGNJV0dpU1ZNLTR5dGhPajBjTzJIUVRRUnl5VmFLMGs3RFRseFE5MA?oc=5",
+      "date": "2027-01-01T05:10:57+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Palantir could have massive benefit from AI security boom, analyst says",
+      "source": "Fox Business",
+      "lien": "https://www.msn.com/en-us/news/other/palantir-could-have-massive-benefit-from-ai-security-boom-analyst-says/vi-AA2kHIQK",
+      "date": "2026-12-31T21:47:32+00:00",
+      "resume": "As investors debate whether to diversify past Wall Street’s dominant tech giants, Greentech Research investment analyst Hilary Kramer joins 'Making Money' to map out the next wave of AI ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "source": "Dark Reading",
+      "lien": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "date": "2026-12-31T14:00:00+00:00",
+      "resume": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "The identity security blind spots attackers are counting on",
+      "source": "Help Net Security",
+      "lien": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "date": "2026-12-31T05:30:46+00:00",
+      "resume": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams ar",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 8,
+      "motif": "La Virginie déclare l'état d'urgence suite à des cyberattaques par IA.",
+      "couverture": 1,
+      "titre": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "date": "2026-12-31T15:56:54-05:00",
+      "resume": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "titre_fr": "La Virginie décrète l’état d’urgence en raison de l’escalade des cyberattaques basées sur l'IA"
+    },
+    {
+      "note": 8,
+      "motif": "La NSA liste les algorithmes cryptographiques fragilisés par l'IA.",
+      "couverture": 1,
+      "titre": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "source": "The Register (sécurité)",
+      "lien": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "date": "2026-12-31T18:17:01+01:00",
+      "resume": "Sorry, security teams: You've got a lot of work to do",
+      "titre_fr": "La NSA identifie les algorithmes cryptographiques affaiblis par l'IA, bouleversant les plans du Nouvel An partout"
+    },
+    {
+      "note": 8,
+      "motif": "Anthropic confirme des cyberattaques échouées en lien avec la brèche Google.",
+      "couverture": 1,
+      "titre": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "source": "BleepingComputer",
+      "lien": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "date": "2026-12-31T11:14:11-05:00",
+      "resume": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "titre_fr": "Anthropic confirme des cyberattaques échouées lors de la brèche de Google AI"
+    },
+    {
+      "note": 8,
+      "motif": "Le gouvernement américain identifie les cryptos menacées par les découvertes de l'IA.",
+      "couverture": 1,
+      "titre": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "source": "SecurityWeek",
+      "lien": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "date": "2026-12-31T08:33:19+00:00",
+      "resume": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "titre_fr": "Le gouvernement américain désigne les algorithmes cryptographiques menacés par les découvertes de l'IA"
+    },
+    {
+      "note": 7,
+      "motif": "Anthropic refond ses mesures de sécurité face aux préoccupations croissantes.",
+      "couverture": 1,
+      "titre": "Anthropic To Overhaul Privacy Safeguards Amid Growing AI Security Concerns",
+      "source": "BusinessToday Malaysia",
+      "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGdjNGs1N09MbHhuTk1HS0MwenliR19SVGVFZkZoOHQ1QlktSFk1RmFwWW9vVGNWSEFXYmZGZFdMRml5MUNqdVRUbEJCZnVoX0RMM0hocHRURlREQzdLYkhkNVhnOW9xcklVcVAtOVptV3U0aVpVUHNZN2VsbE9haUc5TTc0dHhTMGY1ay1IbjhwRlFVVThPdkFxblBkNFU1NnVzcXM5Ukt1a2dZUkgwemF4ejd1RzNZd0pN?oc=5",
+      "date": "2027-01-01T05:15:34+00:00",
+      "resume": "",
+      "titre_fr": "Anthropic va revoir ses mesures de protection de la vie privée face aux préoccupations croissantes en matière de sécurité de l'IA"
+    }
+  ],
+  "articles_notes": 10,
+  "liens_google": 2,
+  "videos": null,
+  "podcasts": null
+}

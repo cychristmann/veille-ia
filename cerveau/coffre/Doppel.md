@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t3.md"
 type: "concept"
-community: "Doppel"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Doppel
+  - community/Veille_France_2026-11-18
 ---
 
 # Doppel
 
-#graphify/concept #graphify/EXTRACTED #community/Doppel
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18

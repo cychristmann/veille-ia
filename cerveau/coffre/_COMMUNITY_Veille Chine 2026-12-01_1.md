@@ -31,12 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Azure HorizonDB]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_Andrej Karpathy_1]]
-- 1 edge to [[_COMMUNITY_ByteDance_1]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]]
+- 1 edge to [[_COMMUNITY_Baidu_1]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-01]] - degree 19, connects to 6 communities

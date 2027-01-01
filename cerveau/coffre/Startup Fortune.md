@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0101.md"
 type: "concept"
-community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
+community: "Veille Outils & code 2026-12-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+  - community/Veille_Outils__code_2026-12-16
 ---
 
 # Startup Fortune
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton OpenAI BSD Conjecture]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16

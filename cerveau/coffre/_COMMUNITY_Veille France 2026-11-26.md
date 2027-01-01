@@ -1,43 +1,28 @@
 ---
 type: community
-members: 30
+members: 15
 ---
 
 # Veille France 2026-11-26
 
-**Members:** 30 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
-- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
-- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Elior]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
-- [[Freedom Holding Corp.]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
-- [[Friend (startup)]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
-- [[Libertify]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
-- [[Marvel Studios]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
-- [[Motherbrain]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
-- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Nicalis]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
-- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
-- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
-- [[The Binding of Isaac]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
-- [[Ubisoft]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
-- [[Vallourec]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
-- [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-11-23-t4.md
-- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
-- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
-- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
-- [[Veille France 2026-12-24  Culture, médias et divertissement]] - document - veilles/veille-ia-fr-2026-12-24-t4.md
-- [[Worldline]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[AI Literacy in Programming]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI Spam Blocking]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI and Workplace Loneliness]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Government Efficiency]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[AI in Recipe Blogging]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[FreshRobot AI Services]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Google DeepMind AI Capabilities]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[HACK-1OVA 2026]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Jordi Visser AI Market Analysis]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[LAUSD Google AI Overviews Block]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Lee Jin-woo AI Probe]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[P vs NP and AI]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[SK AI Ecosystem]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[South Korea Physical AI Strategy]] - concept - veilles/veille-ia-us-2026-11-29-t6.md
+- [[Veille États-Unis 2026-11-29]] - document - veilles/veille-ia-us-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,25 +30,3 @@ members: 30
 TABLE source_file, type FROM #community/Veille_France_2026-11-26
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Baidu_1]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-26]] - degree 13, connects to 5 communities
-- [[ANSM]] - degree 6, connects to 3 communities
-- [[Veille France 2026-12-24  Culture, médias et divertissement]] - degree 6, connects to 2 communities
-- [[Libertify]] - degree 5, connects to 1 community
-- [[Ubisoft]] - degree 5, connects to 1 community

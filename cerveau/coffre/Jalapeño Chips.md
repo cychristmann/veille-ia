@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t4.md"
 type: "concept"
-community: "Broadcom"
+community: "CoreWeave"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/CoreWeave
 ---
 
 # Jalapeño Chips
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Oracle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Broadcom
+#graphify/concept #graphify/EXTRACTED #community/CoreWeave

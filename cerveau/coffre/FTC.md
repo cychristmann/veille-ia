@@ -15,7 +15,6 @@ tags:
 - [[Feuilleton Google règle les poursuites et autorise les écoles à limiter l'IA]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
-- [[Google]] - `shares_data_with` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Google

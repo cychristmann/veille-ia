@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-22-1.md"
 type: "concept"
-community: "AI Bill of Rights"
+community: "Kunlunxin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Bill_of_Rights
+  - community/Kunlunxin
 ---
 
 # Kunlunxin
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Bill_of_Rights
+#graphify/concept #graphify/EXTRACTED #community/Kunlunxin

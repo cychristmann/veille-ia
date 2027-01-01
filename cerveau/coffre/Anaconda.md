@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-20-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-17 : IA dans l’éducation, la recherche et le secteur public"
+community: "Trojan targeting AI development environments on Windows"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public
+  - community/Trojan_targeting_AI_development_environments_on_Windows
 ---
 
 # Anaconda
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-20  Défenses]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public
+#graphify/concept #graphify/EXTRACTED #community/Trojan_targeting_AI_development_environments_on_Windows

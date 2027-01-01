@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t4.md"
 type: "concept"
-community: "Alibaba"
+community: "Technical Marking"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Technical_Marking
 ---
 
 # Alibaba
@@ -35,4 +35,4 @@ tags:
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-22]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Technical_Marking

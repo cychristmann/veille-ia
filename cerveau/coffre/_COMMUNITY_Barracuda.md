@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Barracuda
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[ADATA]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[Buncha.ai]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[boristsr]] - code - veilles/veille-ia-us-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

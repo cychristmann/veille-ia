@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t2.md"
 type: "concept"
-community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
+community: "Veille Chine 2026-12-10 : Chips & Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+  - community/Veille_Chine_2026-12-10__Chips__Infrastructure
 ---
 
 # Topo Solutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bureau Veritas]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Chips__Infrastructure

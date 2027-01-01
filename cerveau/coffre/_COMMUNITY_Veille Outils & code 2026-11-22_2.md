@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AI encryption breakthroughs]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Agentic AI]] - concept - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Charles Guillemet]] - concept - dossiers/2026-11-28-2.md
-- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - document - dossiers/2026-11-28-2.md
-- [[GT13 Hackers]] - concept - veilles/veille-ia-us-2026-11-28-t3.md
-- [[Hypothèse de Riemann]] - concept - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Isabelle Gallagher]] - concept - veilles/veille-ia-fr-2026-12-05-t5.md
-- [[RSA]] - concept - dossiers/2026-11-28-2.md
-- [[Scott Aaronson]] - concept - dossiers/2026-11-28-2.md
-- [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - document - veilles/veille-ia-fr-2026-11-21-t3.md
-- [[Veille États-Unis 2026-11-23  Autres articles]] - document - veilles/veille-ia-us-2026-11-23-t5.md
-- [[Veille États-Unis 2026-11-28  Sécurité et risques]] - document - veilles/veille-ia-us-2026-11-28-t3.md
-- [[hacked.com]] - concept - dossiers/2026-11-28-2.md
-- [[kucoin.com]] - concept - dossiers/2026-11-28-2.md
-- [[note.com]] - concept - dossiers/2026-11-28-2.md
-- [[numerama.com]] - concept - dossiers/2026-11-28-2.md
+- [[Global Funds Bet on ‘New India’ in Search of Growth Beyond AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Global education leaders gather at UH Mānoa to explore AI‘s impact]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[KU pursues its first AI bachelor’s degree]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Kaiser nurses plan holiday strike at California hospitals over AI use]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Retail AI Done Right Balancing Smart Automation with Human Connection]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Saint Mary’s joins Indiana colleges in $30.2 million AI initiative]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Should AI chatbots be integrated into children's toys]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[The AI Elite Are Preparing for Eternal Life, While Writing Off Yours]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[USI Alumnus Combines Computer Science, AI and Entrepreneurship to Build Financial Literacy App for Kids]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - document - veilles/veille-ia-us-2026-12-19-t4.md
+- [[What Will It Take to Trust AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +29,3 @@ members: 16
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-22
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
-- 1 edge to [[_COMMUNITY_Cryptographie post-quantique]]
-- 1 edge to [[_COMMUNITY_NIST]]
-
-## Top bridge nodes
-- [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - degree 10, connects to 3 communities
-- [[Hypothèse de Riemann]] - degree 7, connects to 3 communities
-- [[RSA]] - degree 2, connects to 1 community
-- [[Isabelle Gallagher]] - degree 2, connects to 1 community

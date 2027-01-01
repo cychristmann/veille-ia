@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-06-t3.md"
 type: "concept"
-community: "Assistant de travail Tencent"
+community: "Rongshu Investment"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assistant_de_travail_Tencent
+  - community/Rongshu_Investment
 ---
 
 # Zhai Jingyong
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Rongshu Investment]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assistant_de_travail_Tencent
+#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment

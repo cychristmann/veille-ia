@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Cohere]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
-- [[North Code]] - concept - veilles/veille-ia-dev-2026-12-17-t1.md
+- [[Motorola]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
+- [[Motorola AI Badge]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t3.md"
 type: "concept"
-community: "Apple"
+community: "Veille France 2026-12-21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_France_2026-12-21
 ---
 
 # Turing Embodied AI Architecture (Xiaopeng)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-26  Applications industrielles et commerciales de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-21

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "document"
-community: "Veille Outils & code 2026-11-16"
+community: "Veille États-Unis 2026-12-09"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/Veille_États-Unis_2026-12-09
 ---
 
 # Bipartisan bill would require KYC checks for users of open-weight AI models
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislation on AI]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09

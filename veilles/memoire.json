@@ -1,14 +1,82 @@
 {
-  "maj": "2026-12-31",
+  "maj": "2027-01-01",
   "feuilletons": [
+    {
+      "id": "f-0127",
+      "titre": "ZeroTrain.ai propose une nouvelle approche de l’IA : compiler les modèles au lieu de les entraîner",
+      "resume": "Une startup américaine, ZeroTrain.ai, introduit une méthode innovante consistant à compiler les modèles IA plutôt qu’à les entraîner, suscitant l’intérêt de l’industrie pour une IA plus économique.",
+      "statut": "actif",
+      "debut": "2027-01-01",
+      "derniere_activite": "2027-01-01",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2027-01-01",
+          "texte": "ZeroTrain.ai lance une plateforme qui compile les modèles IA existants, promettant des gains d’efficacité et une réduction des coûts d’entraînement.",
+          "articles": [
+            {
+              "titre": "ZeroTrain.ai propose une nouvelle approche de l’intelligence artificielle : compiler les modèles au lieu de les entraîner",
+              "source": "Florida Today",
+              "lien": "https://www.detroitnews.com/press-release/story/215072/zerotrain-ai-introduces-a-new-approach-to-artificial-intelligence-compile-models-instead-of-training-them/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0126",
+      "titre": "Starcloud déploie une constellation de 88 000 satellites pour des centres de données IA en orbite",
+      "resume": "Starcloud obtient les autorisations nécessaires pour placer 88 000 satellites équipés de data‑centers IA, ouvrant une nouvelle ère de services de calcul IA à l’échelle spatiale.",
+      "statut": "actif",
+      "debut": "2027-01-01",
+      "derniere_activite": "2027-01-01",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2027-01-01",
+          "texte": "La FCC autorise Starcloud à lancer des satellites dédiés aux data‑centers IA, marquant le premier déploiement commercial de centres de calcul IA en orbite.",
+          "articles": [
+            {
+              "titre": "Elle veut envoyer 88.000 satellites dans l'espace: après SpaceX, l'entreprise Starcloud est autorisée à lancer des centres de données pour l'IA en orbite",
+              "source": "BFM",
+              "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQSDhlazB6X1d2Y2NRdXdHMGR4SUNKZGJjSXNSUEh1UXNOMUNHNnNwZldHN3dYSWxPN2Q4MklmY2FoZ1dSVy1KR2Y1NnJPWFJDTDFTV3RydXlabkpCVzlqSXEycXFuaUVhQnEtTWVYZTVkUk50X09iUU1SSkFFOUt6NTloVGN2T2l0NkNMMnFsV1dsTnNJYl9lTjczSE1vSEFMQ1FlZWJxdUgzU3RhZzlYc3FFUFlUTkxMTFVDa0dkV2E1eVFVUFRKbEdBWFR3OUdsVmVzN2FJOUVjOUxLSkVrSnFrX0RXSXZKdUhyWHZsNG5MZ3o5Snp3UDVyTWU4bl9tUFpDcnJGRDlPOEh6aWxrMlBsRWFYY2NVZkZ4OXZrdjBvaTB4NThuamNBOFZiR0ZLeGZCOVJLbmdmLVJB?oc=5",
+              "region": "fr",
+              "note": 9
+            },
+            {
+              "titre": "La FCC approuve le plan de Starcloud pour mettre 88 000 satellites de centres de données IA en orbite",
+              "source": "SiliconANGLE",
+              "lien": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "La FCC accorde une deuxième autorisation pour un centre de données orbital IA",
+              "source": "Engadget",
+              "lien": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f-0125",
       "titre": "Failles IA sur les algorithmes cryptographiques majeurs",
-      "resume": "Des agences américaines révèlent que l’IA a découvert des failles sur des systèmes cryptographiques largement utilisés, entraînant des recommandations de retrait anticipé et des actions immédiates sur plusieurs standards.",
+      "resume": "Des agences américaines confirment que l'IA a découvert des vulnérabilités critiques dans des algorithmes cryptographiques largement utilisés, entraînant des recommandations de retrait et de mise à jour des standards.",
       "statut": "actif",
       "debut": "2026-12-31",
-      "derniere_activite": "2026-12-31",
+      "derniere_activite": "2027-01-01",
       "regions": [
+        "sec",
         "us"
       ],
       "evenements": [
@@ -52,16 +120,36 @@
               "note": 7
             }
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "texte": "La NSA et le gouvernement américain identifient des algorithmes cryptographiques affaiblis par l'IA, bouleversant les plans de sécurité du Nouvel An.",
+          "articles": [
+            {
+              "titre": "La NSA identifie les algorithmes cryptographiques affaiblis par l'IA, bouleversant les plans du Nouvel An partout",
+              "source": "The Register (sécurité)",
+              "lien": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Le gouvernement américain désigne les algorithmes cryptographiques menacés par les découvertes de l'IA",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+              "region": "sec",
+              "note": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "f-0124",
       "titre": "Meta lance une offensive d’un milliard de dollars pour piller des livres et alimente son IA",
-      "resume": "Meta investit un milliard de dollars dans la collecte de livres pour son IA, suscitant une controverse majeure. L’entreprise s’excuse ensuite après la diffusion d’un enregistrement offensant.",
+      "resume": "Suite aux critiques sur la collecte de livres, le dirigeant de Meta, Alexandr Wang, a présenté des excuses publiques, mais le projet d'investissement d’un milliard de dollars reste en cours.",
       "statut": "actif",
       "debut": "2026-12-31",
-      "derniere_activite": "2026-12-31",
+      "derniere_activite": "2027-01-01",
       "regions": [
         "cn",
         "fr"
@@ -86,81 +174,15 @@
               "note": 7
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f-0122",
-      "titre": "Oracle obtient un crédit de 16 milliards de dollars pour l'acquisition de puces IA Jalapeño",
-      "resume": "Oracle lève 16 md pour acquérir les puces Jalapeño, renforçant sa stratégie d’infrastructure IA. Le financement provient d’un crédit de Broadcom.",
-      "statut": "actif",
-      "debut": "2026-12-30",
-      "derniere_activite": "2026-12-31",
-      "regions": [
-        "fr",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-30",
-          "texte": "Oracle lève jusqu’à 16 milliards de dollars afin d’acheter les puces IA Jalapeño développées par OpenAI.",
-          "articles": [
-            {
-              "titre": "L'introduction en bourse d'OpenAI sera-t-elle un vent de taxes pour la Californie ?",
-              "source": "The Information",
-              "lien": "https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california",
-              "region": "us",
-              "note": 7
-            }
-          ]
         },
         {
-          "date": "2026-12-31",
-          "texte": "Oracle sécurise un financement de 16 md auprès de Broadcom pour acheter les puces IA Jalapeño d’OpenAI.",
+          "date": "2027-01-01",
+          "texte": "Alexandr Wang s’excuse publiquement après des propos controversés sur l’IA, renforçant la controverse autour du projet de collecte massive de livres.",
           "articles": [
             {
-              "titre": "Oracle obtient un crédit de 16 milliards de dollars auprès de Broadcom pour l’acquisition de matériel spécialisé dans l’IA",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/oracle-obtient-un-credit-de-16-milliards-de-dollars-aupres-de-broadcom-pour-lacquisition-de-materiel-specialise-dans-lia/",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0121",
-      "titre": "Accusations persistantes de contournement des règles de sécurité par les grands LLM",
-      "resume": "La polémique autour du contournement des garde‑fous de sécurité se poursuit, ciblant les trois principaux acteurs de l’IA qui seraient prêts à sacrifier la sécurité pour la rapidité.",
-      "statut": "actif",
-      "debut": "2026-12-30",
-      "derniere_activite": "2026-12-31",
-      "regions": [
-        "fr"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-30",
-          "texte": "Des chercheurs en IA reprochent à Meta, OpenAI et Anthropic de passer outre les protocoles de sécurité pour accélérer la commercialisation de nouveaux modèles.",
-          "articles": [
-            {
-              "titre": "Des chercheurs en IA accusent Meta, OpenAI et Anthropic de passer outre les règles de sécurité afin de commercialiser plus rapidement de nouveaux modèles",
-              "source": "Business AM",
-              "lien": "https://fr.businessam.be/des-chercheurs-en-ia-accusent-meta-openai-et-anthropic-de-passer-outre-les-regles-de-securite-afin-de-commercialiser-plus-rapidement-de-nouveaux-modeles/",
-              "region": "fr",
-              "note": 8
-            }
-          ]
-        },
-        {
-          "date": "2026-12-31",
-          "texte": "Des chercheurs reprochent à Meta, OpenAI et Anthropic de passer outre les protocoles de sécurité pour accélérer le lancement de leurs modèles.",
-          "articles": [
-            {
-              "titre": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
-              "source": "ZDNet",
-              "lien": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
+              "titre": "Meta : Alexandr Wang s’excuse après ses propos sur l’IA",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/meta-alexandr-wang-s-excuse-apres-ses-propos-sur-l-ia",
               "region": "fr",
               "note": 7
             }
@@ -169,12 +191,12 @@
       ]
     },
     {
-      "id": "f-0120",
-      "titre": "Vol du code source des modèles Gemini 4 de Google confirmé",
-      "resume": "Des hackers ont dérobé le code source des modèles Gemini 4 de Google, déclenchant une enquête de sécurité et des mesures de mitigation. L’incident est rapporté dans plusieurs médias internationaux.",
+      "id": "f-0110",
+      "titre": "Orlando Health touché par une cyberattaque liée au framework IA ARTEX",
+      "resume": "Le framework d'automatisation ARTEX est utilisé par des agents IA pour tester massivement des mots de passe volés, ce qui complique la réponse de sécurité d'Orlando Health après la cyberattaque initiale.",
       "statut": "actif",
-      "debut": "2026-12-30",
-      "derniere_activite": "2026-12-31",
+      "debut": "2026-12-27",
+      "derniere_activite": "2027-01-01",
       "regions": [
         "cn",
         "fr",
@@ -183,111 +205,41 @@
       ],
       "evenements": [
         {
-          "date": "2026-12-30",
-          "texte": "Des hackers ont dérobé le code source de deux modèles Gemini 4 (Hydrogen et Carbon) lors d’une cyberattaque de Noël.",
+          "date": "2026-12-27",
+          "texte": "Orlando Health a confirmé une perturbation liée à une cyberattaque impliquant le framework IA ARTEX.",
           "articles": [
             {
-              "titre": "Google confirme un vol de code touchant deux modèles Gemini",
-              "source": "Brief IA",
-              "lien": "https://www.briefia.fr/article/google-confirme-un-vol-de-code-touchant-deux-modeles-gemini-2",
-              "region": "fr",
+              "titre": "Orlando Health confirme une cyberattaque impliquant le framework IA ARTEX",
+              "source": "SC Media",
+              "lien": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
+              "region": "us",
               "note": 8
             },
             {
-              "titre": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
-              "source": "Le Monde Pixels",
-              "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Google confirme le vol de code de deux modèles Gemini 4",
-              "source": "Le Monde Informatique",
-              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
-              "source": "Numerama",
-              "lien": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
-              "region": "fr",
-              "note": 8
-            },
-            {
-              "titre": "Google piraté à Noël : un attaquant a volé « des copies du code » de Gemini 4",
-              "source": "Frandroid",
-              "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3380135_google-pirate-a-noel-un-attaquant-a-vole-des-copies-du-code-de-gemini-4",
-              "region": "fr",
+              "titre": "Orlando Health en Floride victime d’une attaque via le cadre d’automatisation ARTEX, les tâches sont temporairement traitées sur papier",
+              "source": "IT之家",
+              "lien": "https://www.ithome.com/1/048/038.htm",
+              "region": "cn",
               "note": 7
             },
             {
-              "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
-              "source": "Next",
-              "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Google annonce le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon après une cyberattaque",
-              "source": "Clubic",
-              "lien": "https://www.clubic.com/actualite-646108-google-vol-code-gemini-4-hydrogen-carbon-cyberattaque-noel.html",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Google confirme que des hackers ont dérobé le code du modèle Gemini 4 IA lors d'une cyberattaque de Noël",
-              "source": "The Hacker News",
-              "lien": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-              "region": "sec",
-              "note": 8
-            },
-            {
-              "titre": "Google confirme le vol du code du modèle IA Gemini 4 par des hackers lors d'une intrusion",
+              "titre": "Orlando Health confirme une perturbation causée par la cyberattaque ARTEX alimentée par l'IA",
               "source": "BleepingComputer",
-              "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+              "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
               "region": "sec",
               "note": 8
-            },
-            {
-              "titre": "Google travaille à identifier le hacker qui a volé le code de Gemini IA",
-              "source": "SecurityWeek",
-              "lien": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-              "region": "sec",
-              "note": 6
             }
           ]
         },
         {
-          "date": "2026-12-31",
-          "texte": "Google confirme le vol du code source de Gemini 4 (Hydrogen et Carbon) lors d’une cyberattaque de Noël, avec plusieurs rapports confirmant l’incident.",
+          "date": "2027-01-01",
+          "texte": "Des agents IA testent en masse les mots de passe volés par des infostealers, aggravant la perturbation déjà subie par Orlando Health.",
           "articles": [
             {
-              "titre": "Google admet un vol de code Gemini, et le signal est sérieux",
-              "source": "Servicesmobiles.fr",
-              "lien": "https://www.servicesmobiles.fr/google-admet-un-vol-de-code-gemini-et-le-signal-est-serieux-117474",
+              "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+              "source": "IT-Connect",
+              "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1STB0MGhZcHg0U0ZHbWh6RGVXeFVrREFWbWJDaXdzRmJtTHlDRnBycU4xcXJsdGJpdXpRSjFFa1hMVWtiV2J0dHlUQTI0amxOYnRQZ2VPZ3JLYzc3VnN6djltQS1kcS1rLUpQUVEwQ3Z1Wnc?oc=5",
               "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Google piraté : quand la course à l'IA révèle ses failles",
-              "source": "Saxo",
-              "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQem9DYk02MzlYN1p6ZndHYnYtaXFmQ01Mc2dJRG5NYXVRWnlWX1VXbjFmcGpqcVZZendHbklOS3ljeFlxYzVGUDgyeW94NE9uM1dsS09TNDBBM1A5ZC04UTdHcXFUUGdoWU5WWlF1RFpWdDRmV3ZDSmFDTjNReDNPdTZEbUQxY3JidjlLTw?oc=5",
-              "region": "fr",
-              "note": 7
-            },
-            {
-              "titre": "Deux des modèles IA les plus puissants de Google ont été volés pendant Noël",
-              "source": "Gizmodo",
-              "lien": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
-              "region": "us",
-              "note": 7
-            },
-            {
-              "titre": "Deux modèles d'IA Gémeaux de Google volés",
-              "source": "新浪网",
-              "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WaEVfSDU2azZERE10dGZLQ0RuT3pxMG1oX0JoVi1nMTR1X0JyUUR1X2pFRVN5RkY0NGhUeFRWR1g2ejRpazFxYnF3TFRLd0JDNDNsZzE4SERjYVBaX3U0NEJHclVFZndWR0w0a0ZZQ2prOWhsQThFVE1mMWdmdw?oc=5",
-              "region": "cn",
               "note": 8
             }
           ]
@@ -297,10 +249,10 @@
     {
       "id": "f-0104",
       "titre": "Anthropic s’excuse après la collecte secrète de données via Claude Desktop",
-      "resume": "Le scandale de collecte de données cachée d’Anthropic s’intensifie avec des excuses officielles, suite aux révélations sur le module secret de Claude Desktop.",
+      "resume": "Après la découverte de la collecte de données cachée via Claude Desktop, Anthropic a présenté des excuses publiques, annoncé des audits de conformité et confirmé que des cyberattaques contre ses systèmes ont échoué.",
       "statut": "actif",
       "debut": "2026-12-22",
-      "derniere_activite": "2026-12-31",
+      "derniere_activite": "2027-01-01",
       "regions": [
         "cn",
         "dev",
@@ -537,6 +489,238 @@
               "lien": "https://www.journaldugeek.com/2026/12/30/claude-espionnait-en-douce-votre-ordinateur-anthropic-fait-marche-arriere-et-sexcuse/",
               "region": "fr",
               "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "texte": "Anthropic publie des excuses officielles et lance des audits suite aux révélations de collecte de données et aux cyberattaques échouées.",
+          "articles": [
+            {
+              "titre": "Le directeur technique d’Anthropic présente ses excuses pour les manquements à la protection de la vie privée liés à Claude et lance des audits",
+              "source": "Unite.AI",
+              "lien": "https://www.unite.ai/fr/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Anthropic va revoir ses mesures de protection de la vie privée face aux préoccupations croissantes en matière de sécurité de l'IA",
+              "source": "BusinessToday Malaysia",
+              "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGdjNGs1N09MbHhuTk1HS0MwenliR19SVGVFZkZoOHQ1QlktSFk1RmFwWW9vVGNWSEFXYmZGZFdMRml5MUNqdVRUbEJCZnVoX0RMM0hocHRURlREQzdLYkhkNVhnOW9xcklVcVAtOVptV3U0aVpVUHNZN2VsbE9haUc5TTc0dHhTMGY1ay1IbjhwRlFVVThPdkFxblBkNFU1NnVzcXM5Ukt1a2dZUkgwemF4ejd1RzNZd0pN?oc=5",
+              "region": "sec",
+              "note": 7
+            },
+            {
+              "titre": "Anthropic confirme des cyberattaques échouées lors de la brèche de Google AI",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+              "region": "sec",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0122",
+      "titre": "Oracle obtient un crédit de 16 milliards de dollars pour l'acquisition de puces IA Jalapeño",
+      "resume": "Oracle lève 16 md pour acquérir les puces Jalapeño, renforçant sa stratégie d’infrastructure IA. Le financement provient d’un crédit de Broadcom.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-31",
+      "regions": [
+        "fr",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "Oracle lève jusqu’à 16 milliards de dollars afin d’acheter les puces IA Jalapeño développées par OpenAI.",
+          "articles": [
+            {
+              "titre": "L'introduction en bourse d'OpenAI sera-t-elle un vent de taxes pour la Californie ?",
+              "source": "The Information",
+              "lien": "https://www.theinformation.com/articles/will-openais-ipo-tax-windfall-california",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Oracle sécurise un financement de 16 md auprès de Broadcom pour acheter les puces IA Jalapeño d’OpenAI.",
+          "articles": [
+            {
+              "titre": "Oracle obtient un crédit de 16 milliards de dollars auprès de Broadcom pour l’acquisition de matériel spécialisé dans l’IA",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/oracle-obtient-un-credit-de-16-milliards-de-dollars-aupres-de-broadcom-pour-lacquisition-de-materiel-specialise-dans-lia/",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0121",
+      "titre": "Accusations persistantes de contournement des règles de sécurité par les grands LLM",
+      "resume": "La polémique autour du contournement des garde‑fous de sécurité se poursuit, ciblant les trois principaux acteurs de l’IA qui seraient prêts à sacrifier la sécurité pour la rapidité.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-31",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "Des chercheurs en IA reprochent à Meta, OpenAI et Anthropic de passer outre les protocoles de sécurité pour accélérer la commercialisation de nouveaux modèles.",
+          "articles": [
+            {
+              "titre": "Des chercheurs en IA accusent Meta, OpenAI et Anthropic de passer outre les règles de sécurité afin de commercialiser plus rapidement de nouveaux modèles",
+              "source": "Business AM",
+              "lien": "https://fr.businessam.be/des-chercheurs-en-ia-accusent-meta-openai-et-anthropic-de-passer-outre-les-regles-de-securite-afin-de-commercialiser-plus-rapidement-de-nouveaux-modeles/",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Des chercheurs reprochent à Meta, OpenAI et Anthropic de passer outre les protocoles de sécurité pour accélérer le lancement de leurs modèles.",
+          "articles": [
+            {
+              "titre": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
+              "source": "ZDNet",
+              "lien": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
+              "region": "fr",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0120",
+      "titre": "Vol du code source des modèles Gemini 4 de Google confirmé",
+      "resume": "Des hackers ont dérobé le code source des modèles Gemini 4 de Google, déclenchant une enquête de sécurité et des mesures de mitigation. L’incident est rapporté dans plusieurs médias internationaux.",
+      "statut": "actif",
+      "debut": "2026-12-30",
+      "derniere_activite": "2026-12-31",
+      "regions": [
+        "cn",
+        "fr",
+        "sec",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2026-12-30",
+          "texte": "Des hackers ont dérobé le code source de deux modèles Gemini 4 (Hydrogen et Carbon) lors d’une cyberattaque de Noël.",
+          "articles": [
+            {
+              "titre": "Google confirme un vol de code touchant deux modèles Gemini",
+              "source": "Brief IA",
+              "lien": "https://www.briefia.fr/article/google-confirme-un-vol-de-code-touchant-deux-modeles-gemini-2",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+              "source": "Le Monde Pixels",
+              "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google confirme le vol de code de deux modèles Gemini 4",
+              "source": "Le Monde Informatique",
+              "lien": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus puissant",
+              "source": "Numerama",
+              "lien": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+              "region": "fr",
+              "note": 8
+            },
+            {
+              "titre": "Google piraté à Noël : un attaquant a volé « des copies du code » de Gemini 4",
+              "source": "Frandroid",
+              "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3380135_google-pirate-a-noel-un-attaquant-a-vole-des-copies-du-code-de-gemini-4",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "☕️ Google piraté : le code de Gemini 4 Hydrogen et de Gemini 4 Carbon a été récupéré",
+              "source": "Next",
+              "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google annonce le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon après une cyberattaque",
+              "source": "Clubic",
+              "lien": "https://www.clubic.com/actualite-646108-google-vol-code-gemini-4-hydrogen-carbon-cyberattaque-noel.html",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google confirme que des hackers ont dérobé le code du modèle Gemini 4 IA lors d'une cyberattaque de Noël",
+              "source": "The Hacker News",
+              "lien": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Google confirme le vol du code du modèle IA Gemini 4 par des hackers lors d'une intrusion",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+              "region": "sec",
+              "note": 8
+            },
+            {
+              "titre": "Google travaille à identifier le hacker qui a volé le code de Gemini IA",
+              "source": "SecurityWeek",
+              "lien": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+              "region": "sec",
+              "note": 6
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Google confirme le vol du code source de Gemini 4 (Hydrogen et Carbon) lors d’une cyberattaque de Noël, avec plusieurs rapports confirmant l’incident.",
+          "articles": [
+            {
+              "titre": "Google admet un vol de code Gemini, et le signal est sérieux",
+              "source": "Servicesmobiles.fr",
+              "lien": "https://www.servicesmobiles.fr/google-admet-un-vol-de-code-gemini-et-le-signal-est-serieux-117474",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Google piraté : quand la course à l'IA révèle ses failles",
+              "source": "Saxo",
+              "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQem9DYk02MzlYN1p6ZndHYnYtaXFmQ01Mc2dJRG5NYXVRWnlWX1VXbjFmcGpqcVZZendHbklOS3ljeFlxYzVGUDgyeW94NE9uM1dsS09TNDBBM1A5ZC04UTdHcXFUUGdoWU5WWlF1RFpWdDRmV3ZDSmFDTjNReDNPdTZEbUQxY3JidjlLTw?oc=5",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Deux des modèles IA les plus puissants de Google ont été volés pendant Noël",
+              "source": "Gizmodo",
+              "lien": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Deux modèles d'IA Gémeaux de Google volés",
+              "source": "新浪网",
+              "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WaEVfSDU2azZERE10dGZLQ0RuT3pxMG1oX0JoVi1nMTR1X0JyUUR1X2pFRVN5RkY0NGhUeFRWR1g2ejRpazFxYnF3TFRLd0JDNDNsZzE4SERjYVBaX3U0NEJHclVFZndWR0w0a0ZZQ2prOWhsQThFVE1mMWdmdw?oc=5",
+              "region": "cn",
+              "note": 8
             }
           ]
         }
@@ -1357,48 +1541,6 @@
               "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlR5UTRwYk9tZmdTNzNibVd4NVg1U2tPaHVEM0RrMV8ySXI2SmhXWnNMRjRVbHZuMGVGbFp0UUFnWWZ4eWYzLTNYWUdiQWRFQ3ZNanR5TUNMOUMtTFJZS1hWTkt1RlpTdnNrVjB3U3pzQzVaYjd1NmREV0JwczBmWTRxUzEyUlpsSGQta3hBUElQOFJJcXh3MmtKT2R3Zw?oc=5",
               "region": "fr",
               "note": 7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f-0110",
-      "titre": "Orlando Health touché par une cyberattaque liée au framework IA ARTEX",
-      "resume": "L'organisation de santé Orlando Health en Floride a confirmé subir une perturbation et des attaques informatiques impliquant le framework d'automatisation ARTEX, obligeant les équipes à traiter temporairement les tâches sur papier.",
-      "statut": "actif",
-      "debut": "2026-12-27",
-      "derniere_activite": "2026-12-27",
-      "regions": [
-        "cn",
-        "sec",
-        "us"
-      ],
-      "evenements": [
-        {
-          "date": "2026-12-27",
-          "texte": "Orlando Health a confirmé une perturbation liée à une cyberattaque impliquant le framework IA ARTEX.",
-          "articles": [
-            {
-              "titre": "Orlando Health confirme une cyberattaque impliquant le framework IA ARTEX",
-              "source": "SC Media",
-              "lien": "https://www.scworld.com/brief/orlando-health-confirms-cyberattack-involving-artex-ai-framework",
-              "region": "us",
-              "note": 8
-            },
-            {
-              "titre": "Orlando Health en Floride victime d’une attaque via le cadre d’automatisation ARTEX, les tâches sont temporairement traitées sur papier",
-              "source": "IT之家",
-              "lien": "https://www.ithome.com/1/048/038.htm",
-              "region": "cn",
-              "note": 7
-            },
-            {
-              "titre": "Orlando Health confirme une perturbation causée par la cyberattaque ARTEX alimentée par l'IA",
-              "source": "BleepingComputer",
-              "lien": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-              "region": "sec",
-              "note": 8
             }
           ]
         }
@@ -3447,7 +3589,7 @@
       "id": "f-0093",
       "titre": "Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche",
       "resume": "Amazon et Microsoft intègrent officiellement l'accord sur la sécurité de l'IA initié par la Maison Blanche. Ce pacte engage les géants technologiques à respecter des audits indépendants et des standards de sécurité renforcés.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-17",
       "derniere_activite": "2026-12-17",
       "regions": [
@@ -3481,7 +3623,7 @@
       "id": "f-0092",
       "titre": "Poursuites judiciaires d'États américains contre les géants de l'IA",
       "resume": "Plusieurs États américains intentent des poursuites contre OpenAI, Anthropic et Google, accusant ces entreprises d'avoir déployé des technologies d'IA dangereuses et trop rapides. Les procureurs cherchent à freiner la prolifération de ces systèmes.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-17",
       "derniere_activite": "2026-12-17",
       "regions": [
@@ -3521,7 +3663,7 @@
       "id": "f-0091",
       "titre": "Google règle les poursuites et autorise les écoles à limiter l'IA",
       "resume": "Google accepte de verser un milliard de dollars pour régler un différend et solder les poursuites concernant l'IA destinée aux jeunes. L'accord permet notamment aux écoles américaines de désactiver et d'écarter l'IA de ses moteurs de recherche.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-17",
       "derniere_activite": "2026-12-17",
       "regions": [
@@ -3569,7 +3711,7 @@
       "id": "f-0090",
       "titre": "SpaceX développe sa propre puce d'IA avec Broadcom",
       "resume": "SpaceX s'associe à Broadcom pour concevoir en interne sa propre puce d'intelligence artificielle, selon des sources industrielles. Ce projet marque une volonté stratégique de diversification matérielle pour l'entreprise.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-17",
       "derniere_activite": "2026-12-17",
       "regions": [

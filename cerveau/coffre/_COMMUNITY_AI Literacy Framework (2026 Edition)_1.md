@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
-- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[LLM 0.37.3]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[SQLite]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

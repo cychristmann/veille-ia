@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-31-t7.md"
 type: "document"
-community: "Satya Nadella"
+community: "Robbyant"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Satya_Nadella
+  - community/Robbyant
 ---
 
 # Veille France 2026-12-31 : Éthique, gouvernance et société
@@ -14,4 +14,4 @@ tags:
 - [[Alexandr Wang]] - `references` [EXTRACTED]
 - [[Satya Nadella]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Satya_Nadella
+#graphify/document #graphify/EXTRACTED #community/Robbyant

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t4.md"
 type: "code"
-community: "AlphaProof Code"
+community: "2026 APAC Tech and Engineering Intelligence Conference"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AlphaProof_Code
+  - community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
 ---
 
 # National Science Foundation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Disaster Response AI Tools]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AlphaProof_Code
+#graphify/code #graphify/EXTRACTED #community/2026_APAC_Tech_and_Engineering_Intelligence_Conference

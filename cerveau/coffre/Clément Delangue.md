@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t1.md"
 type: "concept"
-community: "Elon Musk"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Elon_Musk
+  - community/Comité_dexperts_français
 ---
 
 # Clément Delangue
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Elon_Musk
+#graphify/concept #graphify/INFERRED #community/Comité_dexperts_français

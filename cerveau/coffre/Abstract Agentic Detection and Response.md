@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t2.md"
 type: "concept"
-community: "AWS AgentCore"
+community: "IA dans l'enseignement supérieur"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AWS_AgentCore
+  - community/IA_dans_lenseignement_supérieur
 ---
 
 # Abstract Agentic Detection and Response
@@ -14,4 +14,4 @@ tags:
 - [[Astro AI]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-23 (T2)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur

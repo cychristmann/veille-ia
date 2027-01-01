@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille France 2026-12-27
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Bureau de la sécurité nationale (Corée du Sud)]] - concept - dossiers/2026-12-14-1.md
-- [[Commission européenne]] - concept - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - document - dossiers/2026-12-14-1.md
-- [[Ministère britannique du Travail]] - concept - dossiers/2026-12-14-1.md
-- [[Portail canadien des licences d'exportation militaire]] - concept - dossiers/2026-12-14-1.md
-- [[Unité cyber iranienne]] - concept - dossiers/2026-12-14-1.md
-- [[Veille France 2026-12-07  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-07-t1.md
-- [[Veille France 2026-12-16  IA et société  emploi]] - document - veilles/veille-ia-fr-2026-12-16-t5.md
+- [[AI Chip Export Regulation]] - concept - veilles/veille-ia-us-2026-12-28-t1.md
+- [[Export Controls Modernization Act de 2026]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Politique SDAIA 'L'intelligence artificielle d'abord']] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Projet de loi chinois sur l'IA]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Veille France 2026-12-28  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-28-t2.md
+- [[Veille États-Unis 2026-12-28  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-12-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +21,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_France_2026-12-27
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-
-## Top bridge nodes
-- [[Commission européenne]] - degree 8, connects to 5 communities
-- [[Dossier Escalade des cyber-attaques assistées par IA]] - degree 6, connects to 1 community

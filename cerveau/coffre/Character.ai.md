@@ -11,6 +11,7 @@ tags:
 # Character.ai
 
 ## Connections
+- [[Veille France 2027-01-01]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/AI_Regulation

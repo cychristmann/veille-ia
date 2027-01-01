@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-18-t2.md"
 type: "concept"
-community: "ASML"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/DeepMind
 ---
 
 # Replit Missions
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-11-18]] - `references` [EXTRACTED]
 - [[Vibe Coding]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

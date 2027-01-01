@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t3.md"
 type: "code"
-community: "Broadcom"
+community: "CoreWeave"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/CoreWeave
 ---
 
 # Oracle
@@ -26,4 +26,4 @@ tags:
 - [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-31  Marché et investissement]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Broadcom
+#graphify/code #graphify/EXTRACTED #community/CoreWeave

@@ -40,15 +40,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Claude Desktop]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
-- 1 edge to [[_COMMUNITY_AI Gateway]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Claude Desktop]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Cryptographie post-quantique_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 - 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Grok Bot]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
 - [[Veille Outils & code 2026-11-29]] - degree 23, connects to 7 communities

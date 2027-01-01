@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t3.md"
 type: "concept"
-community: "Mistral AI"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Mistral_AI
+  - community/Sam_Altman
 ---
 
 # LangChain
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Airia Control Plane]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Mistral_AI
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

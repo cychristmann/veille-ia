@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Gusto]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Feuilleton  L'IA bouleverse la recherche scientifique et mathématique]] - document - feuilletons/f-0036.md
 
 ## Live Query (requires Dataview plugin)
 

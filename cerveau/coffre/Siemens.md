@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "concept"
-community: "Alliance européenne de l'IA industrielle"
+community: "ASML"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alliance_européenne_de_lIA_industrielle
+  - community/ASML
 ---
 
 # Siemens
@@ -21,4 +21,4 @@ tags:
 - [[Veille France 2026-12-01  Industrie et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03  Industrie et compétitivité européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle
+#graphify/concept #graphify/EXTRACTED #community/ASML

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-31-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+community: "Dossier : Alliance européenne pour une IA souveraine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 ---
 
 # 谷歌两款双子座AI模型代码被盗
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-31  Sécurité et risques liés à l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine

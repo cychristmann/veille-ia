@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-27-t2.md"
 type: "concept"
-community: "Veille Chine 2026-12-27 : Sécurité et menaces IA"
+community: "Veille Chine 2026-12-31"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-27__Sécurité_et_menaces_IA
+  - community/Veille_Chine_2026-12-31
 ---
 
 # 曝黑客借 AI 攻击国内支付机构结算账户
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-27  Sécurité et menaces IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-27__Sécurité_et_menaces_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-31

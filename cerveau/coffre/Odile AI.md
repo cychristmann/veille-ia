@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-20-t6.md"
 type: "concept"
-community: "Beijing AI Agent Conference"
+community: "Dan Daugherty"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_AI_Agent_Conference
+  - community/Dan_Daugherty
 ---
 
 # Odile AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alexis Duquenoy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference
+#graphify/concept #graphify/EXTRACTED #community/Dan_Daugherty

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
 type: "concept"
-community: "Barracuda"
+community: "Caixin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Barracuda
+  - community/Caixin
 ---
 
 # ADATA
 
-#graphify/concept #graphify/EXTRACTED #community/Barracuda
+#graphify/concept #graphify/EXTRACTED #community/Caixin

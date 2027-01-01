@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[AI Agent Retry Backoff Strategy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[AI Agents Liability]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[AI Hacking Tools Tracking]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[AI Toys Safety Concerns]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[Anthropic AI Agent Bureaucracy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[GitHub Copilot Cloud Sessions]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[Neel Nanda DeepMind Resignation]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[SKKU Next-Generation AI Vision Sensor]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[Veille États-Unis 2026-12-21]] - document - veilles/veille-ia-us-2026-12-21-t6.md
-- [[Workplace AI Data Security]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[YouTube AI Shorts Effects]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
-- [[iOS 27.3 Siri AI]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
+- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
+- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
+- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
+- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
+- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
+- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
+- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
+- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
+- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
+- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
+- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +27,12 @@ members: 12
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-09
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_IT之家]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles]]
+
+## Top bridge nodes
+- [[US Legislation on AI]] - degree 11, connects to 4 communities

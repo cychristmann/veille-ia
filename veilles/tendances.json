@@ -1,8 +1,8 @@
 {
-  "genere_a": "2026-12-31T07:18+01:00",
+  "genere_a": "2027-01-01T07:51+01:00",
   "periode": {
-    "du": "2026-12-25",
-    "au": "2026-12-31",
+    "du": "2026-12-26",
+    "au": "2027-01-01",
     "jours": 7
   },
   "precedente_jours": 7,
@@ -13,30 +13,38 @@
     "sec",
     "us"
   ],
-  "synthese": "Cette semaine a été marquée par une intensification des incidents de cybersécurité liés à l'IA, illustrée par le vol de code des modèles Gemini de Google et des attaques ciblant les sandbox de Mistral AI. Les questions de sécurité se sont également invitées au niveau institutionnel avec des alertes de la NSA et de la CISA concernant les systèmes cryptographiques. Parallèlement, l'écosystème chinois a continué de progresser avec des levées de fonds massives pour des start-ups comme Robbyant et des avancées dans les puces d'entraînement. Du côté des outils de développement, les agents de codage et les modèles d'Anthropic et d'OpenAI ont dominé l'actualité technique. Enfin, les débats réglementaires et les restrictions sur les puces avancées ont continué d'agiter les relations entre les États-Unis et la Chine.",
+  "synthese": "La semaine a été marquée par une recrudescence majeure des cyberattaques ciblant directement les infrastructures et les modèles d'intelligence artificielle, comme l'illustre le vol de code chez Google et les tentatives de piratage visant Anthropic. Les agences de sécurité, dont la NSA et la CISA, ont également mis en garde contre l'impact des découvertes de l'IA sur les systèmes cryptographiques et les algorithmes de chiffrement. Parallèlement, le secteur a connu de gigantesques levées de fonds, notamment pour des projets d'IA incarnée comme Robbyant, ainsi que des investissements massifs dans les centres de données orbitaux et terrestres. Les agents de codage et de développement assisté ont continué de progresser rapidement, s'imposant au cœur des processus techniques des entreprises. Enfin, les débats réglementaires se sont intensifiés à l'échelle internationale, les gouvernements cherchant à encadrer la prolifération des puces et les risques sécuritaires croissants.",
   "montants": [
     {
-      "nom": "Vol de code et failles chez Google et Mistral",
-      "explication": "Des hackers ont réussi à dérober le code de modèles Gemini de Google, tandis que des sandbox de Mistral AI ont été compromis par un intrus. Ces incidents soulignent la valeur stratégique des modèles d'IA et la vulnérabilité accrue des infrastructures face à des attaques ciblées.",
+      "nom": "Sécurité des modèles IA et cyberattaques",
+      "explication": "De multiples incidents majeurs ont touché les acteurs clés, avec le vol de code de modèles Gemini chez Google et des tentatives d'intrusion chez Anthropic. Ces failles soulignent la valeur stratégique des modèles et la vulnérabilité croissante des plateformes d'IA face à des attaques sophistiquées.",
       "regions": [
-        "us",
         "fr",
-        "sec"
+        "us",
+        "cn"
       ]
     },
     {
-      "nom": "Alertes cryptographiques de la NSA et de la CISA",
-      "explication": "La NSA et la CISA ont exhorté à une action immédiate sur plusieurs systèmes cryptographiques et l'algorithme P-256 à la suite de découvertes alimentées par l'IA. Cette implication des agences de sécurité met en lumière les risques nouveaux que fait peser l'IA sur la sécurité des données mondiales.",
+      "nom": "Menaces sur le chiffrement et alertes NSA",
+      "explication": "La NSA et la CISA ont exhorté à une action immédiate après des découvertes liées à l'IA affectant l'algorithme P-256 et d'autres systèmes cryptographiques. Cette évolution marque un tournant où l'intelligence artificielle commence à fragiliser les standards de sécurité traditionnels.",
       "regions": [
         "us",
-        "sec"
+        "fr"
       ]
     },
     {
-      "nom": "Levées de fonds massives pour Robbyant",
-      "explication": "La start-up d'IA incarnée Robbyant, fondée par Ant Group, a réalisé une série de levées de fonds avoisinant les 900 millions de dollars. Cet afflux de capitaux témoigne de la confiance des marchés dans les applications robotiques et l'intelligence artificielle incarnée.",
+      "nom": "Levées de fonds massives en IA incarnée",
+      "explication": "La start-up Robbyant, fondée par Ant Group, a réalisé une levée de fonds spectaculaire avoisinant les 900 millions de dollars. Cet investissement massif témoigne de la confiance des marchés dans le développement rapide de l'IA incarnée et de la robotique.",
       "regions": [
         "cn",
+        "fr",
+        "us"
+      ]
+    },
+    {
+      "nom": "Progrès des agents de codage",
+      "explication": "Les outils de développement assisté et les agents de codage, tels que Claude Code ou les solutions d'OpenAI et Google, ont fait l'objet d'une forte activité. Ils démontrent une capacité accrue à concevoir des applications et à résoudre des bugs complexes de manière autonome.",
+      "regions": [
         "fr",
         "us"
       ]
@@ -44,96 +52,103 @@
   ],
   "retombes": [
     {
-      "nom": "Régulation des exportations de puces par Trump",
-      "explication": "Initialement au cœur des annonces de début de période avec la signature de projets de lois limitant l'accès de la Chine aux puces avancées, le sujet a cédé le pas aux incidents de cybersécurité et aux actualités de financement. Les tensions géopolitiques persistent mais font l'objet de moins de titres en fin de semaine.",
+      "nom": "Restrictions sur les puces et tensions commerciales",
+      "explication": "Initialement très commentées en début de période avec les déclarations de Donald Trump et les projets de lois limitant l'accès de la Chine aux composants, ces questions géopolitiques directes ont été éclipsées par l'urgence des incidents de cybersécurité.",
       "regions": [
         "us",
+        "cn"
+      ]
+    },
+    {
+      "nom": "Régulation des données d'entraînement en Chine",
+      "explication": "Les nouvelles règles et propositions de protection des données d'entraînement par les autorités chinoises ont cédé le pas face aux actualités brûlantes concernant les performances des modèles nationaux et les levées de fonds géantes.",
+      "regions": [
         "cn",
-        "fr"
+        "us"
       ]
     }
   ],
   "a_surveiller": [
-    "La gestion par Google des suites de la fuite de code de ses modèles Gemini.",
-    "L'évolution des correctifs et des mesures de sécurité pour contrer les agents IA malveillants.",
-    "Les impacts concrets des recommandations de la NSA sur les méthodes de chiffrement.",
-    "La suite des investissements et des introductions en bourse dans la chaîne d'approvisionnement en IA à Hong Kong."
+    "Les suites des enquêtes et des correctifs de sécurité suite au vol de code des modèles Gemini chez Google et aux attaques sur Anthropic.",
+    "L'application des recommandations de la NSA concernant la transition vers des méthodes de chiffrement résistantes aux analyses de l'IA.",
+    "L'évolution des projets de centres de données spatiaux et orbitaux après les récentes autorisations accordées à Starcloud et aux initiatives similaires.",
+    "La concrétisation des objectifs annuels affichés par les géants mondiaux de l'IA en ce début d'année 2027."
   ],
   "acteurs": [
     {
       "nom": "Anthropic",
-      "mentions": 126,
+      "mentions": 134,
       "mentions_precedentes": 181
     },
     {
       "nom": "Google",
-      "mentions": 93,
-      "mentions_precedentes": 58
+      "mentions": 86,
+      "mentions_precedentes": 65
     },
     {
       "nom": "OpenAI",
-      "mentions": 77,
-      "mentions_precedentes": 133
+      "mentions": 79,
+      "mentions_precedentes": 141
     },
     {
       "nom": "Microsoft",
-      "mentions": 34,
-      "mentions_precedentes": 42
+      "mentions": 33,
+      "mentions_precedentes": 35
     },
     {
       "nom": "Amazon",
-      "mentions": 30,
-      "mentions_precedentes": 28
+      "mentions": 27,
+      "mentions_precedentes": 31
     },
     {
       "nom": "Meta",
-      "mentions": 23,
-      "mentions_precedentes": 25
+      "mentions": 25,
+      "mentions_precedentes": 22
+    },
+    {
+      "nom": "xAI",
+      "mentions": 25,
+      "mentions_precedentes": 5
+    },
+    {
+      "nom": "Mistral",
+      "mentions": 20,
+      "mentions_precedentes": 9
     },
     {
       "nom": "Nvidia",
       "mentions": 18,
-      "mentions_precedentes": 25
-    },
-    {
-      "nom": "Mistral",
-      "mentions": 18,
-      "mentions_precedentes": 13
-    },
-    {
-      "nom": "xAI",
-      "mentions": 17,
-      "mentions_precedentes": 10
+      "mentions_precedentes": 21
     },
     {
       "nom": "DeepSeek",
-      "mentions": 11,
-      "mentions_precedentes": 8
-    },
-    {
-      "nom": "Alibaba",
-      "mentions": 9,
+      "mentions": 13,
       "mentions_precedentes": 6
     },
     {
-      "nom": "ByteDance",
+      "nom": "Alibaba",
       "mentions": 7,
-      "mentions_precedentes": 1
+      "mentions_precedentes": 8
+    },
+    {
+      "nom": "ByteDance",
+      "mentions": 6,
+      "mentions_precedentes": 2
     },
     {
       "nom": "Apple",
-      "mentions": 4,
-      "mentions_precedentes": 23
+      "mentions": 3,
+      "mentions_precedentes": 19
     },
     {
       "nom": "Hugging Face",
-      "mentions": 4,
-      "mentions_precedentes": 0
+      "mentions": 3,
+      "mentions_precedentes": 1
     },
     {
       "nom": "Union européenne",
-      "mentions": 1,
-      "mentions_precedentes": 0
+      "mentions": 0,
+      "mentions_precedentes": 1
     }
   ]
 }

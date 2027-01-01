@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # Veille France 2026-12-26
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AI对青年作家叙述方式的影响]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[AI滥用广告宣传]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[AI生成内容溯源问题]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[AI短剧制作]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[GLM-5.3]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Horizon Robotics (地平线)]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Meta AI主管泄露录音事件]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[Veille Chine 2026-12-19]] - document - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Veille Chine 2026-12-31  Contenu, médias et impact sociétal de l’IA]] - document - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[WorkBuddy]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
-- [[喜马拉雅AI漫剧改编]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[平安产险AI创新]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
-- [[李涛 (APUS AI董事长兼CEO)]] - concept - veilles/veille-ia-cn-2026-12-31-t4.md
+- [[Buttondown]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[Carnegie Mellon]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[Feuilleton Microsoft impulsa standards ouverts]] - document - feuilletons/f-0039.md
+- [[FlashCUA]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
+- [[Foro3D]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[Futura]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
+- [[Hellofresh]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
+- [[Le Figaro]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[Les Dernières Nouvelles d'Alsace]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[Netflix]] - concept - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[Organisation internationale du travail]] - concept - veilles/veille-ia-fr-2026-12-26-t3.md
+- [[Pause Hardware]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[Serena Williams]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[Veille France 2026-12-26]] - document - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[lefilia.fr]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,19 +33,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Nscale]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Dossier Intensification des cyberattaques assistées par IA]]
-- 1 edge to [[_COMMUNITY_Qwen]]
-- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_US Congress]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
+- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24  Autres articles]]
+- 1 edge to [[_COMMUNITY_AI Hulud]]
+- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-19  Régulation & Gouvernance IA]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[WorkBuddy]] - degree 8, connects to 5 communities
-- [[Veille Chine 2026-12-19]] - degree 5, connects to 3 communities
-- [[GLM-5.3]] - degree 4, connects to 3 communities
+- [[Veille France 2026-12-26]] - degree 15, connects to 7 communities
+- [[Le Figaro]] - degree 5, connects to 3 communities
+- [[Foro3D]] - degree 6, connects to 2 communities
+- [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - degree 6, connects to 1 community
+- [[FlashCUA]] - degree 4, connects to 1 community

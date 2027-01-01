@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0019.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-01-t2.md"
+type: "concept"
 community: "ICAID"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/ICAID
 ---
@@ -42,6 +42,7 @@ tags:
 - [[BSD Rank Conjecture]] - `conceptually_related_to` [EXTRACTED]
 - [[Beal Conjecture]] - `references` [EXTRACTED]
 - [[Bill Gates]] - `references` [EXTRACTED]
+- [[Brendan Gregg]] - `references` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[CRITTERZ]] - `references` [EXTRACTED]
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
@@ -159,6 +160,7 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Mira Murati]] - `references` [EXTRACTED]
+- [[Mooth]] - `references` [EXTRACTED]
 - [[Mubadala]] - `references` [EXTRACTED]
 - [[NSA]] - `conceptually_related_to` [INFERRED]
 - [[Navier-Stokes Problem]] - `references` [EXTRACTED]
@@ -218,6 +220,7 @@ tags:
 - [[Veille Chine 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-25  Innovation technologique et modèles IA]] - `references` [EXTRACTED]
+- [[Veille Chine 2027-01-01  Investissement et marché]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-08  Régulation, politique et enjeux sociétaux]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-11]] - `references` [EXTRACTED]
@@ -273,6 +276,7 @@ tags:
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-30  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-31  Cyber‑sécurité et attaques IA]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-01]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-16]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
@@ -283,6 +287,7 @@ tags:
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-05 (t4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-27]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2027-01-01]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-17  Autres articles]] - `cites` [EXTRACTED]
@@ -316,6 +321,8 @@ tags:
 - [[Veille États-Unis 2026-12-29  Applications industrielles et sectorielles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-29  Autres articles]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-31  Marché et investissement]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2027-01-01]] - `references` [EXTRACTED]
+- [[Voyager]] - `references` [EXTRACTED]
 - [[Web3]] - `conceptually_related_to` [INFERRED]
 - [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
@@ -323,4 +330,4 @@ tags:
 - [[Zscaler]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/ICAID

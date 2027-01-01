@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-20-t4.md"
 type: "concept"
-community: "Huawei"
+community: "Ollama"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Ollama
 ---
 
 # Levent Alpöge
@@ -24,4 +24,4 @@ tags:
 - [[Veille France 2026-12-09]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-21  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Ollama

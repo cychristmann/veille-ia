@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # CASRAI
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[I asked AI if it was OK to use AI to write an obituary]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Kate Bush and Grace Jones urge Australian government not to legalise AI ‘theft’]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Casts AI Actor Yug R.Ai]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Tidal Will Delete 27 Million AI-Generated Tracks]] - document - veilles/veille-ia-us-2026-11-25-t5.md
-- [[Veille États-Unis 2026-11-25  IA dans la culture et les médias]] - document - veilles/veille-ia-us-2026-11-25-t5.md
+- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

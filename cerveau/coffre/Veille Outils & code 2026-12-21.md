@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-21-t5.md"
+source_file: "veilles/veille-ia-dev-2026-12-21-t4.md"
 type: "document"
-community: "AI Governance"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Veille Outils & code 2026-12-21
@@ -23,4 +23,4 @@ tags:
 - [[OpenPhysics-Bench]] - `references` [EXTRACTED]
 - [[Ory]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

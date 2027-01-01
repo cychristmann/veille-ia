@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Minisforum GX4]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[BoodleBox]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

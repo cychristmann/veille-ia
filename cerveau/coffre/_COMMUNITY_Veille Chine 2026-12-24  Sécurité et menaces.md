@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI假研报批量发出 卖方研究为何更难辨]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[AI辅助攻击激增]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[Bittensor 子网与Pluralis]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[PoliceAI (UK)]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[Veille Chine 2026-12-24  Sécurité et menaces]] - document - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[美国警方试用 AI 转录工具]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
+- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
+- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
+- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
+- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-24  Sécurité et menaces]] - degree 5, connects to 1 community
+- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community

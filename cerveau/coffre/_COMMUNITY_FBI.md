@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # FBI
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Demis Hassabis]] - concept - dossiers/2026-11-12-3.md
-- [[Dossier Course à l'IA entre États‑Unis et Chine]] - document - dossiers/2026-11-12-3.md
-- [[Eric Schmidt]] - concept - dossiers/2026-11-12-3.md
-- [[Eric Schmidt says gap between China and US in AI is now negligible]] - document - dossiers/2026-11-12-3.md
-- [[Institute for Progress]] - concept - dossiers/2026-11-12-3.md
-- [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - document - dossiers/2026-11-12-3.md
+- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/FBI
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Dossier Course à l'IA entre États‑Unis et Chine]] - degree 6, connects to 1 community

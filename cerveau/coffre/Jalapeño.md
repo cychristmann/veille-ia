@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0122.md"
 type: "concept"
-community: "Broadcom"
+community: "CoreWeave"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/CoreWeave
 ---
 
 # Jalapeño
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [INFERRED]
 - [[Oracle]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Broadcom
+#graphify/concept #graphify/EXTRACTED #community/CoreWeave

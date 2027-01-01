@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t6.md"
 type: "document"
-community: "Dossier : Effondrement du boom IA et crise des data-centers"
+community: "Veille France 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+  - community/Veille_France_2026-11-26
 ---
 
 # Veille États-Unis 2026-11-29
@@ -26,4 +26,4 @@ tags:
 - [[SK AI Ecosystem]] - `references` [EXTRACTED]
 - [[South Korea Physical AI Strategy]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26

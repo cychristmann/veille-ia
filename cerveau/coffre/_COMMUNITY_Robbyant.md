@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Robbyant
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Big Sleep Theory (大睡理论)]] - concept - veilles/veille-ia-cn-2026-12-29-t6.md
-- [[Dossier Financement record de Robbyant]] - document - dossiers/2026-12-29-2.md
-- [[Feedzai]] - concept - veilles/veille-ia-fr-2026-12-29-t1.md
-- [[Feuilleton Robbyant lève près de 900 M$ pour son IA incarnée]] - document - feuilletons/f-0114.md
-- [[Guoda Pharmacy]] - concept - dossiers/2026-12-29-2.md
-- [[Hypa (Hunyuan Physical Agent)]] - concept - veilles/veille-ia-cn-2026-12-29-t6.md
-- [[LingBot]] - concept - dossiers/2026-12-29-2.md
-- [[Mercor AI Humor Study]] - concept - veilles/veille-ia-cn-2026-12-29-t6.md
-- [[Robbyant]] - concept - veilles/veille-ia-cn-2026-12-29-t2.md
-- [[Veille Chine 2026-12-29]] - document - veilles/veille-ia-cn-2026-12-29-t7.md
-- [[Veille France 2026-12-29  Financements et investissements IA]] - document - veilles/veille-ia-fr-2026-12-29-t1.md
+- [[Datasette Lite]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[InfoHawk]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Martin Casado]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Satya Nadella]] - concept - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille France 2026-12-31  Éthique, gouvernance et société]] - document - veilles/veille-ia-fr-2026-12-31-t7.md
+- [[Veille Outils & code 2026-12-21 (T8)]] - document - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - document - veilles/veille-ia-us-2026-12-21-t3.md
+- [[Yubikey-Agent]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25  Société, éthique et éducation]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  IA générative et contenus]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-30_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-23]]
 
 ## Top bridge nodes
-- [[Robbyant]] - degree 9, connects to 3 communities
-- [[Hypa (Hunyuan Physical Agent)]] - degree 4, connects to 3 communities
-- [[Veille France 2026-12-29  Financements et investissements IA]] - degree 3, connects to 1 community
-- [[Mercor AI Humor Study]] - degree 2, connects to 1 community
+- [[Satya Nadella]] - degree 6, connects to 3 communities
+- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - degree 5, connects to 2 communities
+- [[Veille Outils & code 2026-12-21 (T8)]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-31  Éthique, gouvernance et société]] - degree 2, connects to 1 community

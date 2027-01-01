@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0065.md"
 type: "concept"
-community: "SCMP Tech"
+community: "Xpeng"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SCMP_Tech
+  - community/Xpeng
 ---
 
 # SCMP Tech
@@ -17,4 +17,4 @@ tags:
 - [[Sanxingdui Future Past]] - `cites` [EXTRACTED]
 - [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SCMP_Tech
+#graphify/concept #graphify/EXTRACTED #community/Xpeng

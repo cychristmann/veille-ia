@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[OVGcloud]] - concept - dossiers/2026-12-11-3.md
-- [[Olala mini 7A1B]] - concept - dossiers/2026-12-11-3.md
+- [[Solana]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
+- [[Solana Playground]] - concept - veilles/veille-ia-dev-2026-11-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

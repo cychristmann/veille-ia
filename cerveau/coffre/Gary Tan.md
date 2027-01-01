@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-20-2.md"
 type: "concept"
-community: "Miss France 2027"
+community: "Employé OpenAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Miss_France_2027
+  - community/Employé_OpenAI
 ---
 
 # Gary Tan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Allspring Global Investments]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Miss_France_2027
+#graphify/concept #graphify/EXTRACTED #community/Employé_OpenAI

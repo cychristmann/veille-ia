@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Outils & code 2026-12-05 (t4)
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[CVE-2026-141110]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Citrix NetScaler]] - concept - veilles/veille-ia-sec-2026-12-16-t1.md
-- [[Legora]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Microsoft 365]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - document - veilles/veille-ia-sec-2026-12-15-t3.md
-- [[Veille Sécurité IA 2026-12-16]] - document - veilles/veille-ia-sec-2026-12-16-t1.md
+- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Issue artifacts]] - concept - veilles/veille-ia-dev-2026-12-12-t4.md
+- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Sakana AI AutoSim]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
+- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - document - veilles/veille-ia-dev-2026-12-12-t4.md
+- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +24,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27 (T3)]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-16]] - degree 3, connects to 1 community
-- [[Legora]] - degree 2, connects to 1 community
-- [[Veille Sécurité IA 2026-12-15  Exploits et agents IA]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
+- [[Lovable]] - degree 4, connects to 1 community
+- [[Veille Outils & code 2026-12-12  Intégrations et extensions d'outils de développement]] - degree 4, connects to 1 community
+- [[Sakana AI AutoSim]] - degree 2, connects to 1 community

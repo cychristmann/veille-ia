@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
-community: "Morningstar"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Morningstar
+  - community/Veille_France_2026-11-18
 ---
 
 # Callhome
 
-#graphify/concept #graphify/EXTRACTED #community/Morningstar
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18

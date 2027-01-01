@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-27-t5.md"
 type: "concept"
-community: "Projet de loi américain KYC"
+community: "Veille États-Unis 2026-11-27 : Sécurité et cybermenaces"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC
+  - community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces
 ---
 
 # European CSIRTs Sound Alarm as Autonomous AI Attack Agents Breach Critical Infrastructure
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-27  Sécurité et cybermenaces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Sécurité_et_cybermenaces

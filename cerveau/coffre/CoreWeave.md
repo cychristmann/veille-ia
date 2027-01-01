@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t4.md"
 type: "concept"
-community: "Broadcom"
+community: "CoreWeave"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/CoreWeave
 ---
 
 # CoreWeave
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-11-11  Financement et Bourse de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-31  Marché et investissement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Broadcom
+#graphify/concept #graphify/EXTRACTED #community/CoreWeave

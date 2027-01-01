@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0122.md"
 type: "document"
-community: "Broadcom"
+community: "CoreWeave"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Broadcom
+  - community/CoreWeave
 ---
 
 # Feuilleton 0122
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Oracle]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Broadcom
+#graphify/document #graphify/EXTRACTED #community/CoreWeave

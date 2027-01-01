@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Dossier : IA et découvertes scientifiques
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
 
 ## Live Query (requires Dataview plugin)
 

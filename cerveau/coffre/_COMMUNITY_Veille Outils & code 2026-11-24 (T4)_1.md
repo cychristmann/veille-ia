@@ -1,30 +1,37 @@
 ---
 type: community
-members: 17
+members: 24
 ---
 
 # Veille Outils & code 2026-11-24 (T4)
 
-**Members:** 17 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Affiches IA bannies à Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Anthropic millionnaires]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Arnaques Black Friday]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Black Friday e-commerce]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Cinq métiers émergents IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[ESET protection IA]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Feuilleton  Scandale de triche à l'IA en Corée du Sud]] - document - feuilletons/f-0040.md
-- [[Fonctions IA smartphone]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Google Pixel 11]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[IA photos appartements]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Micro IA portable]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Ornans]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Retraite anticipée Kasikornbank]] - concept - veilles/veille-ia-fr-2026-11-22-t3.md
-- [[Scandale de triche à l'IA en Corée du Sud]] - concept - feuilletons/f-0040.md
-- [[Veille France 2026-11-22  Applications grand public]] - document - veilles/veille-ia-fr-2026-11-22-t3.md
+- [[2026 ESMO｜生成式AI走进肿瘤门诊]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[66 Model Physical AI Benchmark]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Consumer Sector Investment]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Era Education Inquiry-based learning]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Face Swapping Controversy]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AI Misinformation and Rumors]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[AICon Beijing Li Yan participation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[China AI Development Inclusivity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Haikou School AI Charity Activity]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Japan Ministry of Defense AI Vision]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[MOSS-Image-SFT]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Minsheng Bank Liu Yanbo on AI implementation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Musk Google interested in renting more compute from SpaceX]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Scenario 3D Collection]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Shanxi Linxian AI Business Model Training]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Shifang Ronghai Home AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Suzhou Primary School AI Robot Education]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Tianhe AI Rainforest]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[Veille Chine 2026-11-28]] - document - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[Zhejiang Pump and Valve Industry AI Transformation]] - concept - veilles/veille-ia-cn-2026-11-28-t6.md
+- [[个人AI助手]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[大模型相关服务出海]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[温图亲子阅读课融入AI]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
+- [[韩总统李在明：打造亚洲最大的AI基础设施]] - concept - veilles/veille-ia-cn-2026-11-28-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +39,3 @@ members: 17
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-24_T4
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Orange]]
-
-## Top bridge nodes
-- [[Google Pixel 11]] - degree 3, connects to 2 communities
-- [[Veille France 2026-11-22  Applications grand public]] - degree 13, connects to 1 community
-- [[Anthropic millionnaires]] - degree 2, connects to 1 community

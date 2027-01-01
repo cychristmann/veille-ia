@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Insee]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[Amazon Australia]] - code - veilles/veille-ia-us-2026-12-24-t5.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t2.md"
 type: "document"
-community: "Claude"
+community: "Opus 5.5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Opus_55
 ---
 
 # Veille Chine 2026-11-11 : Technologie et infrastructure
@@ -14,4 +14,4 @@ tags:
 - [[Opus 5.5]] - `references` [EXTRACTED]
 - [[Shengquan Group]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/Opus_55

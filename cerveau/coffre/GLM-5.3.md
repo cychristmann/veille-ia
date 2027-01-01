@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-19-t1.md"
 type: "concept"
-community: "Veille France 2026-12-26"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-26
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # GLM-5.3
@@ -16,4 +16,4 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[WorkBuddy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-26
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

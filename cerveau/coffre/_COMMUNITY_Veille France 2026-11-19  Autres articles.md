@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille France 2026-11-19 : Autres articles
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
-- [[Discovery Loop]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
-- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
-- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
-- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
+- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,12 +24,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-11-19__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-06  Recherche, industrie et matériel]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
-
-## Top bridge nodes
-- [[Discovery Loop]] - degree 7, connects to 3 communities
-- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community

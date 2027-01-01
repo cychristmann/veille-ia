@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-08-3.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Régulation et politique"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Régulation_et_politique
+  - community/Amazon
 ---
 
 # DPC Ireland
@@ -15,4 +15,4 @@ tags:
 - [[Meta]] - `references` [EXTRACTED]
 - [[TikTok]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Amazon

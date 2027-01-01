@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t5.md"
 type: "document"
-community: "Veille France 2026-11-24 : Régulation, gouvernance et sécurité IA"
+community: "Veille France 2026-12-10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+  - community/Veille_France_2026-12-10
 ---
 
 # Veille Chine 2026-12-02 : Économie, marché et compétitivité IA
@@ -19,4 +19,4 @@ tags:
 - [[路透：受美国新规影响，中国三大科技巨头拟重塑2027年算力预算]] - `references` [EXTRACTED]
 - [[黄仁勋现身英伟达GTC大会 呼吁加快AI技术发展]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-24__Régulation_gouvernance_et_sécurité_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-10

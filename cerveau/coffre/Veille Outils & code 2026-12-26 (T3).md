@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-26-t3.md"
 type: "document"
-community: "AI Gateway"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Gateway
+  - community/Veille_France_2026-12-04
 ---
 
 # Veille Outils & code 2026-12-26 (T3)
@@ -17,4 +17,4 @@ tags:
 - [[Qwen Audio 3.1]] - `references` [EXTRACTED]
 - [[vgpu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Gateway
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04

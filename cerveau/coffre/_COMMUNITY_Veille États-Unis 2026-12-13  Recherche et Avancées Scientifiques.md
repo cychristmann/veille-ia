@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille États-Unis 2026-12-13 : Recherche et Avancées Scientifiques
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AWS reInvent 2026]] - concept - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Alpheva AI]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[Extended Riemann Hypothesis]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[LLM Inference]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[LLM Training]] - concept - veilles/veille-ia-us-2026-12-13-t5.md
-- [[NVIDIA MPS]] - concept - veilles/veille-ia-dev-2026-12-08-t5.md
-- [[Veille Outils & code 2026-12-07  Infrastructure et déploiement]] - document - veilles/veille-ia-dev-2026-12-07-t4.md
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - document - veilles/veille-ia-us-2026-12-13-t5.md
+- [[Kaszek]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[MetaReal]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[New Era Energy]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Pampa Energía]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Texas Critical Data Centers]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Veille États-Unis 2026-12-24]] - document - veilles/veille-ia-us-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,8 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Chips & Infrastructure_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - degree 4, connects to 1 community
-- [[Extended Riemann Hypothesis]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-24]] - degree 6, connects to 3 communities

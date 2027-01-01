@@ -1,28 +1,34 @@
 ---
 type: community
-members: 15
+members: 21
 ---
 
 # Veille Chine 2026-11-29
 
-**Members:** 15 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[2027款深蓝L07 AI激光版]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[AIGC Detection Systems]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Black Myth Wukong]] - concept - veilles/veille-ia-cn-2026-11-28-t2.md
-- [[Peking University]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Qihoo 360]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Sohu]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Veille Chine 2026-11-29]] - document - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[Veille Chine 2026-12-12  IA dans l’éducation et la formation]] - document - veilles/veille-ia-cn-2026-12-12-t2.md
-- [[Zhang Chaoyang]] - concept - veilles/veille-ia-cn-2026-11-29-t5.md
-- [[“一带一路”能源合作伙伴关系]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[中文在线]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[常州工程职院]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[搜狐]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[李德仁]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
-- [[李政道研究所]] - concept - veilles/veille-ia-cn-2026-11-29-t6.md
+- [[AhnLab]] - concept - veilles/veille-ia-sec-2026-12-29-t3.md
+- [[BNP Paribas CIB]] - concept - dossiers/2026-12-04-3.md
+- [[Black October]] - concept - dossiers/2026-12-28-1.md
+- [[Dossier Compromission des sandbox Vibe de Mistral AI]] - document - dossiers/2026-12-28-1.md
+- [[Feuilleton Mistral AI dévoile deux nouveaux modèles IA]] - document - feuilletons/f-0089.md
+- [[Go.AI]] - concept - veilles/veille-ia-fr-2026-12-15-t2.md
+- [[Mistral 5 Flash]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Mistral 5 Nano]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Mistral AI]] - concept - dossiers/2026-12-30-1.md
+- [[PSG Equity]] - concept - dossiers/2026-12-04-3.md
+- [[Scale-up Europe]] - concept - dossiers/2026-12-04-3.md
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - document - veilles/veille-ia-fr-2026-11-10-t5.md
+- [[Veille France 2026-11-11  Autres articles]] - document - veilles/veille-ia-fr-2026-11-11-t5.md
+- [[Veille France 2026-12-15  Financement, investissements et marché]] - document - veilles/veille-ia-fr-2026-12-15-t2.md
+- [[Veille France 2026-12-18  Industrie & Applications Business]] - document - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Veille France 2026-12-27  Recherche, langage et impacts sociétaux de l’IA]] - document - veilles/veille-ia-fr-2026-12-27-t6.md
+- [[Veille Sécurité IA 2026-12-29 (Entreprises)]] - document - veilles/veille-ia-sec-2026-12-29-t3.md
+- [[Veille Sécurité IA 2026-12-30  Violations de sécurité chez les fournisseurs IA]] - document - veilles/veille-ia-sec-2026-12-30-t4.md
+- [[Vibe Coding Sandbox]] - code - feuilletons/f-0113.md
+- [[Vibe Sandboxes]] - concept - veilles/veille-ia-sec-2026-12-30-t4.md
+- [[Wiz]] - concept - dossiers/2026-12-28-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +38,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_ASML]]
+- 2 edges to [[_COMMUNITY_Codex]]
+- 2 edges to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Cloudflare]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+- 1 edge to [[_COMMUNITY_Dossier  Effondrement du boom IA et crise des data-centers]]
+- 1 edge to [[_COMMUNITY_Sam Altman_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27 (T3)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  Cyber‑sécurité et attaques IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-19 (Solutions)]]
+- 1 edge to [[_COMMUNITY_AI Transparency Initiative]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-29]] - degree 15, connects to 4 communities
-- [[Peking University]] - degree 4, connects to 1 community
+- [[Mistral AI]] - degree 34, connects to 15 communities
+- [[Veille France 2026-12-15  Financement, investissements et marché]] - degree 4, connects to 2 communities
+- [[Veille France 2026-11-10  Sécurité, risques et éthique]] - degree 3, connects to 2 communities
+- [[Mistral 5 Flash]] - degree 2, connects to 1 community
+- [[Mistral 5 Nano]] - degree 2, connects to 1 community

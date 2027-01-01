@@ -1,0 +1,33 @@
+---
+type: community
+members: 6
+---
+
+# Veille France 2026-12-08
+
+**Members:** 6 nodes
+
+## Members
+- [[Digital Viruses]] - concept - dossiers/2026-12-29-3.md
+- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Le Monde Pixels]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
+- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Veille_France_2026-12-08
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+
+## Top bridge nodes
+- [[Veille France 2026-12-08]] - degree 3, connects to 1 community
+- [[Digital Viruses]] - degree 2, connects to 1 community
+- [[Le Monde Pixels]] - degree 2, connects to 1 community

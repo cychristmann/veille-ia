@@ -10,7 +10,7 @@ members: 10
 ## Members
 - [[21财经]] - concept - veilles/veille-ia-cn-2026-12-01-t1.md
 - [[DeepSeek Harness (DSH)]] - concept - veilles/veille-ia-cn-2026-12-14-t2.md
-- [[IT之家]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
+- [[IT之家]] - concept - veilles/veille-ia-cn-2026-11-28-t1.md
 - [[Interim Measures for the Management of Generative AI Services]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
 - [[Veille Chine 2026-12-11  Régulation et gouvernance de l'IA]] - document - veilles/veille-ia-cn-2026-12-11-t3.md
 - [[Veille Chine 2026-12-14  Grands modèles et multimodalité]] - document - veilles/veille-ia-cn-2026-12-14-t2.md
@@ -27,13 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
-- 1 edge to [[_COMMUNITY_SCMP Tech]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Xpeng]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 1 edge to [[_COMMUNITY_InfoQ.cn]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-31]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  Anthropic et concurrence_1]]
 
 ## Top bridge nodes
 - [[IT之家]] - degree 6, connects to 3 communities

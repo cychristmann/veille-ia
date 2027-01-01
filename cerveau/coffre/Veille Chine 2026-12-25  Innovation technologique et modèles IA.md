@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t2.md"
 type: "document"
-community: "ICAID"
+community: "CoreWeave"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/CoreWeave
 ---
 
 # Veille Chine 2026-12-25 : Innovation technologique et modèles IA
@@ -14,4 +14,4 @@ tags:
 - [[Baidu AI Cloud]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/CoreWeave

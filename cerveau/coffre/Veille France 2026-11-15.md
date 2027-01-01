@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
+source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "document"
-community: "HomeView"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # Veille France 2026-11-15
@@ -30,4 +30,4 @@ tags:
 - [[This Is Unreal (Spectacle)]] - `references` [EXTRACTED]
 - [[Universités britanniques]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HomeView
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-28-3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-29 : Autres articles"
+community: "博迈科"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-29__Autres_articles
+  - community/博迈科
 ---
 
 # Stop Dirty Data Centers
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-29__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/博迈科

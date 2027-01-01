@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-20"
+community: "Veille Outils & code 2026-12-22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-20
+  - community/Veille_Outils__code_2026-12-22
 ---
 
 # Bay (start-up)
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton Levée de fonds de 50 M$ pour la start‑up israélienne de cybersécurité IA Bay]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-10  Financement, marchés et IPO]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-22

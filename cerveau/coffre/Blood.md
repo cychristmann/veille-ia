@@ -1,0 +1,16 @@
+---
+source_file: "veilles/veille-ia-fr-2027-01-01-t3.md"
+type: "concept"
+community: "Qwen"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Qwen
+---
+
+# Blood
+
+## Connections
+- [[OpenCode]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Qwen

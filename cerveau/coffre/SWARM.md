@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t3.md"
 type: "concept"
-community: "Qwen"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/YouTube
 ---
 
 # SWARM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bedrock AgentCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Qwen
+#graphify/concept #graphify/EXTRACTED #community/YouTube

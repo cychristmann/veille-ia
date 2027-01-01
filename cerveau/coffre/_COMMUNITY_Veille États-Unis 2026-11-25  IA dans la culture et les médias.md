@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI-powered cyberattacks on banking systems]] - concept - veilles/veille-ia-cn-2026-12-31-t2.md
-- [[Veille Chine 2026-12-31  Sécurité et risques liés à l’IA]] - document - veilles/veille-ia-cn-2026-12-31-t2.md
-- [[人工智能法草案]] - concept - veilles/veille-ia-cn-2026-12-31-t2.md
-- [[国投智能(300188.SZ) AI攻击趋势分析]] - concept - veilles/veille-ia-cn-2026-12-31-t2.md
-- [[抵御 AI 驱动的网络攻击]] - concept - veilles/veille-ia-cn-2026-12-31-t2.md
-- [[谷歌两款双子座AI模型代码被盗]] - concept - veilles/veille-ia-cn-2026-12-31-t2.md
+- [[Alibaba Domestic Computing Power Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Grab AI Code Security Strategy]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Linger Project (Open Source)]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[OpenAI Chip Redesign Breakthroughs]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[SpaceX AI Chip Debt Financing Conflict]] - concept - veilles/veille-ia-cn-2026-11-20-t7.md
+- [[Veille Chine 2026-11-20]] - document - veilles/veille-ia-cn-2026-11-20-t7.md
 
 ## Live Query (requires Dataview plugin)
 

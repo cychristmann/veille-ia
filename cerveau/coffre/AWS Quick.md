@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-13-t6.md"
 type: "code"
-community: "Veille Outils & code 2026-11-16"
+community: "AWS Quick"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/AWS_Quick
 ---
 
 # AWS Quick
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-25 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-31  Infrastructure et matériel IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/code #graphify/EXTRACTED #community/AWS_Quick

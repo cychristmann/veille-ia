@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "document"
-community: "Antigravity"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/Sam_Altman
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
@@ -21,4 +21,4 @@ tags:
 - [[iFlytek (科大讯飞)]] - `references` [EXTRACTED]
 - [[openKylin]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Antigravity
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

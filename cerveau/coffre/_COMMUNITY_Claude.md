@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 38
 ---
 
 # Claude
 
-**Members:** 39 nodes
+**Members:** 38 nodes
 
 ## Members
 - [[Adobe Creative Cloud]] - code - veilles/veille-ia-cn-2026-11-10-t2.md
@@ -27,18 +27,17 @@ members: 39
 - [[Fang Wu]] - concept - veilles/veille-ia-cn-2026-12-26-t1.md
 - [[Lean & Mathlib]] - concept - veilles/veille-ia-dev-2026-11-28-t5.md
 - [[Opus 4.6]] - concept - veilles/veille-ia-fr-2026-12-14-t1.md
-- [[Opus 5.5]] - concept - dossiers/2026-12-13-3.md
 - [[Opus 5.6]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
 - [[Planet 9]] - concept - feuilletons/f-0036.md
 - [[ProgramBench]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
 - [[Proteo-R2]] - concept - veilles/veille-ia-cn-2026-12-26-t1.md
-- [[Shengquan Group]] - concept - veilles/veille-ia-cn-2026-11-11-t2.md
+- [[Shoply AI]] - concept - veilles/veille-ia-dev-2026-11-20-t5.md
 - [[T-Mobile US]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
 - [[Tenable]] - concept - veilles/veille-ia-dev-2026-12-22-t2.md
 - [[Travelport]] - code - veilles/veille-ia-us-2026-12-08-t3.md
 - [[Veille Chine 2026-11-10]] - document - veilles/veille-ia-cn-2026-11-10-t2.md
-- [[Veille Chine 2026-11-11  Technologie et infrastructure]] - document - veilles/veille-ia-cn-2026-11-11-t2.md
 - [[Veille France 2026-11-29  Recherche, modèles et avancées technologiques]] - document - veilles/veille-ia-fr-2026-11-29-t5.md
+- [[Veille IA Dev 2026-11-20 T5]] - document - veilles/veille-ia-dev-2026-11-20-t5.md
 - [[Veille Outils & code 2026-11-28  Autres articles]] - document - veilles/veille-ia-dev-2026-11-28-t5.md
 - [[Veille Outils & code 2026-11-29  Performance, sécurité et études sur les LLM]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
 - [[Veille Outils & code 2026-12-25]] - document - veilles/veille-ia-dev-2026-12-25-t1.md
@@ -57,67 +56,68 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 5 edges to [[_COMMUNITY_Huawei]]
+- 4 edges to [[_COMMUNITY_Ollama]]
+- 4 edges to [[_COMMUNITY_ChatGPT]]
 - 4 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_SpaceX]]
-- 3 edges to [[_COMMUNITY_Nscale]]
+- 3 edges to [[_COMMUNITY_Veille Chine 2026-12-04  Industrie et applications sectorielles]]
 - 3 edges to [[_COMMUNITY_Claude Code]]
 - 2 edges to [[_COMMUNITY_Fable 5.2]]
-- 2 edges to [[_COMMUNITY_Andrej Karpathy]]
+- 2 edges to [[_COMMUNITY_Andrej Karpathy_1]]
 - 2 edges to [[_COMMUNITY_Gemini_1]]
 - 2 edges to [[_COMMUNITY_Model Context Protocol]]
 - 2 edges to [[_COMMUNITY_Veille France 2026-12-15]]
 - 2 edges to [[_COMMUNITY_NSA]]
-- 2 edges to [[_COMMUNITY_Vercel]]
+- 2 edges to [[_COMMUNITY_Qwen_1]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_Greenlight]]
-- 1 edge to [[_COMMUNITY_Qwen]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-26  Éducation et Société]]
+- 1 edge to [[_COMMUNITY_Veille France 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Tencent]]
 - 1 edge to [[_COMMUNITY_METR]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_CVE-2026-140097]]
-- 1 edge to [[_COMMUNITY_Mistral]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17]]
+- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_AI Security]]
+- 1 edge to [[_COMMUNITY_Cursor]]
+- 1 edge to [[_COMMUNITY_Gemini]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Opus 5.5]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-24  Sécurité et menaces]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
-- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
 - 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18_1]]
 - 1 edge to [[_COMMUNITY_YouTube]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-30]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-30_1]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-12-31  IA générative et contenus]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-23 (T1)]]
-- 1 edge to [[_COMMUNITY_Ogletree Deakins Doubles Down on AI Training for First-Years]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-23  Agents et systèmes autonomes]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Han Won-seok]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-23 (T1)_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-26  Industrie, Équipements et Infras]]
+- 1 edge to [[_COMMUNITY_FAA]]
+- 1 edge to [[_COMMUNITY_Amazon Web Services]]
+- 1 edge to [[_COMMUNITY_Ministère de l'Industrie et des Technologies de l'information (MIIT)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
 - 1 edge to [[_COMMUNITY_Technical Marking_1]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 - 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Nano Banana]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Alliance européenne de l'IA industrielle]]
+- 1 edge to [[_COMMUNITY_ASML]]
 
 ## Top bridge nodes
-- [[Claude]] - degree 103, connects to 54 communities
+- [[Claude]] - degree 104, connects to 56 communities
 - [[Adobe Creative Cloud]] - degree 5, connects to 2 communities
 - [[Veille Chine 2026-11-10]] - degree 4, connects to 2 communities
 - [[Opus 5.6]] - degree 3, connects to 2 communities

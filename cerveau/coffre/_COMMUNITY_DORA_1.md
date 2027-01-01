@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # DORA
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AI Impact on Employment and Productivity]] - concept - veilles/veille-ia-cn-2026-12-26-t6.md
-- [[Veille Chine 2026-12-26  Travail et Efficacité]] - document - veilles/veille-ia-cn-2026-12-26-t6.md
+- [[Dossier  Normes IA mondiales]] - document - dossiers/2026-11-25-3.md
 
 ## Live Query (requires Dataview plugin)
 

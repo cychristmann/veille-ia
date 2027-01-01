@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Alibaba Cloud]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
-- [[Alipay]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Hangzhou AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[OPPO]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Southern Power Grid]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Wuxi AI Industry]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
+- [[Concordia AI]] - concept - veilles/veille-ia-fr-2026-11-30-t5.md
+- [[DeepSeek V4 Pro]] - concept - dossiers/2026-12-13-2.md
+- [[Dossier Jeux vidéo comme déflecteurs contre les agents IA malveillants]] - document - dossiers/2026-12-14-3.md
+- [[GPT-5.6 Cyber]] - concept - dossiers/2026-12-14-3.md
+- [[Kimi]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[La sécurisation des données pour l'IA reste un coût indésirable]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Meta FAIR]] - concept - veilles/veille-ia-dev-2026-11-20-t4.md
+- [[NetHack]] - concept - dossiers/2026-12-14-3.md
+- [[Pourquoi Tetris ralentit déjà certains agents IA de cyberattaque]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Qwen 3.8 Max]] - concept - dossiers/2026-12-14-3.md
+- [[Tracebit]] - concept - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Veille France 2026-12-14  Sécurité et cybermenaces liées à l’IA]] - document - veilles/veille-ia-fr-2026-12-14-t5.md
+- [[Veille IA Dev 2026-11-20 T4]] - document - veilles/veille-ia-dev-2026-11-20-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,17 +30,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21_1]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 2 edges to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Cloudflare]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Amazon Web Services]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Intel_3]]
+- 1 edge to [[_COMMUNITY_Cursor]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - degree 7, connects to 2 communities
-- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
-- [[Xing4.1-Preview]] - degree 3, connects to 2 communities
-- [[OPPO]] - degree 4, connects to 1 community
-- [[Alibaba Cloud]] - degree 2, connects to 1 community
+- [[Kimi]] - degree 11, connects to 8 communities
+- [[Tracebit]] - degree 10, connects to 4 communities
+- [[DeepSeek V4 Pro]] - degree 4, connects to 2 communities
+- [[Veille IA Dev 2026-11-20 T4]] - degree 2, connects to 1 community

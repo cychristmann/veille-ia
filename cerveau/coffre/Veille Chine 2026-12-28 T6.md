@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-28-t6.md"
 type: "document"
-community: "Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre"
+community: "Amazon Web Services"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+  - community/Amazon_Web_Services
 ---
 
 # Veille Chine 2026-12-28 T6
@@ -22,4 +22,4 @@ tags:
 - [[保定校区人工智能赋能工作效率提升培训]] - `references` [EXTRACTED]
 - [[物业与AI搭子]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+#graphify/document #graphify/EXTRACTED #community/Amazon_Web_Services

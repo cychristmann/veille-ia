@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[AI-powered cyberattacks]] - concept - dossiers/2026-12-16-3.md
+- [[Meshy]] - concept - veilles/veille-ia-fr-2026-12-16-t7.md
 
 ## Live Query (requires Dataview plugin)
 

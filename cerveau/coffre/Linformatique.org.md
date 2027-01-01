@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
 type: "concept"
-community: "Donald Trump"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/US_Congress
 ---
 
 # Linformatique.org
@@ -15,4 +15,4 @@ tags:
 - [[Dossier Guerre technologique et restrictions puces IA]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/US_Congress

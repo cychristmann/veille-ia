@@ -19,7 +19,7 @@ members: 13
 - [[Orlum (AI-written app)]] - concept - veilles/veille-ia-dev-2026-12-27-t5.md
 - [[Sora and Veo]] - concept - veilles/veille-ia-dev-2026-12-27-t5.md
 - [[Veille Outils & code 2026-12-22 (T4)]] - document - veilles/veille-ia-dev-2026-12-22-t4.md
-- [[Veille Outils & code 2026-12-27]] - document - veilles/veille-ia-dev-2026-12-27-t2.md
+- [[Veille Outils & code 2026-12-27]] - document - veilles/veille-ia-dev-2026-12-27-t5.md
 - [[micro1]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
@@ -30,13 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
 - 1 edge to [[_COMMUNITY_Claude Code]]
 - 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
 - 1 edge to [[_COMMUNITY_Nano Banana]]
 - 1 edge to [[_COMMUNITY_Recursive Self-Improvement]]
 

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "NVIDIA"
+community: "TSMC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/NVIDIA
+  - community/TSMC
 ---
 
 # TSMC
@@ -19,4 +19,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/NVIDIA
+#graphify/concept #graphify/EXTRACTED #community/TSMC

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t5.md"
 type: "document"
-community: "Huawei"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Ollama
 ---
 
 # Veille France 2026-11-22 : Marchés et finance
@@ -18,4 +18,4 @@ tags:
 - [[Nifty 50]] - `references` [EXTRACTED]
 - [[Ravi Vakil]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei
+#graphify/document #graphify/EXTRACTED #community/Ollama

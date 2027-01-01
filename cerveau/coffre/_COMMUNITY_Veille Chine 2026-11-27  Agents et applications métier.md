@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI Coding Tip 043 - Stop Speeding Up the Wrong Step]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
-- [[Decagon]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
-- [[Four open-source policies conditionally allow AI code]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
-- [[Let the Elves See the Shoes Feedback Design for a Coding Agent on Real Hardware]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
-- [[Veille Outils & code 2026-12-26  Autres articles]] - document - veilles/veille-ia-dev-2026-12-26-t5.md
-- [[When Bayes, Ockham, and Shannon come together to define machine learning]] - concept - veilles/veille-ia-dev-2026-12-26-t5.md
+- [[Aolian (Shanghai) Supply Chain Management]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[Goertek]] - concept - dossiers/2026-12-11-1.md
+- [[Luxshare]] - concept - dossiers/2026-12-11-1.md
+- [[OAI International]] - concept - dossiers/2026-12-11-1.md
+- [[Stephen Anthony Bonovich]] - concept - dossiers/2026-12-11-1.md
+- [[io Products]] - concept - dossiers/2026-12-11-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_ICAID]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-26  Autres articles]] - degree 6, connects to 1 community
+- [[Aolian (Shanghai) Supply Chain Management]] - degree 6, connects to 1 community

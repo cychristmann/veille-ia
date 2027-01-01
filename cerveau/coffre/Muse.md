@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t4.md"
 type: "concept"
-community: "Meta"
+community: "Muse"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Muse
 ---
 
 # Muse
@@ -27,4 +27,4 @@ tags:
 - [[Veille Outils & code 2026-11-24 (T4)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T4]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Meta
+#graphify/concept #graphify/EXTRACTED #community/Muse

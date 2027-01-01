@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-12-t1.md"
 type: "concept"
-community: "LangGraph"
+community: "Ascend"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LangGraph
+  - community/Ascend
 ---
 
 # Portfolio Agents
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LangGraph]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LangGraph
+#graphify/concept #graphify/EXTRACTED #community/Ascend

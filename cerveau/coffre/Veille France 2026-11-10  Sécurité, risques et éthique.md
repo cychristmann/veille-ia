@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-10-t5.md"
 type: "document"
-community: "Claude Ship"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Veille_Chine_2026-11-29
 ---
 
 # Veille France 2026-11-10 : Sécurité, risques et éthique
@@ -15,4 +15,4 @@ tags:
 - [[Mistral AI]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Ship
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

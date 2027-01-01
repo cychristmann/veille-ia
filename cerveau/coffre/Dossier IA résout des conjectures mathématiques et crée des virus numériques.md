@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-29-3.md"
 type: "document"
-community: "Huawei"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Ollama
 ---
 
 # Dossier: IA résout des conjectures mathématiques et crée des virus numériques
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei
+#graphify/document #graphify/EXTRACTED #community/Ollama

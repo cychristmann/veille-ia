@@ -1,22 +1,19 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Comité d'experts français
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[ChatGPT Ads]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Elasticsearch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Google AI Mode]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Java4Shell]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
-- [[Linux]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
-- [[STEWARD]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Veille Outils & code 2026-11-24 (t6)]] - document - veilles/veille-ia-dev-2026-11-24-t6.md
-- [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - document - veilles/veille-ia-dev-2026-11-25-t3.md
+- [[Amine Benyamina]] - concept - dossiers/2026-11-24-3.md
+- [[Comité d'experts français]] - concept - dossiers/2026-11-24-3.md
+- [[Raphaël Gaillard]] - concept - dossiers/2026-11-24-3.md
+- [[Shiptify]] - concept - veilles/veille-ia-fr-2026-11-24-t4.md
+- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - document - veilles/veille-ia-fr-2026-11-24-t4.md
+- [[eBay]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Cisco]]
-- 2 edges to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 2 edges to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Meta]]
 
 ## Top bridge nodes
-- [[Shirudo]] - degree 10, connects to 4 communities
-- [[ChatGPT Ads]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - degree 4, connects to 2 communities
+- [[Comité d'experts français]] - degree 4, connects to 1 community

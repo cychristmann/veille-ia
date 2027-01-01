@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-28-t3.md"
+source_file: "feuilletons/f-0076.md"
 type: "code"
 community: "Veille Outils & code 2026-12-02"
 tags:
@@ -12,7 +12,6 @@ tags:
 
 ## Connections
 - [[Gemini]] - `references` [EXTRACTED]
-- [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `conceptually_related_to` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Google Android CLI]] - `references` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t6.md"
 type: "document"
-community: "Veille Sécurité IA 2026-12-28 : Menaces et attaques contre l'IA"
+community: "Rapid7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-28__Menaces_et_attaques_contre_lIA
+  - community/Rapid7
 ---
 
 # Veille États-Unis 2026-12-22 : Autres articles
@@ -16,4 +16,4 @@ tags:
 - [[Deepfakes, privacy fears, misinformation How schools are teaching students to understand AI’s risks]] - `references` [EXTRACTED]
 - [[OpenAI offers select firms access to powerful internal AI models days after agents go off-script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-28__Menaces_et_attaques_contre_lIA
+#graphify/document #graphify/EXTRACTED #community/Rapid7

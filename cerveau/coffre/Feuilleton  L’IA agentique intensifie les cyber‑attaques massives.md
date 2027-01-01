@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "document"
-community: "GPT-6 Luna"
+community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Luna
+  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
 ---
 
 # Feuilleton : L’IA agentique intensifie les cyber‑attaques massives
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Luna
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges

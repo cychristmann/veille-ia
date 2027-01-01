@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-23-t3.md"
+source_file: "veilles/veille-ia-fr-2027-01-01-t1.md"
 type: "concept"
-community: "Claude"
+community: "Veille Outils & code 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Veille_Outils__code_2026-12-08
 ---
 
 # Microsoft
@@ -16,8 +16,8 @@ tags:
 - [[AI Transparency Initiative]] - `references` [EXTRACTED]
 - [[Amazon Web Services]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
+- [[Anthropic]] - `conceptually_related_to` [EXTRACTED]
 - [[Azure]] - `references` [EXTRACTED]
-- [[Azure]] - `shares_data_with` [INFERRED]
 - [[Azure AI Gateway Reaches General Availability]] - `references` [EXTRACTED]
 - [[Azure Cobalt 200]] - `references` [EXTRACTED]
 - [[Brad Smith]] - `references` [EXTRACTED]
@@ -48,6 +48,7 @@ tags:
 - [[John Langford]] - `references` [EXTRACTED]
 - [[Journal du Net]] - `cites` [EXTRACTED]
 - [[Legislative Regulation of AI]] - `references` [EXTRACTED]
+- [[MAI Cyber 2 Flash]] - `references` [EXTRACTED]
 - [[Mico]] - `references` [EXTRACTED]
 - [[Microsoft Copilot Autopilot Preview]] - `references` [INFERRED]
 - [[Microsoft Copilot Super App]] - `references` [INFERRED]
@@ -94,6 +95,7 @@ tags:
 - [[Veille France 2026-12-25  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-31  Stratégies et investissements des géants]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-01  IA dans les médias et la culture]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-30 (Part 2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]
@@ -118,10 +120,11 @@ tags:
 - [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-22  IA et cybersécurité]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-31  Marché et investissement]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2027-01-01  Sécurité et cybersécurité]] - `references` [EXTRACTED]
 - [[Windows 11]] - `implements` [EXTRACTED]
 - [[Windows 11 Copilot]] - `references` [INFERRED]
 - [[Windows Photos App]] - `references` [EXTRACTED]
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08

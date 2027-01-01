@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-19 : Régulation et politique"
+community: "Veille France 2026-12-30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+  - community/Veille_France_2026-12-30
 ---
 
 # 2026 Tongminghu Forum
@@ -14,4 +14,4 @@ tags:
 - [[2026 Openvela AI Hardware Global Developer Competition]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-19__Régulation_et_politique
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-30

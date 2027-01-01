@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t2.md"
 type: "concept"
-community: "Philippe Bihouix"
+community: "GemJam"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Philippe_Bihouix
+  - community/GemJam
 ---
 
 # GemJam
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Google Creative Lab]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix
+#graphify/concept #graphify/EXTRACTED #community/GemJam

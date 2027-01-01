@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-22-t4.md"
 type: "concept"
-community: "Antigravity"
+community: "Veille Outils & code 2026-11-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Antigravity
+  - community/Veille_Outils__code_2026-11-16
 ---
 
 # AI4 Chip
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tesla FSD v15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Antigravity
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16

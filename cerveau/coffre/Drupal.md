@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-20-t2.md"
 type: "concept"
-community: "LiteLLM"
+community: "IT之家"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LiteLLM
+  - community/IT之家
 ---
 
 # Drupal
@@ -15,4 +15,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-19 (Attaques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/LiteLLM
+#graphify/concept #graphify/EXTRACTED #community/IT之家

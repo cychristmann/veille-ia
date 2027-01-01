@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-28-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-27 : Éthique, régulation et société IA"
+community: "Dossier: Poursuites des États américains contre les géants de l'IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-27__Éthique_régulation_et_société_IA
+  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
 ---
 
 # Veille États-Unis 2026-12-28 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Model parameters]] - `references` [EXTRACTED]
 - [[The Southern AI Business Summit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-27__Éthique_régulation_et_société_IA
+#graphify/document #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA

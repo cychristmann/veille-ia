@@ -9,7 +9,7 @@ members: 6
 
 ## Members
 - [[Kinexys]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
-- [[Kling AI]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[Kling AI]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
 - [[Kling Image 4.0]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
 - [[Pedestal AI]] - concept - veilles/veille-ia-cn-2026-11-18-t2.md
 - [[Veille Chine 2026-11-18  Financement et marché]] - document - veilles/veille-ia-cn-2026-11-18-t2.md
@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
 - 1 edge to [[_COMMUNITY_Jensen Huang]]
 
 ## Top bridge nodes

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Intensification des cyberattaques et pannes majeures assistées par IA]] - document - feuilletons/f-0030.md
+- [[Veille Outils & code 2026-11-29  Autres articles]] - document - veilles/veille-ia-dev-2026-11-29-t6.md
 
 ## Live Query (requires Dataview plugin)
 

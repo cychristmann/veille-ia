@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t4.md"
 type: "document"
-community: "LangGraph"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LangGraph
+  - community/Intel
 ---
 
 # Veille Chine 2026-11-30 : Régulation, marché et finance de l'IA
@@ -18,4 +18,4 @@ tags:
 - [[虎嗅]] - `cites` [EXTRACTED]
 - [[财联社]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LangGraph
+#graphify/document #graphify/EXTRACTED #community/Intel

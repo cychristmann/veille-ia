@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t2.md"
 type: "document"
-community: "SAP"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Qwen
 ---
 
 # Veille Outils & code 2026-11-17
@@ -28,4 +28,4 @@ tags:
 - [[Vercel]] - `references` [EXTRACTED]
 - [[datasette-maplibre]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Qwen

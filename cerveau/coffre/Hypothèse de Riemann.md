@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-22"
+community: "Dossier : Risque de rupture du chiffrement face aux avancées mathématiques de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-22
+  - community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA
 ---
 
 # Hypothèse de Riemann
@@ -19,4 +19,4 @@ tags:
 - [[RSA]] - `conceptually_related_to` [INFERRED]
 - [[Veille France 2026-11-21  Recherche scientifique & mathématiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-22
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Risque_de_rupture_du_chiffrement_face_aux_avancées_mathématiques_de_lIA

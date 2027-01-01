@@ -1,0 +1,16 @@
+---
+source_file: "veilles/veille-ia-us-2027-01-01-t1.md"
+type: "concept"
+community: "AWS AgentCore"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/AWS_AgentCore
+---
+
+# AI Clarity
+
+## Connections
+- [[Brightfin]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/AWS_AgentCore

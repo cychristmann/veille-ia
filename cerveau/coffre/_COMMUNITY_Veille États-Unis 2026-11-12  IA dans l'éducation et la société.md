@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Self-Consistency Prompting]] - concept - veilles/veille-ia-dev-2026-12-31-t1.md
+- [[SSHush]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t3.md"
 type: "document"
-community: "SAP"
+community: "Veille France 2026-12-08"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/Veille_France_2026-12-08
 ---
 
 # Le Monde Pixels
@@ -14,4 +14,4 @@ tags:
 - [[Fondation pour l'enfance Report]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-08

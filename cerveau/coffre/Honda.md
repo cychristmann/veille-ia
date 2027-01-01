@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-25-2.md"
 type: "concept"
-community: "何小鹏"
+community: "Veille Chine 2026-12-10 : Chips & Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/Veille_Chine_2026-12-10__Chips__Infrastructure
 ---
 
 # Honda
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Noetra]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/何小鹏
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Chips__Infrastructure

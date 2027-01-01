@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-09-1.md"
 type: "concept"
-community: "Tetris"
+community: "Neuralese"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tetris
+  - community/Neuralese
 ---
 
 # Berkeley Researchers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Neuralese]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tetris
+#graphify/concept #graphify/EXTRACTED #community/Neuralese

@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Andrej Karpathy
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Adreno 2026.12.1]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
-- [[IDC]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[OceanBase]] - concept - veilles/veille-ia-cn-2026-12-31-t1.md
-- [[Qualcomm]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Snapdragon X]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
-- [[Tuya Smart]] - concept - veilles/veille-ia-cn-2026-11-24-t2.md
-- [[Veille Chine 2026-11-24]] - document - veilles/veille-ia-cn-2026-11-24-t2.md
+- [[Andrej Karpathy]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[Civilization]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
+- [[HackerTube]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Modèles d'IA MoE]] - concept - veilles/veille-ia-fr-2026-11-08-t4.md
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - document - veilles/veille-ia-fr-2026-11-08-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-31]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 2 edges to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-24]] - degree 6, connects to 2 communities
-- [[OceanBase]] - degree 3, connects to 2 communities
-- [[Qualcomm]] - degree 3, connects to 1 community
+- [[Andrej Karpathy]] - degree 5, connects to 2 communities
+- [[Veille France 2026-11-08  Applications concrètes et innovations IA]] - degree 4, connects to 2 communities

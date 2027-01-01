@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Veille Sécurité IA 2026-12-23 (T1)
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Hulud Worm]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Gemini Titanium]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Kaspersky]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[PyMilvus]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Sella Nevo]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Veille Sécurité IA 2026-12-15  Menaces IA et perspectives 2027]] - document - veilles/veille-ia-sec-2026-12-15-t4.md
-- [[Veille Sécurité IA 2026-12-20  Gouvernance]] - document - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Veille Sécurité IA 2026-12-23 (T1)]] - document - veilles/veille-ia-sec-2026-12-23-t1.md
+- [[Crimson Desert]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pascal Haté]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Pearl Abyss]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[SMARTANCE]] - concept - veilles/veille-ia-fr-2026-11-15-t5.md
+- [[Veille France 2026-11-15  Réflexion et éthique]] - document - veilles/veille-ia-fr-2026-11-15-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +20,3 @@ members: 8
 TABLE source_file, type FROM #community/Veille_Sécurité_IA_2026-12-23_T1
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-23 (T1)]] - degree 5, connects to 2 communities
-- [[Gemini Titanium]] - degree 3, connects to 1 community

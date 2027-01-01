@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t1.md"
 type: "concept"
-community: "Veille France 2026-12-17 : Industrie et financement"
+community: "Bedrock AgentCore"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-12-17__Industrie_et_financement
+  - community/Bedrock_AgentCore
 ---
 
 # Mirage 2000D
@@ -15,4 +15,4 @@ tags:
 - [[Projet HypAIRion]] - `references` [EXTRACTED]
 - [[Thales]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-17__Industrie_et_financement
+#graphify/concept #graphify/INFERRED #community/Bedrock_AgentCore

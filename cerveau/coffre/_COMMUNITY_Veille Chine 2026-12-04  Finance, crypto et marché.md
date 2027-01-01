@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hai]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Feuilleton L’IA aide les chimistes à concevoir la prochaine génération d’enzymes artificielles]] - document - feuilletons/f-0116.md
 
 ## Live Query (requires Dataview plugin)
 

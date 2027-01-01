@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Intel
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[ASRock Industrial]] - concept - veilles/veille-ia-fr-2026-11-24-t5.md
-- [[Foxconn]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Intel]] - concept - dossiers/2026-12-19-2.md
-- [[SambaNova Systems]] - code - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-11-16 (Industrie)]] - document - veilles/veille-ia-us-2026-11-16-t2.md
-- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - document - veilles/veille-ia-us-2026-12-23-t3.md
-- [[Xe3P (Crescent Island)]] - concept - dossiers/2026-11-27-2.md
-- [[Xeon 6+ (Clearwater Forest)]] - concept - dossiers/2026-11-27-2.md
-- [[川崎重工 (Kawasaki Heavy Industries)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
-- [[鸿海-川崎合资AI机器人企业]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[36氪]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - document - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[Veille Chine 2026-11-30  Régulation, marché et finance de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[亚洲日报 (Asia Daily)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[华盛通]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[同花顺]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[智源社区]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[汽车之家 (Autohome)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[网易新闻 (NetEase News)]] - concept - veilles/veille-ia-cn-2026-11-15-t5.md
+- [[虎嗅]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
+- [[财联社]] - concept - veilles/veille-ia-cn-2026-11-30-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +26,3 @@ members: 10
 TABLE source_file, type FROM #community/Intel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-15  Contenu et divertissement IA]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-
-## Top bridge nodes
-- [[Intel]] - degree 10, connects to 4 communities
-- [[Veille États-Unis 2026-12-23  Impact économique et financier]] - degree 3, connects to 1 community

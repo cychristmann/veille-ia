@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t1.md"
 type: "concept"
-community: "Veille France 2026-11-25"
+community: "Bedrock AgentCore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Bedrock_AgentCore
 ---
 
 # Thales
@@ -15,4 +15,4 @@ tags:
 - [[Tactical Route Planner]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-10  IA militaire et défense]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/concept #graphify/EXTRACTED #community/Bedrock_AgentCore

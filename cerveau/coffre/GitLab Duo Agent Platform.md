@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-19-t3.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Veille_Chine_2026-12-01
 ---
 
 # GitLab Duo Agent Platform
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-19 T3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

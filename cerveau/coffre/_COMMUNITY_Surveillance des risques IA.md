@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Canadian Medical Association]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
-- [[Women’s College Hospital]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Propriété intellectuelle et IA]] - concept - veilles/veille-ia-cn-2026-12-03-t5.md
+- [[Veille Chine 2026-12-03  Enjeux sociétaux et éthiques]] - document - veilles/veille-ia-cn-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 

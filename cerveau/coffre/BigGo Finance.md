@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "mashable.com"
+community: "Traficom (Finland)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/mashablecom
+  - community/Traficom_Finland
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/mashablecom
+#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland

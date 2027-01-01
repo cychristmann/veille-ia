@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-20-t1.md"
 type: "document"
-community: "ICAID"
+community: "Veille Outils & code 2026-12-24 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-12-24__Autres_articles
 ---
 
 # Veille France 2026-11-20 : IPO et dynamique du marché de l'IA
@@ -23,4 +23,4 @@ tags:
 - [[Les Echos]] - `cites` [EXTRACTED]
 - [[Zonebourse]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Autres_articles

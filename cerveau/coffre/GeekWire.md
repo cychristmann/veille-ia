@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0059.md"
 type: "document"
-community: "启元 (Qiyuan)"
+community: "Microsoft Outlook Outage"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/启元_Qiyuan
+  - community/Microsoft_Outlook_Outage
 ---
 
 # GeekWire
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Amazon lève 13 milliards de dollars]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/启元_Qiyuan
+#graphify/document #graphify/EXTRACTED #community/Microsoft_Outlook_Outage

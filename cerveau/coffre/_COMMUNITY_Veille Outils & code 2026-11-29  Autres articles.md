@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Veille Outils & code 2026-11-29 : Autres articles
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Stop Dirty Data Centers]] - concept - dossiers/2026-11-28-3.md
+- [[Lunit]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[M42]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

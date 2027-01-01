@@ -19,7 +19,7 @@ tags:
 - [[Datasette]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 - [[DuckLake]] - `references` [EXTRACTED]
-- [[Gemini 4 Carbon]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 - [[Google Modern Web Guidance 1.0]] - `references` [EXTRACTED]
 - [[NVIDIA NeMo Switchyard]] - `references` [EXTRACTED]
 - [[OpenFold3]] - `references` [EXTRACTED]

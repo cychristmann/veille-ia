@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-27-t6.md"
+source_file: "veilles/veille-ia-cn-2026-12-27-t5.md"
 type: "document"
-community: "Devin"
+community: "Veille France 2026-12-11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Devin
+  - community/Veille_France_2026-12-11
 ---
 
 # Veille Chine 2026-12-27
@@ -23,4 +23,4 @@ tags:
 - [[Hubei Daily Media Group]] - `references` [EXTRACTED]
 - [[Princeton and Stanford Proctoring]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Devin
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-11

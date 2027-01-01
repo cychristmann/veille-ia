@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-29-t3.md"
-type: "code"
-community: "Nano Banana"
+source_file: "veilles/veille-ia-dev-2026-11-28-t1.md"
+type: "concept"
+community: "Veille Outils & code 2026-11-21"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Nano_Banana
+  - community/Veille_Outils__code_2026-11-21
 ---
 
 # SWE-2.1
@@ -14,4 +14,4 @@ tags:
 - [[Cognition]] - `references` [EXTRACTED]
 - [[Show HN Interactive model benchmarks from routing real development work]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Nano_Banana
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-21

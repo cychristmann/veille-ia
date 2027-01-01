@@ -1,27 +1,17 @@
 ---
 type: community
-members: 14
+members: 4
 ---
 
 # Veille France 2026-11-16 : Santé, recherche médicale et biomédicale
 
-**Members:** 14 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Cegedim EB6 Datacenter]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Dürr Dental VistaSoft 4.0]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Essai de dépistage du cancer du sein assisté par l'IA (NHS)]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Free Traduction Live]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Gemini voix d'assistant sur mesure]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Genspark SecondBrain VoicePad]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[Google Search assistant personnel]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[OptimPharma]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Perplexity Monitor API]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[PulseLife assistant IA urgences Lyon]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Snowflake agents IA autonomes]] - concept - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Unreal Engine 6]] - concept - veilles/veille-ia-dev-2026-11-23-t6.md
-- [[Veille France 2026-11-24  Applications et produits IA]] - document - veilles/veille-ia-fr-2026-11-24-t3.md
-- [[Veille Outils & code 2026-11-23]] - document - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[Bharat Semi]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[IA dans la santé]] - concept - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - document - veilles/veille-ia-fr-2026-11-16-t4.md
+- [[Veille France 2026-11-28  Santé et médecine]] - document - veilles/veille-ia-fr-2026-11-28-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-24  Applications et produits IA]] - degree 11, connects to 1 community
-- [[Veille Outils & code 2026-11-23]] - degree 4, connects to 1 community
+- [[Veille France 2026-11-16  Santé, recherche médicale et biomédicale]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-28  Santé et médecine]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-31-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-12-31 : Autres articles"
+community: "Dossier : Effondrement du boom IA et crise des data-centers"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-31__Autres_articles
+  - community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers
 ---
 
 # Veille Outils & code 2026-12-31 : Autres articles
@@ -17,4 +17,4 @@ tags:
 - [[Mover Match]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-31__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Dossier__Effondrement_du_boom_IA_et_crise_des_data-centers

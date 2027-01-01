@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t7.md"
 type: "concept"
-community: "Louis Perez"
+community: "Meshy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Louis_Perez
+  - community/Meshy
 ---
 
 # Meshy
 
-#graphify/concept #graphify/EXTRACTED #community/Louis_Perez
+#graphify/concept #graphify/EXTRACTED #community/Meshy

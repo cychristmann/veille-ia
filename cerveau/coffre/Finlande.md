@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "code"
-community: "Cohere"
+community: "Finlande"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Cohere
+  - community/Finlande
 ---
 
 # Finlande
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Libnanews]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Cohere
+#graphify/code #graphify/EXTRACTED #community/Finlande

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Plan-and-Execute Agent]] - concept - veilles/veille-ia-dev-2026-12-31-t1.md
-- [[ReAct]] - concept - veilles/veille-ia-dev-2026-12-31-t1.md
+- [[Perfect Corp]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
+- [[YouCam Apps]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 

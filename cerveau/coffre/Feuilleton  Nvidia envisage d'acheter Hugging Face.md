@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0066.md"
 type: "document"
-community: "ICAID"
+community: "Veille Outils & code 2026-12-24 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-12-24__Autres_articles
 ---
 
 # Feuilleton : Nvidia envisage d'acheter Hugging Face
@@ -15,4 +15,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Autres_articles

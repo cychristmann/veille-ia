@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-14-t6.md"
 type: "concept"
-community: "Dan Daugherty"
+community: "Impact sociétal de l'IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dan_Daugherty
+  - community/Impact_sociétal_de_lIA
 ---
 
 # Beijing AI Agent Conference
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-14  Éducation, compétitions et communauté]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dan_Daugherty
+#graphify/concept #graphify/EXTRACTED #community/Impact_sociétal_de_lIA

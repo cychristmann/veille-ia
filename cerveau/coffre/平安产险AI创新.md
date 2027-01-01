@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-31-t4.md"
 type: "concept"
-community: "Veille France 2026-12-26"
+community: "DeepSeek Flash"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-26
+  - community/DeepSeek_Flash
 ---
 
 # 平安产险AI创新
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-31  Contenu, médias et impact sociétal de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-26
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek_Flash

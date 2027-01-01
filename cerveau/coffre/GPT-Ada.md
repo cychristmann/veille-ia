@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "GPT-Ada"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/GPT-Ada
 ---
 
 # GPT-Ada
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-22 (T3)]] - `references` [EXTRACTED]
 - [[Voyager]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/GPT-Ada

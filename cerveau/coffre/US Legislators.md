@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0064.md"
 type: "concept"
-community: "GemJam"
+community: "OpenAI Group PBC"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GemJam
+  - community/OpenAI_Group_PBC
 ---
 
 # US Legislators
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Insurance Bill]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GemJam
+#graphify/concept #graphify/EXTRACTED #community/OpenAI_Group_PBC

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-29-1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-19"
+community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19
+  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
 ---
 
 # Dossier: Assistant IA de santé publique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Assurance Maladie]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19
+#graphify/document #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA

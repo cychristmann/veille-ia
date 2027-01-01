@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
 type: "concept"
-community: "SpaceX"
+community: "Copilot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Copilot
 ---
 
 # Elon Musk
@@ -22,6 +22,7 @@ tags:
 - [[Nebius]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11]] - `references` [EXTRACTED]
+- [[Veille Chine 2027-01-01  Éthique, société et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-27  Régulation, gouvernance et éthique de l’IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-10  Infrastructures et Énergie]] - `references` [EXTRACTED]
@@ -29,4 +30,4 @@ tags:
 - [[Yann LeCun]] - `conceptually_related_to` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Copilot

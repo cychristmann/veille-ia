@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t3.md"
 type: "concept"
-community: "EnBW Energie Baden-Württemberg AG"
+community: "Zhao Liying"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/EnBW_Energie_Baden-Württemberg_AG
+  - community/Zhao_Liying
 ---
 
 # Starburst
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Context Studio]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/EnBW_Energie_Baden-Württemberg_AG
+#graphify/concept #graphify/INFERRED #community/Zhao_Liying

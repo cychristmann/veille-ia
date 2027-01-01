@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI-Guided Drug Discovery]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[Enamine]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
-- [[NamuICT]] - concept - veilles/veille-ia-us-2026-11-30-t2.md
+- [[Coopérative U]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
+- [[Strava]] - concept - veilles/veille-ia-fr-2026-12-20-t5.md
+- [[Veille France 2026-12-20  Adoption industrielle & économique]] - document - veilles/veille-ia-fr-2026-12-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 

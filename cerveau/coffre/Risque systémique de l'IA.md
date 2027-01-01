@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-14-2.md"
 type: "concept"
-community: "Alibaba"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Federal_Reserve
 ---
 
 # Risque systémique de l'IA
@@ -15,4 +15,4 @@ tags:
 - [[Autorités chinoises]] - `conceptually_related_to` [EXTRACTED]
 - [[Federal Reserve]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

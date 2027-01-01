@@ -36,13 +36,13 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-30]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Alibaba_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Société, Éducation et Culture]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société_1]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Model 7]]
 
 ## Top bridge nodes
 - [[ByteDance]] - degree 11, connects to 4 communities

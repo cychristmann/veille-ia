@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[CWG]] - code - veilles/veille-ia-us-2026-12-28-t6.md
-- [[Model parameters]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
-- [[The Southern AI Business Summit]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
-- [[Veille États-Unis 2026-12-28  Autres articles]] - document - veilles/veille-ia-us-2026-12-28-t6.md
+- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

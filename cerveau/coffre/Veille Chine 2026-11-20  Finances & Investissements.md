@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-15 : Modèles et plateformes IA"
+community: "Tencent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-15__Modèles_et_plateformes_IA
+  - community/Tencent
 ---
 
 # Veille Chine 2026-11-20 : Finances & Investissements
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tencent]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Modèles_et_plateformes_IA
+#graphify/document #graphify/EXTRACTED #community/Tencent

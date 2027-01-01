@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "concept"
-community: "People's Bank of China (PBOC)"
+community: "Veille Chine 2026-11-26 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Peoples_Bank_of_China_PBOC
+  - community/Veille_Chine_2026-11-26__Autres_articles
 ---
 
 # People's Bank of China (PBOC)
@@ -14,4 +14,4 @@ tags:
 - [[Pan Gongsheng]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-04 Politique et régulation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Peoples_Bank_of_China_PBOC
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Applications biomédicales de l'IA]] - concept - feuilletons/f-0095.md
-- [[Feuilleton  Anthropic finance des recherches en biologie moléculaire]] - document - feuilletons/f-0095.md
-- [[Industrie de la bio-fabrication]] - concept - veilles/veille-ia-cn-2026-12-18-t1.md
-- [[Veille Chine 2026-12-18  Modèles fondamentaux et infrastructures]] - document - veilles/veille-ia-cn-2026-12-18-t1.md
+- [[CISO AI Governance]] - concept - veilles/veille-ia-sec-2026-12-28-t2.md
+- [[Gemini Encryption Restriction]] - concept - veilles/veille-ia-sec-2026-12-28-t2.md
+- [[Mistral AI Vibe Sandbox Breach]] - concept - veilles/veille-ia-sec-2026-12-28-t2.md
+- [[Veille Sécurité IA 2026-12-28  Menaces et attaques contre l'IA]] - document - veilles/veille-ia-sec-2026-12-28-t2.md
 
 ## Live Query (requires Dataview plugin)
 

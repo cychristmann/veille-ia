@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Maddyness]] - concept - feuilletons/f-0022.md
-- [[Motivair]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
-- [[Schneider Electric]] - concept - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - document - veilles/veille-ia-fr-2026-11-20-t3.md
-- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Agentic Shield]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[F5]] - code - feuilletons/f-0076.md
+- [[Feuilleton  F5 rachète Zenity, spécialiste de la sécurité de l’IA]] - document - feuilletons/f-0074.md
+- [[Ironscales]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Veille Sécurité IA 2026-12-11 T1]] - document - veilles/veille-ia-sec-2026-12-11-t1.md
+- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t1.md
+- [[Zenity]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,19 +30,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Sam Altman_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Codex]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Broadcom]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-23]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-27]] - degree 22, connects to 10 communities
-- [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 9 communities
+- [[Zenity]] - degree 5, connects to 1 community
+- [[F5]] - degree 4, connects to 1 community
+- [[Microsoft 365 Copilot]] - degree 4, connects to 1 community
+- [[Agentic Shield]] - degree 3, connects to 1 community

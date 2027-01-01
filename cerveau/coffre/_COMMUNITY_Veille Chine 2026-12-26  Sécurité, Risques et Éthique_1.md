@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Cybersecurity and AI Risks]] - concept - veilles/veille-ia-cn-2026-12-26-t5.md
-- [[New York AI Housing Scam Regulation]] - concept - veilles/veille-ia-cn-2026-12-26-t5.md
-- [[Veille Chine 2026-12-26  Sécurité, Risques et Éthique]] - document - veilles/veille-ia-cn-2026-12-26-t5.md
+- [[AWS Fargate]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Amazon S3]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[Deep Insight]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-31-t4.md"
 type: "document"
-community: "AI Security"
+community: "HaloPSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/HaloPSA
 ---
 
 # Veille Outils & code 2026-12-31 : Sécurité, gouvernance et benchmarks d’agents IA
@@ -15,4 +15,4 @@ tags:
 - [[Base Compute]] - `references` [EXTRACTED]
 - [[HaloPSA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Security
+#graphify/document #graphify/EXTRACTED #community/HaloPSA

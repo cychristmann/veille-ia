@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille États-Unis 2026-12-25  Développements technologiques et modèles d’IA]] - document - veilles/veille-ia-us-2026-12-25-t3.md
+- [[Telegent]] - concept - veilles/veille-ia-dev-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

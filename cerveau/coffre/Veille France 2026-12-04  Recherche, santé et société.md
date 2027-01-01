@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t4.md"
 type: "document"
-community: "Sam Altman"
+community: "Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
 ---
 
 # Veille France 2026-12-04 : Recherche, santé et société
@@ -24,4 +24,4 @@ tags:
 - [[ina.fr]] - `cites` [EXTRACTED]
 - [[l-express.ca]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA

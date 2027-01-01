@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[2026 Ascend Open Source Software Conference]] - `references` [EXTRACTED]
 - [[Ascend]] - `references` [EXTRACTED]
+- [[Atlas 650E]] - `references` [EXTRACTED]
 - [[China]] - `references` [EXTRACTED]
 - [[China Mobile]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]

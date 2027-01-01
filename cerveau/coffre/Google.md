@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-17-t1.md"
+source_file: "veilles/veille-ia-sec-2027-01-01-t1.md"
 type: "concept"
 community: "Google"
 tags:
@@ -36,7 +36,6 @@ tags:
 - [[EU Competition Authorities]] - `references` [EXTRACTED]
 - [[FTC]] - `references` [EXTRACTED]
 - [[FTC]] - `references` [EXTRACTED]
-- [[FTC]] - `shares_data_with` [EXTRACTED]
 - [[Feuilleton 0046]] - `references` [EXTRACTED]
 - [[Feuilleton 0120]] - `references` [EXTRACTED]
 - [[Feuilleton Google lance Gemini Helium]] - `references` [EXTRACTED]
@@ -49,9 +48,9 @@ tags:
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [INFERRED]
 - [[Gemini]] - `shares_data_with` [INFERRED]
-- [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[Gemini 4 Live]] - `references` [EXTRACTED]
+- [[Gemini AI Model]] - `references` [EXTRACTED]
 - [[Gemini API]] - `references` [EXTRACTED]
 - [[Gemini Decision 2]] - `conceptually_related_to` [INFERRED]
 - [[Gemini Decision 2]] - `references` [EXTRACTED]
@@ -82,6 +81,7 @@ tags:
 - [[Solutions-Numeriques]] - `cites` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[Spirit]] - `references` [EXTRACTED]
+- [[Starcloud-1]] - `references` [EXTRACTED]
 - [[TPU]] - `references` [EXTRACTED]
 - [[TPU 8i Max]] - `references` [EXTRACTED]
 - [[TPU 8tx]] - `references` [EXTRACTED]
@@ -123,11 +123,13 @@ tags:
 - [[Veille France 2026-12-30  Sécurité et piratage]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-31  Cyber‑sécurité et attaques IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-31  Stratégies et investissements des géants]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-01  Régulation, gouvernance et incidents liés à l’IA]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-16  Intégrations et plateformes cloud IA]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-29 (Attaques)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-30  Vol de code IA]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-31 T1]] - `references` [EXTRACTED]
+- [[Veille Sécurité IA 2027-01-01 Attaques]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-13  Développements et investissements corporatifs]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-14  Économie, Marchés et Investissements]] - `references` [EXTRACTED]

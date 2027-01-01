@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Akron Beacon Journal]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Australie]] - code - feuilletons/f-0030.md
-- [[Bloomberg Technology]] - concept - feuilletons/f-0065.md
-- [[Bureau of Industry and Security]] - concept - feuilletons/f-0065.md
-- [[Feuilleton Restrictions américaines sur les puces IA]] - document - feuilletons/f-0065.md
-- [[Fortune]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Jeffrey Kessler]] - concept - dossiers/2026-11-29-3.md
-- [[KTVN]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Movieguide]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Reuters]] - document - dossiers/2026-12-15-1.md
-- [[The Korea Herald]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
-- [[Veille États-Unis 2026-11-17  Autres articles]] - document - veilles/veille-ia-us-2026-11-17-t5.md
-- [[shattered.io]] - concept - veilles/veille-ia-us-2026-11-17-t5.md
+- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,19 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-18 (t6)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
-- 1 edge to [[_COMMUNITY_ANSSI]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_SCMP Tech]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-10  Industries Créatives et Société]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Dossier  Effondrement du boom IA et crise des data-centers]]
 
 ## Top bridge nodes
-- [[Reuters]] - degree 7, connects to 4 communities
-- [[Feuilleton Restrictions américaines sur les puces IA]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-11-17  Autres articles]] - degree 9, connects to 1 community
-- [[Bureau of Industry and Security]] - degree 3, connects to 1 community
-- [[Bloomberg Technology]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 5 communities

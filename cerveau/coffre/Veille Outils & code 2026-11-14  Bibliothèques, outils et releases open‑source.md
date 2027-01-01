@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-14-t4.md"
 type: "document"
-community: "Veille France 2026-12-20 : Adoption industrielle & économique"
+community: "Veille Chine 2026-11-13 : Industrie et fabrication"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-20__Adoption_industrielle__économique
+  - community/Veille_Chine_2026-11-13__Industrie_et_fabrication
 ---
 
 # Veille Outils & code 2026-11-14 : Bibliothèques, outils et releases open‑source
@@ -14,4 +14,4 @@ tags:
 - [[XYBench]] - `references` [EXTRACTED]
 - [[agent-desktop]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-20__Adoption_industrielle__économique
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-13__Industrie_et_fabrication

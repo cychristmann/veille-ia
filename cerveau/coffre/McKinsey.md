@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-30-t5.md"
 type: "concept"
-community: "SAP"
+community: "METR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/METR
 ---
 
 # McKinsey
@@ -14,4 +14,4 @@ tags:
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/METR

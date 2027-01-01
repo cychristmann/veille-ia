@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t6.md"
 type: "concept"
-community: "Veille France 2026-12-08 : Industrie & Infrastructure"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-08__Industrie__Infrastructure
+  - community/Claude
 ---
 
 # Kwik Trip, Speedway and Wawa Sued Over Alleged AI Gas Price Fixing
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Industrie__Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Claude

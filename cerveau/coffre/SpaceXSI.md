@@ -1,13 +1,17 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-09-t6.md"
+source_file: "veilles/veille-ia-dev-2027-01-01-t3.md"
 type: "concept"
-community: "Veille Chine 2026-12-25 : Régulation, éthique et sécurité"
+community: "Veille France 2027-01-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-25__Régulation_éthique_et_sécurité
+  - community/Veille_France_2027-01-01
 ---
 
 # SpaceXSI
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-25__Régulation_éthique_et_sécurité
+## Connections
+- [[Grok 5]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-01]] - `references` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2027-01-01

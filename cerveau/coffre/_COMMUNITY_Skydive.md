@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Skydive
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
-- [[Bambu Studio]] - concept - veilles/veille-ia-fr-2026-12-30-t3.md
-- [[Claude Code UI]] - concept - veilles/veille-ia-dev-2026-12-24-t6.md
-- [[Datasette Edit]] - concept - veilles/veille-ia-dev-2026-12-24-t6.md
-- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
-- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
-- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
-- [[Jarvis]] - code - veilles/veille-ia-dev-2026-12-31-t1.md
-- [[LangGraph Portfolio Advisor]] - concept - veilles/veille-ia-dev-2026-12-24-t6.md
-- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
-- [[Skydive]] - code - dossiers/2026-12-16-2.md
-- [[Veille Outils & code 2026-12-24  Autres articles]] - document - veilles/veille-ia-dev-2026-12-24-t6.md
+- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,15 +21,3 @@ members: 12
 TABLE source_file, type FROM #community/Skydive
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
-
-## Top bridge nodes
-- [[Skydive]] - degree 11, connects to 4 communities
-- [[Veille Outils & code 2026-12-24  Autres articles]] - degree 5, connects to 1 community
-- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community

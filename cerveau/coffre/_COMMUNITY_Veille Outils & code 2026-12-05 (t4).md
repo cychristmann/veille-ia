@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Veille Outils & code 2026-12-05 (t4)
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Gemini Embedding 001]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[LLM-jp-4.2 8B]] - concept - veilles/veille-ia-dev-2026-12-27-t3.md
-- [[Le Chat]] - concept - veilles/veille-ia-fr-2026-12-28-t1.md
-- [[Lovable]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Veille Outils & code 2026-12-05 (t4)]] - document - veilles/veille-ia-dev-2026-12-05-t4.md
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - document - veilles/veille-ia-dev-2026-12-11-t3.md
-- [[Veille Outils & code 2026-12-27 (T3)]] - document - veilles/veille-ia-dev-2026-12-27-t3.md
-- [[Vibe]] - concept - veilles/veille-ia-fr-2026-12-28-t1.md
-- [[WholeChip]] - concept - veilles/veille-ia-dev-2026-12-27-t3.md
-- [[Yinka Omole]] - concept - veilles/veille-ia-dev-2026-12-05-t4.md
+- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Doctolib]] - code - dossiers/2026-12-24-3.md
+- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
+- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 3 edges to [[_COMMUNITY_ASML]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Claude Ship]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-13  Société, Éducation et Culture]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11_1]]
+- 1 edge to [[_COMMUNITY_AI Security]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_NSA]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-05 (t4)]] - degree 6, connects to 3 communities
-- [[Veille Outils & code 2026-12-27 (T3)]] - degree 6, connects to 3 communities
-- [[Vibe]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-12-11  Développement logiciel assisté]] - degree 4, connects to 2 communities
-- [[Lovable]] - degree 4, connects to 1 community
+- [[Veille France 2026-12-04]] - degree 17, connects to 8 communities
+- [[Doctolib]] - degree 2, connects to 1 community

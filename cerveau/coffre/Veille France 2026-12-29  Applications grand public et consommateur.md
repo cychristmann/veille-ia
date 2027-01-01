@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-29-t3.md"
 type: "document"
-community: "Grok Bot"
+community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Grok_Bot
+  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
 ---
 
 # Veille France 2026-12-29 : Applications grand public et consommateur
@@ -15,4 +15,4 @@ tags:
 - [[OpenTV AI Video Studio]] - `references` [EXTRACTED]
 - [[Oxtak Watch]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Grok_Bot
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA

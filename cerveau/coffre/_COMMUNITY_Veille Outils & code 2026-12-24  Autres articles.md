@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Veille Outils & code 2026-12-24 : Autres articles
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Après l’euphorie, la course à l’IA se heurte déjà aux limites de son modèle économique]] - document - dossiers/2026-11-15-2.md
-- [[Boom de l'intelligence artificielle]] - concept - dossiers/2026-11-15-2.md
-- [[Dossier  Effondrement du boom IA et crise des data-centers]] - document - dossiers/2026-11-15-2.md
-- [[Investissements dans l’IA  jusqu’où ira l’euphorie mondiale avant le coup de frein]] - document - dossiers/2026-11-15-2.md
-- [[L’empreinte environnementale de l’IA pourrait être multipliée par 7 d’ici 2030]] - document - dossiers/2026-11-15-2.md
-- [[OPINION. « L'énergie pour les data centers de l'IA, atout stratégique ou mirage  »]] - document - dossiers/2026-11-15-2.md
-- [[Risque macroéconomique]] - concept - dossiers/2026-11-15-2.md
-- [[Un coup d'arrêt de l'IA aurait des répercussions bien au-delà des Etats-Unis]] - document - dossiers/2026-11-15-2.md
+- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Brief IA]] - concept - feuilletons/f-0066.md
+- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
+- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Zonebourse]] - concept - feuilletons/f-0021.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +26,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Comité d'experts français]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30_1]]
 
 ## Top bridge nodes
-- [[Boom de l'intelligence artificielle]] - degree 3, connects to 1 community
+- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 4 communities
+- [[Brief IA]] - degree 4, connects to 2 communities
+- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - degree 3, connects to 2 communities
+- [[Zonebourse]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t1.md"
 type: "document"
-community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Veille Chine 2026-12-11 : Accélération et productivité IA
@@ -17,4 +17,4 @@ tags:
 - [[Beyond Human Labs Telepath]] - `references` [EXTRACTED]
 - [[DoorDash LLM Search Cost Reduction]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

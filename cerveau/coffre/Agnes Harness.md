@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t4.md"
 type: "code"
-community: "GPT-6.3 Astra"
+community: "Federal AI Agency"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Federal_AI_Agency
 ---
 
 # Agnes Harness
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/code #graphify/EXTRACTED #community/Federal_AI_Agency

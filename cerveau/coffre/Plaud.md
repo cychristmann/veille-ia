@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-23-t2.md"
+source_file: "veilles/veille-ia-us-2027-01-01-t5.md"
 type: "concept"
-community: "Exploitation Agent"
+community: "Plaud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Exploitation_Agent
+  - community/Plaud
 ---
 
 # Plaud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Plaud Intelligence 3.0]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Exploitation_Agent
+#graphify/concept #graphify/EXTRACTED #community/Plaud

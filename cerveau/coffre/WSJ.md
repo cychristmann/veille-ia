@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Suncly"
+community: "Telia"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suncly
+  - community/Telia
 ---
 
 # WSJ
 
-#graphify/concept #graphify/EXTRACTED #community/Suncly
+#graphify/concept #graphify/EXTRACTED #community/Telia

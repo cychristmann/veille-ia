@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[Counterpoint Research]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Fast Company]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Human Resources Director]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[News-Medical]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[STAT]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[The Stanford Daily]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Veille États-Unis 2026-11-19]] - document - veilles/veille-ia-us-2026-11-19-t6.md
-- [[Yahoo Finance]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[markets.businessinsider.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
-- [[vatcalc.com]] - concept - veilles/veille-ia-us-2026-11-19-t6.md
+- [[AI Stock Bubble]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[BlackLine]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[GM]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Hilton]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Japan Exchange Group]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Kimberly-Clark]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Kospi]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Medline]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Nasdaq 100]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - document - veilles/veille-ia-us-2026-11-23-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_JPMorgan]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-19]] - degree 10, connects to 1 community
+- [[Veille États-Unis 2026-11-23  Marchés et investissements IA]] - degree 7, connects to 2 communities
+- [[Nasdaq 100]] - degree 6, connects to 1 community

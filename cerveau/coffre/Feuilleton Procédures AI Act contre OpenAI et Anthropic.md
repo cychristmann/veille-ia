@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0061.md"
 type: "document"
-community: "Feuilleton: Procédures AI Act contre OpenAI et Anthropic"
+community: "Veille États-Unis 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Procédures_AI_Act_contre_OpenAI_et_Anthropic
+  - community/Veille_États-Unis_2026-12-02
 ---
 
 # Feuilleton: Procédures AI Act contre OpenAI et Anthropic
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Procédures_AI_Act_contre_OpenAI_et_Anthropic
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-02"
+community: "Copilot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/Copilot
 ---
 
 # Veille États-Unis 2026-12-12 : Sécurité, risques et éthique
@@ -17,4 +17,4 @@ tags:
 - [[Superpower Daily]] - `cites` [EXTRACTED]
 - [[Wired]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/document #graphify/EXTRACTED #community/Copilot

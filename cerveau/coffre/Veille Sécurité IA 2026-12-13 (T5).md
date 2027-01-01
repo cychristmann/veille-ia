@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-13-t5.md"
 type: "document"
-community: "Amazon EC2 P6-B200"
+community: "CircleCI Smarter Testing"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/CircleCI_Smarter_Testing
 ---
 
 # Veille Sécurité IA 2026-12-13 (T5)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Security Regulation]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/document #graphify/EXTRACTED #community/CircleCI_Smarter_Testing

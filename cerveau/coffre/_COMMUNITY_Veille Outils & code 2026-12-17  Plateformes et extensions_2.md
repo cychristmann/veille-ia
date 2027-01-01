@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Salesforce AI Research]] - concept - veilles/veille-ia-fr-2026-12-19-t1.md
+- [[Veille Chine 2026-12-12  Gouvernance, éthique et régulation de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0118.md"
 type: "document"
-community: "Alibaba"
+community: "Moore Threads"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Moore_Threads
 ---
 
 # Feuilleton: Moore Threads dévoile des puces IA locales et une carte graphique 96 Go
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Moore Threads]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alibaba
+#graphify/document #graphify/EXTRACTED #community/Moore_Threads

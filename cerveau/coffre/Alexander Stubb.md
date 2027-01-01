@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-12-16-1.md"
 type: "concept"
-community: "Electronic Arts"
+community: "Alexander Stubb"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Electronic_Arts
+  - community/Alexander_Stubb
 ---
 
 # Alexander Stubb
 
-#graphify/concept #graphify/EXTRACTED #community/Electronic_Arts
+#graphify/concept #graphify/EXTRACTED #community/Alexander_Stubb

@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Veille Outils & code 2026-11-16
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
-- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
-- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
-- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
-- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
-- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
-- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
+- [[AI Short Dramas]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[AI4 Chip]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Chatterfly]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla FSD v15]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Tesla Reality View]] - concept - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-14  Médias, création et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-14-t3.md
+- [[Veille Chine 2026-11-22]] - document - veilles/veille-ia-cn-2026-11-22-t4.md
+- [[Veille Chine 2026-11-29 Agents et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-29-t1.md
+- [[teamai-cli]] - concept - veilles/veille-ia-cn-2026-11-29-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Politique & Régulation_1]]
-- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
-- 1 edge to [[_COMMUNITY_IT之家]]
+- 1 edge to [[_COMMUNITY_Xpeng]]
 
 ## Top bridge nodes
-- [[US Legislation on AI]] - degree 11, connects to 5 communities
+- [[AI Short Dramas]] - degree 3, connects to 1 community

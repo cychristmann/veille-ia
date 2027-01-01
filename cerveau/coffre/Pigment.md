@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0105.md"
 type: "concept"
-community: "SAP"
+community: "METR"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SAP
+  - community/METR
 ---
 
 # Pigment
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton SAP acquiert la société française d'IA Pigment]] - `references` [EXTRACTED]
 - [[SAP]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SAP
+#graphify/concept #graphify/EXTRACTED #community/METR

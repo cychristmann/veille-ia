@@ -1,35 +1,41 @@
 ---
 type: community
-members: 22
+members: 28
 ---
 
 # Veille Outils & code 2026-12-19
 
-**Members:** 22 nodes
+**Members:** 28 nodes
 
 ## Members
+- [[1Password]] - concept - veilles/veille-ia-dev-2026-12-21-t5.md
+- [[Beam 2.0 Base]] - concept - veilles/veille-ia-dev-2026-12-22-t3.md
 - [[Bubble]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
-- [[Cloudflare Clef 2]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
-- [[Datasette]] - code - veilles/veille-ia-dev-2026-11-28-t2.md
-- [[Datasette Apps]] - concept - veilles/veille-ia-dev-2026-12-07-t3.md
+- [[Claude Fable]] - concept - veilles/veille-ia-dev-2026-12-19-t1.md
 - [[DeepSeek-V3.1]] - concept - veilles/veille-ia-dev-2026-12-19-t1.md
+- [[Epoch AI]] - concept - veilles/veille-ia-dev-2026-12-19-t1.md
+- [[FacturCheck MCP]] - concept - veilles/veille-ia-dev-2026-12-22-t3.md
+- [[GLM-5.3]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
+- [[Gemini Helium]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[Gemini Hydrogen]] - concept - feuilletons/f-0097.md
 - [[Glean]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
-- [[Grafana AI models]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
-- [[HeyGen Identity Vault]] - concept - veilles/veille-ia-dev-2026-12-20-t4.md
-- [[LLM CLI]] - concept - veilles/veille-ia-dev-2026-12-08-t2.md
+- [[Google Antigravity Robotics Plugins]] - concept - veilles/veille-ia-dev-2026-12-19-t5.md
+- [[Hermes Agent]] - concept - veilles/veille-ia-dev-2026-11-23-t2.md
+- [[INTELLECT-4]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[Muse Glimmer 1.5]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
 - [[Muse Realtime Voice]] - concept - veilles/veille-ia-dev-2026-12-19-t5.md
+- [[Nanbeige4.3-3B]] - concept - veilles/veille-ia-dev-2026-12-22-t3.md
+- [[OpenPhysics-Bench]] - concept - veilles/veille-ia-dev-2026-12-21-t4.md
 - [[Raycast Agents]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
-- [[Resquad AI]] - concept - veilles/veille-ia-dev-2026-12-20-t4.md
 - [[Smartsheet ChatGPT Plugins]] - concept - veilles/veille-ia-dev-2026-12-19-t5.md
 - [[Teamily AI]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
 - [[Unitree UnifoLM-WBT]] - concept - veilles/veille-ia-dev-2026-12-19-t2.md
-- [[Veille Outils & code 2026-12-13 (T4)]] - document - veilles/veille-ia-dev-2026-12-13-t4.md
-- [[Veille Outils & code 2026-12-19]] - document - veilles/veille-ia-dev-2026-12-19-t1.md
-- [[Veille Outils & code 2026-12-20 (T4)]] - document - veilles/veille-ia-dev-2026-12-20-t4.md
-- [[datasette-auth-atproto]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[datasette-graphql]] - code - veilles/veille-ia-dev-2026-12-13-t4.md
-- [[datasette-import-from-url]] - concept - veilles/veille-ia-dev-2026-12-20-t4.md
-- [[datasette-open-data-search]] - concept - veilles/veille-ia-dev-2026-12-19-t5.md
+- [[Veille France 2026-12-29  IA et cybersécurité  menaces]] - document - veilles/veille-ia-fr-2026-12-29-t2.md
+- [[Veille Outils & code 2026-12-19]] - document - veilles/veille-ia-dev-2026-12-19-t2.md
+- [[Veille Outils & code 2026-12-21]] - document - veilles/veille-ia-dev-2026-12-21-t4.md
+- [[Veille Outils & code 2026-12-22 (T3)]] - document - veilles/veille-ia-dev-2026-12-22-t3.md
+- [[Veille États-Unis 2026-12-20  Investissements et marché]] - document - veilles/veille-ia-us-2026-12-20-t3.md
+- [[edama-petit-0.1]] - concept - veilles/veille-ia-dev-2026-12-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,34 +45,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 2 edges to [[_COMMUNITY_Model Context Protocol]]
+- 3 edges to [[_COMMUNITY_Veille Chine 2026-12-04  Industrie et applications sectorielles]]
+- 2 edges to [[_COMMUNITY_Codex]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
 - 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 2 edges to [[_COMMUNITY_Datasette]]
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
-- 1 edge to [[_COMMUNITY_Nscale]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Dossier Intensification des cyberattaques assistées par IA]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
-- 1 edge to [[_COMMUNITY_SAP_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_AI Cybersecurity and Threats]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-17]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-04]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
+- 1 edge to [[_COMMUNITY_GPT-Ada]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_DeepSeek Flash]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
 
 ## Top bridge nodes
-- [[Datasette]] - degree 19, connects to 12 communities
-- [[Veille Outils & code 2026-12-19]] - degree 20, connects to 9 communities
-- [[Veille Outils & code 2026-12-13 (T4)]] - degree 6, connects to 3 communities
+- [[Veille Outils & code 2026-12-19]] - degree 20, connects to 7 communities
+- [[Veille Outils & code 2026-12-21]] - degree 11, connects to 5 communities
+- [[Gemini Helium]] - degree 9, connects to 5 communities
+- [[GLM-5.3]] - degree 4, connects to 2 communities
 - [[Glean]] - degree 3, connects to 2 communities
-- [[datasette-graphql]] - degree 2, connects to 1 community

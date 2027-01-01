@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Epic]] - concept - veilles/veille-ia-fr-2026-12-23-t3.md
-- [[Epic Games]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Fortnite]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[GTA 6]] - concept - veilles/veille-ia-fr-2026-12-15-t3.md
-- [[Tim Sweeney]] - concept - veilles/veille-ia-cn-2026-12-22-t1.md
-- [[Veille France 2026-12-16  IA créative et médias]] - document - veilles/veille-ia-fr-2026-12-16-t3.md
+- [[8 ways AI agents changed our holiday shopping during Cyber Week]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[DeepJudge]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Harvey AI]] - concept - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Hyland and AWS build a prototype to enforce approvals before AI agents act]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - document - veilles/veille-ia-us-2026-12-10-t7.md
+- [[Veille États-Unis 2026-12-10  Autres articles]] - document - veilles/veille-ia-us-2026-12-10-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Claude]]
+
+## Top bridge nodes
+- [[Ogletree Deakins Doubles Down on AI Training for First-Years]] - degree 4, connects to 1 community

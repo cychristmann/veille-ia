@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-12-3.md"
 type: "document"
-community: "FBI"
+community: "Veille Chine 2026-12-24 : Sécurité et menaces"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/FBI
+  - community/Veille_Chine_2026-12-24__Sécurité_et_menaces
 ---
 
 # Dossier: Course à l'IA entre États‑Unis et Chine
@@ -18,4 +18,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nvidia, Chinese Espionage, and the AI Race Foreign Policy Issues to Watch]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/FBI
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-24__Sécurité_et_menaces

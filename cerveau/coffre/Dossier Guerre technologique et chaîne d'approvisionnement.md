@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-24-3.md"
 type: "document"
-community: "Donald Trump"
+community: "US Congress"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/US_Congress
 ---
 
 # Dossier: Guerre technologique et chaîne d'approvisionnement
@@ -14,4 +14,4 @@ tags:
 - [[Export Controls Modernization Act]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Donald_Trump
+#graphify/document #graphify/EXTRACTED #community/US_Congress

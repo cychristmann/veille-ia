@@ -1,18 +1,22 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Veille Chine 2026-12-30
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Ascend 950]] - concept - veilles/veille-ia-cn-2026-12-30-t2.md
-- [[LLaDA3.0-Live]] - concept - veilles/veille-ia-cn-2026-12-30-t2.md
-- [[OpenAI iPhone App Development Feature]] - concept - veilles/veille-ia-cn-2026-12-30-t2.md
-- [[Veille Chine 2026-12-30]] - document - veilles/veille-ia-cn-2026-12-30-t2.md
-- [[openPangu]] - concept - veilles/veille-ia-cn-2026-12-30-t2.md
+- [[AI in Healthcare]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[IA Agents]] - concept - veilles/veille-ia-us-2026-12-31-t4.md
+- [[IA Ethics and Societal Impact]] - concept - veilles/veille-ia-us-2026-12-31-t5.md
+- [[Impact of AI on Labor Market]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Kailum Graves]] - concept - veilles/veille-ia-us-2026-12-31-t5.md
+- [[Robert Kiyosaki]] - concept - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - document - veilles/veille-ia-us-2026-12-06-t4.md
+- [[Veille États-Unis 2026-12-31  Applications sectorielles]] - document - veilles/veille-ia-us-2026-12-31-t4.md
+- [[Veille États-Unis 2026-12-31  Enjeux sociétaux et éthiques]] - document - veilles/veille-ia-us-2026-12-31-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,16 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ByteDance]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-31]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-30]] - degree 11, connects to 8 communities
-- [[openPangu]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-06  Impact sociétal et emploi]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-31  Applications sectorielles]] - degree 3, connects to 1 community

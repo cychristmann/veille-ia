@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # CyberStrikeAI
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Barry Clarke]] - concept - veilles/veille-ia-fr-2026-12-26-t4.md
+- [[Airia]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
+- [[Governance Action Center]] - concept - veilles/veille-ia-sec-2026-12-17-t2.md
 
 ## Live Query (requires Dataview plugin)
 

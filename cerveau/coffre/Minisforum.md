@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
 type: "concept"
-community: "Kong"
+community: "HPE"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kong
+  - community/HPE
 ---
 
 # Minisforum
 
-#graphify/concept #graphify/EXTRACTED #community/Kong
+#graphify/concept #graphify/EXTRACTED #community/HPE

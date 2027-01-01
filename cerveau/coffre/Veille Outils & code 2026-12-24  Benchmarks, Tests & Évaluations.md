@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-24-t5.md"
 type: "document"
-community: "Veille États-Unis 2026-11-28 : Éducation et institutions"
+community: "Veille Chine 2026-12-17 : IA dans l’éducation, la recherche et le secteur public"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+  - community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public
 ---
 
 # Veille Outils & code 2026-12-24 : Benchmarks, Tests & Évaluations
@@ -15,4 +15,4 @@ tags:
 - [[Ethereum Foundation AI Coding Benchmark]] - `references` [EXTRACTED]
 - [[Rambler Bench]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-28__Éducation_et_institutions
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-17__IA_dans_léducation_la_recherche_et_le_secteur_public

@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Amazon
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AI“暖男”专坑阿姨，50多人被骗！快提醒长辈]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[AI编程工具烧钱真相：1700美元账单背后的成本控制指南]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[AI趋势速写：推理成本骤降、多模态操作与Agent落地]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[Token都花在哪儿了？OpenRouter最新报告揭示AI账单变化]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[Veille Chine 2026-12-13]] - document - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[WAICY]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[东亚银行]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[以AI赋能健康传播，湖南这场年会培育“品牌医生”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[北大附中]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[华东师大]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[四川农业大学]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[对AI极度悲观？大摩相信“最坏情景”已不会发生了]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[对话密码学研究者王更：AI带来的冲击像“海啸”]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[湖北：AI赋能电网筑牢“寒战”防线]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[章庆元]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[边看边答，还会挑开口时机，首个流式视频理解模型发布]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
-- [[金山办公]] - concept - veilles/veille-ia-cn-2026-12-13-t4.md
-- [[香港WAIC当楼宇开始思考：AI正在重构一栋楼的价值]] - concept - veilles/veille-ia-cn-2026-12-13-t3.md
+- [[AgentCore Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Alexa]] - concept - veilles/veille-ia-us-2026-12-10-t5.md
+- [[Amazon]] - concept - veilles/veille-ia-us-2026-12-17-t1.md
+- [[Amazon Bedrock Guardrails]] - concept - veilles/veille-ia-dev-2026-12-16-t3.md
+- [[Amazon Employees for Climate Justice]] - concept - veilles/veille-ia-us-2026-11-22-t1.md
+- [[Decart]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[Enterprise Data Controls]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Enterprise Frontier Safeguards]] - concept - veilles/veille-ia-dev-2026-11-25-t1.md
+- [[Feuilleton Amazon lance ses propres puces IA pour concurrencer Nvidia]] - document - feuilletons/f-0055.md
+- [[Globalstar]] - concept - dossiers/2026-11-23-3.md
+- [[Indiana Department of Workforce Development]] - concept - veilles/veille-ia-us-2026-12-13-t2.md
+- [[Inferentia]] - concept - dossiers/2026-11-30-2.md
+- [[MGM]] - concept - dossiers/2026-11-23-3.md
+- [[Panos Panay]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Sequoia Capital]] - concept - dossiers/2026-11-23-3.md
+- [[Trainium3]] - concept - dossiers/2026-11-23-3.md
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - document - veilles/veille-ia-cn-2026-11-22-t2.md
+- [[Veille Outils & code 2026-12-16  Intégrations et plateformes cloud IA]] - document - veilles/veille-ia-dev-2026-12-16-t3.md
+- [[Veille États-Unis 2026-12-13  Commerce, Consommation et Fêtes]] - document - veilles/veille-ia-us-2026-12-13-t3.md
+- [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - document - veilles/veille-ia-us-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,9 +37,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MiniMax]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Comité d'experts français_1]]
+- 2 edges to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Amazon Web Services]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-26]]
+- 1 edge to [[_COMMUNITY_AWS Quick]]
+- 1 edge to [[_COMMUNITY_MedGemma 2_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T3)]]
+- 1 edge to [[_COMMUNITY_NIST]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Microsoft Outlook Outage]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-29  Applications sectorielles de l’IA]]
+- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 1 edge to [[_COMMUNITY_AI Security]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Chips & Infrastructure_1]]
+- 1 edge to [[_COMMUNITY_LangGraph]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-23]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-13]] - degree 20, connects to 3 communities
+- [[Amazon]] - degree 53, connects to 34 communities
+- [[Decart]] - degree 7, connects to 3 communities
+- [[Veille États-Unis 2026-12-13  Impact sur l'Emploi et l'Économie]] - degree 5, connects to 3 communities
+- [[Veille Chine 2026-11-22  Business, investissements et marché IA]] - degree 3, connects to 1 community
+- [[Veille Outils & code 2026-12-16  Intégrations et plateformes cloud IA]] - degree 2, connects to 1 community

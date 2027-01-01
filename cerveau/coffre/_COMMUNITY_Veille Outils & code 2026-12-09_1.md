@@ -1,30 +1,40 @@
 ---
 type: community
-members: 17
+members: 27
 ---
 
 # Veille Outils & code 2026-12-09
 
-**Members:** 17 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AI Traffic Light Project]] - code - veilles/veille-ia-us-2026-12-27-t4.md
-- [[AI impact on law vs math]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[AI impact on work]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[AI over-compliance]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[AI slop on X]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[CMG AI broadcasting]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Cartoonist AI truck]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[China AI microdramas]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Chinese AI detector VIP]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Cyberattack on AI ARTEX]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Hong Kong AI agents]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Japan AI suicide prevention]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Japan automakers AI driving systems]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[North Korean hackers FaceStealer]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Pope Leo XIV AI encyclical]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Seoul biologist Claude incident]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
-- [[Veille États-Unis 2026-12-27]] - document - veilles/veille-ia-us-2026-12-27-t5.md
+- [[AWS Amplify]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Adversa AI AIDR platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Azure Logic Apps CLI]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Bedrock]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Blitzy]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Copado Agentia Headless]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[DR Tulu 2]] - concept - veilles/veille-ia-dev-2026-12-01-t1.md
+- [[Ergo (Amazon)]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Foundry]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Gemini Decisions API]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Grok Build]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Haiku 5.5]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Linux Kernel Squashfs]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Microsoft Freehand Framework]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Momentic AI Platform]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[RawTrail]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[Red Hat AI]] - concept - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[SGLang-Neuron]] - concept - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Torus]] - code - feuilletons/f-0012.md
+- [[Trainium]] - concept - veilles/veille-ia-dev-2026-11-13-t2.md
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - document - veilles/veille-ia-dev-2026-11-12-t2.md
+- [[Veille Outils & code 2026-11-12  Nouveaux modèles et performances]] - document - veilles/veille-ia-dev-2026-11-12-t5.md
+- [[Veille Outils & code 2026-12-01]] - document - veilles/veille-ia-dev-2026-12-01-t2.md
+- [[Veille Outils & code 2026-12-09]] - document - veilles/veille-ia-dev-2026-12-09-t1.md
+- [[Vertex AI]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Zscaler AI agent security tools]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
+- [[theCloaq]] - concept - veilles/veille-ia-dev-2026-12-09-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,7 +44,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Google]]
+- 3 edges to [[_COMMUNITY_Cursor]]
+- 3 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 2 edges to [[_COMMUNITY_Codex]]
+- 2 edges to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  Cyber‑sécurité et attaques IA_1]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_YouTube_1]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[AI Traffic Light Project]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-09]] - degree 16, connects to 5 communities
+- [[Grok Build]] - degree 8, connects to 5 communities
+- [[Veille Outils & code 2026-12-01]] - degree 10, connects to 4 communities
+- [[Veille Outils & code 2026-11-12  Déploiement et infrastructure IA]] - degree 6, connects to 3 communities
+- [[Haiku 5.5]] - degree 4, connects to 1 community

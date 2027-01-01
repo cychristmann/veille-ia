@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t7.md"
 type: "concept"
-community: "AI Gateway"
+community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Gateway
+  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
 ---
 
 # SpaceX AI Chip Debt Financing Conflict
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-20]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Gateway
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias

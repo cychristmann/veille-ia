@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-30-1.md"
 type: "concept"
-community: "Anthropic IPO"
+community: "AI Gateway"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Anthropic_IPO
+  - community/AI_Gateway
 ---
 
 # SEC
@@ -16,4 +16,4 @@ tags:
 - [[Anthropic IPO]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Anthropic_IPO
+#graphify/concept #graphify/EXTRACTED #community/AI_Gateway

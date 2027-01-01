@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t2.md"
 type: "document"
-community: "Gemma 4"
+community: "LangGraph"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemma_4
+  - community/LangGraph
 ---
 
 # Veille France 2026-11-30 : Infrastructure et performances techniques
@@ -16,4 +16,4 @@ tags:
 - [[Infrastructure et Technique IA]] - `conceptually_related_to` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemma_4
+#graphify/document #graphify/EXTRACTED #community/LangGraph

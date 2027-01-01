@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-31-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24 : Benchmarks, Tests & Évaluations"
+community: "Veille France 2026-12-31 : Marchés financiers et perspectives économiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
+  - community/Veille_France_2026-12-31__Marchés_financiers_et_perspectives_économiques
 ---
 
 # Prévisions manquées de l'IA en 2026
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-31  Marchés financiers et perspectives économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Benchmarks_Tests__Évaluations
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-31__Marchés_financiers_et_perspectives_économiques

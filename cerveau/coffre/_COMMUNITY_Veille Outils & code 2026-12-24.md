@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Veille Outils & code 2026-12-24
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AIHubMix]] - concept - veilles/veille-ia-dev-2026-12-22-t1.md
-- [[Boxbox]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Claude 3D Builds]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Claude Sonnet]] - concept - dossiers/2026-12-24-1.md
-- [[Falcon Guardian]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Gauge]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Nested-MoE]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[ParaTTT]] - concept - veilles/veille-ia-dev-2026-12-20-t3.md
-- [[Rattle]] - code - veilles/veille-ia-sec-2026-12-21-t1.md
-- [[TestMu AI]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[Veille Outils & code 2026-12-20 (T3)]] - document - veilles/veille-ia-dev-2026-12-20-t3.md
-- [[Veille Outils & code 2026-12-21 (T7)]] - document - veilles/veille-ia-dev-2026-12-21-t7.md
-- [[Veille Outils & code 2026-12-22]] - document - veilles/veille-ia-dev-2026-12-22-t2.md
-- [[Veille Outils & code 2026-12-24]] - document - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[claude-config]] - concept - veilles/veille-ia-dev-2026-12-24-t1.md
-- [[rust-blender-mcp]] - concept - veilles/veille-ia-dev-2026-12-20-t3.md
+- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Liz Santoro]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Pierre Godard]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[This Is Unreal (Spectacle)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
+- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,20 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 4 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_METR]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19 T4]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-23 (T1)]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 2 edges to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_IBM]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Débats à Saint-Tropez]]
 
 ## Top bridge nodes
-- [[Claude Sonnet]] - degree 10, connects to 7 communities
-- [[Veille Outils & code 2026-12-24]] - degree 11, connects to 3 communities
-- [[Veille Outils & code 2026-12-22]] - degree 5, connects to 3 communities
-- [[Rattle]] - degree 5, connects to 2 communities
-- [[Claude 3D Builds]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-15]] - degree 18, connects to 6 communities

@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-14-3.md"
+source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
 type: "concept"
-community: "Nscale"
+community: "Veille Chine 2026-12-04 : Industrie et applications sectorielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nscale
+  - community/Veille_Chine_2026-12-04__Industrie_et_applications_sectorielles
 ---
 
 # Kimi
@@ -23,4 +23,4 @@ tags:
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 - [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Nscale
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-04__Industrie_et_applications_sectorielles

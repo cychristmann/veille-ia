@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-19-t1.md"
 type: "document"
-community: "LiteLLM"
+community: "IT之家"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/LiteLLM
+  - community/IT之家
 ---
 
 # Veille Sécurité IA 2026-12-19 (Attaques)
@@ -14,4 +14,4 @@ tags:
 - [[Drupal]] - `references` [EXTRACTED]
 - [[LiteLLM]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/LiteLLM
+#graphify/document #graphify/EXTRACTED #community/IT之家

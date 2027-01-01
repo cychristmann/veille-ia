@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-28-t4.md"
 type: "concept"
-community: "Akko"
+community: "Oaktree"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Akko
+  - community/Oaktree
 ---
 
 # Akko
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Linx68]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Akko
+#graphify/concept #graphify/EXTRACTED #community/Oaktree

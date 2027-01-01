@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "HexStrike"
+community: "Kong"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HexStrike
+  - community/Kong
 ---
 
 # HexStrike
 
-#graphify/concept #graphify/EXTRACTED #community/HexStrike
+#graphify/concept #graphify/EXTRACTED #community/Kong

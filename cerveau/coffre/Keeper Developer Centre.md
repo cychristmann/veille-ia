@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t6.md"
 type: "concept"
-community: "Veille France 2026-12-19 : Usages sectoriels et créativité"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-19__Usages_sectoriels_et_créativité
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Keeper Developer Centre
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-19__Usages_sectoriels_et_créativité
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

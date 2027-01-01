@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-19-t4.md"
+source_file: "dossiers/2026-12-15-1.md"
 type: "concept"
 community: "Chine"
 tags:

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0042.md"
 type: "document"
-community: "Meta"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-11-12
 ---
 
 # Feuilleton 0042
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `references` [EXTRACTED]
 - [[Snowflake]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12

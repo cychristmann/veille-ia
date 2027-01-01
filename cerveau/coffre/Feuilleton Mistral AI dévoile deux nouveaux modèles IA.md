@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0089.md"
 type: "document"
-community: "Claude Ship"
+community: "Veille Chine 2026-11-29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude_Ship
+  - community/Veille_Chine_2026-11-29
 ---
 
 # Feuilleton: Mistral AI dévoile deux nouveaux modèles IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude_Ship
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29

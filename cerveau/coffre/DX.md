@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-11 T4"
+community: "Rongshu Investment"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-11_T4
+  - community/Rongshu_Investment
 ---
 
 # DX
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agent Effectiveness]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-11_T4
+#graphify/concept #graphify/EXTRACTED #community/Rongshu_Investment

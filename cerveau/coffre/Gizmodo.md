@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0035.md"
 type: "document"
-community: "Storm-3358"
+community: "AI Hulud"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Storm-3358
+  - community/AI_Hulud
 ---
 
 # Gizmodo
@@ -14,4 +14,4 @@ tags:
 - [[Feuilleton  Apple menacé d’amende en Corée du Sud pour publicité mensongère sur fonctions IA]] - `cites` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Storm-3358
+#graphify/document #graphify/EXTRACTED #community/AI_Hulud

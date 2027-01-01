@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0032.md"
 type: "document"
-community: "Feuilleton: Compromission du Microsoft Agent Framework"
+community: "Synapse Medicine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+  - community/Synapse_Medicine
 ---
 
 # Feuilleton: Compromission du Microsoft Agent Framework
@@ -19,4 +19,4 @@ tags:
 - [[The New Stack]] - `cites` [EXTRACTED]
 - [[wiz.io]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+#graphify/document #graphify/EXTRACTED #community/Synapse_Medicine

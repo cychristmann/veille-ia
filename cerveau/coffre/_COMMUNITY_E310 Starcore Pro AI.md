@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[E310 Starcore Pro AI]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[Haiguang 1000 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[Tiansi Wisdom (SKYSI)]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Quote-to-Cash System]] - concept - veilles/veille-ia-sec-2027-01-01-t4.md
+- [[Revenue Agents]] - concept - veilles/veille-ia-sec-2027-01-01-t4.md
+- [[Veille Sécurité IA 2027-01-01]] - document - veilles/veille-ia-sec-2027-01-01-t4.md
 
 ## Live Query (requires Dataview plugin)
 

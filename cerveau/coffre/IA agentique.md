@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t3.md"
 type: "concept"
-community: "IA agentique"
+community: "Cloudflare"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_agentique
+  - community/Cloudflare
 ---
 
 # IA agentique
@@ -18,4 +18,4 @@ tags:
 - [[Seneca AX-1]] - `references` [EXTRACTED]
 - [[Shadow AI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_agentique
+#graphify/concept #graphify/EXTRACTED #community/Cloudflare

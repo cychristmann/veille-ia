@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-2.md"
 type: "document"
-community: "Dossier: L’IA comme solution à la pénurie de compétences"
+community: "Veille États-Unis 2026-12-11 : Innovations techniques et produits IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+  - community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA
 ---
 
 # Explosion des cyber‑attaques assistées par l’IA aux États‑Unis
@@ -17,4 +17,4 @@ tags:
 - [[journaldunet.com]] - `cites` [EXTRACTED]
 - [[zdnet.fr]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11__Innovations_techniques_et_produits_IA

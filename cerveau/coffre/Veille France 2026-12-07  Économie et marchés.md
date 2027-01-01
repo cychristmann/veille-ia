@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "document"
-community: "Veille Chine 2026-12-24"
+community: "Veille États-Unis 2026-12-18 : Sécurité, abus et cybermenaces"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-24
+  - community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces
 ---
 
 # Veille France 2026-12-07 : Économie et marchés
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-24
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces

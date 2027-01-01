@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-26-2.md"
 type: "concept"
-community: "Donald Trump"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/US_Congress
 ---
 
 # Chinese Ministry of Commerce
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Export Controls Modernization Act]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/US_Congress

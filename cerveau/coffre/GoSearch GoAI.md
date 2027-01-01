@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-13 : Benchmarks, performances et coûts"
+community: "User Access Reviews"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts
+  - community/User_Access_Reviews
 ---
 
 # GoSearch GoAI
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts
+#graphify/concept #graphify/EXTRACTED #community/User_Access_Reviews

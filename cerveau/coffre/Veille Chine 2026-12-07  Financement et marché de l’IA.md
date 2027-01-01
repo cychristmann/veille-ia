@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-07-t6.md"
 type: "document"
-community: "何小鹏"
+community: "Veille Chine 2026-12-10 : Chips & Infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/何小鹏
+  - community/Veille_Chine_2026-12-10__Chips__Infrastructure
 ---
 
 # Veille Chine 2026-12-07 : Financement et marché de l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SoftBank]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/何小鹏
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Chips__Infrastructure

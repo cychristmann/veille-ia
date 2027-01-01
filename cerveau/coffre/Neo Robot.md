@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t4.md"
 type: "concept"
-community: "AirPlus"
+community: "Neo Robot"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AirPlus
+  - community/Neo_Robot
 ---
 
 # Neo Robot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[1X]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AirPlus
+#graphify/concept #graphify/EXTRACTED #community/Neo_Robot

@@ -12,5 +12,6 @@ tags:
 
 ## Connections
 - [[Veille France 2026-12-27  Divertissement, médias et culture IA]] - `cites` [EXTRACTED]
+- [[Veille France 2027-01-01  IA dans les médias et la culture]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-26

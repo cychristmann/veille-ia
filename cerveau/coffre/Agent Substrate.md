@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
+- [[GKE]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
 - [[gVisor]] - `conceptually_related_to` [EXTRACTED]
 

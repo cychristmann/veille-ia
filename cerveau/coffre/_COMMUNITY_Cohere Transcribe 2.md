@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Dossier Preuve IA de la conjecture du rang BSD]] - document - dossiers/2026-12-20-3.md
+- [[blockchain.news]] - document - dossiers/2026-12-14-2.md
 
 ## Live Query (requires Dataview plugin)
 

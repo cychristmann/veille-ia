@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t2.md"
 type: "concept"
-community: "Andrej Karpathy"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Baidu
 ---
 
 # IDC
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-24]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/concept #graphify/EXTRACTED #community/Baidu

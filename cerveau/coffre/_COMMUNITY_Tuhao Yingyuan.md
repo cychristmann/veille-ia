@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Tuhao Yingyuan
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Robinhood]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
-- [[Trading MCP Server]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
+- [[Agent Identity Authority]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Saviynt]] - concept - veilles/veille-ia-sec-2026-12-14-t4.md
+- [[Veille Sécurité IA 2026-12-14  Produits et stratégies de sécurisation des agents IA]] - document - veilles/veille-ia-sec-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

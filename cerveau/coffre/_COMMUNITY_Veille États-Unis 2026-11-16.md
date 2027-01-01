@@ -33,8 +33,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18]]
 - 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-18 (t6)]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - degree 6, connects to 2 communities

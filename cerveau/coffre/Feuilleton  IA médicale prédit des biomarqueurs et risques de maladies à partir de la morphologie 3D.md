@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0057.md"
 type: "document"
-community: "Retail VR"
+community: "Philippe Bihouix"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Retail_VR
+  - community/Philippe_Bihouix
 ---
 
 # Feuilleton : IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA médicale (morphologie 3D)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Retail_VR
+#graphify/document #graphify/EXTRACTED #community/Philippe_Bihouix

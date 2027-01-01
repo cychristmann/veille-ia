@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-10-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05"
+community: "Veille France 2026-11-19 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Veille_France_2026-11-19__Autres_articles
 ---
 
 # Veille Chine 2026-12-10 : Recherche, innovation et modèles
@@ -20,4 +20,4 @@ tags:
 - [[Wangyu Group]] - `references` [EXTRACTED]
 - [[Yelp]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-19__Autres_articles

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SSHush]] - code - veilles/veille-ia-dev-2026-12-20-t6.md
+- [[Delaware Proposal]] - concept - veilles/veille-ia-us-2026-12-08-t1.md
 
 ## Live Query (requires Dataview plugin)
 

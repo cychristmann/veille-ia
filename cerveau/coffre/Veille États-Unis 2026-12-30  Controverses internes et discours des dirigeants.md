@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t2.md"
 type: "document"
-community: "Meta"
+community: "Veille France 2026-12-30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-12-30
 ---
 
 # Veille États-Unis 2026-12-30 : Controverses internes et discours des dirigeants
@@ -14,4 +14,4 @@ tags:
 - [[Alexandr Wang]] - `references` [EXTRACTED]
 - [[Meta]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-30

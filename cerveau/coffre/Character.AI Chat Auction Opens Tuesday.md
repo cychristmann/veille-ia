@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t4.md"
 type: "document"
-community: "Directive UE sur les images d'abus sexuels générées par IA"
+community: "Veille France 2026-12-25 : Santé et bien‑être"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
+  - community/Veille_France_2026-12-25__Santé_et_bienêtre
 ---
 
 # Character.AI Chat Auction Opens Tuesday
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-25__Santé_et_bienêtre

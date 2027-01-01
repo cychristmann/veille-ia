@@ -1,0 +1,1140 @@
+{
+  "region": "fr",
+  "genere_a": "2027-01-01T07:38:00.769794+01:00",
+  "heures": 24,
+  "nombre_demande": 50,
+  "nombre_articles": 50,
+  "synthese": "Les titres récents montrent que l’intelligence artificielle est omniprésente, des médias qui diffusent des vidéos générées aux projets artistiques et aux récits historiques. Les gouvernements et les organisations réglementaires s’interrogent de plus en plus sur la sécurité, la confidentialité et la législation autour de l’IA, tandis que des incidents de fournisseurs et des audits soulignent les risques. Sur le plan technologique, de nouveaux modèles comme Grok 5, Claude ou Mistral Vibe font la une, accompagnés de performances mathématiques surprenantes et d’applications industrielles variées. Enfin, l’IA transforme les entreprises, les marchés et la cybersécurité, avec des levées de fonds importantes, des coûts de construction élevés et des menaces nouvelles sur le chiffrement et les infrastructures critiques.",
+  "verification": {
+    "problemes": [
+      {
+        "passage": "les artistes musicaux remplacés par des créations algorithmiques",
+        "raison": "Aucun titre ne mentionne le remplacement d’artistes musicaux par l’IA, seulement une perte d’audience ou des recommandations modifiées."
+      },
+      {
+        "passage": "les artistes musicaux remplacés par des créations algorithmiques",
+        "raison": "Aucun titre ne mentionne le remplacement d’artistes musicaux par l’IA, seulement une perte d’audience ou des recommandations modifiées."
+      }
+    ],
+    "synthese_originale": "Les titres récents montrent que l’intelligence artificielle est omniprésente, des médias qui diffusent des vidéos générées aux artistes musicaux remplacés par des créations algorithmiques. Les gouvernements et les organisations réglementaires s’interrogent de plus en plus sur la sécurité, la confidentialité et la législation autour de l’IA, tandis que des incidents de fournisseurs et des audits soulignent les risques. Sur le plan technologique, de nouveaux modèles comme Grok 5, Claude ou Mistral Vibe font la une, accompagnés de performances mathématiques surprenantes et d’applications industrielles variées. Enfin, l’IA transforme les entreprises, les marchés et la cybersécurité, avec des levées de fonds importantes, des coûts de construction élevés et des menaces nouvelles sur le chiffrement et les infrastructures critiques."
+  },
+  "sources_en_echec": [],
+  "flux_lus": {
+    "ActuIA": [
+      15,
+      0,
+      0,
+      "2026-12-27"
+    ],
+    "Le Big Data": [
+      10,
+      0,
+      0,
+      "2026-12-30"
+    ],
+    "Siècle Digital": [
+      20,
+      0,
+      0,
+      "2026-12-24"
+    ],
+    "Numerama": [
+      15,
+      3,
+      15,
+      "2026-12-31"
+    ],
+    "Frandroid": [
+      15,
+      0,
+      15,
+      "2026-12-31"
+    ],
+    "Journal du Geek": [
+      30,
+      3,
+      24,
+      "2026-12-31"
+    ],
+    "01net": [
+      30,
+      1,
+      10,
+      "2026-12-31"
+    ],
+    "Les Numériques": [
+      40,
+      2,
+      25,
+      "2027-01-01"
+    ],
+    "ZDNet": [
+      50,
+      2,
+      6,
+      "2026-12-31"
+    ],
+    "Clubic": [
+      50,
+      6,
+      20,
+      "2026-12-31"
+    ],
+    "Presse-citron": [
+      30,
+      1,
+      7,
+      "2026-12-31"
+    ],
+    "Next": [
+      50,
+      4,
+      10,
+      "2026-12-31"
+    ],
+    "Korben": [
+      40,
+      1,
+      2,
+      "2026-12-31"
+    ],
+    "Maddyness": [
+      10,
+      0,
+      0,
+      "2026-12-29"
+    ],
+    "FrenchWeb": [
+      30,
+      1,
+      1,
+      "2026-12-31"
+    ],
+    "JDN": [
+      60,
+      0,
+      3,
+      "2027-01-01"
+    ],
+    "Le Monde Pixels": [
+      20,
+      1,
+      6,
+      "2027-01-01"
+    ],
+    "Brief IA": [
+      50,
+      27,
+      31,
+      "2027-01-01"
+    ],
+    "La Crème Du Gaming": [
+      50,
+      1,
+      31,
+      "2027-01-01"
+    ],
+    "Martin Cid Magazine": [
+      10,
+      1,
+      10,
+      "2027-01-01"
+    ],
+    "Foro3D": [
+      200,
+      7,
+      200,
+      "2027-01-01"
+    ],
+    "Servicesmobiles.fr": [
+      20,
+      1,
+      2,
+      "2026-12-31"
+    ],
+    "Le Monde Informatique": [
+      50,
+      7,
+      11,
+      "2026-12-31"
+    ],
+    "Le Figaro (High-Tech)": [
+      20,
+      0,
+      0,
+      "2026-12-30"
+    ],
+    "BlogNT": [
+      10,
+      4,
+      10,
+      "2026-12-31"
+    ],
+    "Business AM": [
+      100,
+      4,
+      54,
+      "2027-01-01"
+    ],
+    "Quartz en Français": [
+      50,
+      1,
+      50,
+      "2027-01-01"
+    ],
+    "NeoTeo": [
+      50,
+      3,
+      21,
+      "2027-01-01"
+    ],
+    "lefilia.fr": [
+      50,
+      25,
+      29,
+      "2027-01-01"
+    ],
+    "Google Actualités": [
+      100,
+      100,
+      100,
+      "2027-01-01"
+    ]
+  },
+  "titre_section": "francophone",
+  "themes": [
+    {
+      "nom": "IA dans les médias et la culture",
+      "resume": "Plusieurs articles montrent comment l’intelligence artificielle s’invite dans la presse, le cinéma, la musique et les récits historiques, que ce soit par des vidéos générées, des projets artistiques ou des analyses culturelles.",
+      "articles": [
+        {
+          "note": 6,
+          "motif": "Utilisation géopolitique de deepfakes par un État, sujet sensible mais anecdotique.",
+          "couverture": 1,
+          "titre": "Les médias d’État iraniens diffusent une vidéo générée par l’IA montrant l’assassinat de Donald Trump",
+          "source": "Business AM",
+          "lien": "https://fr.businessam.be/les-medias-detat-iraniens-diffusent-une-video-generee-par-lia-montrant-lassassinat-de-donald-trump/",
+          "date": "2027-01-01T06:33:00+00:00",
+          "resume": "Principaux renseignements Des chaînes médiatiques contrôlées par le gouvernement iranien ont récemment diffusé une vidéo retouchée numériquement montrant l’assassinat du président américain Donald Trump. Vidéo générée par l’IA Les images, probablement réalisées à l’aide de l’intelligence artificiell",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Évolution significative des usages et de l'audience pour les contenus musicaux synthétiques.",
+          "couverture": 1,
+          "titre": "Spotify : les artistes IA perdent 66 % de leurs auditeurs",
+          "source": "KultureGeek",
+          "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSktHOG9QSkVZTnhrbEdMSmNRMHU1RDh4emdoa0ZNTUJqa2pac21CUVZ5cVRJU2QtbkhaVGJuMWNzbEQ4dS1nZE83TnZPTDNxNmxlMTR2d2MzSTZtcU5ibHNodWh3ZmlzbjlCR2stX3hIVGwwT29kQUtxbDhaeUVXb3pEN0FyZEFz?oc=5",
+          "date": "2026-12-31T17:32:00+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 4,
+          "motif": "Prédictions prospectives généralistes et spéculatives du MIT pour 2027.",
+          "couverture": 1,
+          "titre": "Robots humanoïdes, mafia numérique, mariage avec des machines... Les étonnantes prédictions du MIT sur l'intelligence artificielle en 2027",
+          "source": "ladepeche.fr",
+          "lien": "https://www.ladepeche.fr/2027/01/01/robots-humanoides-mafia-numerique-mariage-avec-des-machines-les-etonnantes-predictions-du-mit-sur-lintelligence-artificielle-en-2027-13725703.php",
+          "date": "2027-01-01T05:31:00+00:00",
+          "resume": "Quatre ans après le lancement de ChatGPT, que nous réserve l'intelligence artificielle en 2027 ? Les chercheurs du prestigieux MIT américain ont imaginé douze scénarios, parfois inquiétants, qui pourr ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 4,
+          "motif": "Émission radio généraliste sur la place de l'humain face aux machines.",
+          "couverture": 1,
+          "titre": "Accents d'Europe - Face à l'IA, l'irremplaçable lien humain",
+          "source": "RFI",
+          "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTHlKM1d1VDlJdkJBSGs4c3N0QS0tRDM0QWtkQUctU2VSbW4xWUdPRTI2WjNCbC1lZTQzWUNIR2pYVVh4a3NrYnlYVVhwV2M1dHZVMW0ya01Cc1E5bGE0SnMzZlJES0pNNjNjZXgweGZ5VVVRUlFtRTZZOGN4c21ESGtlaFpuQ3pMLTR6ek1aaklvckh1YW5fUFoydFBTbW56SEFlWVZFVDM3UQ?oc=5",
+          "date": "2026-12-31T21:05:55+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 3,
+          "motif": "Initiative locale et culturelle, sans impact majeur sur l'écosystème IA.",
+          "couverture": 1,
+          "titre": "Dans l'Eure, ils utilisent l'IA et des archives canadiennes pour raconter l'histoire méconnue des \"Libérateurs\"",
+          "source": "Actu.fr",
+          "lien": "https://actu.fr/normandie/asnieres_27021/dans-leure-ils-utilisent-lia-et-des-archives-canadiennes-pour-raconter-lhistoire-meconnue-des-liberateurs_65238754.html",
+          "date": "2027-01-01T05:30:02+00:00",
+          "resume": "Yvan Barbieri et Rosemary Rudland ont sorti une vidéo avec des photos d'archives racontant le rôle de la Première Armée Canadienne dans la Libération.",
+          "titre_fr": ""
+        },
+        {
+          "note": 3,
+          "motif": "Animation culturelle locale utilisant l'IA à des fins artistiques.",
+          "couverture": 1,
+          "titre": "Montauban. Cervantes prend vie grâce à l’intelligence artificielle",
+          "source": "ladepeche.fr",
+          "lien": "https://www.ladepeche.fr/2027/01/01/cervantes-prend-vie-grace-a-lintelligence-artificielle-13727048.php",
+          "date": "2027-01-01T04:06:00+00:00",
+          "resume": "Pour ses 40 ans, l’association Miguel Cervantes 82 a proposé une exposition immersive à l’ancien collège de Montauban. Une expérience qui a séduit 850 visiteurs, dont 325 scolaires.",
+          "titre_fr": ""
+        },
+        {
+          "note": 3,
+          "motif": "Article d'opinion généraliste ou métaphorique sans grand intérêt technique.",
+          "couverture": 1,
+          "titre": "IA : faut-il avoir la puce à l'oreille ?",
+          "source": "SNRTnews",
+          "lien": "https://snrtnews.com/fr/article/ia-faut-il-avoir-la-puce-a-loreille-165068",
+          "date": "2026-12-31T22:43:00+00:00",
+          "resume": "Dans un texte de 15 prédictions publié sur X le 29 décembre, le PDG de Microsoft AI, Mustafa Suleyman, affirme que l'intelligence artificielle est en passe de devenir bien plus intelligente que n'impo ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 2,
+          "motif": "Fait divers artistique local sans portée pour la communauté IA.",
+          "couverture": 1,
+          "titre": "La Ville-Dieu-du-Temple. L’IA inspire Christophe Basclo",
+          "source": "ladepeche.fr",
+          "lien": "https://www.ladepeche.fr/2027/01/01/lia-inspire-christophe-basclo-13727041.php",
+          "date": "2027-01-01T04:06:00+00:00",
+          "resume": "L’humour sera au rendez-vous vendredi 15 janvier 2027, à l’\"Ostal\", avec Christophe Basclo et son nouveau spectacle, \"Intelligence superficielle\".Pour débuter cette nouvelle année sous le signe de la ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 2,
+          "motif": "Newsletter récapitulative standard sans information exclusive majeure.",
+          "couverture": 1,
+          "titre": "L'essentiel de l'IA du jeudi 31 décembre",
+          "source": "Buttondown",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG94LXhvNHJTZkg5aU1tZHgwaTBvVVFvT2ttYTBvUUVZazF0aVdzMkpvTXVrc3dlZE5nejd3ZmZCRGhPRk1MM3llOXN1cmpaZEMtU1RudnNMYVFlN1FrTzlGanIwbF8xaURnOUUwNVlFTEJFcHBad09JNDZxdVVLMUhXUzE?oc=5",
+          "date": "2027-01-01T02:34:58+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 2,
+          "motif": "Mention anecdotique de l'IA dans un discours institutionnel royal.",
+          "couverture": 1,
+          "titre": "Le discours du roi Frederik X : l'intelligence artificielle, le Groenland, le deuil de la reine Mary et la perte du roi Harald",
+          "source": "Histoires Royales",
+          "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSHVMNnFhbjNidVp0TGlOWjhrTW5oTDM4S2w1QmFYaXVzeVhIWFNFQy13VlEwNmR5dklSLTRseWZxMy0zeDBlLWlwVnhyR21CSnYtM0tOUXFURnFhNGlCWDZnZW9mb200WVcwQTNHZ2FyTVhvZnc?oc=5",
+          "date": "2026-12-31T17:50:52+00:00",
+          "resume": "",
+          "titre_fr": ""
+        }
+      ]
+    },
+    {
+      "nom": "Régulation, gouvernance et incidents liés à l’IA",
+      "resume": "Des titres évoquent des questions de régulation, des incidents de fournisseurs, des enquêtes gouvernementales et des débats politiques autour de la sécurité, la confidentialité et la législation de l’IA.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Faille de sécurité majeure et tentative de piratage évitée chez un grand acteur.",
+          "couverture": 1,
+          "titre": "Piratage de modèles d'IA : Anthropic a évité le sort connu par Google",
+          "source": "Génération NT",
+          "lien": "https://www.generation-nt.com/actualites/anthropic-intrusion-cyberattaque-gemini-2086802",
+          "date": "2026-12-31T18:00:01+00:00",
+          "resume": "Après l'exfiltration de code subie par Google pour deux modèles d'IA, Anthropic a déjoué une intrusion similaire. Aucun fichier stratégique n'a été compromis, mais l'alerte demeure pour les technologi ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 8,
+          "motif": "Décision stratégique majeure priorisant la sécurité sur la vitesse de déploiement.",
+          "couverture": 1,
+          "titre": "Dario Amodei, patron d’Anthropic, mise sur la sécurité : sa prochaine IA est déjà retardée",
+          "source": "Martin Cid Magazine",
+          "lien": "https://fr.martincid.com/technologie/cybersecurite/dario-amodei-patron-danthropic-mise-sur-la-securite-sa-prochaine-ia-est-deja-retardee/",
+          "date": "2026-12-31T17:41:47+00:00",
+          "resume": "Le patron d'Anthropic veut investir bien plus dans la sécurité, quitte à ralentir ses modèles. Le prochain était déjà repoussé avant le vol subi par Google, et l'objectif de sécurité maison est fixé à juillet.",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Analyse macroéconomique de la Fed sur les risques liés à l'IA.",
+          "couverture": 2,
+          "titre": "Le Fed examine les risques économiques liés à l'IA",
+          "source": "Brief IA",
+          "lien": "https://www.briefia.fr/article/le-fed-examine-les-risques-economiques-lies-a-l-ia",
+          "date": "2027-01-01T01:04:59+00:00",
+          "resume": "Le Fed évoque un remplacement possible de travailleurs par l'IA et un chômage durablement plus élevé. Selon TrueUp, les annonces de recrutement des entreprises technologiques ont augmenté de 19% cette année. Les responsables monétaires reconnaissent les bénéfices des centres de données mais signalen",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Polémique managériale et excuses publiques chez Meta concernant l'IA.",
+          "couverture": 2,
+          "titre": "Meta : Alexandr Wang s’excuse après ses propos sur l’IA",
+          "source": "Brief IA",
+          "lien": "https://www.briefia.fr/article/meta-alexandr-wang-s-excuse-apres-ses-propos-sur-l-ia",
+          "date": "2027-01-01T00:07:01+00:00",
+          "resume": "Alexandr Wang s’est excusé pour son langage lors d’une rencontre privée. Il a prédit un remplacement des travailleurs par l’IA, avec une possible redistribution des richesses par les gouvernements. Neil Mehta, de Greenoaks, présente les échanges comme un exercice sur des scénarios hypothétiques.",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Sujet important sur la gestion des risques fournisseurs pour les DPO.",
+          "couverture": 1,
+          "titre": "Incident fournisseur IA : vérifications des entreprises 2027",
+          "source": "dpo partage",
+          "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaE4tNjE5NllMM1dXM2l3c1NMaXVNTU5LUHk4VFNDRlF2RVotQVhOTENmbjcyelIzekp0azVFSGVFczloNmJwdjV6cFNBWmZ0ZVRSaDVhLUlsRTZmVDduZU4xVU5VQXpBakxoTFhOb21oYzRPbmVlR25hRUZhWGNsMjdzUmt1aVBtdHkxbnhBSnp0LTZPNmw0akVjLV9KUWwyWUFtRg?oc=5",
+          "date": "2027-01-01T05:02:10+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Expérimentation concrète de développement assisté par Claude Code dans Minecraft.",
+          "couverture": 1,
+          "titre": "Campanale desarrolló Alderwick con Claude Code y lo probó en Minecraft",
+          "source": "NeoTeo",
+          "lien": "https://www.neoteo.com/es/campanale-desarrollo-alderwick-con-claude-code-y-lo-probo-en-minecraft",
+          "date": "2026-12-31T22:13:59+00:00",
+          "resume": "Campanale desarrolló Alderwick con Claude Code mediante pruebas y correcciones. La ficha indica Minecraft 1.21.1, NeoForge y acceso por invitación.",
+          "titre_fr": ""
+        },
+        {
+          "note": 5,
+          "motif": "Adoption institutionnelle d'une feuille de route nationale par un État.",
+          "couverture": 1,
+          "titre": "Le Cambodge adopte sa feuille de route sur l’intelligence artificielle",
+          "source": "Lepetitjournal.com",
+          "lien": "https://lepetitjournal.com/cambodge/le-cambodge-adopte-sa-feuille-de-route-sur-lintelligence-artificielle-463920",
+          "date": "2027-01-01T00:08:10+00:00",
+          "resume": "Le Cambodge adopte une stratégie nationale sur l’intelligence artificielle pour développer les compétences, les services publics numériques et l’économie.",
+          "titre_fr": ""
+        }
+      ]
+    },
+    {
+      "nom": "Développements technologiques et modèles d’IA",
+      "resume": "De nombreux articles portent sur les nouveaux modèles, les performances comparatives, les applications industrielles et les avancées mathématiques réalisées grâce à l’IA.",
+      "articles": [
+        {
+          "note": 9,
+          "motif": "Projet titanesque et inédit de data centers spatiaux dédiés à l'IA.",
+          "couverture": 1,
+          "titre": "Elle veut envoyer 88.000 satellites dans l'espace: après SpaceX, l'entreprise Starcloud est autorisée à lancer des centres de données pour l'IA en orbite",
+          "source": "BFM",
+          "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQSDhlazB6X1d2Y2NRdXdHMGR4SUNKZGJjSXNSUEh1UXNOMUNHNnNwZldHN3dYSWxPN2Q4MklmY2FoZ1dSVy1KR2Y1NnJPWFJDTDFTV3RydXlabkpCVzlqSXEycXFuaUVhQnEtTWVYZTVkUk50X09iUU1SSkFFOUt6NTloVGN2T2l0NkNMMnFsV1dsTnNJYl9lTjczSE1vSEFMQ1FlZWJxdUgzU3RhZzlYc3FFUFlUTkxMTFVDa0dkV2E1eVFVUFRKbEdBWFR3OUdsVmVzN2FJOUVjOUxLSkVrSnFrX0RXSXZKdUhyWHZsNG5MZ3o5Snp3UDVyTWU4bl9tUFpDcnJGRDlPOEh6aWxrMlBsRWFYY2NVZkZ4OXZrdjBvaTB4NThuamNBOFZiR0ZLeGZCOVJLbmdmLVJB?oc=5",
+          "date": "2026-12-31T17:54:36+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 8,
+          "motif": "Incident de gouvernance et audit de sécurité chez un acteur majeur (Anthropic).",
+          "couverture": 1,
+          "titre": "Le directeur technique d’Anthropic présente ses excuses pour les manquements à la protection de la vie privée liés à Claude et lance des audits",
+          "source": "Unite.AI",
+          "lien": "https://www.unite.ai/fr/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+          "date": "2027-01-01T03:39:07+00:00",
+          "resume": "Après deux incidents liés à la vie privée concernant Claude, Anthropic audite l’ensemble de ses relations avec ses fournisseurs ainsi que ses propres pratiques de collecte de données.",
+          "titre_fr": ""
+        },
+        {
+          "note": 8,
+          "motif": "Sortie d'un nouveau modèle majeur (Grok 5) testé et évalué.",
+          "couverture": 1,
+          "titre": "SpaceXSI lance Grok 5 en bêta sur demande, que des tests indépendants placent troisième au classement général",
+          "source": "lefilia.fr",
+          "lien": "https://www.lefilia.fr/article/6706542-spacexsi-lance-grok-5-en-beta-sur-demande-que-des-tests-independants-placent-troisieme-au-classement-general",
+          "date": "2027-01-01T02:03:22+00:00",
+          "resume": "SpaceXSI revient dans la course de tête de l'IA avec Grok 5, lancé en bêta précoce sur demande à la fin de 2026. Ce modèle en boucle de 1 800 milliards de paramètres obtient 60 à l'Artificial Analysis Intelligence Index, soit 25 points de plus que Grok 4.7, à égalité avec Gemini 4 Neon et derrière l",
+          "titre_fr": ""
+        },
+        {
+          "note": 8,
+          "motif": "Menace cybercriminelle concrète liée à l'utilisation d'agents IA autonomes.",
+          "couverture": 1,
+          "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+          "source": "IT-Connect",
+          "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1STB0MGhZcHg0U0ZHbWh6RGVXeFVrREFWbWJDaXdzRmJtTHlDRnBycU4xcXJsdGJpdXpRSjFFa1hMVWtiV2J0dHlUQTI0amxOYnRQZ2VPZ3JLYzc3VnN6djltQS1kcS1rLUpQUVEwQ3Z1Wnc?oc=5",
+          "date": "2026-12-31T21:51:53+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 8,
+          "motif": "Bilan chiffré majeur des investissements et de la souveraineté en IA en France.",
+          "couverture": 1,
+          "titre": "IA française : 4,16 milliards d’euros levés en 2026, dont 72 % pour Mistral AI",
+          "source": "Revue économique de France",
+          "lien": "https://refrance.fr/ia-francaise-4-16-milliards-2026-mistral-ai-tech-eu/",
+          "date": "2026-12-31T19:50:00+00:00",
+          "resume": "Les entreprises françaises d'IA ont levé 4,16 milliards d'euros en 2026 selon Tech.eu. Mistral AI et AMI concentrent 93 % du total.",
+          "titre_fr": ""
+        },
+        {
+          "note": 8,
+          "motif": "Percée scientifique majeure en mathématiques réalisée par l'intelligence artificielle.",
+          "couverture": 1,
+          "titre": "L'IA produit des avancées mathématiques qui déconcertent même les meilleurs spécialistes",
+          "source": "lefilia.fr",
+          "lien": "https://www.lefilia.fr/article/6706002-l-ia-produit-des-avancees-mathematiques-qui-deconcertent-meme-les-meilleurs-specialistes",
+          "date": "2026-12-31T19:27:58+00:00",
+          "resume": "L'hypothèse de Riemann, souvent décrite comme le plus grand problème ouvert des mathématiques, a été résolue cet automne par des agents d'OpenAI. Un chercheur d'Anthropic avait toutefois annoncé une preuve trois semaines plus tôt, obtenue avec Claude. Même des mathématiciens de premier plan disent n",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Recherche avancée sur la stéganographie et la communication cachée entre modèles.",
+          "couverture": 1,
+          "titre": "Une étude de Saxena teste la communication dissimulée entre IA par l’image",
+          "source": "remio",
+          "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMERjeEVKcnFORENQb0Rob1dPRXktSHZ2bmItYkFNN2xQT1dDbXkyNl9xQ2xuNDlYLVdrQUlaY0FjcmwwcjhLNEdmc3ptejJuaHFiSEFPRndGOHpOVUFaZjU5NVpvWFI2RUtxX1RiODZCRXhQSVhvRWdLdzZrNzlFdzVuSGM2NlY0eUE?oc=5",
+          "date": "2027-01-01T00:39:51+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Information financière stratégique sur la plus grande levée de fonds du secteur.",
+          "couverture": 1,
+          "titre": "OpenAI visait à boucler avant la fin de l'année les 9 milliards de dollars restants de sa levée de fonds",
+          "source": "lefilia.fr",
+          "lien": "https://www.lefilia.fr/article/6706770-openai-visait-a-boucler-avant-la-fin-de-l-annee-les-9-milliards-de-dollars-restants-de-sa-levee-de-fonds",
+          "date": "2027-01-01T00:02:25+00:00",
+          "resume": "OpenAI, qui visait 20 milliards de dollars pour une valorisation de 1 250 milliards avant apport, en avait levé 11 début novembre et ciblait le solde avant fin d'année. · Contenu produit par IA, publié sans vérification humaine préalable (lefilia.fr/methodologie).",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Comparatif technique direct entre les principaux modèles conversationnels du marché.",
+          "couverture": 1,
+          "titre": "Grok 5 : que vaut l'IA d'Elon Musk face à Claude et GPT ?",
+          "source": "IT-Connect",
+          "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwQ1p6djZwdUN1TnNWOGFxRjZpUTVMNnRSbHhkNlJQNmd0YjVNSExRTlhxcnpsWG1DZFB0ejY1dV9xVzh0YlU4U1RMbnI2THRaZjdkM3lBdDA0Mk12enpZcQ?oc=5",
+          "date": "2026-12-31T23:04:25+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Création d'un nouveau langage de programmation spécifiquement adapté aux agents IA.",
+          "couverture": 1,
+          "titre": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+          "source": "IT-Connect",
+          "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zNF9YanlMUGs0UTNfa2dvb0QzS20zcGtLRkNGQW83VkJuUF82Z0x3UkhTcEJwZFRCN0tvYlhHMGN0N3dNNGF6OGxNQV9JVk42MUtqMVZkVzRvRk1lWHRISVpUZEx4Zi03WVR1cTJzbWI?oc=5",
+          "date": "2026-12-31T19:35:54+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Données macroéconomiques sur le financement des startups européennes tech et défense.",
+          "couverture": 1,
+          "titre": "Start-up européennes : 81 Md$ attendus en 2026, tirés par l’IA et la défense",
+          "source": "Finyear",
+          "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHViR2Q0UHJqWXI4Y0JrUnNKOXdGaDhZMzRNSWV2VHRkSHMtWnV0Uks2WVI0UkI0eUFrbk5Sb25ma19SSVRvM2RxT09TWHhLc2l1bEk3aWx1UXdHNTlXczAxdUFnYkZheW9TUWd4S3c4T2Q3cTFTelpNS3Fwa21nNmlBQ1drQ2UtZWlMd29Uelo3UEM3ZkRr?oc=5",
+          "date": "2026-12-31T19:10:01+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Lancement de modèles verticaux spécialisés pour l'industrie biopharmaceutique.",
+          "couverture": 1,
+          "titre": "Benchling dévoile ses modèles d'IA pour la biopharmacie",
+          "source": "Presse Agence",
+          "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPandwcy1RT2tRVDgzOF9tUnpvME8tTGJEaGlQNXdNTjZPUzVzVi10VlZIRDd3VXN2al9NR2p6SGJpaWFzRFpyclNObDlHZHZNS3VBam1LTFo4ODNVbVVDekZCWTdzQnNtLW1TVndua2Y1OGl1U1hIV0JsTUloekdHenhua1N0T1huTjFhZmlMd2hHSmFmMk1XSkdwaVV1QUNZcnJacjg5WjJuYjE2SUJ3STcwNlpDbzRfcFRNU0VWamQ1ajl1MXBr?oc=5",
+          "date": "2026-12-31T21:00:00+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Analyse intéressante de la bulle spéculative et des échecs dans l'écosystème.",
+          "couverture": 1,
+          "titre": "L'IA et son cimetière grandissant : les projets et jeunes pousses qui ont fermé, pivoté ou déçu",
+          "source": "lefilia.fr",
+          "lien": "https://www.lefilia.fr/article/6706003-l-ia-et-son-cimetiere-grandissant-les-projets-et-jeunes-pousses-qui-ont-ferme-pivote-ou-decu",
+          "date": "2026-12-31T18:30:00+00:00",
+          "resume": "Les abandons de produits d'IA touchent aussi bien les jeunes pousses que les géants de la tech. Character.ai a déposé le bilan début octobre, invoquant des difficultés juridiques, réglementaires et opérationnelles, puis obtenu en décembre l'autorisation de céder sa plateforme grand public dans une t",
+          "titre_fr": ""
+        },
+        {
+          "note": 4,
+          "motif": "Dossier prospectif généraliste sur les tendances IA de l'année à venir.",
+          "couverture": 1,
+          "titre": "Qu’est-ce que l’IA va bouleverser en 2027 ?",
+          "source": "CNET France",
+          "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xMVFtek1OWHlFUlVOUWpmSDYxNFVkaFZLamlTejE4R204UU5NOWRrWWVsTkRWajJEWDRaQVRVOTVNMHAycFZpZ1BPbGM0UnlPOXUwY0F0Vk1xcWh0RmdpSXAwM3NUcnZydkpaYXZZZjBVVE9IcVJIQQ?oc=5",
+          "date": "2027-01-01T02:40:00+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 4,
+          "motif": "Initiative locale de startup sans impact systémique global.",
+          "couverture": 1,
+          "titre": "Une jeune pousse d’Halifax espère que l’IA pourra faciliter les travaux de rénovation",
+          "source": "Les Affaires",
+          "lien": "https://www.msn.com/fr-ca/finances/g%C3%A9n%C3%A9ral/une-jeune-pousse-d-halifax-esp%C3%A8re-que-l-ia-pourra-faciliter-les-travaux-de-r%C3%A9novation/ar-AA2kDQXP",
+          "date": "2026-12-31T19:56:24+00:00",
+          "resume": "Au cours d'une séance de réflexion dans un café d'Halifax, deux étudiants de troisième cycle de l'université Saint Mary's ont eu l'idée d'un projet d'entreprise dans le cadre de leur programme d'entre ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 2,
+          "motif": "Revue de presse récapitulative sans véritable contenu technique ou stratégique.",
+          "couverture": 1,
+          "titre": "Top 5 IA du 31/12/2026",
+          "source": "Boursorama",
+          "lien": "https://www.boursorama.com/videos/actualites/top-5-ia-du-31-12-2026-d400b25a4d635d618332b295988dd2f8",
+          "date": "2027-01-01T04:00:09+00:00",
+          "resume": "Au programme ce matin : Amazon, Apple, LVMH, Meta, Tesla. Chaque matin à 7 heures, retrouvez le top 5 vidéo des valeurs sélectionnées par Libertify grâce à l'intelligence artificielle. Un point ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 2,
+          "motif": "Spéculation crypto improbable mêlant intelligence artificielle et blockchain.",
+          "couverture": 1,
+          "titre": "L’IA va-t-elle percer en 2027 le plus vieux mystère de Bitcoin ? Franklin Crypto l’affirme",
+          "source": "BeInCrypto",
+          "lien": "https://fr.finance.yahoo.com/actualites/l-ia-va-t-percer-044716266.html",
+          "date": "2027-01-01T03:00:00+00:00",
+          "resume": "Franklin Crypto prévoit qu’en 2027, l’IA dévoilera Satoshi Nakamoto, avec Bitcoin baissant d’abord puis se redressant.",
+          "titre_fr": ""
+        }
+      ]
+    },
+    {
+      "nom": "IA dans les entreprises et le marché",
+      "resume": "Ces articles décrivent l’adoption de l’IA par les entreprises, les levées de fonds, les coûts, les startups et les usages en production.",
+      "articles": [
+        {
+          "note": 8,
+          "motif": "Analyse critique indispensable sur la rentabilité réelle des agents IA en entreprise.",
+          "couverture": 2,
+          "titre": "Agents IA en entreprise : pourquoi ils coûtent plus cher que prévu",
+          "source": "BlogNT",
+          "lien": "https://www.blog-nouvelles-technologies.fr/401336/agents-ia-entreprise-cout/",
+          "date": "2026-12-31T17:30:00+00:00",
+          "resume": "Le prix du token baisse, mais la facture des agents IA grimpe. Gartner prévoit que le coût d’inférence par workflow agentique sera multiplié par plus de cinq d’ici 2028, d’après son communiqué du 17 août, rapporté par ICT Journal. Le communiqué lui-même n’a pas pu être consulté ici. Voici pourquoi l",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Matériel grand public innovant pour faire tourner des modèles lourds chez soi.",
+          "couverture": 1,
+          "titre": "Chuwi dévoile un mini PC doté de 192 Go de RAM pour faire tourner une IA géante chez soi",
+          "source": "NeozOne",
+          "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFMzcnY3cFBhUGFVVE5nbEFfQzE0NDd5MXhiNUxxc2UxeEtPbE9ySkdLb3JLTnFtMmpGdjJNbGctLTdzLWhVRkVmSDZhQ00zN2wtVmpZa3ozMTNpd1dpUEhwRzduRWw5eE4xc2ZwUDRlcnNycEcyTDFWVWJscG12OXhUdmZfN0FSNG0tZEV1WDRoS0RkMVdxTXRfeEN4MTlJQ2hUTVItSVhZUWlaQnpNR3c4amhSTnJtYU5fY3FYZDkzQQ?oc=5",
+          "date": "2027-01-01T06:00:59+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Déclaration polémique d'un haut responsable de l'IA chez Meta.",
+          "couverture": 1,
+          "titre": "Meta : le patron de l'IA s'excuse après avoir jugé les humains « stupides »",
+          "source": "Mediaterranee",
+          "lien": "https://www.mediaterranee.com/3142026-meta-le-patron-de-lia-sexcuse-apres-avoir-juge-les-humains-stupides.html",
+          "date": "2026-12-31T22:00:45+00:00",
+          "resume": "Alexandr Wang, directeur de l'IA de Meta, regrette son langage lors d'un événement privé mais dit que ses propos sont sortis de leur contexte.",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Benchmark pratique très suivi par les développeurs entre assistants de code.",
+          "couverture": 1,
+          "titre": "Claude Code vs Mistral Vibe : quel agent de code choisir ?",
+          "source": "BlogNT",
+          "lien": "https://www.blog-nouvelles-technologies.fr/401337/claude-code-vs-mistral-vibe/",
+          "date": "2026-12-31T18:00:00+00:00",
+          "resume": "Comparer Claude Opus 5.6 et Mistral Vibe n’oppose pas deux équivalents. Opus 5.6 est un modèle d’Anthropic, lancé le 21 décembre 2026, alors que Vibe est l’agent de code en ligne de commande de Mistral AI. Le vrai face-à-face est entre Claude Code, qui s’appuie sur Opus 5.6, et Vibe, qui s’appuie su",
+          "titre_fr": ""
+        },
+        {
+          "note": 7,
+          "motif": "Évolution structurelle des coûts de calcul et d'inférence dans l'industrie.",
+          "couverture": 1,
+          "titre": "Coût de l’IA : en 2027, moins chère à utiliser, plus chère à construire",
+          "source": "BlogNT",
+          "lien": "https://www.blog-nouvelles-technologies.fr/401478/cout-de-lia-2027-usage-moins-cher-developpement/",
+          "date": "2026-12-31T17:00:00+00:00",
+          "resume": "Le coût de l’IA pourrait suivre deux trajectoires opposées en 2027 : en baisse pour ceux qui l’utilisent, en hausse pour ceux qui la construisent. C’est le scénario décrit par plusieurs investisseurs et fondateurs interrogés par TechCrunch. La concurrence entre modèles fait chuter les tarifs, tandis",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Fonctionnalité pratique pour identifier le contenu généré sur mobile.",
+          "couverture": 1,
+          "titre": "Samsung prepara en One UI 9.5 un historial para saber si una foto pasó por la IA",
+          "source": "Foro3D",
+          "lien": "https://foro3d.com/2027/enero/samsung-prepara-en-one-ui-9-5-un-historial-para-saber-si-una-foto-paso-por-la-ia.html",
+          "date": "2027-01-01T05:09:29+00:00",
+          "resume": "Samsung prepara en One UI 9.5 un historial para saber si una foto pasó por la IA. La función, inspirada en Google Pixel, acredita el origen y las modificaciones de las imágenes. Se probó en un Galaxy S26 Ultra con la beta abierta en noviembre de 2026.",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Décision industrielle stratégique concernant les infrastructures européennes d'IA.",
+          "couverture": 1,
+          "titre": "Ionos renonce à l'appel d'offres de l'UE pour les gigafactories d'IA",
+          "source": "Bourse Direct",
+          "lien": "https://www.zonebourse.com/actualite-bourse/ionos-renonce-a-l-appel-d-offres-de-l-ue-pour-les-gigafactories-d-ia-ce7959d9d88cf522",
+          "date": "2027-01-01T00:43:00+00:00",
+          "resume": "Réaffirmant sa stratégie consistant à augmenter progressivement ses capacités en fonction de la demande existante, Ionos indique ne pas avoir soumis d'offre dans le cadre de la procédure ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 6,
+          "motif": "Évolution produit chez OpenAI concernant les outils de développement.",
+          "couverture": 1,
+          "titre": "Unite.AI atribuye a OpenAI la desactivación de la analítica de Codex Desktop",
+          "source": "NeoTeo",
+          "lien": "https://www.neoteo.com/es/uniteai-atribuye-a-openai-la-desactivacion-de-la-analitica-de-codex-desktop",
+          "date": "2026-12-31T21:25:06+00:00",
+          "resume": "Unite.AI atribuye a OpenAI la desactivación de una función de Codex Desktop; dos pruebas sintéticas detectaron envíos de diffs en la versión 26.1218.102019.",
+          "titre_fr": ""
+        },
+        {
+          "note": 5,
+          "motif": "Tutoriel technique utile pour l'IA locale, mais intérêt restreint.",
+          "couverture": 1,
+          "titre": "Installer Darktable 5.8 en français et activer l’IA locale ONNX",
+          "source": "Linformatique.org",
+          "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEx2T1psYjhQOGsyaGJDeTFjdVh2NmJqV3hKNHpTT0t0N1NWeW1RcnZkdWQwT0hoWVNtMm5ZM3g2OWFyRWZCY21zMThDMjVZdVU4V0NLRnZWR3hFOGdXWGVQQ0VRTzdDZzVta0VuLWhGbXdJOUpKdExJcGpxQlh0WlVkdl8?oc=5",
+          "date": "2027-01-01T06:08:00+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 4,
+          "motif": "Tour d'horizon grand public des défis juridiques et technologiques.",
+          "couverture": 1,
+          "titre": "L'IA en 2027 : maths, robots humanoïdes, cyberattaques et loi européenne sur l'IA",
+          "source": "Yahoo Actualités",
+          "lien": "https://www.msn.com/fr-xl/actualite/other/lia-en-2027-maths-robots-humano%C3%AFdes-cyberattaques-et-loi-europ%C3%A9enne-sur-lia/ar-AA2kHMVw",
+          "date": "2026-12-31T22:00:00+00:00",
+          "resume": "De la robotique à la cybersécurité et à la régulation, voici ce que l'on peut attendre de l'IA en 2027. View on euronews ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 3,
+          "motif": "Conseils marketing génériques pour petites entreprises sans réelle nouveauté.",
+          "couverture": 2,
+          "titre": "Webflow livre trois conseils aux petites entreprises pour l’IA",
+          "source": "Brief IA",
+          "lien": "https://www.briefia.fr/article/webflow-livre-trois-conseils-aux-petites-entreprises-pour-l-ia",
+          "date": "2027-01-01T06:08:59+00:00",
+          "resume": "Guy Yalif recommande une actualisation du site tous les six mois à un an. Selon lui, YouTube est fréquemment cité par les principaux grands modèles de langage. Il conseille de mesurer la fréquence d’apparition de l’entreprise en testant plusieurs outils d’IA.",
+          "titre_fr": ""
+        },
+        {
+          "note": 2,
+          "motif": "Annonce d'événement local grand public sans valeur pour les experts.",
+          "couverture": 1,
+          "titre": "Soirée découverte IA à l'hôtel de ville à Niort 2027 : date, horaires, programme, tarifs",
+          "source": "jds.fr",
+          "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcnhsdEd2UnlMd1VHRTJHZU5ZZzBEbE82VkFKTmFCRTZqQjA3amMwelp6elNvR2RIVjg2TWxwRDdDaUZVZnpoRGVTNnVmZVU4MG52dnlRQTVGNDZwSEdOTDBTdjBWcjY1TTF3X3Z4aU1hbUlQazJIUlNWR1RZVVI0UElybnR4WVJLVE1KQ2hyY2ZTM2tYLTVwMTQxOUJGZw?oc=5",
+          "date": "2027-01-01T03:51:00+00:00",
+          "resume": "",
+          "titre_fr": ""
+        }
+      ]
+    },
+    {
+      "nom": "Autres articles",
+      "resume": "",
+      "articles": [
+        {
+          "note": 7,
+          "motif": "Alerte scientifique sérieuse sur les risques psychosociaux des jouets connectés pour enfants.",
+          "couverture": 1,
+          "titre": "Des peluches dopées à l’IA pour les tout-petits ? Une idée très dangereuse, met en garde un collectif de chercheurs",
+          "source": "Reporterre, le média de l'écologie",
+          "lien": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
+          "date": "2026-12-31T17:10:00+00:00",
+          "resume": "Lors de la course aux cadeaux de Noël de 2026, ils ont fait leur arrivée dans les magasins. Un collectif de chercheurs met en garde sur l’effet de ces nouveaux « compagnons IA » sur le cerveau et la s ...",
+          "titre_fr": ""
+        },
+        {
+          "note": 5,
+          "motif": "Gadget haptique intéressant mais ciblant un marché de niche (gaming).",
+          "couverture": 1,
+          "titre": "bHaptics lanza un motor de IA que convierte el sonido de los juegos en vibraciones",
+          "source": "Foro3D",
+          "lien": "https://foro3d.com/2027/enero/bhaptics-lanza-un-motor-de-ia-que-convierte-el-sonido-de-los-juegos-en-vibraciones.html",
+          "date": "2027-01-01T04:46:55+00:00",
+          "resume": "bHaptics lanza un motor de IA para sus chalecos hápticos TactSuit que convierte sonidos de juegos en vibraciones sin soporte nativo. Salió en julio, es gratuito con TactSuit Air y Pro, filtra música y sonidos ambientales, y corre en el PC con latencia inferior a 50 ms.",
+          "titre_fr": ""
+        },
+        {
+          "note": 5,
+          "motif": "Intégration d'outils d'IA pour un écosystème sportif spécifique.",
+          "couverture": 1,
+          "titre": "CarbonTrack ajoute des outils d’IA sur ordinateur pour les utilisateurs Garmin",
+          "source": "remio",
+          "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYnZxMk05dWhTV1o4VklLYzZrVm1TTUpUeFdLNGdzNEwxaS1zSUpfMGoyWTYyODBNcExlTjlybmtCbUltcVpVVU85LUwxVXd5UFNSVkxHd0JhTVBhSmF4LVFDelRkY0o0bjkyS0Z5aWpXZm5qcFpMTXc2Q09pMzdRMTJfWUZlR2c?oc=5",
+          "date": "2027-01-01T00:34:56+00:00",
+          "resume": "",
+          "titre_fr": ""
+        },
+        {
+          "note": 3,
+          "motif": "Illustration de presse satirique locale sans portée informative.",
+          "couverture": 1,
+          "titre": "Le dessin de Battì : En 2027, l’IA pense à votre place !",
+          "source": "Corse Net Infos",
+          "lien": "https://www.corsenetinfos.corsica/Le-dessin-de-Batti-En-2027-l-IA-pense-a-votre-place-_a94426.html",
+          "date": "2026-12-31T17:24:40+00:00",
+          "resume": "En panne d’inspiration pour souhaiter la bonne année ? L’intelligence artificielle a tout prévu. Des vœux prêts à l’emploi, dans toutes les langues, même en corse. Elle indique jusqu’au chemin à suivr ...",
+          "titre_fr": ""
+        }
+      ]
+    }
+  ],
+  "ecartes": [
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Alan Ritchson se muestra como una variante de Thor en Instagram",
+      "source": "Foro3D",
+      "lien": "https://foro3d.com/2027/enero/alan-ritchson-se-muestra-como-una-variante-de-thor-en-instagram.html",
+      "date": "2027-01-01T06:12:40+00:00",
+      "resume": "Alan Ritchson, protagonista de Reacher, compartió en Instagram una imagen suya como Rune King Thor, variante de los cómics con ojos brillantes. Antes difundió un render con IA que superó un millón de me gusta.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Paul Leluc lleva al cine 'La Rivière à l'envers', de Jean-Claude Mourlevat",
+      "source": "Foro3D",
+      "lien": "https://foro3d.com/2027/enero/paul-leluc-lleva-al-cine-la-riviere-a-lenvers-de-jean-claude-mourlevat.html",
+      "date": "2027-01-01T05:04:59+00:00",
+      "resume": "Paul Leluc dirige la adaptación cinematográfica de La Rivière à l'envers, de Jean-Claude Mourlevat, con estreno previsto el 17 de febrero de 2027. Guion de Guillaume Mautalent y Sébastien Oursel; 1 hora 25 minutos. El proyecto incluye ocho episodios y un largometraje.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 2,
+      "titre": "Portefeuilles numériques : une mise à jour coûte des millions",
+      "source": "Brief IA",
+      "lien": "https://www.briefia.fr/article/portefeuilles-numeriques-une-mise-a-jour-coute-des-millions",
+      "date": "2027-01-01T03:04:52+00:00",
+      "resume": "Une mise à jour de portefeuilles numériques a coûté des millions aux utilisateurs. Des outils d’assistance à distance servent à pénétrer dans des réseaux. L’IA accélère le repérage de bugs par les chercheurs, tandis que des criminels exploitent des failles.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Le monde accueille 2027 entre espoir et incertitudes",
+      "source": "Le Devoir",
+      "lien": "https://www.france24.com/fr/info-en-continu/20261231-le-monde-tourne-la-page-d-une-ann%C3%A9e-2026-marqu%C3%A9e-par-la-guerre-les-ravages-climatiques-et-les-craintes-li%C3%A9es-%C3%A0-l-ia",
+      "date": "2026-12-31T21:29:59+00:00",
+      "resume": "Le monde s'apprête à tourner la page de 2026, année pendant laquelle la guerre au Moyen-Orient a fait flamber les prix de l'énergie, l'IA est devenue omniprésente et des catastrophes climatiques ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "SK Hynix achètera pour 6,94 milliards de dollars d'équipements de fabrication de puces à ASML sur 2 ans.",
+      "source": "Quartz en Français",
+      "lien": "https://fr.qz.com/sk-hynix-buy-asml-chipmaking-equipment-123026",
+      "date": "2026-12-31T20:10:15+00:00",
+      "resume": "Le fabricant de puces sud-coréen prévoit d'ouvrir une nouvelle usine à Yongin au début de l'année prochaine pour répondre à la demande de puces pour centres de données d'IA.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Pour raconter 2026, on a commencé par relire 2010",
+      "source": "FrenchWeb",
+      "lien": "https://www.frenchweb.fr/pour-raconter-2026-on-a-commence-par-relire-2010/900000129?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "date": "2026-12-31T16:54:28+00:00",
+      "resume": "ECOSYSTEME · La rédaction de FRENCHWEB.FR · 31/12/2026 Crédit : Illustration FRENCHWEB.FR réalisée avec l’aide de l’IA. Le 17 décembre 2010, Xavier Niel nous présentait la Freebox Révolution. FREE MOBILE n’avait pas encore vendu un seul forfait. Seize ans et deux jours plus tard, FREE signait avec O",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "De l’IA et de la vie : découvrez notre sélection des livres du mois de décembre",
+      "source": "Infirmiers.com",
+      "lien": "https://www.infirmiers.com/services/culture-et-sante/de-lia-et-de-la-vie-decouvrez-notre-selection-des-livres-du-mois-de-decembre",
+      "date": "2026-12-31T15:15:59+00:00",
+      "resume": "Certains trouveront l'ensemble trop dense, avec ses vingt chapitres touffus, six annexes et une banque de trente-huit prompts prêts à l'emploi. Mais on n’est pas dans un récit qui vous captive, plutôt ...",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Cómo ocultar la barra de Gemini en Google Docs",
+      "source": "NeoTeo",
+      "lien": "https://www.neoteo.com/es/como-ocultar-la-barra-de-gemini-en-google-docs",
+      "date": "2026-12-31T15:05:07+00:00",
+      "resume": "La barra de Gemini se minimiza por defecto. Aprende a ocultarla en Google Docs y qué funciones de Workspace se desactivan al cambiar sus ajustes.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Cuda, l'arme maîtresse de Nvidia",
+      "source": "Les Echos",
+      "lien": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/cuda-larme-maitresse-de-nvidia-2269973",
+      "date": "2026-12-31T14:29:19+00:00",
+      "resume": "Derrière la domination de Nvidia sur les puces dédiées à l'intelligence artificielle se cache un outil logiciel méconnu du grand public : Cuda.",
+      "titre_fr": ""
+    },
+    {
+      "note": null,
+      "motif": "",
+      "couverture": 1,
+      "titre": "Un passionné assemble un serveur domestique haut de gamme avec une RTX 5080, 48 Go de DDR5 et un processeur Intel à 24 cœurs",
+      "source": "La Crème Du Gaming",
+      "lien": "https://www.lacremedugaming.fr/high-tech/un-passionne-assemble-un-serveur-domestique-haut-de-gamme-avec-une-rtx-5080-48-go-de-ddr5-et-un-processeur-intel-a-24-coeurs-240046.html?utm_source=rss_feed&utm_medium=link&utm_campaign=unknown",
+      "date": "2026-12-31T12:00:37+00:00",
+      "resume": "Un passionné de homelab a assemblé un serveur maison haut de gamme RTX 5080 avec 24 cœurs Intel et 48 Go de DDR5, dans son salon. Entre IA locale, domotique et multimédia, cette machine soulève une vraie question sur nos besoins réels. The post Un passionné assemble un serveur domestique haut de gam",
+      "titre_fr": ""
+    }
+  ],
+  "top": [
+    {
+      "note": 9,
+      "motif": "Projet titanesque et inédit de data centers spatiaux dédiés à l'IA.",
+      "couverture": 1,
+      "titre": "Elle veut envoyer 88.000 satellites dans l'espace: après SpaceX, l'entreprise Starcloud est autorisée à lancer des centres de données pour l'IA en orbite",
+      "source": "BFM",
+      "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQSDhlazB6X1d2Y2NRdXdHMGR4SUNKZGJjSXNSUEh1UXNOMUNHNnNwZldHN3dYSWxPN2Q4MklmY2FoZ1dSVy1KR2Y1NnJPWFJDTDFTV3RydXlabkpCVzlqSXEycXFuaUVhQnEtTWVYZTVkUk50X09iUU1SSkFFOUt6NTloVGN2T2l0NkNMMnFsV1dsTnNJYl9lTjczSE1vSEFMQ1FlZWJxdUgzU3RhZzlYc3FFUFlUTkxMTFVDa0dkV2E1eVFVUFRKbEdBWFR3OUdsVmVzN2FJOUVjOUxLSkVrSnFrX0RXSXZKdUhyWHZsNG5MZ3o5Snp3UDVyTWU4bl9tUFpDcnJGRDlPOEh6aWxrMlBsRWFYY2NVZkZ4OXZrdjBvaTB4NThuamNBOFZiR0ZLeGZCOVJLbmdmLVJB?oc=5",
+      "date": "2026-12-31T17:54:36+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": 8,
+      "motif": "Incident de gouvernance et audit de sécurité chez un acteur majeur (Anthropic).",
+      "couverture": 1,
+      "titre": "Le directeur technique d’Anthropic présente ses excuses pour les manquements à la protection de la vie privée liés à Claude et lance des audits",
+      "source": "Unite.AI",
+      "lien": "https://www.unite.ai/fr/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+      "date": "2027-01-01T03:39:07+00:00",
+      "resume": "Après deux incidents liés à la vie privée concernant Claude, Anthropic audite l’ensemble de ses relations avec ses fournisseurs ainsi que ses propres pratiques de collecte de données.",
+      "titre_fr": ""
+    },
+    {
+      "note": 8,
+      "motif": "Sortie d'un nouveau modèle majeur (Grok 5) testé et évalué.",
+      "couverture": 1,
+      "titre": "SpaceXSI lance Grok 5 en bêta sur demande, que des tests indépendants placent troisième au classement général",
+      "source": "lefilia.fr",
+      "lien": "https://www.lefilia.fr/article/6706542-spacexsi-lance-grok-5-en-beta-sur-demande-que-des-tests-independants-placent-troisieme-au-classement-general",
+      "date": "2027-01-01T02:03:22+00:00",
+      "resume": "SpaceXSI revient dans la course de tête de l'IA avec Grok 5, lancé en bêta précoce sur demande à la fin de 2026. Ce modèle en boucle de 1 800 milliards de paramètres obtient 60 à l'Artificial Analysis Intelligence Index, soit 25 points de plus que Grok 4.7, à égalité avec Gemini 4 Neon et derrière l",
+      "titre_fr": ""
+    },
+    {
+      "note": 8,
+      "motif": "Menace cybercriminelle concrète liée à l'utilisation d'agents IA autonomes.",
+      "couverture": 1,
+      "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+      "source": "IT-Connect",
+      "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1STB0MGhZcHg0U0ZHbWh6RGVXeFVrREFWbWJDaXdzRmJtTHlDRnBycU4xcXJsdGJpdXpRSjFFa1hMVWtiV2J0dHlUQTI0amxOYnRQZ2VPZ3JLYzc3VnN6djltQS1kcS1rLUpQUVEwQ3Z1Wnc?oc=5",
+      "date": "2026-12-31T21:51:53+00:00",
+      "resume": "",
+      "titre_fr": ""
+    },
+    {
+      "note": 8,
+      "motif": "Bilan chiffré majeur des investissements et de la souveraineté en IA en France.",
+      "couverture": 1,
+      "titre": "IA française : 4,16 milliards d’euros levés en 2026, dont 72 % pour Mistral AI",
+      "source": "Revue économique de France",
+      "lien": "https://refrance.fr/ia-francaise-4-16-milliards-2026-mistral-ai-tech-eu/",
+      "date": "2026-12-31T19:50:00+00:00",
+      "resume": "Les entreprises françaises d'IA ont levé 4,16 milliards d'euros en 2026 selon Tech.eu. Mistral AI et AMI concentrent 93 % du total.",
+      "titre_fr": ""
+    }
+  ],
+  "articles_notes": 50,
+  "liens_google": 17,
+  "videos": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "Intelligence artificielle : une menace pour l’emploi ?",
+        "source": "C dans l'air - France Télévisions",
+        "lien": "https://www.youtube.com/watch?v=qMwSKJwmvCE",
+        "date": "2026-12-31T21:00:32Z",
+        "image": "https://i.ytimg.com/vi/qMwSKJwmvCE/mqdefault.jpg",
+        "extrait": "Encore plus de vidéos https://www.france.tv/france-5/c-dans-l-air/ Abonnez-vous ...",
+        "description": "Débat sur les risques que l’intelligence artificielle représente pour l’emploi, présenté par France Télévisions."
+      },
+      {
+        "titre": "Arrête de répéter les mêmes instructions à Claude",
+        "source": "Sabrine IA",
+        "lien": "https://www.youtube.com/watch?v=DcRC5SINtTQ",
+        "date": "2026-12-31T19:30:29Z",
+        "image": "https://i.ytimg.com/vi/DcRC5SINtTQ/mqdefault.jpg",
+        "extrait": "Tu réexpliques toujours la même chose à Claude ? Crée-lui une skill : un dossier d'instructions qu'il garde et réutilise quand il en ...",
+        "description": "Conseils pour éviter de répéter les mêmes instructions à Claude en créant une skill persistante."
+      },
+      {
+        "titre": "Ce Xiaomi crée des jeux vidéo grâce à l’IA… sans coder ! 🤯",
+        "source": "Guillaume Redfield Tech",
+        "lien": "https://www.youtube.com/watch?v=c-GyzVYbsJw",
+        "date": "2026-12-31T19:17:14Z",
+        "image": "https://i.ytimg.com/vi/c-GyzVYbsJw/mqdefault.jpg",
+        "extrait": "Créer son propre jeu vidéo sans aucune connaissance en programmation, c'est possible avec le Xiaomi 18 Pro Max ! Grâce à ...",
+        "description": "Démonstration du Xiaomi 18 Pro Max qui génère des jeux vidéo grâce à l’IA, sans aucune programmation."
+      },
+      {
+        "titre": "Claude Desktop : 136 informations sur ton PC",
+        "source": "Yannis Haismann",
+        "lien": "https://www.youtube.com/watch?v=dvBNreIMFTo",
+        "date": "2026-12-31T18:00:30Z",
+        "image": "https://i.ytimg.com/vi/dvBNreIMFTo/mqdefault.jpg",
+        "extrait": "Anthropic s'est fait prendre : son application Claude pour Windows récupérait plus de 136 informations sur des ordinateurs, sans ...",
+        "description": "Analyse de Claude Desktop qui a collecté 136 informations sur les PC, soulevant des questions de confidentialité."
+      },
+      {
+        "titre": "POURQUOI TU DEVRAIS PAS TE CONFIER À CHATGPT ? | RIEN NE VA +",
+        "source": "AJ+ français",
+        "lien": "https://www.youtube.com/watch?v=SZaZ1_Q8oVg",
+        "date": "2026-12-31T17:30:04Z",
+        "image": "https://i.ytimg.com/vi/SZaZ1_Q8oVg/mqdefault.jpg",
+        "extrait": "Ruptures, traumas, crises existentielles… ChatGPT est devenu ton psy. Mais est-ce vraiment une bonne idée de lui raconter ta vie ...",
+        "description": "Réflexion sur les dangers de confier des problèmes personnels à ChatGPT, notamment comme « psy » virtuel."
+      },
+      {
+        "titre": "« L'homme doit se chercher une nouvelle place dans le monde de l'IA », estime Hubert Étienne",
+        "source": "RFI",
+        "lien": "https://www.youtube.com/watch?v=kcCQ377jEEI",
+        "date": "2026-12-31T16:00:13Z",
+        "image": "https://i.ytimg.com/vi/kcCQ377jEEI/mqdefault.jpg",
+        "extrait": "Hubert Étienne, chercheur en interactions homme-machine, président de Quintessence AI, professeur associé à Sciences Po et ...",
+        "description": "Interview d’Hubert Étienne qui explique pourquoi l’homme doit redéfinir sa place face à l’IA."
+      },
+      {
+        "titre": "Anthropic lâche un aveu et Elon Musk prévient : 2027 va être brutal",
+        "source": "IA et Stratégie",
+        "lien": "https://www.youtube.com/watch?v=FHHmD8LKYBs",
+        "date": "2026-12-31T14:54:58Z",
+        "image": "https://i.ytimg.com/vi/FHHmD8LKYBs/mqdefault.jpg",
+        "extrait": "En mars 2025, lorsque Dario Amodei annonçait que l'IA écrirait presque tout le code d'ici douze mois, la moitié de la tech s'est ...",
+        "description": "Discussion sur les prédictions d’Anthropic et les avertissements d’Elon Musk concernant un 2027 brutal pour l’IA."
+      },
+      {
+        "titre": "Les dernières 24h en Intelligence Artificielle 🤖 📰 | 31 décembre#intelligenceartificielle #ia #actu",
+        "source": "Actu en Vif",
+        "lien": "https://www.youtube.com/watch?v=2ctufRlFmm4",
+        "date": "2026-12-31T14:34:36Z",
+        "image": "https://i.ytimg.com/vi/2ctufRlFmm4/mqdefault.jpg",
+        "extrait": "",
+        "description": "Synthèse des dernières actualités en intelligence artificielle des 24 heures précédentes."
+      },
+      {
+        "titre": "Pourquoi Philippe Meirieu déconseille-t-il de dire « Fais-moi ça » à ChatGPT ?",
+        "source": "Philippe Meirieu",
+        "lien": "https://www.youtube.com/watch?v=gndesNOf68A",
+        "date": "2026-12-31T13:50:29Z",
+        "image": "https://i.ytimg.com/vi/gndesNOf68A/mqdefault.jpg",
+        "extrait": "« Fais-moi ça », « Cherche », « Précise »… Et si notre manière de nous adresser à l'intelligence artificielle influençait notre ...",
+        "description": "Analyse de Philippe Meirieu sur l’impact du mode d’adresse (« Fais‑moi ça ») aux IA comme ChatGPT."
+      },
+      {
+        "titre": "I Made a FULL 3D Movie on Mobile with Claude AI FREE 😱 Claude 3D Animation Video (Free Skill)",
+        "source": "SHAHG",
+        "lien": "https://www.youtube.com/watch?v=kAQpLz-GMio",
+        "date": "2026-12-31T13:44:00Z",
+        "image": "https://i.ytimg.com/vi/kAQpLz-GMio/mqdefault.jpg",
+        "extrait": "How to make videos with Claude AI for free? In this video I make a full Claude 3D animation video, a long 3D horror movie, step ...",
+        "description": "Tutoriel montrant comment créer un film 3D complet sur mobile en utilisant Claude AI gratuitement."
+      }
+    ]
+  },
+  "podcasts": {
+    "statut": "ok",
+    "fenetre_heures": 24,
+    "elements": [
+      {
+        "titre": "1 JAN - Maths : l'IA déroute même les experts",
+        "source": "Glaneur - Intelligence Artificielle",
+        "lien": "https://podcasts.apple.com/fr/podcast/1-jan-maths-lia-d%C3%A9route-m%C3%AAme-les-experts/id6782670612?i=1000810388602&uo=4",
+        "date": "2027-01-01T07:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/1c/ef/881cef1b-fad2-52f7-3d77-2c92c12da024/mza_13461851867480446149.png/160x160bb.jpg",
+        "duree_min": 3,
+        "extrait": "Au sommaire : Maths : l'IA déroute même les experts - AI News & Artificial Intelligence | TechCrunch, The Decoder Cybersécurité : Anthropic en fait sa priorité pour 2027 - The Decoder Chiffrement : Washington presse les entreprises de chang",
+        "description": "L'émission Glaneur analyse comment les mathématiques de l'IA surprennent même les experts, avec un focus sur les actualités IA et cybersécurité."
+      },
+      {
+        "titre": "Créer son assistant sur mesure",
+        "source": "L'IA en 5 minutes",
+        "lien": "https://podcasts.apple.com/fr/podcast/cr%C3%A9er-son-assistant-sur-mesure/id6828161569?i=1000810390050&uo=4",
+        "date": "2027-01-01T06:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4d/43/05/4d4305e6-749b-fb52-7f11-5727c8b9c1c5/mza_15842798876363516409.jpg/160x160bb.jpg",
+        "duree_min": 5,
+        "extrait": "Alex et Camille expliquent comment construire un assistant sur mesure : rôle, exemples, limites, documents de référence et tests, pour ne plus réexpliquer son contexte à chaque conversation. Phrase à retenir : un assistant sur mesure, c'est un bon",
+        "description": "L'IA en 5 minutes explique comment créer son propre assistant IA, ses usages, limites et les bonnes pratiques pour éviter de répéter le contexte."
+      },
+      {
+        "titre": "En route pour le CES 2027 ! 🇫🇷🇨🇦 Debrief Transat",
+        "source": "Monde Numérique (Actu tech & IA)",
+        "lien": "https://podcasts.apple.com/fr/podcast/en-route-pour-le-ces-2027-debrief-transat/id1572124982?i=1000810161341&uo=4",
+        "date": "2027-01-01T05:30:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ae/97/e6/ae97e67c-a34a-e989-3a5e-8f1ed2d479a2/mza_17276731722559020637.jpg/160x160bb.jpg",
+        "duree_min": 30,
+        "extrait": "Robots humanoïdes, santé connectée, maison intelligente... Que faut-il s'attendre à découvrir au CES 2027 ? On fait le point dans cet épisode. Avec Bruno Guglielminetti (Mon Carnet) =============== Le CES 2027, un salon toujours plus vaste et plus éclatéÀ quelques jours de l’ouverture, nous revenons",
+        "description": "Monde Numérique prépare le CES 2027 en présentant les robots humanoïdes, la santé connectée et les maisons intelligentes attendus au salon."
+      },
+      {
+        "titre": "[FR] Briefing du 01/01/2027",
+        "source": "AI News — Veille IA et cybersécurité",
+        "lien": "https://podcasts.apple.com/fr/podcast/fr-briefing-du-01-01-2027/id6821395964?i=1000810368982&uo=4",
+        "date": "2027-01-01T02:55:11+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/84/85/ea/8485ea7c-d572-6440-d455-a6bc58b94f0d/mza_1776101650231226306.jpg/160x160bb.jpg",
+        "duree_min": null,
+        "extrait": "Au sommaire de ce briefing : 1. CISA ajoute huit failles de sécurité exploitées activement au catalogue KEV Source : CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut — https://thehackernews.com/2026/12/cisa-f",
+        "description": "AI News – Veille IA et cybersécurité propose le briefing du 01/01/2027 avec les nouvelles failles de sécurité activement exploitées recensées par le CISA."
+      },
+      {
+        "titre": "Ce qui tourne déjà derrière les murs d’Anthropic scelle 2027",
+        "source": "IA et Stratégie",
+        "lien": "https://podcasts.apple.com/fr/podcast/ce-qui-tourne-d%C3%A9j%C3%A0-derri%C3%A8re-les-murs-danthropic-scelle-2027/id1740852378?i=1000810299652&uo=4",
+        "date": "2026-12-31T15:25:34+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e1/e8/e1/e1e8e12c-41ea-eaaf-ff29-9895d3956dca/mza_16533903051437461512.jpg/160x160bb.jpg",
+        "duree_min": 32,
+        "extrait": "- Décider pour comparer les options et faire des choix adaptés à votre activité, pour les stratèges - Bâtir pour construire des systèmes et apprendre à les piloter, pour les builders - Comprendre pour poser les bases et mieux juger ce que fait l",
+        "description": "IA et Stratégie explore les projets en cours chez Anthropic pour 2027 et donne des conseils aux stratèges et aux builders pour piloter l'IA en entreprise."
+      },
+      {
+        "titre": "Le Français qui défie Meta (avec Hugo Mercier)",
+        "source": "Génération IA",
+        "lien": "https://podcasts.apple.com/fr/podcast/le-fran%C3%A7ais-qui-d%C3%A9fie-meta-avec-hugo-mercier/id1811120641?i=1000810263297&uo=4",
+        "date": "2026-12-31T10:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/8b/79/10/8b791086-c1e3-d6f6-c45b-3e1b6d98b3a2/mza_8330803579388581639.jpg/160x160bb.jpg",
+        "duree_min": 53,
+        "extrait": "Hugo Mercier est cofondateur de Twin, un assistant personnel IA qui s'utilise directement dans WhatsApp, concurrent de Muse, l'agent de Meta. Il raconte comment Meta a voulu le bannir de WhatsApp presque partout dans le monde, et pourquoi il pense quand",
+        "description": "Génération IA interviewe Hugo Mercier, cofondateur de Twin, un assistant IA sur WhatsApp qui a suscité la réaction de Meta."
+      },
+      {
+        "titre": "IA au Carré #176 — 31/12/2026",
+        "source": "IA au Carré",
+        "lien": "https://podcasts.apple.com/fr/podcast/ia-au-carr%C3%A9-176-31-12-2026/id6811619842?i=1000810251530&uo=4",
+        "date": "2026-12-31T07:30:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/05/f7/40/05f74002-af64-cc44-e433-8d7f875d52bf/mza_9833984748424764267.jpg/160x160bb.jpg",
+        "duree_min": 15,
+        "extrait": "Au programme : fuite GPT-5 sur GitHub, outil open-source record, agents IA sans pause. 📰 Sources : DEV Community | KiaDev AI News / LinkedIn | AI Agent News Today | The Verge Today / Online Tech Tips | DEV Community | Mint",
+        "description": "IA au Carré #176 couvre la fuite du modèle GPT‑5 sur GitHub, un nouvel outil open‑source record et les agents IA sans pause."
+      },
+      {
+        "titre": "31 DÉC - Grok entraîné en secret sur les réponses de Claude",
+        "source": "Glaneur - Intelligence Artificielle",
+        "lien": "https://podcasts.apple.com/fr/podcast/31-d%C3%A9c-grok-entra%C3%AEn%C3%A9-en-secret-sur-les-r%C3%A9ponses-de-claude/id6782670612?i=1000810237235&uo=4",
+        "date": "2026-12-31T07:00:00+00:00",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/88/1c/ef/881cef1b-fad2-52f7-3d77-2c92c12da024/mza_13461851867480446149.png/160x160bb.jpg",
+        "duree_min": 3,
+        "extrait": "Au sommaire : Grok entraîné en secret sur les réponses de Claude - The Decoder Vol du code de Gemini : le FBI enquête - The Decoder Corée du Sud : raccrocher au nez des agents IA - The Decoder ByteDance lance SeedWorld, un simulateur de m",
+        "description": "Glaneur – Intelligence Artificielle (31 déc.) traite du Grok entraîné sur les réponses de Claude, du vol de code Gemini et d’autres actualités IA internationales."
+      }
+    ]
+  }
+}

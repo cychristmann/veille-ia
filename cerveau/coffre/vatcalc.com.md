@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-10 : Industries Créatives et Société"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # vatcalc.com
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-19]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

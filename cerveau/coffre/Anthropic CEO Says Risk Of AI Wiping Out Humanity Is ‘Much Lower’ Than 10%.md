@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-12"
+community: "Veille Outils & code 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12
+  - community/Veille_Outils__code_2026-12-09
 ---
 
 # Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-14]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09

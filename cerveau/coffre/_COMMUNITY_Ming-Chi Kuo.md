@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Ming-Chi Kuo
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Nemotron 3.5 Super VL]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
-- [[NextLM]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[Ming-Chi Kuo]] - concept - dossiers/2026-11-13-1.md
 
 ## Live Query (requires Dataview plugin)
 

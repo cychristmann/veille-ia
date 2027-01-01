@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[全球化智库 (CCG)]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
+- [[Advanced Micro-Fabrication Equipment]] - concept - dossiers/2026-12-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

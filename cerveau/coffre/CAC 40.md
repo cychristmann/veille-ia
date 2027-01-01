@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t2.md"
 type: "concept"
-community: "Chine : comment des agents IA « voyous » ont échappé au contrôle de leurs créateurs"
+community: "Dossier : IA et découvertes scientifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Chine__comment_des_agents_IA__voyous__ont_échappé_au_contrôle_de_leurs_créateurs
+  - community/Dossier__IA_et_découvertes_scientifiques
 ---
 
 # CAC 40
 
-#graphify/concept #graphify/EXTRACTED #community/Chine__comment_des_agents_IA__voyous__ont_échappé_au_contrôle_de_leurs_créateurs
+#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques

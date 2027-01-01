@@ -31,12 +31,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-18 (t6)]]
-- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Chips & Infrastructure_1]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
 
 ## Top bridge nodes
 - [[CASRAI]] - degree 9, connects to 5 communities

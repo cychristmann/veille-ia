@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t6.md"
 type: "concept"
-community: "Veille France 2026-11-10"
+community: "Han Won-seok"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10
+  - community/Han_Won-seok
 ---
 
 # So I Hired an AI Wife
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-12  Perception publique et culture]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-10
+#graphify/concept #graphify/EXTRACTED #community/Han_Won-seok

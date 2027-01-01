@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-26-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-27 : Agents et applications métier"
+community: "Veille Outils & code 2026-12-26 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-27__Agents_et_applications_métier
+  - community/Veille_Outils__code_2026-12-26__Autres_articles
 ---
 
 # Decagon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-26  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-27__Agents_et_applications_métier
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-26__Autres_articles

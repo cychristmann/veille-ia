@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Qualified
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[GTM.AI API]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Piper]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[Qualified]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
-- [[ZoomInfo]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[AI made building a company much cheaper]] - concept - veilles/veille-ia-us-2027-01-01-t6.md
+- [[Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE]] - concept - veilles/veille-ia-us-2027-01-01-t6.md
+- [[Feuilleton ZeroTrain.ai Model Compilation]] - document - feuilletons/f-0127.md
+- [[Google Is Nixing Another Pixel Phone AI Feature]] - concept - veilles/veille-ia-us-2027-01-01-t6.md
+- [[Veille États-Unis 2027-01-01]] - document - veilles/veille-ia-us-2027-01-01-t6.md
+- [[ZeroTrain.ai]] - concept - feuilletons/f-0127.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +21,9 @@ members: 4
 TABLE source_file, type FROM #community/Qualified
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2027-01-01]] - degree 5, connects to 1 community

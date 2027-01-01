@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-28-t4.md"
 type: "document"
-community: "Allspring Global Investments"
+community: "Parallel AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Allspring_Global_Investments
+  - community/Parallel_AI
 ---
 
 # Veille Sécurité IA 2026-12-28 : Défenses techniques et détection
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Post-Validation AI Audit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Allspring_Global_Investments
+#graphify/document #graphify/EXTRACTED #community/Parallel_AI

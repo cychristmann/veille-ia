@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI in Creative Arts]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[AI in Sports Prediction]] - concept - veilles/veille-ia-cn-2026-11-25-t7.md
-- [[Veille Chine 2026-11-25  Culture, Loisirs et Sport]] - document - veilles/veille-ia-cn-2026-11-25-t7.md
+- [[Abstract Agentic Detection and Response]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Astro AI]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[Veille Sécurité IA 2026-12-23 (T2)]] - document - veilles/veille-ia-sec-2026-12-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 

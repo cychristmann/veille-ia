@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # ICAID
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
-- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
-- [[BlogNT]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Brief IA]] - concept - feuilletons/f-0066.md
-- [[CNews]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
-- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - document - feuilletons/f-0066.md
-- [[Fortuneo]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[FranceTransactions.com]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Graphseo Bourse]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
-- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
-- [[Sud global]] - concept - dossiers/2026-11-24-1.md
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - document - veilles/veille-ia-fr-2026-11-20-t1.md
-- [[Zonebourse]] - concept - feuilletons/f-0021.md
+- [[AMIAD]] - concept - dossiers/2026-11-15-3.md
+- [[Agence ministérielle pour l’intelligence artificielle de défense (AMIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Banque de France]] - concept - dossiers/2026-11-14-1.md
+- [[CERT-FR]] - concept - dossiers/2026-11-14-1.md
+- [[Centre d’excellence cyber de Tallinn]] - concept - dossiers/2026-11-15-3.md
+- [[ComCyber]] - concept - dossiers/2026-11-15-3.md
+- [[DGA]] - concept - dossiers/2026-11-15-3.md
+- [[ENSTA]] - concept - dossiers/2026-11-14-1.md
+- [[ICAID]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Laboratoire dédié (LARIAD)]] - concept - dossiers/2026-11-14-1.md
+- [[Ministère des Armées]] - concept - dossiers/2026-11-14-1.md
+- [[OTAN]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[Rennes]] - concept - dossiers/2026-11-15-3.md
+- [[boursorama.com]] - document - dossiers/2026-12-20-1.md
+- [[lefigaro.fr]] - document - dossiers/2026-12-20-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +32,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_FBI_1]]
-- 1 edge to [[_COMMUNITY_Elon Musk]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
+- 1 edge to [[_COMMUNITY_ANSSI]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - degree 11, connects to 3 communities
-- [[Brief IA]] - degree 4, connects to 2 communities
-- [[Feuilleton  Nvidia envisage d'acheter Hugging Face]] - degree 3, connects to 2 communities
-- [[Zonebourse]] - degree 2, connects to 1 community
+- [[ICAID]] - degree 13, connects to 3 communities
+- [[OTAN]] - degree 2, connects to 1 community

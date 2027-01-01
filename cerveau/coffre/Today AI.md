@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-30-t3.md"
 type: "concept"
-community: "Saviynt"
+community: "Today AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Saviynt
+  - community/Today_AI
 ---
 
 # Today AI
@@ -14,4 +14,4 @@ tags:
 - [[HandsFree]] - `references` [EXTRACTED]
 - [[齐俊元]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Saviynt
+#graphify/concept #graphify/EXTRACTED #community/Today_AI

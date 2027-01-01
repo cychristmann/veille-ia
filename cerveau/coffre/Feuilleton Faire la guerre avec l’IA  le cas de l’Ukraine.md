@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0027.md"
 type: "document"
-community: "Dictator (Telegram Assistant)"
+community: "Feuilleton: Discovery Loop lève 1,2 milliard"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dictator_Telegram_Assistant
+  - community/Feuilleton_Discovery_Loop_lève_12_milliard
 ---
 
 # Feuilleton: Faire la guerre avec l’IA : le cas de l’Ukraine
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA dans le conflit ukrainien]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dictator_Telegram_Assistant
+#graphify/document #graphify/EXTRACTED #community/Feuilleton_Discovery_Loop_lève_12_milliard

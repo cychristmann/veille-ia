@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t2.md"
 type: "concept"
-community: "Veille France 2026-12-01 : Autres articles"
+community: "What Brandon Thinks"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-01__Autres_articles
+  - community/What_Brandon_Thinks
 ---
 
 # Telegent
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/What_Brandon_Thinks

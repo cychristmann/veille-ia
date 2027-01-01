@@ -1,16 +1,25 @@
 ---
 type: community
-members: 3
+members: 12
 ---
 
 # AI Impact on Finance and Markets
 
-**Members:** 3 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Impact on Finance and Markets]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
-- [[John Langford]] - concept - veilles/veille-ia-cn-2026-11-14-t5.md
-- [[Veille Chine 2026-11-14  Finance, investissement et IA]] - document - veilles/veille-ia-cn-2026-11-14-t5.md
+- [[ArkiaSuite]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[Biolojic]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[College Board]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[GS Informatique]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
+- [[Gartner]] - concept - veilles/veille-ia-fr-2026-11-25-t3.md
+- [[Hut 8]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[Lilly]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[Nuvacore]] - concept - veilles/veille-ia-us-2026-12-01-t2.md
+- [[OOAK]] - concept - veilles/veille-ia-us-2026-12-01-t7.md
+- [[Veille France 2026-12-13]] - document - veilles/veille-ia-fr-2026-12-13-t4.md
+- [[Veille États-Unis 2026-12-01  Autres articles]] - document - veilles/veille-ia-us-2026-12-01-t7.md
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - document - veilles/veille-ia-us-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2027-01-01]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_METR_1]]
 
 ## Top bridge nodes
-- [[John Langford]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-13]] - degree 8, connects to 6 communities
+- [[Veille États-Unis 2026-12-01  Financement et dépenses IA]] - degree 8, connects to 2 communities
+- [[Gartner]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2026-12-01  Autres articles]] - degree 2, connects to 1 community

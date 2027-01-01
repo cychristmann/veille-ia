@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
 type: "document"
-community: "Veille France 2026-12-04"
+community: "Veille France 2026-12-23"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-04
+  - community/Veille_France_2026-12-23
 ---
 
 # Veille France 2026-12-23
@@ -24,4 +24,4 @@ tags:
 - [[Veesion]] - `references` [EXTRACTED]
 - [[Zhong An Intelligent Living]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-23

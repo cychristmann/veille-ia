@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # AI Cybersecurity and Threats
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t1.md
+- [[AI Infrastructure]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
+- [[AI Market and Valuation]] - concept - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Hailiang Kefu]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[JouéClub]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Sanqi Huyu (002555.SZ)]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - document - veilles/veille-ia-cn-2026-11-20-t1.md
+- [[Veille Chine 2026-12-21  Économie et marché]] - document - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Veille France 2026-12-20]] - document - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Wikimedia Foundation]] - concept - dossiers/2026-11-19-2.md
+- [[Wikipedia]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Moore Threads]]
+- 1 edge to [[_COMMUNITY_AI Security_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 5 communities
-- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
-- [[PostHog]] - degree 2, connects to 1 community
-- [[Codex Persistent Mode]] - degree 2, connects to 1 community
+- [[AI Infrastructure]] - degree 9, connects to 6 communities
+- [[Veille Chine 2026-12-21  Économie et marché]] - degree 5, connects to 1 community
+- [[Wikimedia Foundation]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-20]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-20  Industrie & Fabrication]] - degree 2, connects to 1 community

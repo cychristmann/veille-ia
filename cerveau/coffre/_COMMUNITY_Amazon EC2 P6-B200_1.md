@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Amazon EC2 P6-B200
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Security Regulation]] - concept - veilles/veille-ia-sec-2026-12-13-t5.md
-- [[Veille Sécurité IA 2026-12-13 (T5)]] - document - veilles/veille-ia-sec-2026-12-13-t5.md
+- [[Alilo Smart AI Bunny]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Contixo Pixie Paw Plush Cat]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Macy's]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

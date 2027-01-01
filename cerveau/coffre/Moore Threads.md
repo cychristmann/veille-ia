@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t4.md"
 type: "concept"
-community: "Alibaba"
+community: "Moore Threads"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Moore_Threads
 ---
 
 # Moore Threads
@@ -19,4 +19,4 @@ tags:
 - [[Veille Chine 2026-11-24  Technologie, modèles et infrastructures]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-29  Matériel, puces et infrastructure IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Moore_Threads

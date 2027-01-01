@@ -11,7 +11,6 @@ tags:
 # Veille Outils & code 2026-12-19 T4
 
 ## Connections
-- [[Azure]] - `references` [EXTRACTED]
 - [[Claude]] - `references` [EXTRACTED]
 - [[Codex]] - `references` [EXTRACTED]
 - [[Microsoft]] - `references` [EXTRACTED]

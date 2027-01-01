@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # AWS AgentCore
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Abstract Agentic Detection and Response]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
-- [[Astro AI]] - concept - veilles/veille-ia-sec-2026-12-23-t2.md
-- [[Veille Sécurité IA 2026-12-23 (T2)]] - document - veilles/veille-ia-sec-2026-12-23-t2.md
+- [[AI Clarity]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
+- [[Brightfin]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 

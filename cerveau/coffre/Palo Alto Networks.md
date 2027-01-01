@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0107.md"
 type: "code"
-community: "Meta"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-11-12
 ---
 
 # Palo Alto Networks
@@ -20,4 +20,4 @@ tags:
 - [[Veille États-Unis 2026-11-19  Infrastructure et matériel]] - `references` [EXTRACTED]
 - [[Vero Security]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Meta
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-12

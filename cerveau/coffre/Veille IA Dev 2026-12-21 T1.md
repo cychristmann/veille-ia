@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t1.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "EIM1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/EIM1
 ---
 
 # Veille IA Dev 2026-12-21 T1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[EIM1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/EIM1

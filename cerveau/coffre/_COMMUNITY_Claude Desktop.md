@@ -28,7 +28,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-24]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-24_2]]
 
 ## Top bridge nodes
 - [[Claude Desktop]] - degree 8, connects to 3 communities

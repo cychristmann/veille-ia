@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-18-t4.md"
 type: "document"
-community: "Charta Health"
+community: "Veille États-Unis 2026-12-07 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Charta_Health
+  - community/Veille_États-Unis_2026-12-07__Autres_articles
 ---
 
 # Veille France 2026-12-18
 
-#graphify/document #graphify/EXTRACTED #community/Charta_Health
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-07__Autres_articles

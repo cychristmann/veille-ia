@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0076.md"
-type: "code"
+source_file: "veilles/veille-ia-dev-2026-12-24-t6.md"
+type: "concept"
 community: "Claude Code"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -15,6 +15,7 @@ tags:
 - [[AWS Aurora PostgreSQL]] - `conceptually_related_to` [INFERRED]
 - [[Agent Skills]] - `conceptually_related_to` [INFERRED]
 - [[Agents Office]] - `references` [EXTRACTED]
+- [[Alderwick]] - `conceptually_related_to` [EXTRACTED]
 - [[Amap]] - `references` [EXTRACTED]
 - [[Anthropic]] - `conceptually_related_to` [INFERRED]
 - [[Anthropic]] - `references` [EXTRACTED]
@@ -83,6 +84,7 @@ tags:
 - [[Varlock]] - `conceptually_related_to` [INFERRED]
 - [[Veille Chine 2026-12-05  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-05]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-01]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-12-21 T2]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-12-21 T3]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-12]] - `references` [EXTRACTED]
@@ -102,6 +104,7 @@ tags:
 - [[Veille Outils & code 2026-11-19  Sécurité et défense des agents IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-21]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-11-22]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-23]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-23  Sécurité, conformité et fuites liées aux IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Claude Ship  Claude Code]] - `references` [EXTRACTED]
@@ -136,6 +139,7 @@ tags:
 - [[Veille Outils & code 2026-12-22]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-23]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-24]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2026-12-24  Autres articles]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-26 (T2)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-27]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-28 (T2)]] - `references` [EXTRACTED]
@@ -143,6 +147,7 @@ tags:
 - [[Veille Outils & code 2026-12-29  Productivité et flux de travail assistés par IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-30 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-31]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2027-01-01  Claude Code & Confidentialité]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
@@ -155,4 +160,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Claude_Code
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

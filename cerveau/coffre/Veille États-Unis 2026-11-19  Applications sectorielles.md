@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-19-t3.md"
 type: "document"
-community: "Meta"
+community: "Veille France 2026-11-12"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Meta
+  - community/Veille_France_2026-11-12
 ---
 
 # Veille États-Unis 2026-11-19 : Applications sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[Tempus AI]] - `references` [EXTRACTED]
 - [[Vero Security]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Meta
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-12

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Bifrost"
+community: "Telegent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bifrost
+  - community/Telegent
 ---
 
 # Agent Merge
 
-#graphify/concept #graphify/EXTRACTED #community/Bifrost
+#graphify/concept #graphify/EXTRACTED #community/Telegent

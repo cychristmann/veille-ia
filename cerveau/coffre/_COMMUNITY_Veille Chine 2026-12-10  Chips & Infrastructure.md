@@ -22,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Donald Trump]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_US Congress]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-10  Chips & Infrastructure]] - degree 3, connects to 2 communities

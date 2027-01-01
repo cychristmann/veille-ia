@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t3.md"
 type: "document"
-community: "Cloudflare"
+community: "Andrej Karpathy"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cloudflare
+  - community/Andrej_Karpathy
 ---
 
 # Veille Chine 2026-12-05 : Applications de l'IA
@@ -14,4 +14,4 @@ tags:
 - [[Doubao AI Colleague]] - `references` [EXTRACTED]
 - [[Zhong Nanshan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cloudflare
+#graphify/document #graphify/EXTRACTED #community/Andrej_Karpathy

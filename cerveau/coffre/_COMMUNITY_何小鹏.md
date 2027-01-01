@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[AIST]] - concept - dossiers/2026-12-25-2.md
-- [[HBM4E]] - concept - dossiers/2026-12-28-2.md
-- [[Hironobu Tamba]] - concept - dossiers/2026-12-25-2.md
-- [[Honda]] - concept - dossiers/2026-12-25-2.md
-- [[Japon]] - concept - feuilletons/f-0106.md
-- [[Ministère de l’Économie, du Commerce et de l’Industrie (Japon)]] - concept - dossiers/2026-12-25-2.md
-- [[NEC]] - concept - dossiers/2026-12-25-2.md
-- [[Noetra]] - concept - veilles/veille-ia-us-2026-12-25-t4.md
-- [[Noetra-110B]] - concept - dossiers/2026-12-25-2.md
-- [[Noetra-226B-A20B]] - concept - dossiers/2026-12-25-2.md
-- [[Rebellions]] - concept - veilles/veille-ia-us-2026-11-25-t2.md
-- [[SK Hynix]] - concept - veilles/veille-ia-us-2026-12-25-t4.md
-- [[SoftBank]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Veille Chine 2026-12-07  Financement et marché de l’IA]] - document - veilles/veille-ia-cn-2026-12-07-t6.md
-- [[Veille États-Unis 2026-12-25  Adoption industrielle et économique]] - document - veilles/veille-ia-us-2026-12-25-t4.md
+- [[Blackstone]] - concept - veilles/veille-ia-us-2026-12-17-t3.md
+- [[C3.ai]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Canva]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[China's Central Bank]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Crux]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Fiji]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Grace College]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Howard Lutnick]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Lilly Endowment]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Miami University]] - concept - veilles/veille-ia-us-2026-12-03-t6.md
+- [[Senate Banking Committee]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Tealium]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
+- [[UNESCO]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Veille États-Unis 2026-12-03]] - document - veilles/veille-ia-us-2026-12-03-t5.md
+- [[Zeta Global]] - concept - veilles/veille-ia-us-2026-12-03-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,21 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Sam Altman]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-30]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-24]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Dossier  Renforcement de l’alliance industrielle européenne d’IA]]
+- 3 edges to [[_COMMUNITY_Meta]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_Jensen Huang]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-03  Modèles et performances des LLM]]
+- 1 edge to [[_COMMUNITY_Qwen_1]]
+- 1 edge to [[_COMMUNITY_FAA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
+- 1 edge to [[_COMMUNITY_Xpeng_1]]
 
 ## Top bridge nodes
-- [[SK Hynix]] - degree 11, connects to 7 communities
-- [[SoftBank]] - degree 5, connects to 2 communities
-- [[Noetra]] - degree 11, connects to 1 community
-- [[Veille États-Unis 2026-12-25  Adoption industrielle et économique]] - degree 3, connects to 1 community
-- [[Rebellions]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-03]] - degree 22, connects to 8 communities
+- [[Crux]] - degree 4, connects to 2 communities
+- [[Blackstone]] - degree 4, connects to 2 communities
+- [[Senate Banking Committee]] - degree 3, connects to 1 community
+- [[UNESCO]] - degree 3, connects to 1 community

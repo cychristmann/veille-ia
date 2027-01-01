@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-31-t4.md"
 type: "document"
-community: "Veille France 2026-12-26"
+community: "DeepSeek Flash"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-26
+  - community/DeepSeek_Flash
 ---
 
 # Veille Chine 2026-12-31 : Contenu, médias et impact sociétal de l’IA
@@ -21,4 +21,4 @@ tags:
 - [[平安产险AI创新]] - `references` [EXTRACTED]
 - [[李涛 (APUS AI董事长兼CEO)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-26
+#graphify/document #graphify/EXTRACTED #community/DeepSeek_Flash

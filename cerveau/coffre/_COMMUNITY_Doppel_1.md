@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Doppel
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI agent loop detection threshold]] - concept - veilles/veille-ia-us-2026-12-20-t6.md
+- [[Anthropic CEO]] - concept - veilles/veille-ia-cn-2026-12-07-t5.md
+- [[Veille Chine 2026-12-07  Régulation, sécurité et éthique IA]] - document - veilles/veille-ia-cn-2026-12-07-t5.md
 
 ## Live Query (requires Dataview plugin)
 

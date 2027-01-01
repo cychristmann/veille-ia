@@ -27,7 +27,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Security]]
+- 1 edge to [[_COMMUNITY_Veille France 2027-01-01]]
+- 1 edge to [[_COMMUNITY_AI Security_1]]
 
 ## Top bridge nodes
 - [[AI Regulation]] - degree 8, connects to 2 communities
+- [[Character.ai]] - degree 2, connects to 1 community

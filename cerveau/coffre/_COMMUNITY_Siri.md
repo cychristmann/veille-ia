@@ -22,7 +22,7 @@ members: 15
 - [[Veille France 2026-11-09  Applications sociétales et culturelles de l’IA]] - document - veilles/veille-ia-fr-2026-11-09-t4.md
 - [[Veille France 2026-12-15  Technologie, modèles et outils IA]] - document - veilles/veille-ia-fr-2026-12-15-t4.md
 - [[Xiaopeng G9]] - concept - veilles/veille-ia-cn-2026-11-15-t7.md
-- [[iOS 27.4]] - concept - veilles/veille-ia-fr-2026-12-16-t2.md
+- [[iOS 27.4]] - concept - veilles/veille-ia-fr-2026-12-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-15  Modèles et plateformes IA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Baidu_1]]
-- 1 edge to [[_COMMUNITY_Goldman Sachs]]
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
-- 1 edge to [[_COMMUNITY_Huawei_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_1]]
+- 3 edges to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Federal AI Agency]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
 
 ## Top bridge nodes
 - [[Siri]] - degree 6, connects to 2 communities

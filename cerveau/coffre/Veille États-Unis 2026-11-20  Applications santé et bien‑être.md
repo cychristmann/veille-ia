@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-20-t2.md"
 type: "document"
-community: "Crunchbase"
+community: "Feuilleton : IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Crunchbase
+  - community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D
 ---
 
 # Veille États-Unis 2026-11-20 : Applications santé et bien‑être
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI in Health and Wellness]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Crunchbase
+#graphify/document #graphify/EXTRACTED #community/Feuilleton__IA_médicale_prédit_des_biomarqueurs_et_risques_de_maladies_à_partir_de_la_morphologie_3D

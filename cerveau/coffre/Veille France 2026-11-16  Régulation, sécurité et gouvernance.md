@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Autres articles"
+community: "Saviynt"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Autres_articles
+  - community/Saviynt
 ---
 
 # Veille France 2026-11-16 : Régulation, sécurité et gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[Arnaques à l’IA]] - `references` [EXTRACTED]
 - [[Cybersécurité et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Saviynt

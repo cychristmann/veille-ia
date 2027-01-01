@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[DORA]] - concept - dossiers/2026-12-04-3.md
+- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "document"
-community: "Federal AI Agency"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_AI_Agency
+  - community/Sam_Altman
 ---
 
 # Feuilleton : Turbulences financières d'OpenAI
@@ -15,4 +15,4 @@ tags:
 - [[Oaktree]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_AI_Agency
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

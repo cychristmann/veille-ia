@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t5.md"
 type: "concept"
-community: "Veille Chine 2026-11-15 : Éducation, formation et talents IA"
+community: "Veille Outils & code 2026-12-12 : Sécurité et conformité des IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+  - community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA
 ---
 
 # Nicalis removes AI music from The Binding of Isaac
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-22  Controverses et réactions publiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-15__Éducation_formation_et_talents_IA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-12__Sécurité_et_conformité_des_IA

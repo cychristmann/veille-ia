@@ -19,7 +19,6 @@ tags:
 - [[Frontier Safety Framework]] - `references` [EXTRACTED]
 - [[Gemini]] - `references` [EXTRACTED]
 - [[Gemini 4 Argon]] - `references` [EXTRACTED]
-- [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Gemini 4 Hydrogen]] - `references` [EXTRACTED]
 - [[Gemini Carbon and Neon]] - `references` [EXTRACTED]
 - [[Gemini Decisions]] - `references` [EXTRACTED]

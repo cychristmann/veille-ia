@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2026-12-04  Finance, crypto et marché]] - document - veilles/veille-ia-cn-2026-12-04-t2.md
+- [[Salesforce AI Research]] - concept - veilles/veille-ia-fr-2026-12-19-t1.md
 
 ## Live Query (requires Dataview plugin)
 

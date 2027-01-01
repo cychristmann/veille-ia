@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[3DGameAgentBench]] - concept - veilles/veille-ia-dev-2026-12-26-t4.md
-- [[Veille Outils & code 2026-12-26  Études, benchmarks et coûts]] - document - veilles/veille-ia-dev-2026-12-26-t4.md
+- [[Nemotron 3.5 Super VL]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[NextLM]] - concept - veilles/veille-ia-dev-2026-12-13-t3.md
 
 ## Live Query (requires Dataview plugin)
 

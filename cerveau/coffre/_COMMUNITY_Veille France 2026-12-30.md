@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Veille France 2026-12-30
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[BILGE (Turkish AI Model)]] - concept - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Dead Souls]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[GigaChat]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Hinge]] - concept - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Nikolai Gogol]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sber]] - concept - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Sony]] - concept - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Stephen Wolfram]] - concept - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Straive]] - concept - veilles/veille-ia-fr-2026-12-25-t4.md
-- [[Tailscale]] - concept - veilles/veille-ia-fr-2026-12-30-t5.md
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - document - veilles/veille-ia-cn-2026-11-28-t3.md
-- [[Veille France 2026-12-25  Applications commerciales et marché]] - document - veilles/veille-ia-fr-2026-12-25-t4.md
-- [[Veille France 2026-12-30]] - document - veilles/veille-ia-fr-2026-12-30-t4.md
+- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Li Kaifu (Zero One Wanwu CEO)]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Zero One Wanwu]] - concept - veilles/veille-ia-cn-2026-12-07-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,31 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-31  IA générative et contenus]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_Sam Altman]]
-- 2 edges to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Andrej Karpathy]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-29_1]]
-- 1 edge to [[_COMMUNITY_何小鹏]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]]
-- 1 edge to [[_COMMUNITY_SAP]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Éducation & Médias]]
+- 1 edge to [[_COMMUNITY_Sam Altman_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-30]] - degree 22, connects to 15 communities
-- [[Sony]] - degree 7, connects to 4 communities
-- [[Veille France 2026-12-25  Applications commerciales et marché]] - degree 6, connects to 3 communities
-- [[Veille Chine 2026-11-28  Médias, divertissement et création de contenu]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities

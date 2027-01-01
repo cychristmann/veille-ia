@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-02"
+community: "Nanjing University of Aeronautics and Astronautics"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-02
+  - community/Nanjing_University_of_Aeronautics_and_Astronautics
 ---
 
 # Kairos Materials
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Nanjing_University_of_Aeronautics_and_Astronautics

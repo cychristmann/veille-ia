@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille Chine 2026-11-20 : Régulation, Sécurité & Société
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Toys Risks]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[DeepSeek and MiniMax Huawei Ascend]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Encryption Security Weaknesses]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Lexibook ELO YENO]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Microsoft Copilot Business]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Microsoft Datacenter Impact]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[SOAPA Security Agents]] - concept - veilles/veille-ia-fr-2026-12-06-t6.md
-- [[Veille France 2026-12-06]] - document - veilles/veille-ia-fr-2026-12-06-t6.md
+- [[AI Pollution]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Google AI Overviews]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Nvidia Chips]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Stellar Blade AI Controversy]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - document - veilles/veille-ia-cn-2026-11-20-t5.md
+- [[WeChat Short Drama Rules]] - concept - veilles/veille-ia-cn-2026-11-20-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_Sam Altman_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-06]] - degree 8, connects to 1 community
+- [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - degree 6, connects to 1 community

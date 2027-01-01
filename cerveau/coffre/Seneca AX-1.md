@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0083.md"
 type: "concept"
-community: "IA agentique"
+community: "Cloudflare"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_agentique
+  - community/Cloudflare
 ---
 
 # Seneca AX-1
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[IA agentique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_agentique
+#graphify/concept #graphify/EXTRACTED #community/Cloudflare

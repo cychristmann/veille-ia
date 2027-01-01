@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-25-t1.md"
 type: "document"
-community: "Qwen"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/Claude_Code
 ---
 
 # Veille Outils & code 2026-11-25
@@ -16,4 +16,4 @@ tags:
 - [[Laminar]] - `references` [EXTRACTED]
 - [[OpenAI o1-preview]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qwen
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

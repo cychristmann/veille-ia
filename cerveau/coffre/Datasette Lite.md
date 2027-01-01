@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t8.md"
 type: "code"
-community: "Satya Nadella"
+community: "Robbyant"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Satya_Nadella
+  - community/Robbyant
 ---
 
 # Datasette Lite
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-21 (T8)]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Satya_Nadella
+#graphify/code #graphify/EXTRACTED #community/Robbyant

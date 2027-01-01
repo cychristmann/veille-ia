@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "SpaceX"
+community: "ChatGPT"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/ChatGPT
 ---
 
 # ChatGPT Wallet
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-11-17 (T3)]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

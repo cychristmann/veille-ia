@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-29-t5.md"
 type: "document"
-community: "Axelera AI"
+community: "OpenAI Group PBC"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Axelera_AI
+  - community/OpenAI_Group_PBC
 ---
 
 # Veille États-Unis 2026-12-29 : Marché, performances et perspectives économiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[OpenAI Group PBC]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Axelera_AI
+#graphify/document #graphify/EXTRACTED #community/OpenAI_Group_PBC

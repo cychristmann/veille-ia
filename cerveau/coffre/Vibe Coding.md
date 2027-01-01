@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t2.md"
 type: "concept"
-community: "ASML"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/DeepMind
 ---
 
 # Vibe Coding
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-11-23  Nouvelles approches de développement]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-26  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

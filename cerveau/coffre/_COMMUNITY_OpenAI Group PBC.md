@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Insurers]] - concept - veilles/veille-ia-sec-2026-12-25-t3.md
-- [[Veille Sécurité IA 2026-12-25 T3]] - document - veilles/veille-ia-sec-2026-12-25-t3.md
+- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
+- [[US Legislators]] - concept - feuilletons/f-0064.md
 
 ## Live Query (requires Dataview plugin)
 

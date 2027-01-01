@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Veille Chine 2026-11-18 : Autres articles
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AI信贷链条先绷紧：债市信号如何传导到科技股估值]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[Veille Chine 2026-11-29  IA dans les secteurs financiers et économiques]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[“AI股神”167页内部信曝光：A社之外，皆为输家]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[中青视线｜每分钟报价最低100元，警惕AI仿冒名人带货视频批量定制]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[对话中国人民大学劳动人事学院院长赵忠：AI重塑岗位结构 配套改革如何跟上]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[杨光：AI元年，中国隐形冠军的必答题已经到来]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[海外AI资本开支预期下修，会不会打断大基金概念的国内传导链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[爆仓三个月后，25岁“AI股神“交出167页投资人信]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[端侧AI再突破！江波龙存储产品进入头部厂商供应链]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
-- [[美股AI风向变了：软件硬件？]] - document - veilles/veille-ia-cn-2026-11-29-t3.md
+- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Futurism]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[PYMNTS.com]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[SC Media]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
+- [[SiliconANGLE]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
+- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[The Wall Street Journal]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
+- [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - document - veilles/veille-ia-us-2026-11-08-t5.md
+- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
+- [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - document - veilles/veille-ia-us-2026-12-30-t3.md
+- [[tech-insider.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
+- [[vr.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +30,16 @@ members: 11
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-18__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
+
+## Top bridge nodes
+- [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - degree 9, connects to 3 communities
+- [[The New York Times]] - degree 4, connects to 2 communities
+- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community

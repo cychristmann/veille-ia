@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-13 : Société, Éducation et Culture"
+community: "Model 7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Société_Éducation_et_Culture
+  - community/Model_7
 ---
 
 # Model 7
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-27 (T3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Sécurité, risques et usages malveillants]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Société_Éducation_et_Culture
+#graphify/concept #graphify/EXTRACTED #community/Model_7

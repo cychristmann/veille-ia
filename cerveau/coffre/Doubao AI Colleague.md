@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t3.md"
 type: "concept"
-community: "Cloudflare"
+community: "Andrej Karpathy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cloudflare
+  - community/Andrej_Karpathy
 ---
 
 # Doubao AI Colleague
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-05  Applications de l'IA]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cloudflare
+#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy

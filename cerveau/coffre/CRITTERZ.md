@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-23-t5.md"
 type: "concept"
-community: "AI Governance"
+community: "GPT-Ada"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/GPT-Ada
 ---
 
 # CRITTERZ
@@ -15,4 +15,4 @@ tags:
 - [[GPT-Ada]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/GPT-Ada

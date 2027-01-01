@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t1.md"
 type: "code"
-community: "SpaceX"
+community: "ChatGPT"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/ChatGPT
 ---
 
 # Agentic Commerce Protocol
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Stripe]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SpaceX
+#graphify/code #graphify/EXTRACTED #community/ChatGPT

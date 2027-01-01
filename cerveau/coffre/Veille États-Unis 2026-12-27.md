@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-09"
+community: "Veille Chine 2026-12-10 : Politique & Régulation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Veille_Chine_2026-12-10__Politique__Régulation
 ---
 
 # Veille États-Unis 2026-12-27
@@ -28,4 +28,4 @@ tags:
 - [[Pope Leo XIV AI encyclical]] - `references` [EXTRACTED]
 - [[Seoul biologist Claude incident]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Politique__Régulation

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0060.md"
 type: "document"
-community: "SpaceX"
+community: "Veille États-Unis 2026-11-08 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Veille_États-Unis_2026-11-08__Autres_articles
 ---
 
 # Feuilleton: Nvidia fournit des serveurs IA pour SpaceX
@@ -15,4 +15,4 @@ tags:
 - [[SpaceX]] - `references` [EXTRACTED]
 - [[The Verge]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SpaceX
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-08__Autres_articles

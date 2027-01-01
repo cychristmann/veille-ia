@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t5.md"
 type: "document"
-community: "Ascend"
+community: "Skydive"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Skydive
 ---
 
 # Veille Chine 2026-11-13 : Applications et services IA
@@ -17,4 +17,4 @@ tags:
 - [[Orphan AI Agents Management]] - `references` [EXTRACTED]
 - [[PPIO OpenDesign]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ascend
+#graphify/document #graphify/EXTRACTED #community/Skydive

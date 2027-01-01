@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-12-21
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Gemini Decision 2]] - degree 3, connects to 1 community

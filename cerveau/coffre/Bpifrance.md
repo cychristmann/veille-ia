@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-04-t3.md"
 type: "concept"
-community: "ASML"
+community: "Veille Outils & code 2026-12-05 (t4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Veille_Outils__code_2026-12-05_t4
 ---
 
 # Bpifrance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-04]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASML
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05_t4

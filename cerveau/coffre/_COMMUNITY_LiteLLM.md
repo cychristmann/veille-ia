@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[CVE-2026-154269]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[Defused]] - concept - veilles/veille-ia-sec-2026-12-29-t1.md
-- [[Drupal]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[LiteLLM]] - concept - veilles/veille-ia-sec-2026-12-19-t1.md
-- [[Veille Sécurité IA 2026-12-19 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-19-t1.md
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - document - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[Veille Sécurité IA 2026-12-29 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-29-t1.md
+- [[AI Firefighting Drones Are Taking Off]] - document - dossiers/2026-12-12-3.md
+- [[Dossier Drones IA Seneca AX-1]] - document - dossiers/2026-12-12-3.md
+- [[Fighting Wildfires Before They Spread]] - document - dossiers/2026-12-12-3.md
+- [[Seneca]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca AX-1 Drone]] - concept - dossiers/2026-12-12-3.md
+- [[Seneca Launches AX-1 Autonomous Multi-Mission Aircraft]] - document - dossiers/2026-12-12-3.md
+- [[claimsjournal.com]] - document - dossiers/2026-12-12-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +22,3 @@ members: 7
 TABLE source_file, type FROM #community/LiteLLM
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-
-## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - degree 4, connects to 2 communities
-- [[LiteLLM]] - degree 4, connects to 1 community
-- [[Veille Sécurité IA 2026-12-29 (Attaques)]] - degree 3, connects to 1 community

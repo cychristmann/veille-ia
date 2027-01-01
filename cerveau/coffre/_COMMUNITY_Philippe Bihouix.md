@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Veille Chine 2026-12-16  Sécurité, risques et cyber‑menaces]] - document - veilles/veille-ia-cn-2026-12-16-t5.md
-- [[日经指数收跌0.83% AI投资警惕情绪引发卖盘]] - concept - veilles/veille-ia-cn-2026-12-16-t5.md
+- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
+- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
 
 ## Live Query (requires Dataview plugin)
 

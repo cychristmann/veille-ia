@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t4.md"
 type: "document"
-community: "Veille France 2026-11-23 : Marchés financiers et économiques"
+community: "Veille États-Unis 2026-12-18 : Sécurité, abus et cybermenaces"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+  - community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces
 ---
 
 # Veille États-Unis 2026-12-18 : Sécurité, abus et cybermenaces
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-23__Marchés_financiers_et_économiques
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Sécurité_abus_et_cybermenaces

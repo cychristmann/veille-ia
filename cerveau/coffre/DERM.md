@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t4.md"
 type: "code"
-community: "Workiva"
+community: "Zendesk"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Workiva
+  - community/Zendesk
 ---
 
 # DERM
 
-#graphify/code #graphify/EXTRACTED #community/Workiva
+#graphify/code #graphify/EXTRACTED #community/Zendesk

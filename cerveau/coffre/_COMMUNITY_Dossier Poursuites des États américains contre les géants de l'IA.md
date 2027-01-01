@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Dossier: Poursuites des États américains contre les géants de l'IA
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Dossier Failles de chiffrement révélées par les IA]] - document - dossiers/2026-12-06-1.md
-- [[astuce-aide-informatique.info]] - concept - dossiers/2026-12-06-1.md
-- [[kingofgeek.com]] - concept - dossiers/2026-12-06-1.md
+- [[CWG]] - code - veilles/veille-ia-us-2026-12-28-t6.md
+- [[Model parameters]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
+- [[The Southern AI Business Summit]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
+- [[Veille États-Unis 2026-12-28  Autres articles]] - document - veilles/veille-ia-us-2026-12-28-t6.md
 
 ## Live Query (requires Dataview plugin)
 

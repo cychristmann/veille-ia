@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Telia]] - concept - dossiers/2026-11-19-3.md
+- [[Completeness Attestations]] - concept - veilles/veille-ia-dev-2026-12-31-t1.md
 
 ## Live Query (requires Dataview plugin)
 

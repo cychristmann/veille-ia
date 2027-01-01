@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-22"
+community: "Apple"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-22
+  - community/Apple
 ---
 
 # Veille États-Unis 2026-12-22
@@ -24,4 +24,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[Third Intelligence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-22
+#graphify/document #graphify/EXTRACTED #community/Apple

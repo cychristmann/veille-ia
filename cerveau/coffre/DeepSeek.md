@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
-type: "code"
+source_file: "veilles/veille-ia-cn-2026-11-12-t3.md"
+type: "concept"
 community: "DeepSeek"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/DeepSeek
 ---
@@ -58,4 +58,4 @@ tags:
 - [[Yan Shuicheng]] - `references` [EXTRACTED]
 - [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DeepSeek
+#graphify/concept #graphify/EXTRACTED #community/DeepSeek

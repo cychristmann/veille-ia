@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t2.md"
 type: "document"
-community: "NIO"
+community: "AWS Budgets"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NIO
+  - community/AWS_Budgets
 ---
 
 # Veille France 2026-12-21 : Santé et recherche médicale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hôpitaux de Chartres]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NIO
+#graphify/document #graphify/EXTRACTED #community/AWS_Budgets

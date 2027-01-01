@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[HandsFree]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
-- [[Today AI]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
-- [[齐俊元]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
+- [[Arnaques à l’IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Cybersécurité et IA]] - concept - veilles/veille-ia-fr-2026-11-16-t1.md
+- [[Veille France 2026-11-16  Régulation, sécurité et gouvernance]] - document - veilles/veille-ia-fr-2026-11-16-t1.md
 
 ## Live Query (requires Dataview plugin)
 

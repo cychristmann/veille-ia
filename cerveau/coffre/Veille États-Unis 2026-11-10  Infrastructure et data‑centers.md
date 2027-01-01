@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t4.md"
 type: "document"
-community: "Veille États-Unis 2026-12-20"
+community: "Veille Outils & code 2026-12-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-20
+  - community/Veille_Outils__code_2026-12-22
 ---
 
 # Veille États-Unis 2026-11-10 : Infrastructure et data‑centers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Infineon]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-22

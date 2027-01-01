@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[OpenFrogNano-4B]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
+- [[Qwen3.5-4]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

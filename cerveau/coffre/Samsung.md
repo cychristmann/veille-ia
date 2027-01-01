@@ -24,6 +24,7 @@ tags:
 - [[Veille Chine 2026-12-17]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-01]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Matériel et robotique IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-07  Marchés & finance]] - `references` [EXTRACTED]
 

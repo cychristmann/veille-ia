@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Alibaba"
+community: "Federal Reserve"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alibaba
+  - community/Federal_Reserve
 ---
 
 # Federal Reserve
@@ -18,6 +18,7 @@ tags:
 - [[Risque financier lié à l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Risque systémique de l'IA]] - `conceptually_related_to` [EXTRACTED]
 - [[Risques financiers liés à l'IA]] - `cites` [EXTRACTED]
+- [[Veille France 2027-01-01  Régulation, gouvernance et incidents liés à l’IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alibaba
+#graphify/concept #graphify/EXTRACTED #community/Federal_Reserve

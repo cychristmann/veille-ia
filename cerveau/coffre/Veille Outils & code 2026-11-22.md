@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-11-22-t3.md"
+source_file: "veilles/veille-ia-dev-2026-11-22-t6.md"
 type: "document"
 community: "Veille Outils & code 2026-11-22"
 tags:
@@ -17,7 +17,7 @@ tags:
 - [[Amazon SageMaker HyperPod]] - `references` [EXTRACTED]
 - [[Apple]] - `references` [EXTRACTED]
 - [[Archie]] - `references` [EXTRACTED]
-- [[Claude Code LLM]] - `references` [EXTRACTED]
+- [[Claude Code]] - `references` [EXTRACTED]
 - [[DGX Spark]] - `references` [EXTRACTED]
 - [[Distributed KV Caching]] - `references` [EXTRACTED]
 - [[Dynatrace]] - `references` [EXTRACTED]

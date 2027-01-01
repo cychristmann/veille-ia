@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t4.md"
 type: "concept"
-community: "Tetris"
+community: "Neuralese"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tetris
+  - community/Neuralese
 ---
 
 # Neuralese
@@ -15,4 +15,4 @@ tags:
 - [[Microsoft]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-11  Sécurité et cybermenaces liées à l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tetris
+#graphify/concept #graphify/EXTRACTED #community/Neuralese

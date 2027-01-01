@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-25-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-11-23 : Sécurité, conformité et fuites liées aux IA"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+  - community/Qwen
 ---
 
 # Veille France 2026-11-25
@@ -26,4 +26,4 @@ tags:
 - [[ShellBench]] - `references` [EXTRACTED]
 - [[Tidal IA ban]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-23__Sécurité_conformité_et_fuites_liées_aux_IA
+#graphify/document #graphify/EXTRACTED #community/Qwen

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0001.md"
 type: "concept"
-community: "Veille Chine 2026-12-02"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-02
+  - community/US_Congress
 ---
 
 # China
@@ -24,4 +24,4 @@ tags:
 - [[United States]] - `conceptually_related_to` [EXTRACTED]
 - [[World AI Cooperation Organization]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/US_Congress

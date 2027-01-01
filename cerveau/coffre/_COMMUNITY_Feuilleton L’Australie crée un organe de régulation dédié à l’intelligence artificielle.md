@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[AI Toys]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[Common Sense Media]] - code - veilles/veille-ia-us-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

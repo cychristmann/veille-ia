@@ -12,7 +12,6 @@ tags:
 
 ## Connections
 - [[Gemini]] - `references` [EXTRACTED]
-- [[Gemini 4 Carbon]] - `references` [EXTRACTED]
 - [[Llama-3.1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Gemini

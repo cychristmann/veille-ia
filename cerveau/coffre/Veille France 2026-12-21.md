@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-21-t6.md"
 type: "document"
-community: "Veille France 2026-12-24 : Applications santé et société"
+community: "Veille France 2026-12-31 : Cyber‑sécurité et attaques IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-24__Applications_santé_et_société
+  - community/Veille_France_2026-12-31__Cybersécurité_et_attaques_IA
 ---
 
 # Veille France 2026-12-21
@@ -24,4 +24,4 @@ tags:
 - [[Veolia]] - `references` [EXTRACTED]
 - [[Web3]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-24__Applications_santé_et_société
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-31__Cybersécurité_et_attaques_IA

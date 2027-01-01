@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-16-t1.md"
 type: "concept"
-community: "Alpamayo 2 Edge"
+community: "Context Studio"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/Context_Studio
 ---
 
 # Bland
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tofu-1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/concept #graphify/EXTRACTED #community/Context_Studio

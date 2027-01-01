@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-13-t4.md"
 type: "document"
-community: "Amazon"
+community: "Veille Chine 2026-12-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Amazon
+  - community/Veille_Chine_2026-12-22
 ---
 
 # Veille Chine 2026-12-13
@@ -32,4 +32,4 @@ tags:
 - [[金山办公]] - `references` [EXTRACTED]
 - [[香港WAIC当楼宇开始思考：AI正在重构一栋楼的价值]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Amazon
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-22

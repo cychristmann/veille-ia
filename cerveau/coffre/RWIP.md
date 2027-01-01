@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Alpamayo 2 Edge"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/Tuhao_Yingyuan
 ---
 
 # RWIP
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[DATAW.AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan

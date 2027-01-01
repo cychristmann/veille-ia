@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # JPMorgan
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Allstate AI-Driven Cyberattack]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Anthropic Productivity Study]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Boston Schools Google AI Ban]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[MSU AI Packaging Research]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[OpenAI Federal Regulatory Agency Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t6.md
-- [[Pentagon AI Computing Power Request]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Stanford AI Lab Accountability Proposal]] - concept - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Adoption et cas d’usage industriels]] - document - veilles/veille-ia-us-2026-12-16-t4.md
-- [[Veille États-Unis 2026-12-16  Autres articles]] - document - veilles/veille-ia-us-2026-12-16-t6.md
+- [[ASML Holding]] - concept - veilles/veille-ia-fr-2026-11-24-t1.md
+- [[Canto-2]] - concept - veilles/veille-ia-cn-2026-11-26-t5.md
+- [[Feuilleton ASML augmente sa capacité de production pour répondre à la demande IA]] - document - feuilletons/f-0044.md
+- [[Hyundai Card]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
+- [[JPMorgan]] - concept - veilles/veille-ia-us-2026-11-23-t1.md
+- [[SID AI]] - concept - veilles/veille-ia-us-2026-11-18-t1.md
+- [[SID-2]] - concept - feuilletons/f-0031.md
+- [[SID-2 Agentic Search Model]] - concept - veilles/veille-ia-dev-2026-11-18-t1.md
+- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - document - veilles/veille-ia-cn-2026-11-26-t5.md
+- [[Veille France 2026-12-23  Financement & marché]] - document - veilles/veille-ia-fr-2026-12-23-t2.md
+- [[Veille États-Unis 2026-11-18 (T1)]] - document - veilles/veille-ia-us-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +28,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-10  Industries Créatives et Société]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_DeepMind_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-16  Autres articles]] - degree 4, connects to 1 community
+- [[JPMorgan]] - degree 12, connects to 7 communities
+- [[Veille États-Unis 2026-11-18 (T1)]] - degree 4, connects to 2 communities
+- [[ASML Holding]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-26  Marché, investissement et stratégie d’entreprise]] - degree 3, connects to 1 community
+- [[SID-2 Agentic Search Model]] - degree 2, connects to 1 community

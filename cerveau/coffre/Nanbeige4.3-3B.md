@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t3.md"
 type: "concept"
-community: "AI Governance"
+community: "Veille Outils & code 2026-12-19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Veille_Outils__code_2026-12-19
 ---
 
 # Nanbeige4.3-3B
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-22 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19

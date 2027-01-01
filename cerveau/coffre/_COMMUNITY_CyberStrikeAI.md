@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
-- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[同德 (Palit)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[影驰 (GALAX)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

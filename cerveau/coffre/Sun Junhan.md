@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-15-t5.md"
 type: "concept"
-community: "Huawei"
+community: "Veille États-Unis 2026-12-06"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Veille_États-Unis_2026-12-06
 ---
 
 # Sun Junhan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Yann LeCun]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Huawei
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06

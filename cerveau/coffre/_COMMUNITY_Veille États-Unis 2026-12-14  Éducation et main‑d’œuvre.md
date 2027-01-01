@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI时代技术团队独有的人类优势]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
-- [[AI诈骗的蔓延与全民攻防]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
-- [[AI驱动的系统现代化改造]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
-- [[Amazon Web Services]] - code - veilles/veille-ia-us-2026-12-24-t4.md
-- [[H Company]] - concept - veilles/veille-ia-fr-2026-11-18-t6.md
-- [[Jaeger 链路追踪 AI 辅助排障]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
-- [[OUTSCALE]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[SecNumCloud]] - concept - veilles/veille-ia-fr-2026-12-14-t2.md
-- [[Veille Chine 2026-12-28 T6]] - document - veilles/veille-ia-cn-2026-12-28-t6.md
-- [[人工智能科技伦理专题报告会]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
-- [[保定校区人工智能赋能工作效率提升培训]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
-- [[物业与AI搭子]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[AI Is Dismantling The Career Ladder]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI heart-motion analysis reveals genetic links]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[AI isn't making you dumb, lazy AI use is]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Clemson launches three AI degree programs in 2027]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Companies Race to Instill AI Mentors With ‘Tribal Knowledge’]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Many local governments in Arkansas lack formal AI plan]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Monday data How is AI changing who gets a first interview]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Parents Who Distrust AI in Classrooms Have a Point]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]] - document - veilles/veille-ia-us-2026-12-14-t1.md
+- [[Which US cities use AI the most]] - concept - veilles/veille-ia-us-2026-12-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,27 +25,3 @@ members: 12
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Nscale]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-30]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Project Vellum]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
-- 1 edge to [[_COMMUNITY_Cryptographie post-quantique]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-25]]
-- 1 edge to [[_COMMUNITY_Google]]
-
-## Top bridge nodes
-- [[Amazon Web Services]] - degree 20, connects to 15 communities
-- [[Veille Chine 2026-12-28 T6]] - degree 10, connects to 2 communities
-- [[H Company]] - degree 2, connects to 1 community

@@ -1,23 +1,30 @@
 ---
 type: community
-members: 10
+members: 17
 ---
 
 # AI Gateway
 
-**Members:** 10 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AI Gateway]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
-- [[Agent 365]] - concept - veilles/veille-ia-dev-2026-11-28-t3.md
-- [[Datasette OpenTelemetry]] - concept - veilles/veille-ia-dev-2026-12-24-t4.md
-- [[Google Antigravity App]] - concept - veilles/veille-ia-dev-2026-12-24-t4.md
-- [[Memory-centric design]] - concept - veilles/veille-ia-dev-2026-12-24-t4.md
-- [[Tinsel Alpha]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
-- [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - document - veilles/veille-ia-dev-2026-11-28-t3.md
-- [[Veille Outils & code 2026-12-24  Infrastructure & Performance]] - document - veilles/veille-ia-dev-2026-12-24-t4.md
-- [[Veille États-Unis 2026-12-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-27-t1.md
-- [[nexos.ai AI Adoption Platform]] - concept - veilles/veille-ia-dev-2026-11-28-t3.md
+- [[Ant Group Lingbo Embodied AI]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[Anthropic IPO]] - concept - dossiers/2026-11-19-1.md
+- [[Cryptoast]] - concept - dossiers/2026-11-20-3.md
+- [[DeepSeek API]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[Dr. Hendrik Leber]] - concept - dossiers/2026-11-19-1.md
+- [[France 24]] - concept - dossiers/2026-11-20-3.md
+- [[Lenovo AI Servers]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[Moneyvox]] - concept - dossiers/2026-11-20-3.md
+- [[Moomoo AI]] - concept - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[Nasdaq]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[Qwen AI Hardware]] - concept - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[SEC]] - concept - dossiers/2026-12-30-1.md
+- [[SenseTime Raccoon (商汤小浣熊)]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[Tencent Hy4 Flash Model]] - concept - veilles/veille-ia-cn-2026-11-19-t5.md
+- [[Veille Chine 2026-11-14  Outils, plateformes et applications IA]] - document - veilles/veille-ia-cn-2026-11-14-t6.md
+- [[Veille Chine 2026-11-19  Autres articles]] - document - veilles/veille-ia-cn-2026-11-19-t6.md
+- [[Veille Chine 2026-11-19  Infrastructure et Technologie IA]] - document - veilles/veille-ia-cn-2026-11-19-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,15 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Nano Banana]]
-- 1 edge to [[_COMMUNITY_何小鹏_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Mistral AI]]
-- 1 edge to [[_COMMUNITY_AI Gateway_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Fable 5.2]]
+- 1 edge to [[_COMMUNITY_AI Act]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Marché, investissements et actions IA]]
 
 ## Top bridge nodes
-- [[AI Gateway]] - degree 11, connects to 7 communities
-- [[Tinsel Alpha]] - degree 2, connects to 1 community
+- [[Anthropic IPO]] - degree 12, connects to 4 communities
+- [[Nasdaq]] - degree 4, connects to 3 communities
+- [[SEC]] - degree 4, connects to 2 communities

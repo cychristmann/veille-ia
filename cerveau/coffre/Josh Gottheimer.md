@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-1.md"
 type: "concept"
-community: "Veille Outils & code 2026-11-16"
+community: "Veille États-Unis 2026-12-09"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-16
+  - community/Veille_États-Unis_2026-12-09
 ---
 
 # Josh Gottheimer
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[US Legislation on AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-16
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-30-t1.md"
 type: "document"
-community: "Feuilleton: Compromission du Microsoft Agent Framework"
+community: "Synapse Medicine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+  - community/Synapse_Medicine
 ---
 
 # Veille Sécurité IA 2026-12-30 : Vol de code IA
@@ -17,4 +17,4 @@ tags:
 - [[SecurityWeek]] - `cites` [EXTRACTED]
 - [[The Hacker News]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+#graphify/document #graphify/EXTRACTED #community/Synapse_Medicine

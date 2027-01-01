@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0004.md"
 type: "document"
-community: "Veille États-Unis 2026-12-20"
+community: "Veille Outils & code 2026-12-22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-20
+  - community/Veille_Outils__code_2026-12-22
 ---
 
 # Feuilleton: Levée de fonds de 50 M$ pour la start‑up israélienne de cybersécurité IA Bay
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Bay (start-up)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-20
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-22

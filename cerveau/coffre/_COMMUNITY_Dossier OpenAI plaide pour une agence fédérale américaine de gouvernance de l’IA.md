@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI Friendly Microservices Architecture]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI Impact on Git and Code Versioning]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[AI-Driven Development Productivity]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Beyond Human Labs Telepath]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[DoorDash LLM Search Cost Reduction]] - concept - veilles/veille-ia-cn-2026-12-11-t1.md
-- [[Veille Chine 2026-12-11  Accélération et productivité IA]] - document - veilles/veille-ia-cn-2026-12-11-t1.md
+- [[Assistant IA de santé publique]] - concept - dossiers/2026-12-29-1.md
+- [[Assurance Maladie]] - concept - dossiers/2026-12-29-1.md
+- [[Aymeril Hoang]] - concept - dossiers/2026-12-29-1.md
+- [[Dossier Assistant IA de santé publique]] - document - dossiers/2026-12-29-1.md
+- [[Laurent Cytermann]] - concept - dossiers/2026-12-29-1.md
+- [[Stéphanie Allassonnière]] - concept - dossiers/2026-12-29-1.md
 
 ## Live Query (requires Dataview plugin)
 

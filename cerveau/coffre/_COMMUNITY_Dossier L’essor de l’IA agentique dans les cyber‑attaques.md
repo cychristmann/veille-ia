@@ -10,7 +10,7 @@ members: 11
 ## Members
 - [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - document - dossiers/2026-12-18-3.md
 - [[Jérémy Voisin]] - concept - dossiers/2026-12-18-3.md
-- [[NemesIIS]] - concept - dossiers/2026-12-18-3.md
+- [[NemesIIS]] - concept - veilles/veille-ia-sec-2026-12-14-t2.md
 - [[PHP2shell]] - concept - dossiers/2026-12-18-3.md
 - [[Teleport]] - concept - veilles/veille-ia-sec-2026-12-13-t2.md
 - [[Unit 42]] - concept - dossiers/2026-12-18-3.md
@@ -29,11 +29,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_ARTEX]]
-- 2 edges to [[_COMMUNITY_Veille France 2026-12-31  Cyber‑sécurité et attaques IA]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-31  Cyber‑sécurité et attaques IA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 - 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-04]]
-- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA_1]]
 
 ## Top bridge nodes
 - [[Dossier L’essor de l’IA agentique dans les cyber‑attaques]] - degree 9, connects to 3 communities

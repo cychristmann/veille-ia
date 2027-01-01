@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Outils & code 2026-12-13  Benchmarks, performances et coûts]] - document - veilles/veille-ia-dev-2026-12-13-t3.md
+- [[Naura Technology Group]] - concept - dossiers/2026-12-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

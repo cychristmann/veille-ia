@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t5.md"
 type: "document"
-community: "SAP"
+community: "FAA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SAP
+  - community/FAA
 ---
 
 # Veille États-Unis 2026-12-21 : Impact sociétal et débat public sur l'IA
@@ -17,4 +17,4 @@ tags:
 - [[John Hickenlooper]] - `references` [EXTRACTED]
 - [[Timothée Chalamet]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SAP
+#graphify/document #graphify/EXTRACTED #community/FAA

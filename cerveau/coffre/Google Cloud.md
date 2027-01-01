@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-17-t5.md"
+source_file: "veilles/veille-ia-cn-2026-11-17-t2.md"
 type: "concept"
-community: "Dossier: Intensification des cyberattaques assistées par IA"
+community: "Datasette Agent"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
+  - community/Datasette_Agent
 ---
 
 # Google Cloud
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-17]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_Intensification_des_cyberattaques_assistées_par_IA
+#graphify/concept #graphify/EXTRACTED #community/Datasette_Agent

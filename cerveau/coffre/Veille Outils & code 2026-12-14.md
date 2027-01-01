@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-14-t2.md"
+source_file: "veilles/veille-ia-dev-2026-12-14-t1.md"
 type: "document"
 community: "Copilot"
 tags:
@@ -18,7 +18,7 @@ tags:
 - [[DeepSeek Flash]] - `references` [EXTRACTED]
 - [[Fable 5.2]] - `references` [EXTRACTED]
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
-- [[Gemini 4 Carbon]] - `references` [EXTRACTED]
+- [[Gemini]] - `references` [EXTRACTED]
 - [[Microsoft Foundry plugin]] - `references` [EXTRACTED]
 - [[Qwen-Image-2.1]] - `references` [EXTRACTED]
 

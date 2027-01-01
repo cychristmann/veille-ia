@@ -29,7 +29,7 @@ tags:
 - [[Dossier Contournement des garde-fous de sécurité par les grands LLM]] - `references` [EXTRACTED]
 - [[Elsevier]] - `references` [EXTRACTED]
 - [[Feuilleton 0121]] - `references` [EXTRACTED]
-- [[Feuilleton Meta offensive IA]] - `references` [EXTRACTED]
+- [[Feuilleton Meta book scraping offensive]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 - [[Google Books]] - `conceptually_related_to` [INFERRED]
 - [[Hachette]] - `references` [EXTRACTED]
@@ -66,6 +66,7 @@ tags:
 - [[Veille Chine 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-19]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-26  Économie et Médias]] - `references` [EXTRACTED]
+- [[Veille Chine 2027-01-01  Éthique, société et culture]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-24  Enjeux sociétaux et éthiques de l’IA]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-29  Marketing, médias et création de contenu]] - `references` [EXTRACTED]
@@ -76,6 +77,7 @@ tags:
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-30  Régulation et gouvernance]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-31  Stratégies et investissements des géants]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-01]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-17]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-08]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-09  Nouveaux modèles et avancées technologiques]] - `references` [EXTRACTED]
@@ -90,5 +92,6 @@ tags:
 - [[Veille États-Unis 2026-12-26]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-30  Controverses internes et discours des dirigeants]] - `references` [EXTRACTED]
 - [[WhatsApp]] - `references` [EXTRACTED]
+- [[White House Accord on Super Intelligence]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Meta

@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Maven Pet]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[NikiBot]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Nikita]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Things (App)]] - concept - veilles/veille-ia-fr-2026-12-27-t5.md
-- [[Veille France 2026-12-27  Applications sectorielles de l’IA]] - document - veilles/veille-ia-fr-2026-12-27-t5.md
+- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
 
 ## Live Query (requires Dataview plugin)
 

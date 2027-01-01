@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Insurance Bill]] - concept - feuilletons/f-0064.md
-- [[US Legislators]] - concept - feuilletons/f-0064.md
+- [[GemJam]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
+- [[Google Creative Lab]] - concept - veilles/veille-ia-dev-2026-12-24-t2.md
 
 ## Live Query (requires Dataview plugin)
 

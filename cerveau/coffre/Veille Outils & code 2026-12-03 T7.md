@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t7.md"
 type: "document"
-community: "Veille France 2026-11-10"
+community: "Dell"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-10
+  - community/Dell
 ---
 
 # Veille Outils & code 2026-12-03 T7
@@ -16,4 +16,4 @@ tags:
 - [[Leave a Nest]] - `references` [EXTRACTED]
 - [[PlusAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-10
+#graphify/document #graphify/EXTRACTED #community/Dell

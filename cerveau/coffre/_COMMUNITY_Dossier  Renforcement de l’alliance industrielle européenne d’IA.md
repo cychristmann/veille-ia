@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Dossier : Renforcement de l’alliance industrielle européenne d’IA
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Arrow Electronics]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Bureau Veritas]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[GPT-5.1]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Seco]] - concept - veilles/veille-ia-fr-2026-11-23-t2.md
-- [[Topo Solutions]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - document - veilles/veille-ia-fr-2026-11-23-t2.md
+- [[EUA calls for coordinated investment in AI-ready research data]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Expanding the human frontier]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Film Workers Hate AI-Generated Ads As Much As You Do]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Japan's Elderly Are Dressing, Cuddling and Adopting Robots]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Michael Clune I Was Wrong About AI Writing]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Shopping in the Age of AI]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[The future of weed killing features AI, lasers and maybe a huge reduction in pesticides]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[Veille États-Unis 2026-12-10  Industries Créatives et Société]] - document - veilles/veille-ia-us-2026-12-10-t6.md
+- [[What does David Fincher's use of AI mean for the film industry]] - document - veilles/veille-ia-us-2026-12-10-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,15 +25,3 @@ members: 6
 TABLE source_file, type FROM #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_何小鹏]]
-
-## Top bridge nodes
-- [[Veille France 2026-11-23  Adoption industrielle et entreprises]] - degree 10, connects to 7 communities

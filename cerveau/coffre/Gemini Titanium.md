@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-23-t1.md"
+source_file: "veilles/veille-ia-sec-2026-12-20-t4.md"
 type: "concept"
 community: "Veille Sécurité IA 2026-12-23 (T1)"
 tags:

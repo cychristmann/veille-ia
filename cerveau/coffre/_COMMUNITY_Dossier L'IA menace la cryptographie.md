@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Cheops Technology]] - code - feuilletons/f-0076.md
+- [[Deepfake Risks]] - concept - veilles/veille-ia-cn-2026-11-26-t1.md
 
 ## Live Query (requires Dataview plugin)
 

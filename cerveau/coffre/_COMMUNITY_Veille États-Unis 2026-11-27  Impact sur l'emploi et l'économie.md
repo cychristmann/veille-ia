@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Veille États-Unis 2026-11-27 : Impact sur l'emploi et l'économie
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Beal's Conjecture Paper]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Kimi K3.1 Pro]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Kumo-Labs Tabular Language Prediction]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Letta]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
-- [[Letta FrontierMemory]] - concept - veilles/veille-ia-dev-2026-12-26-t1.md
-- [[Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[Nemotron 3 Nano]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Nemotron 3.5 Decision]] - concept - veilles/veille-ia-dev-2026-12-15-t2.md
-- [[Sakana Namazu Small]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
-- [[Signal House SMS Plugin]] - concept - veilles/veille-ia-dev-2026-12-16-t2.md
-- [[Veille Outils & code 2026-12-15  Modèles et performances]] - document - veilles/veille-ia-dev-2026-12-15-t2.md
+- [[After AI findings, NIST ends approval of P-256 and Ed25519 in 2027]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[California makes lawyers disclose AI use to courts from 1 January]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[Cash is king again AI cyberattacks give physical money a new lease of life]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[Chicane Open-source deception proxy for AI attackers]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[Ed25519 Encryption Algorithm]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[How to protect your finances and identity from rising AI-driven cyberattacks]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[NSA Discloses AI-Fueled Encryption Discoveries Affect Widely Used P-256 Algorithm, Others]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[P-256 Encryption Algorithm]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[US Names the Encryption to Replace First After AI Labs Find Weaknesses]] - concept - veilles/veille-ia-us-2026-12-31-t1.md
+- [[Veille États-Unis 2026-12-31  Sécurité et chiffrement]] - document - veilles/veille-ia-us-2026-12-31-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,15 +28,3 @@ members: 11
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-27__Impact_sur_lemploi_et_léconomie
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_SpaceX_1]]
-- 1 edge to [[_COMMUNITY_Cursor_1]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-12-15  Modèles et performances]] - degree 7, connects to 2 communities
-- [[Kimi K3.1 Pro]] - degree 5, connects to 2 communities
-- [[Signal House SMS Plugin]] - degree 3, connects to 2 communities

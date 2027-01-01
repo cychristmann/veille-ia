@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t4.md"
 type: "concept"
-community: "Amazon EC2 P6-B200"
+community: "Beijing AI Agent Conference"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Amazon_EC2_P6-B200
+  - community/Beijing_AI_Agent_Conference
 ---
 
 # Brian Moynihan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Amazon_EC2_P6-B200
+#graphify/concept #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference

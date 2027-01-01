@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
 type: "code"
-community: "Codex"
+community: "ICAID"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Codex
+  - community/ICAID
 ---
 
 # Daybreak
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Perplexity]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Codex
+#graphify/code #graphify/EXTRACTED #community/ICAID

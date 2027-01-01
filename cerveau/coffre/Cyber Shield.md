@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-18-2.md"
 type: "concept"
-community: "Dossier : IA et découvertes scientifiques"
+community: "CSIRT européens"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__IA_et_découvertes_scientifiques
+  - community/CSIRT_européens
 ---
 
 # Cyber Shield
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques
+#graphify/concept #graphify/EXTRACTED #community/CSIRT_européens

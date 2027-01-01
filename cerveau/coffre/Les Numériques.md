@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Feuilleton: Compromission du Microsoft Agent Framework"
+community: "Synapse Medicine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+  - community/Synapse_Medicine
 ---
 
 # Les Numériques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Suisse]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Feuilleton_Compromission_du_Microsoft_Agent_Framework
+#graphify/document #graphify/EXTRACTED #community/Synapse_Medicine

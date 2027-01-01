@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "document"
-community: "Comité d'experts français"
+community: "HomeView"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/HomeView
 ---
 
 # Veille Outils & code 2026-11-24 (t6)
@@ -16,4 +16,4 @@ tags:
 - [[STEWARD]] - `references` [EXTRACTED]
 - [[Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/HomeView

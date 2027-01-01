@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Suez]] - concept - veilles/veille-ia-fr-2026-12-03-t3.md
+- [[Veille Sécurité IA 2026-12-27  Attaques IA‑powered]] - document - veilles/veille-ia-sec-2026-12-27-t2.md
 
 ## Live Query (requires Dataview plugin)
 

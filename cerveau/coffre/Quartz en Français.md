@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0030.md"
-type: "document"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
+type: "concept"
+community: "Département du travail américain"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/Département_du_travail_américain
 ---
 
 # Quartz en Français
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-11-27]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/concept #graphify/EXTRACTED #community/Département_du_travail_américain

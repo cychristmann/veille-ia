@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Veille Outils & code 2026-12-15 : Modèles et performances
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[AP News]] - document - feuilletons/f-0030.md
-- [[Actu.fr]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[ActuaLitté.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Anadolu Ajansı]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Boursier.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Challenges]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Département du travail américain]] - code - feuilletons/f-0030.md
-- [[Feuilleton Appel à interdire les modèles d'IA chinois]] - document - feuilletons/f-0037.md
-- [[INRIA Paris]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Justine Cassell]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Los Angeles Times]] - document - feuilletons/f-0030.md
-- [[Quartz en Français]] - document - feuilletons/f-0030.md
-- [[Stateline]] - document - feuilletons/f-0030.md
-- [[Stratégies]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[TV5Monde]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Veille France 2026-12-03]] - document - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[tmgm.com]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
+- [[AI Development Lab]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[AI Gateway]] - code - veilles/veille-ia-dev-2026-11-29-t1.md
+- [[Agent 365]] - concept - veilles/veille-ia-dev-2026-11-28-t3.md
+- [[Audited ZDR]] - concept - veilles/veille-ia-dev-2027-01-01-t6.md
+- [[Claude Constitution]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[Datasette OpenTelemetry]] - concept - veilles/veille-ia-dev-2026-12-24-t4.md
+- [[Google Antigravity App]] - concept - veilles/veille-ia-dev-2026-12-24-t4.md
+- [[Kimi K3.2 Flash]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[Le Big Data]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[Memory-centric design]] - concept - veilles/veille-ia-dev-2026-12-24-t4.md
+- [[Tinsel Alpha]] - concept - veilles/veille-ia-dev-2026-12-05-t2.md
+- [[Veille France 2026-12-22]] - document - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[Veille Outils & code 2026-11-28  Plateformes et services IA]] - document - veilles/veille-ia-dev-2026-11-28-t3.md
+- [[Veille Outils & code 2026-12-24  Infrastructure & Performance]] - document - veilles/veille-ia-dev-2026-12-24-t4.md
+- [[Veille États-Unis 2026-12-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-27-t1.md
+- [[Voxtral 3.1]] - concept - veilles/veille-ia-fr-2026-12-22-t3.md
+- [[freee]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[nexos.ai AI Adoption Platform]] - concept - veilles/veille-ia-dev-2026-11-28-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +35,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-14  Éducation et main‑d’œuvre]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26_1]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID_1]]
-- 1 edge to [[_COMMUNITY_Sam Altman_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-- 1 edge to [[_COMMUNITY_SCMP Tech]]
+- 2 edges to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_何小鹏_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
+- 1 edge to [[_COMMUNITY_Intel_3]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-03]] - degree 16, connects to 7 communities
-- [[Quartz en Français]] - degree 4, connects to 1 community
+- [[AI Gateway]] - degree 12, connects to 6 communities
+- [[Veille France 2026-12-22]] - degree 9, connects to 5 communities
+- [[Kimi K3.2 Flash]] - degree 5, connects to 1 community
+- [[Le Big Data]] - degree 3, connects to 1 community
+- [[Tinsel Alpha]] - degree 2, connects to 1 community

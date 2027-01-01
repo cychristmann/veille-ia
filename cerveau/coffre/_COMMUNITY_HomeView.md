@@ -1,35 +1,22 @@
 ---
 type: community
-members: 22
+members: 9
 ---
 
 # HomeView
 
-**Members:** 22 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Agences de voyages]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Belinda Cannone]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[CEPD (Comité européen de la protection des données)]] - concept - veilles/veille-ia-fr-2026-11-15-t2.md
-- [[Celles-sur-Ource]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Correctrice de textes (Delphine)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Corée du Sud]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Dany Peuchot]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Dispositif de secours en forêt]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Débats à Saint-Tropez]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Examen des comptables fiscalistes]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Grégoire Colombet]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[International Flavors and Fragrances (IFF)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Jean-Gabriel Ganascia]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Liz Santoro]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Marie-Nathalie Jauffret]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Pierre Godard]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Sacha Brun]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Secteur financier]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Singapour]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[This Is Unreal (Spectacle)]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Universités britanniques]] - concept - veilles/veille-ia-fr-2026-11-15-t3.md
-- [[Veille France 2026-11-15]] - document - veilles/veille-ia-fr-2026-11-15-t2.md
+- [[ChatGPT Ads]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Elasticsearch]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Google AI Mode]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Java4Shell]] - concept - veilles/veille-ia-fr-2026-11-28-t2.md
+- [[Linux]] - concept - veilles/veille-ia-dev-2026-11-25-t2.md
+- [[STEWARD]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Shirudo]] - concept - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Veille Outils & code 2026-11-24 (t6)]] - document - veilles/veille-ia-dev-2026-11-24-t6.md
+- [[Veille Outils & code 2026-11-25  Sécurité et gouvernance des IA]] - document - veilles/veille-ia-dev-2026-11-25-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,11 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID_3]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_IBM]]
-- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-20  Vulnérabilités]]
+- 2 edges to [[_COMMUNITY_Codex]]
+- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 
 ## Top bridge nodes
-- [[Veille France 2026-11-15]] - degree 18, connects to 5 communities
+- [[Shirudo]] - degree 10, connects to 4 communities
+- [[ChatGPT Ads]] - degree 2, connects to 1 community

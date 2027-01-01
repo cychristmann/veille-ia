@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "Suncly"
+community: "Pong"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Suncly
+  - community/Pong
 ---
 
 # Pong
 
-#graphify/concept #graphify/EXTRACTED #community/Suncly
+#graphify/concept #graphify/EXTRACTED #community/Pong

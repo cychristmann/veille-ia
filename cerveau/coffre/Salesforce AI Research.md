@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-17 : Plateformes et extensions"
+community: "Veille IA US 2026-12-03 T2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+  - community/Veille_IA_US_2026-12-03_T2
 ---
 
 # Salesforce AI Research
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-17__Plateformes_et_extensions
+#graphify/concept #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-31-t3.md"
 type: "document"
-community: "AI Security"
+community: "HaloPSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/HaloPSA
 ---
 
 # Veille Sécurité IA 2026-12-31 T3
@@ -15,4 +15,4 @@ tags:
 - [[HaloPSA]] - `references` [EXTRACTED]
 - [[Numa]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Security
+#graphify/document #graphify/EXTRACTED #community/HaloPSA

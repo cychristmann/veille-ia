@@ -1,29 +1,43 @@
 ---
 type: community
-members: 16
+members: 30
 ---
 
 # GPT-6.3 Astra
 
-**Members:** 16 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Agnes Harness]] - code - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Dalian University AI Platform]] - concept - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Directive NIS 2]] - concept - dossiers/2026-12-14-2.md
-- [[Feuilleton GPT-6.3 Astra détourné]] - document - feuilletons/f-0085.md
-- [[FreeDroid]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[GPT-6.3 Astra]] - concept - veilles/veille-ia-cn-2026-12-14-t4.md
-- [[Gemini 4 Argon]] - concept - feuilletons/f-0010.md
-- [[HKUDSGame-Anything]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
-- [[INESIA]] - concept - dossiers/2026-12-14-2.md
-- [[Molmo 3]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[QUELLE IA]] - concept - veilles/veille-ia-fr-2026-12-14-t1.md
-- [[Qwen-SVG]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - document - veilles/veille-ia-cn-2026-11-20-t4.md
-- [[Veille France 2026-12-18  Régulation, Éthique & Sécurité]] - document - veilles/veille-ia-fr-2026-12-18-t2.md
-- [[Veille Outils & code 2026-12-12]] - document - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[aiXcoder Open-Sources aiXdecision-4B]] - concept - veilles/veille-ia-dev-2026-12-12-t5.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Elior]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Freedom Holding Corp.]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Friend (startup)]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Libertify]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Marvel Studios]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Motherbrain]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Nicalis]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[The Binding of Isaac]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Ubisoft]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Vallourec]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - document - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Worldline]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,32 +47,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Copilot]]
-- 3 edges to [[_COMMUNITY_Gemini_1]]
-- 2 edges to [[_COMMUNITY_AI Act]]
-- 2 edges to [[_COMMUNITY_Codex]]
-- 2 edges to [[_COMMUNITY_AI Cybersecurity and Threats]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Claude]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Gemini 4 Hydrogen]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Applications et produits]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  IA générative et contenus]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-11_3]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-16]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Siri]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_AI Security]]
+- 1 edge to [[_COMMUNITY_Gemini_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_AI Agents_1]]
 
 ## Top bridge nodes
-- [[GPT-6.3 Astra]] - degree 30, connects to 17 communities
-- [[Gemini 4 Argon]] - degree 4, connects to 2 communities
-- [[Veille Outils & code 2026-12-12]] - degree 7, connects to 1 community
-- [[Veille Chine 2026-11-20  Recherche, Modèles & Technologie]] - degree 4, connects to 1 community
-- [[Molmo 3]] - degree 4, connects to 1 community
+- [[Veille France 2026-11-26]] - degree 13, connects to 5 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - degree 6, connects to 2 communities
+- [[Libertify]] - degree 5, connects to 1 community
+- [[Ubisoft]] - degree 5, connects to 1 community

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Bank of America]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
-- [[Brian Moynihan]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
-- [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - document - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Microsoft Korea]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[S2W]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[South Korean Financial Sector]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
 
 ## Live Query (requires Dataview plugin)
 

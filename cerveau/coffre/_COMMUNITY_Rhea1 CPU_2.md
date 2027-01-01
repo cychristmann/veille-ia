@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Rhea1 CPU]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
-- [[SiPearl]] - concept - veilles/veille-ia-cn-2026-12-06-t2.md
+- [[Agent Client Protocol (ACP)]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
+- [[Symposium]] - concept - veilles/veille-ia-dev-2026-11-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

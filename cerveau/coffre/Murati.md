@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t3.md"
 type: "concept"
-community: "Veille France 2026-11-18 (T5)"
+community: "Directive UE sur les images d'abus sexuels générées par IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18_T5
+  - community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
 ---
 
 # Murati
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Thinking Machines]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18_T5
+#graphify/concept #graphify/EXTRACTED #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA

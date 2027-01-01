@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-26-t2.md"
 type: "document"
-community: "Veille France 2026-11-26"
+community: "GPT-6.3 Astra"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-26
+  - community/GPT-63_Astra
 ---
 
 # Veille France 2026-11-26
@@ -25,4 +25,4 @@ tags:
 - [[Spotify]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra

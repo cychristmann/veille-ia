@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-28-t5.md"
+source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
 community: "Xpeng"
 tags:

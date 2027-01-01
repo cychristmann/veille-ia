@@ -1,18 +1,30 @@
 ---
 type: community
-members: 5
+members: 17
 ---
 
 # Veille Chine 2026-12-10 : Politique & Régulation
 
-**Members:** 5 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-14-t5.md
-- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Veille Chine 2026-12-14  Financement et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-14-t5.md
+- [[AI Traffic Light Project]] - code - veilles/veille-ia-us-2026-12-27-t4.md
+- [[AI impact on law vs math]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[AI impact on work]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[AI over-compliance]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[AI slop on X]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[CMG AI broadcasting]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Cartoonist AI truck]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[China AI microdramas]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Chinese AI detector VIP]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Cyberattack on AI ARTEX]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Hong Kong AI agents]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Japan AI suicide prevention]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Japan automakers AI driving systems]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[North Korean hackers FaceStealer]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Pope Leo XIV AI encyclical]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Seoul biologist Claude incident]] - concept - veilles/veille-ia-us-2026-12-27-t5.md
+- [[Veille États-Unis 2026-12-27]] - document - veilles/veille-ia-us-2026-12-27-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Governance_1]]
-- 1 edge to [[_COMMUNITY_IA et Cybersécurité]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - degree 4, connects to 2 communities
-- [[Central Economic Work Conference]] - degree 3, connects to 1 community
+- [[AI Traffic Light Project]] - degree 2, connects to 1 community

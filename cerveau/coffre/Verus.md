@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-22-t4.md"
 type: "concept"
-community: "CyberStrikeAI"
+community: "LEO Technologies"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CyberStrikeAI
+  - community/LEO_Technologies
 ---
 
 # Verus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[LEO Technologies]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CyberStrikeAI
+#graphify/concept #graphify/EXTRACTED #community/LEO_Technologies

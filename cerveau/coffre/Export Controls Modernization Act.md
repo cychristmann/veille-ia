@@ -1,11 +1,11 @@
 ---
-source_file: "dossiers/2026-12-22-1.md"
+source_file: "dossiers/2026-12-24-3.md"
 type: "concept"
-community: "Donald Trump"
+community: "US Congress"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/US_Congress
 ---
 
 # Export Controls Modernization Act
@@ -22,4 +22,4 @@ tags:
 - [[MATCH Act]] - `references` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/US_Congress

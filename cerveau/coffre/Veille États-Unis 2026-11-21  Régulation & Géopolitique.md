@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-21-t2.md"
 type: "document"
-community: "Cursor"
+community: "DeepSeek"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/DeepSeek
 ---
 
 # Veille États-Unis 2026-11-21 : Régulation & Géopolitique
@@ -14,4 +14,4 @@ tags:
 - [[Cursor]] - `references` [EXTRACTED]
 - [[DeepSeek]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/DeepSeek

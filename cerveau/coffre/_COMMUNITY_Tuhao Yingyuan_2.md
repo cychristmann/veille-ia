@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Tuhao Yingyuan
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Alilo Smart AI Bunny]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
-- [[Contixo Pixie Paw Plush Cat]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
-- [[Macy's]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[DATAW.AI]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[RWIP]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
 
 ## Live Query (requires Dataview plugin)
 

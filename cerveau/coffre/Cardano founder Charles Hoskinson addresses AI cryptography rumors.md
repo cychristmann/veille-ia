@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t3.md"
 type: "document"
-community: "ANSSI"
+community: "Veille États-Unis 2026-12-13 (T1)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ANSSI
+  - community/Veille_États-Unis_2026-12-13_T1
 ---
 
 # Cardano founder Charles Hoskinson addresses AI cryptography rumors
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Éthique, société et régulation]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ANSSI
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1

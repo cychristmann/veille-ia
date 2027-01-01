@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t3.md"
 type: "document"
-community: "AI Gateway"
+community: "AWS Quick"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Gateway
+  - community/AWS_Quick
 ---
 
 # Veille Outils & code 2026-12-25 (T3)
@@ -17,4 +17,4 @@ tags:
 - [[Google Cloud AI Stack]] - `references` [EXTRACTED]
 - [[TestMu AI Agent Assurance]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Gateway
+#graphify/document #graphify/EXTRACTED #community/AWS_Quick

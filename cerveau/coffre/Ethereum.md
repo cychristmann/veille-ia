@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-07-t3.md"
+source_file: "veilles/veille-ia-us-2026-12-14-t4.md"
 type: "concept"
 community: "Veille France 2026-12-31 : Cyber‑sécurité et attaques IA"
 tags:

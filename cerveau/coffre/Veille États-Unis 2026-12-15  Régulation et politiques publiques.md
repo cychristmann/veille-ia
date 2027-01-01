@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-15-t2.md"
 type: "document"
-community: "European Union"
+community: "FAA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/European_Union
+  - community/FAA
 ---
 
 # Veille États-Unis 2026-12-15 : Régulation et politiques publiques
@@ -14,4 +14,4 @@ tags:
 - [[European Union]] - `references` [EXTRACTED]
 - [[Pope Leo XIV]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/European_Union
+#graphify/document #graphify/EXTRACTED #community/FAA

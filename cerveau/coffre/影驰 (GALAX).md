@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t1.md"
 type: "concept"
-community: "Claude BugHunter"
+community: "CyberStrikeAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude_BugHunter
+  - community/CyberStrikeAI
 ---
 
 # 影驰 (GALAX)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[同德 (Palit)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_BugHunter
+#graphify/concept #graphify/EXTRACTED #community/CyberStrikeAI

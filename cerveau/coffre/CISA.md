@@ -14,7 +14,7 @@ tags:
 - [[CNSA 2.0]] - `references` [EXTRACTED]
 - [[CVE-2026-140097]] - `references` [EXTRACTED]
 - [[Dossier Cyberattaques massives assistées par IA]] - `references` [EXTRACTED]
-- [[Feuilleton Failles IA cryptographie]] - `references` [EXTRACTED]
+- [[Feuilleton AI vulnerabilities in cryptographic algorithms]] - `references` [EXTRACTED]
 - [[NSA]] - `references` [EXTRACTED]
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-31 T4]] - `references` [EXTRACTED]

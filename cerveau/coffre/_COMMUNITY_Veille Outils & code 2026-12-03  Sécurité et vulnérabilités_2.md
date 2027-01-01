@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
-- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Bochuan Data]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Veille Chine 2026-11-26  Autres articles]] - document - veilles/veille-ia-cn-2026-11-26-t7.md
+- [[Xinghaitu]] - concept - veilles/veille-ia-cn-2026-11-26-t7.md
 
 ## Live Query (requires Dataview plugin)
 

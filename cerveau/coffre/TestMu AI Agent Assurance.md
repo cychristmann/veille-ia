@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t3.md"
 type: "concept"
-community: "AI Gateway"
+community: "AWS Quick"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Gateway
+  - community/AWS_Quick
 ---
 
 # TestMu AI Agent Assurance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-25 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Gateway
+#graphify/concept #graphify/EXTRACTED #community/AWS_Quick

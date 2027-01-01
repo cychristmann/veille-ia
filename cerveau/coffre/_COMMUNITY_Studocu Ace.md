@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Exploitation Agent]] - concept - dossiers/2026-11-26-1.md
+- [[Dossier Restriction américaine des puces IA pour la Chine]] - document - dossiers/2026-12-26-2.md
 
 ## Live Query (requires Dataview plugin)
 

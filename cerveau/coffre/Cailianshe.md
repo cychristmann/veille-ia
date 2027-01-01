@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "Kevin Feige"
+community: "HexStrike"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kevin_Feige
+  - community/HexStrike
 ---
 
 # Cailianshe
 
-#graphify/concept #graphify/EXTRACTED #community/Kevin_Feige
+#graphify/concept #graphify/EXTRACTED #community/HexStrike

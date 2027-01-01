@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-18 (t6)"
+community: "Veille Chine 2026-11-18 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-18_t6
+  - community/Veille_Chine_2026-11-18__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-30 : Sécurité et cyberattaques liées à l’IA
@@ -21,4 +21,4 @@ tags:
 - [[The New York Times]] - `cites` [EXTRACTED]
 - [[The Wall Street Journal]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-18_t6
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles

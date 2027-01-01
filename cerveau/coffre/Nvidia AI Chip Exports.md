@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-18-t1.md"
 type: "concept"
-community: "Ministère de l'Industrie et des Technologies de l'information (MIIT)"
+community: "Veille Sécurité IA 2026-12-21 : Initiatives et soutiens institutionnels"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ministère_de_lIndustrie_et_des_Technologies_de_linformation_MIIT
+  - community/Veille_Sécurité_IA_2026-12-21__Initiatives_et_soutiens_institutionnels
 ---
 
 # Nvidia AI Chip Exports
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-18 (Régulation)]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ministère_de_lIndustrie_et_des_Technologies_de_linformation_MIIT
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-21__Initiatives_et_soutiens_institutionnels

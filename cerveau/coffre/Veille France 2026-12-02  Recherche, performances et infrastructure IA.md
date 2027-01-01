@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-02-t5.md"
 type: "document"
-community: "Airia"
+community: "EDITH Trial"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Airia
+  - community/EDITH_Trial
 ---
 
 # Veille France 2026-12-02 : Recherche, performances et infrastructure IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Police Nationale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Airia
+#graphify/document #graphify/EXTRACTED #community/EDITH_Trial

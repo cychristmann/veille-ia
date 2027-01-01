@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-09-t1.md"
 type: "code"
-community: "GPT-6 Astra"
+community: "Notion"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Notion
 ---
 
 # Notetaker
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Notion]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/code #graphify/EXTRACTED #community/Notion

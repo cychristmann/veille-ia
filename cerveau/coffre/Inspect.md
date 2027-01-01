@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-03-t1.md"
 type: "concept"
-community: "Morningstar"
+community: "Code-driven AI illustrations are more useful than images from dedicated image models"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Morningstar
+  - community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models
 ---
 
 # Inspect
 
-#graphify/concept #graphify/EXTRACTED #community/Morningstar
+#graphify/concept #graphify/EXTRACTED #community/Code-driven_AI_illustrations_are_more_useful_than_images_from_dedicated_image_models

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-28-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-11-18 (T2)"
+community: "Veille France 2026-12-27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-18_T2
+  - community/Veille_France_2026-12-27
 ---
 
 # Veille États-Unis 2026-12-28 : Régulation et politiques publiques
@@ -14,4 +14,4 @@ tags:
 - [[AI Chip Export Regulation]] - `references` [INFERRED]
 - [[Export Controls Modernization Act de 2026]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18_T2
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-27

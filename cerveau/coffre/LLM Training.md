@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t5.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-13 : Recherche et Avancées Scientifiques"
+community: "Fable 5.2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13__Recherche_et_Avancées_Scientifiques
+  - community/Fable_52
 ---
 
 # LLM Training
@@ -14,4 +14,4 @@ tags:
 - [[NVIDIA MPS]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Recherche et Avancées Scientifiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Recherche_et_Avancées_Scientifiques
+#graphify/concept #graphify/EXTRACTED #community/Fable_52

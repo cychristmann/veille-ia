@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-12-25-1.md"
+source_file: "veilles/veille-ia-us-2026-12-13-t6.md"
 type: "concept"
 community: "Baidu"
 tags:

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Risques et dysfonctionnements liés à l'IA"
+community: "LeaderboardCoup"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Risques_et_dysfonctionnements_liés_à_lIA
+  - community/LeaderboardCoup
 ---
 
 # ARC Mesh
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ArcForge]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Risques_et_dysfonctionnements_liés_à_lIA
+#graphify/code #graphify/EXTRACTED #community/LeaderboardCoup

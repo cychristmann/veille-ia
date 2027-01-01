@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-14-t4.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-11 T6"
+community: "Veille France 2026-12-01 : Impact sociétal et culturel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-11_T6
+  - community/Veille_France_2026-12-01__Impact_sociétal_et_culturel
 ---
 
 # VRAMShare
@@ -14,4 +14,4 @@ tags:
 - [[AMD GPU]] - `references` [EXTRACTED]
 - [[Nvidia GPU]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-11_T6
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-01__Impact_sociétal_et_culturel

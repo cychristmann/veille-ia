@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t4.md"
 type: "code"
-community: "Veille États-Unis 2026-12-14 : Éducation et main‑d’œuvre"
+community: "Amazon Web Services"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+  - community/Amazon_Web_Services
 ---
 
 # Amazon Web Services
@@ -32,4 +32,4 @@ tags:
 - [[Veille Outils & code 2026-12-06]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-14__Éducation_et_maindœuvre
+#graphify/code #graphify/EXTRACTED #community/Amazon_Web_Services

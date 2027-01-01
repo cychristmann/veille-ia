@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t3.md"
 type: "document"
-community: "Satya Nadella"
+community: "Robbyant"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Satya_Nadella
+  - community/Robbyant
 ---
 
 # Veille États-Unis 2026-12-21 : Sécurité et cybermenaces liées à l'IA
@@ -17,4 +17,4 @@ tags:
 - [[Microsoft]] - `references` [EXTRACTED]
 - [[Satya Nadella]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Satya_Nadella
+#graphify/document #graphify/EXTRACTED #community/Robbyant

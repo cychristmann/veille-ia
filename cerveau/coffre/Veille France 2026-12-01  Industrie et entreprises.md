@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "document"
-community: "Alliance européenne de l'IA industrielle"
+community: "ASML"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alliance_européenne_de_lIA_industrielle
+  - community/ASML
 ---
 
 # Veille France 2026-12-01 : Industrie et entreprises
@@ -14,4 +14,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Siemens]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle
+#graphify/document #graphify/EXTRACTED #community/ASML

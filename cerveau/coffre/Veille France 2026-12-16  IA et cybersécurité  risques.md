@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-16-t4.md"
 type: "document"
-community: "MiniMax"
+community: "Veille Chine 2026-12-15"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MiniMax
+  - community/Veille_Chine_2026-12-15
 ---
 
 # Veille France 2026-12-16 : IA et cybersécurité / risques
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Tiff Macklem]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MiniMax
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-15

@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]] - `references` [EXTRACTED]
 - [[Ed25519]] - `references` [EXTRACTED]
-- [[Feuilleton Failles IA cryptographie]] - `references` [EXTRACTED]
+- [[Feuilleton AI vulnerabilities in cryptographic algorithms]] - `references` [EXTRACTED]
 - [[ML-KEM]] - `references` [INFERRED]
 - [[NIST IR 8547]] - `references` [EXTRACTED]
 - [[NSA]] - `references` [EXTRACTED]

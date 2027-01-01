@@ -30,11 +30,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Codex]]
 - 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities

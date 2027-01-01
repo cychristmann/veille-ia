@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-14-t7.md"
 type: "concept"
-community: "Microsoft Outlook Outage"
+community: "Veille Chine 2026-11-18 : Régulation et gouvernance"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Microsoft_Outlook_Outage
+  - community/Veille_Chine_2026-11-18__Régulation_et_gouvernance
 ---
 
 # Shield AI X-BAT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-14  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Microsoft_Outlook_Outage
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Régulation_et_gouvernance

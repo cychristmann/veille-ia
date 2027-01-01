@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-31-t6.md"
 type: "concept"
-community: "AI Security"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/Cursor
 ---
 
 # Rogue AI Incident Response
@@ -14,4 +14,4 @@ tags:
 - [[AI Agents]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-31]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Security
+#graphify/concept #graphify/EXTRACTED #community/Cursor

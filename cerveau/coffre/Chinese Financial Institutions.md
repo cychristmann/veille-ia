@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0108.md"
 type: "code"
-community: "Veille Chine 2026-12-28 T5"
+community: "Dossier: Escalade des cyberattaques assistées par IA"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-28_T5
+  - community/Dossier_Escalade_des_cyberattaques_assistées_par_IA
 ---
 
 # Chinese Financial Institutions
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI-Assisted Cyberattacks]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-28_T5
+#graphify/code #graphify/EXTRACTED #community/Dossier_Escalade_des_cyberattaques_assistées_par_IA

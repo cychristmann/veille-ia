@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-31-t1.md"
 type: "code"
-community: "GPT-code-video-skills"
+community: "DERM"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GPT-code-video-skills
+  - community/DERM
 ---
 
 # GPT-code-video-skills
 
-#graphify/code #graphify/EXTRACTED #community/GPT-code-video-skills
+#graphify/code #graphify/EXTRACTED #community/DERM

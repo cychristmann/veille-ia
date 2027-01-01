@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
 type: "document"
-community: "Agence du médicament"
+community: "GPT-code-video-skills"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/GPT-code-video-skills
 ---
 
 # Veille Outils & code 2026-12-17 : Sécurité et gouvernance
 
-#graphify/document #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/document #graphify/EXTRACTED #community/GPT-code-video-skills

@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Veille États-Unis 2026-12-30 : Sécurité et cyberattaques liées à l’IA
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
-- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
-- [[Veille Chine 2026-12-29  Modèles, recherche et performances IA]] - document - veilles/veille-ia-cn-2026-12-29-t5.md
-- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Federal Communications Commission]] - concept - dossiers/2027-01-01-1.md
+- [[Feuilleton Starcloud Satellite Constellation]] - document - feuilletons/f-0126.md
+- [[Kuiper]] - concept - dossiers/2027-01-01-1.md
+- [[Oil and Gas AI Agents]] - concept - veilles/veille-ia-us-2027-01-01-t3.md
+- [[Orbital AI Data Center]] - concept - veilles/veille-ia-us-2027-01-01-t2.md
+- [[Society of Petroleum Engineers]] - concept - veilles/veille-ia-us-2027-01-01-t3.md
+- [[Starcloud]] - concept - feuilletons/f-0126.md
+- [[Starcloud-1]] - concept - dossiers/2027-01-01-1.md
+- [[Starcloud-2]] - concept - dossiers/2027-01-01-1.md
+- [[Tera Wave]] - concept - dossiers/2027-01-01-1.md
+- [[U.S. Navy]] - concept - veilles/veille-ia-us-2027-01-01-t3.md
+- [[Veille États-Unis 2027-01-01  Industrie et énergie]] - document - veilles/veille-ia-us-2027-01-01-t3.md
+- [[Veille États-Unis 2027-01-01  Sécurité et cybersécurité]] - document - veilles/veille-ia-us-2027-01-01-t2.md
+- [[Y Combinator]] - concept - dossiers/2027-01-01-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Antigravity]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 2 edges to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Veille France 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
-- [[iFlytek (科大讯飞)]] - degree 3, connects to 1 community
+- [[Starcloud]] - degree 12, connects to 3 communities
+- [[Starcloud-1]] - degree 3, connects to 2 communities
+- [[Veille États-Unis 2027-01-01  Sécurité et cybersécurité]] - degree 2, connects to 1 community

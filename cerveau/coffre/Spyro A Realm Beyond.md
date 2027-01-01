@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-09 (Applications)"
+community: "Spyro: A Realm Beyond"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-09_Applications
+  - community/Spyro_A_Realm_Beyond
 ---
 
 # Spyro: A Realm Beyond
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Toys For Bob]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09_Applications
+#graphify/concept #graphify/EXTRACTED #community/Spyro_A_Realm_Beyond

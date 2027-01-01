@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Meshy
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[alphaXiv]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[子午线 (Ziwuxian)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[Cyber Resilience Act]] - concept - dossiers/2026-12-04-3.md
 
 ## Live Query (requires Dataview plugin)
 

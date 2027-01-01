@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-31-t1.md"
 type: "document"
-community: "Veille Chine 2026-12-21 : Économie et marché"
+community: "Veille États-Unis 2026-11-27 : Impact sur l'emploi et l'économie"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-21__Économie_et_marché
+  - community/Veille_États-Unis_2026-11-27__Impact_sur_lemploi_et_léconomie
 ---
 
 # Veille États-Unis 2026-12-31 : Sécurité et chiffrement
@@ -22,4 +22,4 @@ tags:
 - [[U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws]] - `cites` [EXTRACTED]
 - [[US Names the Encryption to Replace First After AI Labs Find Weaknesses]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Économie_et_marché
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-27__Impact_sur_lemploi_et_léconomie

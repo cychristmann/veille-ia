@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "CircleCI Smarter Testing"
+community: "Dan Daugherty"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CircleCI_Smarter_Testing
+  - community/Dan_Daugherty
 ---
 
 # Amazon EC2 P6-B200
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Odyssey]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CircleCI_Smarter_Testing
+#graphify/code #graphify/EXTRACTED #community/Dan_Daugherty

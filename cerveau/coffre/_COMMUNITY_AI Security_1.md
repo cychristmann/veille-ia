@@ -1,30 +1,25 @@
 ---
 type: community
-members: 17
+members: 12
 ---
 
 # AI Security
 
-**Members:** 17 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AI Security Threats]] - concept - veilles/veille-ia-us-2026-12-31-t6.md
-- [[AI USB Hub]] - concept - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[AWS HyperPod]] - concept - veilles/veille-ia-us-2026-12-31-t6.md
-- [[AWS SageMaker]] - concept - veilles/veille-ia-dev-2026-12-31-t3.md
-- [[Base Compute]] - concept - veilles/veille-ia-dev-2026-12-31-t3.md
-- [[EnCharge AI EN3T Chip]] - concept - veilles/veille-ia-dev-2026-12-31-t3.md
-- [[Google Gemini Model Theft]] - concept - veilles/veille-ia-us-2026-12-31-t6.md
-- [[Halo2Shell]] - concept - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[HaloPSA]] - concept - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[HaloPSA Ticket API Abuse]] - concept - veilles/veille-ia-us-2026-12-31-t6.md
-- [[Numa]] - code - veilles/veille-ia-sec-2026-12-31-t3.md
-- [[Rogue AI Incident Response]] - concept - veilles/veille-ia-us-2026-12-31-t6.md
-- [[Superfluid Defence]] - concept - veilles/veille-ia-dev-2026-12-31-t3.md
-- [[Veille Outils & code 2026-12-31  Infrastructure et matériel IA]] - document - veilles/veille-ia-dev-2026-12-31-t3.md
-- [[Veille Outils & code 2026-12-31  Sécurité, gouvernance et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[Veille Sécurité IA 2026-12-31 T3]] - document - veilles/veille-ia-sec-2026-12-31-t3.md
-- [[Veille États-Unis 2026-12-31]] - document - veilles/veille-ia-us-2026-12-31-t6.md
+- [[AI Security]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
+- [[Adesso AI Agents Myths]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Brickken]] - concept - veilles/veille-ia-us-2026-12-08-t4.md
+- [[ERC-8226]] - concept - veilles/veille-ia-dev-2026-12-08-t6.md
+- [[Fortinet FortiAI]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[LibGen]] - concept - dossiers/2026-12-31-2.md
+- [[Project Vellum]] - concept - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Veille Chine 2026-12-21  Régulation et gouvernance]] - document - veilles/veille-ia-cn-2026-12-21-t3.md
+- [[Veille France 2026-12-17  Sécurité et cybersécurité]] - document - veilles/veille-ia-fr-2026-12-17-t4.md
+- [[Veille États-Unis 2026-11-23  Sécurité et risques liés à l’IA]] - document - veilles/veille-ia-us-2026-11-23-t4.md
+- [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - document - veilles/veille-ia-us-2026-12-08-t4.md
+- [[Z-Library]] - concept - dossiers/2026-12-31-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16_2]]
+- 2 edges to [[_COMMUNITY_AI Governance]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_AI Cybersecurity and Threats]]
+- 1 edge to [[_COMMUNITY_Amazon Web Services]]
+- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_AI Regulation]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-31  Infrastructure et matériel IA]] - degree 4, connects to 1 community
-- [[Rogue AI Incident Response]] - degree 2, connects to 1 community
+- [[Project Vellum]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - degree 4, connects to 2 communities
+- [[AI Security]] - degree 5, connects to 1 community
+- [[Veille France 2026-12-17  Sécurité et cybersécurité]] - degree 5, connects to 1 community
+- [[Veille Chine 2026-12-21  Régulation et gouvernance]] - degree 2, connects to 1 community

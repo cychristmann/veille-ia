@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t6.md"
 type: "document"
-community: "NVIDIA MPS"
+community: "CASRAI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/NVIDIA_MPS
+  - community/CASRAI
 ---
 
 # Veille France 2026-11-27 : Autres articles
@@ -15,4 +15,4 @@ tags:
 - [[Collège de France]] - `references` [EXTRACTED]
 - [[Philippe Aghion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/NVIDIA_MPS
+#graphify/document #graphify/EXTRACTED #community/CASRAI

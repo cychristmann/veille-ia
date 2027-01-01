@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-15-3.md"
 type: "code"
-community: "Federal AI Agency"
+community: "Sam Altman"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Federal_AI_Agency
+  - community/Sam_Altman
 ---
 
 # John Thune
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Federal AI Agency]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Federal_AI_Agency
+#graphify/code #graphify/EXTRACTED #community/Sam_Altman

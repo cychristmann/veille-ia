@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "code"
-community: "Qwen"
+community: "YouTube"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Qwen
+  - community/YouTube
 ---
 
 # Bedrock AgentCore
@@ -33,4 +33,4 @@ tags:
 - [[Veille Outils & code 2026-12-25 (T3)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Qwen
+#graphify/code #graphify/EXTRACTED #community/YouTube

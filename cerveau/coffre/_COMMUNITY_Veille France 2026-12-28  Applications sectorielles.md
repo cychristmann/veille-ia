@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AI Governance and Security]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
-- [[Trahan AI Safety Framework]] - concept - veilles/veille-ia-us-2026-11-20-t3.md
-- [[Veille États-Unis 2026-11-20  Gouvernance, sécurité et régulation]] - document - veilles/veille-ia-us-2026-11-20-t3.md
+- [[Veille Chine 2026-12-27  Éthique, régulation et société IA]] - document - veilles/veille-ia-cn-2026-12-27-t4.md
+- [[兰德报告：人工智能分布式生态的治理挑战]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
+- [[多家期刊声明AI使用规范]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Patrons de l’IA appelés à témoigner]] - document - feuilletons/f-0087.md
+- [[MarkTechPost]] - concept - feuilletons/f-0031.md
 
 ## Live Query (requires Dataview plugin)
 

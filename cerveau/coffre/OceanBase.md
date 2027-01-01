@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-31-t1.md"
 type: "concept"
-community: "Andrej Karpathy"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Baidu
 ---
 
 # OceanBase
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-01]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-31]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/concept #graphify/EXTRACTED #community/Baidu

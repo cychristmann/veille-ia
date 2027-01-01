@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0062.md"
 type: "document"
-community: "Alliance européenne de l'IA industrielle"
+community: "ASML"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Alliance_européenne_de_lIA_industrielle
+  - community/ASML
 ---
 
 # Feuilleton : Alliance industrielle européenne d'IA renforcée
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Alliance européenne de l'IA industrielle]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Alliance_européenne_de_lIA_industrielle
+#graphify/document #graphify/EXTRACTED #community/ASML

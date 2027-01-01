@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Beijing AI Agent Conference
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Alexis Duquenoy]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
-- [[Odile AI]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Bank of America]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Brian Moynihan]] - concept - veilles/veille-ia-us-2026-12-21-t4.md
+- [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - document - veilles/veille-ia-us-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

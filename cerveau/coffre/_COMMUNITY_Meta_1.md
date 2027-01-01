@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Meta
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Aurix Network]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Cortex]] - concept - veilles/veille-ia-fr-2026-11-12-t2.md
-- [[Feuilleton 0042]] - document - feuilletons/f-0042.md
-- [[Palo Alto Networks]] - code - feuilletons/f-0107.md
-- [[Snowflake]] - concept - feuilletons/f-0013.md
-- [[Tempus AI]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Terra Security]] - code - feuilletons/f-0107.md
-- [[Veille Sécurité IA 2026-12-25 (T1)]] - document - veilles/veille-ia-sec-2026-12-25-t1.md
-- [[Veille Sécurité IA 2026-12-26]] - document - veilles/veille-ia-sec-2026-12-26-t1.md
-- [[Veille États-Unis 2026-11-19  Applications sectorielles]] - document - veilles/veille-ia-us-2026-11-19-t3.md
-- [[Vero Security]] - concept - veilles/veille-ia-us-2026-11-19-t3.md
+- [[AReno]] - concept - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Ascend 950DT Chip]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[China Telecom]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Gemini Robotics 2.5]] - concept - feuilletons/f-0010.md
+- [[Guangdong Tianyima Information Industry Co., Ltd.]] - concept - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - document - veilles/veille-ia-cn-2026-11-18-t1.md
+- [[Veille Chine 2026-12-06]] - document - veilles/veille-ia-cn-2026-12-06-t1.md
+- [[Xing4.1-Preview]] - concept - veilles/veille-ia-dev-2026-12-06-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Claude_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-23]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Cisco]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
+- 1 edge to [[_COMMUNITY_Chine]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+- 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[Palo Alto Networks]] - degree 8, connects to 2 communities
-- [[Snowflake]] - degree 4, connects to 2 communities
-- [[Cortex]] - degree 5, connects to 1 community
-- [[Feuilleton 0042]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-06]] - degree 6, connects to 3 communities
+- [[Veille Chine 2026-11-18  Infrastructure et matériel]] - degree 5, connects to 2 communities
+- [[Gemini Robotics 2.5]] - degree 3, connects to 2 communities
+- [[China Telecom]] - degree 3, connects to 1 community
+- [[Xing4.1-Preview]] - degree 3, connects to 1 community

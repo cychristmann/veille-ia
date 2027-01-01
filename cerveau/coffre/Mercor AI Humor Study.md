@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-29-t6.md"
 type: "concept"
-community: "Robbyant"
+community: "GPT-6 Astra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Robbyant
+  - community/GPT-6_Astra
 ---
 
 # Mercor AI Humor Study
@@ -14,4 +14,4 @@ tags:
 - [[GPT-6 Astra]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-29]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Robbyant
+#graphify/concept #graphify/EXTRACTED #community/GPT-6_Astra

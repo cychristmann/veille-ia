@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t4.md"
 type: "code"
-community: "Veille Outils & code 2026-12-09"
+community: "Veille Chine 2026-12-10 : Politique & Régulation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09
+  - community/Veille_Chine_2026-12-10__Politique__Régulation
 ---
 
 # AI Traffic Light Project
@@ -14,4 +14,4 @@ tags:
 - [[Google]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09
+#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Politique__Régulation

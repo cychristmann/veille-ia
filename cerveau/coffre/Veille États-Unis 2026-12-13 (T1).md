@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-13-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-13 (T1)"
+community: "South Korea State AI Chips"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-13_T1
+  - community/South_Korea_State_AI_Chips
 ---
 
 # Veille États-Unis 2026-12-13 (T1)
@@ -15,4 +15,4 @@ tags:
 - [[Lockheed Martin AI Drone Swarm]] - `references` [EXTRACTED]
 - [[Tracebit Game Decoys]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1
+#graphify/document #graphify/EXTRACTED #community/South_Korea_State_AI_Chips

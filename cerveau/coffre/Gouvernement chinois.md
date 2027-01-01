@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t1.md"
 type: "concept"
-community: "Gouvernement chinois"
+community: "Veille Outils & code 2026-12-10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gouvernement_chinois
+  - community/Veille_Outils__code_2026-12-10
 ---
 
 # Gouvernement chinois
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gouvernement_chinois
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10

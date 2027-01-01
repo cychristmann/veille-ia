@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t2.md"
 type: "document"
-community: "ICAID"
+community: "CoreWeave"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/CoreWeave
 ---
 
 # Veille Chine 2026-12-16 : Adoption en entreprise et dynamique du marché
@@ -17,4 +17,4 @@ tags:
 - [[JPMorgan]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ICAID
+#graphify/document #graphify/EXTRACTED #community/CoreWeave

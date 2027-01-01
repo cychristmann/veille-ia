@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Francis Ouellette]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Frogger]] - concept - feuilletons/f-0086.md
 
 ## Live Query (requires Dataview plugin)
 

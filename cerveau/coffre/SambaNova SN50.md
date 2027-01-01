@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t7.md"
 type: "code"
-community: "Veille France 2026-12-19 : Autres articles"
+community: "SambaNova SN50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-19__Autres_articles
+  - community/SambaNova_SN50
 ---
 
 # SambaNova SN50
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-19__Autres_articles
+#graphify/code #graphify/EXTRACTED #community/SambaNova_SN50

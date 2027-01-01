@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-28-t4.md"
 type: "concept"
-community: "Andrej Karpathy"
+community: "Baidu"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Baidu
 ---
 
 # Adreno 2026.12.1
@@ -14,4 +14,4 @@ tags:
 - [[Qualcomm]] - `references` [EXTRACTED]
 - [[Snapdragon X]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/concept #graphify/EXTRACTED #community/Baidu

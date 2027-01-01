@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t6.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-28 : Menaces et attaques contre l'IA"
+community: "Rapid7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-28__Menaces_et_attaques_contre_lIA
+  - community/Rapid7
 ---
 
 # Can Google win the AI race without killing its cash cow?
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-22  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-28__Menaces_et_attaques_contre_lIA
+#graphify/concept #graphify/EXTRACTED #community/Rapid7

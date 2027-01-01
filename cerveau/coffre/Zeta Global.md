@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t5.md"
 type: "concept"
-community: "PaperCut"
+community: "何小鹏"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/PaperCut
+  - community/何小鹏
 ---
 
 # Zeta Global
@@ -14,4 +14,4 @@ tags:
 - [[Tealium]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/PaperCut
+#graphify/concept #graphify/EXTRACTED #community/何小鹏

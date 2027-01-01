@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_GPT-6.3 Astra]]
+- 1 edge to [[_COMMUNITY_Federal AI Agency]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-12-21  Applications et produits]] - degree 5, connects to 1 community

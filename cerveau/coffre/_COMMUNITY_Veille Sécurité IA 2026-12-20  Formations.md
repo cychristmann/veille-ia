@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille Sécurité IA 2026-12-20 : Formations
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI Security University]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Protego]] - concept - veilles/veille-ia-sec-2026-12-20-t1.md
-- [[Veille Sécurité IA 2026-12-20  Formations]] - document - veilles/veille-ia-sec-2026-12-20-t1.md
+- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

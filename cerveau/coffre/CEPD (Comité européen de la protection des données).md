@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t2.md"
 type: "concept"
-community: "HomeView"
+community: "Veille Outils & code 2026-12-24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Veille_Outils__code_2026-12-24
 ---
 
 # CEPD (Comité européen de la protection des données)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/HomeView
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24

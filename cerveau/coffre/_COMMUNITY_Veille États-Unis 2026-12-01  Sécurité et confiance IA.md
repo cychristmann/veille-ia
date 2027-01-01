@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Veille États-Unis 2026-12-01 : Sécurité et confiance IA
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AMF (Autorité des marchés financiers)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[CNIL]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Dossier Collecte secrète de données par Claude Desktop]] - document - dossiers/2026-12-31-3.md
-- [[EDPS]] - concept - dossiers/2026-12-31-3.md
-- [[Financial Conduct Authority]] - code - veilles/veille-ia-us-2026-12-29-t1.md
-- [[HAS (Haute Autorité de Santé)]] - concept - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[HSBC]] - code - veilles/veille-ia-us-2026-12-29-t1.md
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - document - veilles/veille-ia-fr-2026-11-24-t2.md
-- [[Veille États-Unis 2026-12-29  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-29-t1.md
-- [[snrtnews.com]] - concept - dossiers/2026-12-31-3.md
+- [[AlphaFold]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[BlueForge Marketing]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Democrat and Chronicle]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[EdTech Innovation Hub]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kottke.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Kurzgesagt]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Medical Xpress]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[OpenAI Foundation]] - concept - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Phys.org]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Times Higher Education]] - concept - veilles/veille-ia-us-2026-12-04-t4.md
+- [[Veille États-Unis 2026-11-15  Régulation, sécurité et éthique de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t5.md
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - document - veilles/veille-ia-us-2026-12-04-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  IA générative et contenus]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
-- 1 edge to [[_COMMUNITY_ANSSI]]
-- 1 edge to [[_COMMUNITY_FAA_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 
 ## Top bridge nodes
-- [[Dossier Collecte secrète de données par Claude Desktop]] - degree 6, connects to 3 communities
-- [[Veille France 2026-11-24  Régulation, gouvernance et sécurité IA]] - degree 5, connects to 1 community
-- [[CNIL]] - degree 4, connects to 1 community
+- [[Veille États-Unis 2026-12-04  Recherche, santé et éducation]] - degree 8, connects to 1 community

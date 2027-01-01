@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-13-1.md"
 type: "concept"
-community: "Kevin Feige"
+community: "Ming-Chi Kuo"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kevin_Feige
+  - community/Ming-Chi_Kuo
 ---
 
 # Ming-Chi Kuo
 
-#graphify/concept #graphify/EXTRACTED #community/Kevin_Feige
+#graphify/concept #graphify/EXTRACTED #community/Ming-Chi_Kuo
