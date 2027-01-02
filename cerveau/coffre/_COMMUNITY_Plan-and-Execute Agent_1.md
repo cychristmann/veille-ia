@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Plan-and-Execute Agent]] - concept - veilles/veille-ia-dev-2026-12-31-t1.md
-- [[ReAct]] - concept - veilles/veille-ia-dev-2026-12-31-t1.md
+- [[Cohere Transcript 2 Nano]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
+- [[Earshot]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

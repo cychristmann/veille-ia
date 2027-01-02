@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Clark Gable
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Clark Gable]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[AI Toys]] - code - veilles/veille-ia-us-2026-12-27-t3.md
+- [[Common Sense Media]] - code - veilles/veille-ia-us-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

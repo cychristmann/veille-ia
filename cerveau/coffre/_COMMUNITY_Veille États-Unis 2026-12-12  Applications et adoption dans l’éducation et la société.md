@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Agentic Shield]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
-- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[F5]] - code - feuilletons/f-0076.md
-- [[Feuilleton  F5 rachète Zenity, spécialiste de la sécurité de l’IA]] - document - feuilletons/f-0074.md
-- [[Ironscales]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
-- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
-- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
-- [[Veille Sécurité IA 2026-12-11 T1]] - document - veilles/veille-ia-sec-2026-12-11-t1.md
-- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t1.md
-- [[Zenity]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
+- [[Azerbaïdjan]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
+- [[Cryptographie post-quantique]] - concept - feuilletons/f-0067.md
+- [[Failles cryptographiques]] - concept - feuilletons/f-0067.md
+- [[Feuilleton Une IA publique, assistante de santé]] - document - feuilletons/f-0119.md
+- [[Free]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[IA et Cybersécurité]] - concept - veilles/veille-ia-fr-2026-12-05-t3.md
+- [[IA publique assistante de santé]] - concept - feuilletons/f-0119.md
+- [[RSA 2048 bits]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
+- [[Traficom (Finlande)]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
+- [[Veille Chine 2026-12-29 Sécurité et risques liés à l'IA]] - document - veilles/veille-ia-cn-2026-12-29-t1.md
+- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - document - veilles/veille-ia-fr-2026-12-04-t2.md
+- [[Veille France 2026-12-05  IA et sécurité  cryptographie]] - document - veilles/veille-ia-fr-2026-12-05-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,23 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
-- 1 edge to [[_COMMUNITY_Dossier L’essor de l’IA agentique dans les cyber‑attaques]]
-- 1 edge to [[_COMMUNITY_NSA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-23]]
+- 3 edges to [[_COMMUNITY_NSA]]
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Amazon Web Services_1]]
+- 1 edge to [[_COMMUNITY_Cloudflare]]
+- 1 edge to [[_COMMUNITY_European Union_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 9 communities
-- [[Zenity]] - degree 5, connects to 1 community
-- [[F5]] - degree 4, connects to 1 community
-- [[Microsoft 365 Copilot]] - degree 4, connects to 1 community
-- [[Agentic Shield]] - degree 3, connects to 1 community
+- [[Cryptographie post-quantique]] - degree 9, connects to 4 communities
+- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - degree 7, connects to 3 communities
+- [[Failles cryptographiques]] - degree 3, connects to 2 communities

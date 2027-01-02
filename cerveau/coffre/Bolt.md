@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-25-t1.md"
 type: "concept"
-community: "Dossier : Normes IA mondiales"
+community: "User Access Reviews"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Normes_IA_mondiales
+  - community/User_Access_Reviews
 ---
 
 # Bolt
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Normes_IA_mondiales
+#graphify/concept #graphify/EXTRACTED #community/User_Access_Reviews

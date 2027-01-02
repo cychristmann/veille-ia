@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-23-2.md"
 type: "document"
-community: "Chine"
+community: "Satya Nadella"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Chine
+  - community/Satya_Nadella
 ---
 
 # Dossier : IA générative : un nouveau vecteur de menaces nucléaires
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Université de Fudan]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Chine
+#graphify/document #graphify/EXTRACTED #community/Satya_Nadella

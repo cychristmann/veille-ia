@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-30-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-31"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-31
+  - community/YouTube
 ---
 
 # Jules Agent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Project Jitro]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-31
+#graphify/concept #graphify/EXTRACTED #community/YouTube

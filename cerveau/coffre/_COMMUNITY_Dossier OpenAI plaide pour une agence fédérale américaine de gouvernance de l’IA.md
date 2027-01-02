@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Assistant IA de santé publique]] - concept - dossiers/2026-12-29-1.md
-- [[Assurance Maladie]] - concept - dossiers/2026-12-29-1.md
-- [[Aymeril Hoang]] - concept - dossiers/2026-12-29-1.md
-- [[Dossier Assistant IA de santé publique]] - document - dossiers/2026-12-29-1.md
-- [[Laurent Cytermann]] - concept - dossiers/2026-12-29-1.md
-- [[Stéphanie Allassonnière]] - concept - dossiers/2026-12-29-1.md
+- [[Dossier  Jouets dotés de chatbots IA]] - document - dossiers/2026-11-24-3.md
+- [[GPT-4o]] - concept - dossiers/2026-11-24-3.md
+- [[Gabbo (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[Kumma (AI Toy)]] - concept - dossiers/2026-11-24-3.md
+- [[L'IA dans la petite enfance]] - document - dossiers/2026-11-24-3.md
+- [[Université de Cambridge]] - concept - dossiers/2026-11-24-3.md
 
 ## Live Query (requires Dataview plugin)
 

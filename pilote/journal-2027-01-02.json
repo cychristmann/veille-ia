@@ -1,0 +1,379 @@
+{
+ "date": "2027-01-02",
+ "mode": "ia",
+ "bilan": "La veille a atteint les objectifs de quantité d'articles dans toutes les sections. Les liens directs sont bons pour la France, les États‑Unis et Outils & code, mais très faibles pour la Chine. Une source clé, Hacker News, est en panne, ce qui affecte la qualité des références directes. Le quota Groq reste sous le seuil critique. Les actions proposées permettent de renforcer les sources et d'améliorer les scores de liens directs.",
+ "a_surveiller": [
+  "Le taux de liens directs pour la section Chine reste très bas (16 %).",
+  "La source Hacker News est en panne, réduisant les liens directs dans Outils & code.",
+  "Le quota Groq est utilisé à 65 %, proche de la limite de 80 %."
+ ],
+ "lecon": "Lorsqu'une section voit rapidement chuter son taux de liens directs, il faut immédiatement lancer la découverte de nouveaux médias et réduire la dépendance aux agrégateurs pour restaurer la qualité.",
+ "actions": [
+  {
+   "date": "2027-01-02",
+   "action": "abandonner",
+   "section": "us",
+   "source": "Futurism",
+   "motif": "1 article(s) retenu(s) en 7 nuits d'essai, 0 écarté(s), 0 panne(s)",
+   "raison": "Futurism ne contribue que très peu (1 article) et n'apporte pas de valeur ajoutée.",
+   "resultat": "retiré de la veille",
+   "libelle": "Futurism (États-Unis) retiré après son essai"
+  },
+  {
+   "date": "2027-01-02",
+   "action": "adopter",
+   "section": "dev",
+   "source": "Windows Forum",
+   "motif": "20 article(s) retenu(s) en 7 nuits d'essai, 8 écarté(s), 0 panne(s)",
+   "raison": "Windows Forum a montré de bons résultats (20 articles retenus, aucune panne) et renforce la diversité des sources Outils & code.",
+   "resultat": "gardé dans la veille",
+   "libelle": "Windows Forum (Outils & code) gardé après son essai"
+  },
+  {
+   "date": "2027-01-02",
+   "action": "annuler_reglage",
+   "section": "fr",
+   "source": "places réservées aux médias suivis 0.4 → 0.2",
+   "motif": "score 81.2/100 sur 5 nuits, contre 79.3 avant (+1.9 ; gain exigé : +2.0)",
+   "raison": "Résultat mesuré de l'expérience, appliqué d'office.",
+   "resultat": "retour au réglage d'avant",
+   "libelle": "Expérience sans effet France : places réservées aux médias suivis 0.4 → 0.2, retour arrière"
+  },
+  {
+   "date": "2027-01-02",
+   "action": "experimenter",
+   "section": "cn",
+   "source": "part de Google Actualités 1.0 → 0.8",
+   "motif": "score actuel 69.0/100",
+   "raison": "Réduire la part de Google Actualités à 0.8 en Chine devrait augmenter les liens directs, ce qui est le principal problème de cette section.",
+   "resultat": "essai pendant 5 nuits",
+   "libelle": "Expérience Chine : part de Google Actualités 1.0 → 0.8"
+  },
+  {
+   "date": "2027-01-02",
+   "action": "decouvrir",
+   "section": "cn",
+   "source": "médias Chine",
+   "motif": "liens directs sous 30 % depuis 3 nuits (16 %, 18 %, 16 %) : recherche ciblée",
+   "raison": "Le taux de liens directs en Chine reste sous 30 %; découvrir de nouveaux médias peut augmenter cette proportion.",
+   "resultat": "aucun nouveau média intéressant trouvé",
+   "libelle": "Recherche de nouveaux médias (Chine)"
+  }
+ ],
+ "refusees": [],
+ "en_pause": [
+  {
+   "section": "dev",
+   "source": "Design News",
+   "depuis": "2026-11-22",
+   "motif": "en panne 5 nuits d'affilée",
+   "dernier_essai": "2027-01-02 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "dev",
+   "source": "CASRAI",
+   "depuis": "2026-11-27",
+   "motif": "hors sujet : 13 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2027-01-01"
+  },
+  {
+   "section": "dev",
+   "source": "Korben",
+   "depuis": "2026-12-25",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2027-01-01"
+  },
+  {
+   "section": "dev",
+   "source": "Blog du Modérateur",
+   "depuis": "2027-01-01",
+   "motif": "hors sujet : 8 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "cn",
+   "source": "新浪科技",
+   "depuis": "2026-11-21",
+   "motif": "muet : aucun article récent sur l'IA en 4 nuits (60 articles lus)",
+   "dernier_essai": "2027-01-02 : répond, mais rien publié depuis le 2018-09-23"
+  },
+  {
+   "section": "cn",
+   "source": "雷峰网",
+   "depuis": "2026-12-27",
+   "motif": "en panne 3 nuits d'affilée"
+  },
+  {
+   "section": "us",
+   "source": "The Guardian (IA)",
+   "depuis": "2026-11-26",
+   "motif": "en panne 3 nuits d'affilée",
+   "dernier_essai": "2027-01-02 : toujours inaccessible (HTTPStatusError)"
+  },
+  {
+   "section": "us",
+   "source": "24/7 Wall St.",
+   "depuis": "2026-12-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-29"
+  },
+  {
+   "section": "us",
+   "source": "Wired",
+   "depuis": "2026-12-31",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "us",
+   "source": "Amazon Web Services (AWS)",
+   "depuis": "2027-01-01",
+   "motif": "hors sujet : 7 articles récents en 7 nuits, aucun sur l'IA"
+  },
+  {
+   "section": "us",
+   "source": "GeekWire",
+   "depuis": "2027-01-01",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "fr",
+   "source": "Mac4Ever",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-29"
+  },
+  {
+   "section": "fr",
+   "source": "Le Revenu",
+   "depuis": "2026-12-08",
+   "motif": "hors sujet : 3 articles écartés, aucun retenu en 7 nuits",
+   "reprise_refusee": "2026-12-29"
+  },
+  {
+   "section": "fr",
+   "source": "Blog du Modérateur",
+   "depuis": "2026-12-31",
+   "motif": "hors sujet : 4 articles écartés, aucun retenu en 7 nuits"
+  },
+  {
+   "section": "sec",
+   "source": "Embrace The Red",
+   "depuis": "2026-12-15",
+   "motif": "abandonné : aucun article publié depuis le 2026-10-13",
+   "dernier_essai": "2026-12-29 : répond, mais rien publié depuis le 2026-10-13",
+   "reprise_refusee": "2026-12-30"
+  },
+  {
+   "section": "sec",
+   "source": "ZATAZ",
+   "depuis": "2026-12-28",
+   "motif": "hors sujet : 35 articles récents en 7 nuits, aucun sur l'IA"
+  }
+ ],
+ "en_essai": [],
+ "lecons": [
+  {
+   "date": "2026-12-17",
+   "texte": "Réduire la proportion de places réservées aux médias déjà suivis peut accroître la diversité des sources et augmenter le pourcentage de liens directs."
+  },
+  {
+   "date": "2026-12-19",
+   "texte": "Lorsque le taux de liens directs d’une section est très bas, il faut prioriser la découverte de nouveaux médias dans cette région et augmenter le nombre de candidats soumis à l’IA pour cette section."
+  },
+  {
+   "date": "2026-12-21",
+   "texte": "Diminuer rapidement la part des places réservées aux médias déjà suivis dès la première nuit où le taux de liens directs chute améliore immédiatement le score."
+  },
+  {
+   "date": "2026-12-22",
+   "texte": "Allonger la fenêtre de collecte d'une section peut augmenter le nombre d'articles récupérés et améliorer le score global."
+  },
+  {
+   "date": "2026-12-24",
+   "texte": "Quand le taux de liens directs d’une section chute fortement, il faut immédiatement lancer la découverte de nouveaux médias pour cette section afin d’augmenter la proportion de références directes."
+  },
+  {
+   "date": "2026-12-27",
+   "texte": "Lorsque le taux de liens directs chute brutalement dans une section, il faut immédiatement élargir la fenêtre de collecte et chercher de nouveaux médias afin de restaurer la qualité de la veille."
+  },
+  {
+   "date": "2026-12-29",
+   "texte": "Lorsque le taux de liens directs d’une section chute, augmenter immédiatement le nombre de candidats soumis à l’IA permet de récupérer plus rapidement des références directes de bonne qualité."
+  },
+  {
+   "date": "2026-12-30",
+   "texte": "Quand le nombre d'articles d'une section chute brusquement, il faut immédiatement élargir la fenêtre de collecte et augmenter le nombre de candidats soumis à l'IA pour éviter d'accumuler du retard."
+  },
+  {
+   "date": "2027-01-01",
+   "texte": "Lorsque le taux de liens directs chute, augmenter la proportion de sources issues de Google Actualités ou d’autres agrégateurs peut rapidement améliorer la proportion de références directes."
+  },
+  {
+   "date": "2027-01-02",
+   "texte": "Lorsqu'une section voit rapidement chuter son taux de liens directs, il faut immédiatement lancer la découverte de nouveaux médias et réduire la dépendance aux agrégateurs pour restaurer la qualité."
+  }
+ ],
+ "paris": {
+  "nouveaux": [
+   {
+    "enonce": "Anthropic : au plus 50 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.62,
+    "echeance": "2027-01-05",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Anthropic montre une tendance à se stabiliser après le pic de 21 articles hier ; le total des 3 prochains jours devrait rester sous 50, comme le suggèrent les baisses récentes dans la section Outils & code."
+   },
+   {
+    "enonce": "Meta : au moins 9 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.61,
+    "echeance": "2027-01-05",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "Meta a déjà atteint 16 articles en France cette semaine, mais aucune annonce majeure n’est prévue ; le plafond de 12 articles sur l’ensemble des sections semble réaliste compte tenu du ralentissement observé."
+   },
+   {
+    "enonce": "AI agent : au plus 5 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.66,
+    "echeance": "2027-01-05",
+    "statut": "en_cours",
+    "observe": null,
+    "raisonnement": "AI agent bénéficie d’un intérêt soutenu aux États‑Unis, mais les récentes couvertures médiatiques ont chuté ; le seuil de 11 articles au total pour les 3 prochains jours est donc probable."
+   }
+  ],
+  "resolus": [
+   {
+    "enonce": "Chine : au plus 17 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.69,
+    "echeance": "2027-01-02",
+    "statut": "gagne",
+    "observe": 7,
+    "raisonnement": "Chine montre un pic d'articles ces deux derniers jours (16 puis 6), mais la tendance baisse après la conférence sur la régulation IA prévue la semaine prochaine, ce qui rend probable que le total sur 3 jours reste sous la limite supérieure de 17."
+   },
+   {
+    "enonce": "Codex : au plus 11 articles (Outils & code) sur les 3 prochains jours",
+    "probabilite": 0.65,
+    "echeance": "2027-01-02",
+    "statut": "gagne",
+    "observe": 9,
+    "raisonnement": "Codex bénéficie d'une annonce de mise à jour majeure d'OpenAI prévue vendredi, ce qui devrait augmenter le nombre d'articles dans les outils & code et dépasser le plafond de 11, rendant le pari « au plus 11 » moins probable."
+   },
+   {
+    "enonce": "GPT : au moins 8 articles (toutes sections) sur les 3 prochains jours",
+    "probabilite": 0.63,
+    "echeance": "2027-01-02",
+    "statut": "perdu",
+    "observe": 6,
+    "raisonnement": "GPT a connu un regain d'intérêt après la sortie d'une nouvelle version de l'API, mais les volumes récents restent modestes (5‑6 articles par jour) et aucune annonce majeure n'est prévue, ce qui rend plausible d'atteindre au moins 8 articles sur l'ensemble des sections dans les trois prochains jours."
+   }
+  ],
+  "refus": [],
+  "score": {
+   "tranches": 135,
+   "gagnes": 77,
+   "reussite": 57,
+   "correction": 0.55,
+   "methode": "melange",
+   "briers": {
+    "ia": 0.24,
+    "historique": 0.232,
+    "melange": 0.228
+   },
+   "reussite_au_moins": "42/82",
+   "reussite_au_plus": "35/53",
+   "confiance_moyenne": 68,
+   "brier": 0.248,
+   "paliers": {
+    "50-64 %": {
+     "paris": 30,
+     "reussite": 33
+    },
+    "65-79 %": {
+     "paris": 104,
+     "reussite": 63
+    },
+    "80-99 %": {
+     "paris": 1,
+     "reussite": 100
+    }
+   }
+  }
+ },
+ "section_ephemere": null,
+ "experiences": [
+  {
+   "section": "us",
+   "libelle": "candidats soumis à l'IA (× 50) 1.5 → 1.8",
+   "depuis": "2026-12-29",
+   "base": 79.7,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA (× 1.5 → 1.8) pour les États‑Unis devrait lever le taux de liens directs et compenser le manque actuel."
+  },
+  {
+   "section": "dev",
+   "libelle": "candidats soumis à l'IA (× 50) 1.8 → 1.5",
+   "depuis": "2026-12-30",
+   "base": 78.5,
+   "hypothese": "Augmenter le nombre de candidats soumis à l'IA pour Outils & code afin de récupérer plus d'articles et de liens directs."
+  },
+  {
+   "section": "sec",
+   "libelle": "part de Google Actualités 0.35 → 0.5",
+   "depuis": "2027-01-01",
+   "base": 83.0,
+   "hypothese": "Augmenter la part de Google Actualités peut aider à remonter le taux de liens directs faibles."
+  },
+  {
+   "section": "cn",
+   "libelle": "part de Google Actualités 1.0 → 0.8",
+   "depuis": "2027-01-02",
+   "base": 69.0,
+   "hypothese": "Réduire la part de Google Actualités à 0.8 en Chine devrait augmenter les liens directs, ce qui est le principal problème de cette section."
+  }
+ ],
+ "indicateurs": {
+  "sections": {
+   "fr": {
+    "nom": "France",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 68,
+    "pannes": []
+   },
+   "us": {
+    "nom": "États-Unis",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 64,
+    "pannes": []
+   },
+   "cn": {
+    "nom": "Chine",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 16,
+    "pannes": []
+   },
+   "dev": {
+    "nom": "Outils & code",
+    "articles": 50,
+    "voulus": 50,
+    "liens_directs": 90,
+    "pannes": [
+     "Hacker News"
+    ]
+   },
+   "sec": {
+    "nom": "Sécurité IA",
+    "articles": 10,
+    "voulus": 10,
+    "liens_directs": 50,
+    "pannes": []
+   }
+  },
+  "quota_groq": 65,
+  "nuit": {
+   "statut": "attention",
+   "soucis": [
+    "Veille Outils & code : 50 articles, 5 sans lien direct · 1 source(s) en panne : Hacker News"
+   ]
+  }
+ }
+}

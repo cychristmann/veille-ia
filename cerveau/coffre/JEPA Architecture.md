@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t1.md"
 type: "concept"
-community: "Model Context Protocol"
+community: "AI Regulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/AI_Regulation
 ---
 
 # JEPA Architecture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AMI Labs]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/AI_Regulation

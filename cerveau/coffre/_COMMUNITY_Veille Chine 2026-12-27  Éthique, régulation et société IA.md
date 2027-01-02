@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
-- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Anthropic findings add urgency to post-quantum crypto migration plans]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Nebula UND pilot program]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Opinion  An AI ban is a terrible idea. Just look at Dune.]] - concept - veilles/veille-ia-us-2026-12-15-t5.md
+- [[Veille États-Unis 2026-12-15]] - document - veilles/veille-ia-us-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

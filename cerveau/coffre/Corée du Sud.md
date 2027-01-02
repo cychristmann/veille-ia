@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24"
+community: "Corée du Sud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-24
+  - community/Corée_du_Sud
 ---
 
 # Corée du Sud
@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[Examen des comptables fiscalistes]] - `references` [INFERRED]
 - [[Veille France 2026-11-15]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-02  Impacts économiques et industriels]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24
+#graphify/concept #graphify/EXTRACTED #community/Corée_du_Sud

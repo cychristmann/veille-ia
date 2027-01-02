@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0025.md"
 type: "concept"
-community: "Traficom (Finland)"
+community: "AI Safety"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Traficom_Finland
+  - community/AI_Safety
 ---
 
 # BigGo Finance
 
-#graphify/concept #graphify/EXTRACTED #community/Traficom_Finland
+#graphify/concept #graphify/EXTRACTED #community/AI_Safety

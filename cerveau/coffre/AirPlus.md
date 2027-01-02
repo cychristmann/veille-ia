@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Clark Gable"
+community: "AirPlus"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Clark_Gable
+  - community/AirPlus
 ---
 
 # AirPlus
 
-#graphify/concept #graphify/EXTRACTED #community/Clark_Gable
+#graphify/concept #graphify/EXTRACTED #community/AirPlus

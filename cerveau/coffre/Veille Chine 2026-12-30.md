@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-30-t3.md"
+source_file: "veilles/veille-ia-cn-2026-12-30-t2.md"
 type: "document"
-community: "Huawei"
+community: "Veille Chine 2026-12-30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Huawei
+  - community/Veille_Chine_2026-12-30
 ---
 
 # Veille Chine 2026-12-30
@@ -23,4 +23,4 @@ tags:
 - [[OpenAI iPhone App Development Feature]] - `references` [EXTRACTED]
 - [[openPangu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Huawei
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-30

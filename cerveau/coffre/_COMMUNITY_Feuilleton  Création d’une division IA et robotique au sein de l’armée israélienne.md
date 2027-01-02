@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  Création d’une division IA et robotique au sein de l’armée israélienne]] - document - feuilletons/f-0123.md
-- [[Forces de défense israéliennes]] - concept - veilles/veille-ia-fr-2026-12-30-t2.md
+- [[Gouvernement chinois]] - concept - veilles/veille-ia-cn-2026-11-24-t1.md
+- [[Veille Chine 2026-11-24 Politiques, normes et gouvernance]] - document - veilles/veille-ia-cn-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

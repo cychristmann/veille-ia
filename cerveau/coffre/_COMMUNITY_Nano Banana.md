@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Nano Banana
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[ChatGPT Images]] - code - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Code-driven AI illustrations beat image models for editable design work]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
-- [[Figma Weave]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini API]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Gemini Notebook]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Nano Banana]] - concept - veilles/veille-ia-dev-2026-12-09-t1.md
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - document - veilles/veille-ia-dev-2026-11-29-t3.md
+- [[AIdorable]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[African Gazettes Forum]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[AgentMsgr]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[David Ha]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Foundation Models]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Sakana AI]] - concept - veilles/veille-ia-us-2026-11-30-t5.md
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - document - veilles/veille-ia-cn-2026-11-30-t6.md
+- [[Veille États-Unis 2026-11-30]] - document - veilles/veille-ia-us-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,18 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 2 edges to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11 T6]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]]
 
 ## Top bridge nodes
-- [[Nano Banana]] - degree 9, connects to 5 communities
-- [[Gemini Notebook]] - degree 5, connects to 4 communities
-- [[Gemini API]] - degree 2, connects to 1 community
-- [[Veille Outils & code 2026-11-29  Illustration et génération de contenu IA]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-30  Grandes modèles et recherche IA]] - degree 5, connects to 4 communities
+- [[Sakana AI]] - degree 4, connects to 1 community

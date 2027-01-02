@@ -24,7 +24,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_ICAID]]
 - 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_AI Agents_1]]
 
 ## Top bridge nodes
 - [[Veille États-Unis 2026-12-29  Applications industrielles et sectorielles]] - degree 4, connects to 2 communities

@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille Chine 2026-12-31 : Autres articles
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Veille Chine 2026-12-31  Autres articles]] - document - veilles/veille-ia-cn-2026-12-31-t5.md
-- [[微软AI主管预测与警告]] - concept - veilles/veille-ia-cn-2026-12-31-t5.md
-- [[计算机行业周报：大模型迭代]] - concept - veilles/veille-ia-cn-2026-12-31-t5.md
-- [[龙岗区水务局AI竞赛]] - concept - veilles/veille-ia-cn-2026-12-31-t5.md
+- [[Grand Conseil genevois]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Tevai Clavel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Universidad Federal de los Urales]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Veille France 2026-11-29]] - document - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Yona Rouach]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +20,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-31__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-29]] - degree 5, connects to 1 community

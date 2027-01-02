@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-19-t3.md"
+source_file: "dossiers/2026-11-24-2.md"
 type: "concept"
-community: "Veille Chine 2026-12-01"
+community: "Veille Outils & code 2026-12-07"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-01
+  - community/Veille_Outils__code_2026-12-07
 ---
 
 # AI Chips
@@ -14,4 +14,4 @@ tags:
 - [[EUV Lithography]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19 T3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07

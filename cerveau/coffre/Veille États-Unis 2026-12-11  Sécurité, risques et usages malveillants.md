@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t4.md"
 type: "document"
-community: "Model 7"
+community: "Veille France 2026-12-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_7
+  - community/Veille_France_2026-12-26
 ---
 
 # Veille États-Unis 2026-12-11 : Sécurité, risques et usages malveillants
@@ -14,4 +14,4 @@ tags:
 - [[Model 7]] - `references` [EXTRACTED]
 - [[Runlayer]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_7
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-26

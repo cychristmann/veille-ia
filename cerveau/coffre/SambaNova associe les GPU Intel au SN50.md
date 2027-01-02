@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-16-t5.md"
 type: "concept"
-community: "IA et Cybersécurité"
+community: "Veille France 2026-12-23 : Impacts sociétaux et éthiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_et_Cybersécurité
+  - community/Veille_France_2026-12-23__Impacts_sociétaux_et_éthiques
 ---
 
 # SambaNova associe les GPU Intel au SN50
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_et_Cybersécurité
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-23__Impacts_sociétaux_et_éthiques

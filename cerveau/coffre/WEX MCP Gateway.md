@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-29-t6.md"
 type: "concept"
-community: "Model Context Protocol"
+community: "AI Regulation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/AI_Regulation
 ---
 
 # WEX MCP Gateway
@@ -14,4 +14,4 @@ tags:
 - [[Model Context Protocol]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Outils & code 2026-12-29  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/AI_Regulation

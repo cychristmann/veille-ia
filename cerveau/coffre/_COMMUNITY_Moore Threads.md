@@ -24,9 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Alibaba]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_AI Cybersecurity and Threats]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_AI Agents_1]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-12-18]]
 
 ## Top bridge nodes

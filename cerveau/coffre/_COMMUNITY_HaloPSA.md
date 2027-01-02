@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[AI USB Hub]] - concept - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[Base Compute]] - concept - veilles/veille-ia-dev-2026-12-31-t3.md
-- [[Halo2Shell]] - concept - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[HaloPSA]] - concept - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[Numa]] - code - veilles/veille-ia-sec-2026-12-31-t3.md
-- [[Superfluid Defence]] - concept - veilles/veille-ia-dev-2026-12-31-t3.md
-- [[Veille Outils & code 2026-12-31  Sécurité, gouvernance et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-31-t4.md
-- [[Veille Sécurité IA 2026-12-31 T3]] - document - veilles/veille-ia-sec-2026-12-31-t3.md
+- [[DOJ]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Ethereum]] - concept - veilles/veille-ia-us-2026-12-14-t4.md
+- [[Getty Images]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Gov. Abigail Spanberger]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Stability AI]] - concept - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - document - veilles/veille-ia-us-2026-12-07-t3.md
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - document - veilles/veille-ia-us-2026-12-10-t3.md
+- [[Vitalik Buterin]] - concept - veilles/veille-ia-us-2026-12-07-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Cursor_1]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  Cyber‑sécurité et attaques IA]]
+- 1 edge to [[_COMMUNITY_Zscaler]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
-- [[Base Compute]] - degree 3, connects to 1 community
+- [[DOJ]] - degree 5, connects to 3 communities
+- [[Veille États-Unis 2026-12-07  Sécurité & cryptographie]] - degree 5, connects to 2 communities
+- [[Veille États-Unis 2026-12-10  Régulation, Droit et Éthique]] - degree 4, connects to 1 community
+- [[Ethereum]] - degree 3, connects to 1 community

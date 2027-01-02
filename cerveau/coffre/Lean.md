@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-20-3.md"
 type: "concept"
-community: "Fable 5.2"
+community: "Dell"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Dell
 ---
 
 # Lean
@@ -17,4 +17,4 @@ tags:
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-07]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Fable_52
+#graphify/concept #graphify/EXTRACTED #community/Dell

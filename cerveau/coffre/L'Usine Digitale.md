@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0072.md"
 type: "document"
-community: "Sun Junhan"
+community: "Veille Chine 2026-12-26 : Travail et Efficacité"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sun_Junhan
+  - community/Veille_Chine_2026-12-26__Travail_et_Efficacité
 ---
 
 # L'Usine Digitale
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton Discovery Loop lève 1,2 milliard]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sun_Junhan
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Travail_et_Efficacité

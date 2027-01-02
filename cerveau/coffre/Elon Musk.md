@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t6.md"
 type: "concept"
-community: "Copilot"
+community: "Veille Outils & code 2027-01-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_Outils__code_2027-01-01
 ---
 
 # Elon Musk
@@ -30,4 +30,4 @@ tags:
 - [[Yann LeCun]] - `conceptually_related_to` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-01

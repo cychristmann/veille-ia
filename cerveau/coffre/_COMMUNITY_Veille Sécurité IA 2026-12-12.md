@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille Sécurité IA 2026-12-12
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[F5 BIG-IP]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
-- [[GitHub Bug Bounty Program]] - concept - veilles/veille-ia-sec-2026-12-13-t4.md
-- [[Tracebit AI Defense Research]] - concept - veilles/veille-ia-sec-2026-12-12-t1.md
-- [[Veille Sécurité IA 2026-12-12]] - document - veilles/veille-ia-sec-2026-12-12-t1.md
-- [[Veille Sécurité IA 2026-12-13 (T4)]] - document - veilles/veille-ia-sec-2026-12-13-t4.md
+- [[Actual]] - concept - veilles/veille-ia-fr-2026-12-22-t2.md
+- [[Holberton]] - concept - veilles/veille-ia-fr-2026-12-22-t2.md
+- [[Orsia]] - concept - veilles/veille-ia-fr-2026-12-22-t2.md
+- [[Veille France 2026-12-22  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-22-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,8 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Marché, investissements et actions IA]]
-- 1 edge to [[_COMMUNITY_AI Agents]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_ANSSI_1]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-12]] - degree 5, connects to 2 communities
+- [[Veille France 2026-12-22  Applications sectorielles]] - degree 6, connects to 3 communities

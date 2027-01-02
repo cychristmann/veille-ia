@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Lightroom Classic]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Photoshop]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Topaz Gigapixel]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Topaz Photo AI]] - code - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Dianli ETF Jingshun (159158)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[JinJing XinNeng (01783)]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[Shengmei Semiconductor]] - concept - veilles/veille-ia-cn-2026-11-16-t2.md
+- [[Veille Chine 2026-11-16  Infrastructure et puissance de calcul]] - document - veilles/veille-ia-cn-2026-11-16-t2.md
 
 ## Live Query (requires Dataview plugin)
 

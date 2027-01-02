@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-28-t1.md"
 type: "document"
-community: "Veille France 2026-12-10"
+community: "Veille Chine 2026-11-21"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-10
+  - community/Veille_Chine_2026-11-21
 ---
 
 # Veille France 2026-11-28 : Société et politique
@@ -19,4 +19,4 @@ tags:
 - [[Real Madrid  Mourinho se moque de l’IA et encense Vinicius !]] - `cites` [EXTRACTED]
 - [[Vincent Joralemon]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-10
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-21

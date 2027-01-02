@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-08-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-18 : Autres articles"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Autres_articles
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Veille États-Unis 2026-11-08 : Perception publique et sociétale
@@ -15,4 +15,4 @@ tags:
 - [[tech-insider.org]] - `cites` [EXTRACTED]
 - [[vr.org]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

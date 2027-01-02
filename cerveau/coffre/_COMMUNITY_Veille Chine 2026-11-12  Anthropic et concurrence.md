@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Jizhou Biotech]] - concept - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Meituan Tabbit 2.0 (Yewen)]] - code - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Meta WhatsApp AI Agents]] - concept - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Southeast University Zhuxin Model]] - concept - veilles/veille-ia-cn-2026-12-15-t2.md
-- [[Veille Chine 2026-12-15  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-15-t2.md
+- [[Dossier  Alliance européenne pour une IA souveraine]] - document - dossiers/2026-11-19-3.md
+- [[IA souveraine  pourquoi l’Europe doit accélérer]] - document - dossiers/2026-11-19-3.md
+- [[Nokia et Telia lancent un consortium]] - document - dossiers/2026-11-19-3.md
+- [[Nokia projette une gigafactory]] - document - dossiers/2026-11-19-3.md
+- [[OVHcloud  infrastructure IA]] - document - dossiers/2026-11-19-3.md
 
 ## Live Query (requires Dataview plugin)
 

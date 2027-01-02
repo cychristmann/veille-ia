@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-30 (T4)"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-30_T4
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # AI SDK
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-30 (T4)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-30_T4
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4

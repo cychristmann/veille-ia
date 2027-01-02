@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-12-22-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-22-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-15 : Modèles et performances"
+community: "GPT-6.2 Cyber"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+  - community/GPT-62_Cyber
 ---
 
 # Veille France 2026-12-22
@@ -21,4 +21,4 @@ tags:
 - [[Voxtral 3.1]] - `references` [EXTRACTED]
 - [[freee]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-15__Modèles_et_performances
+#graphify/document #graphify/EXTRACTED #community/GPT-62_Cyber

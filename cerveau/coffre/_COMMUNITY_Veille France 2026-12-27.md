@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[AI Chip Export Regulation]] - concept - veilles/veille-ia-us-2026-12-28-t1.md
-- [[Export Controls Modernization Act de 2026]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Politique SDAIA 'L'intelligence artificielle d'abord']] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Projet de loi chinois sur l'IA]] - concept - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Veille France 2026-12-28  Régulation et législation]] - document - veilles/veille-ia-fr-2026-12-28-t2.md
-- [[Veille États-Unis 2026-12-28  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-12-28-t1.md
+- [[LLM-jp-4.2 8B Thinking]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Ling-3.3-flash]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Netflix Inference Platform]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[PlayStation Privacy Policy]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[SenseNova-Decision-4B]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Veille France 2026-12-27]] - document - veilles/veille-ia-fr-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 

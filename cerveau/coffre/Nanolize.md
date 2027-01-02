@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t6.md"
 type: "code"
-community: "Model Context Protocol"
+community: "IA dans la production culturelle"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/IA_dans_la_production_culturelle
 ---
 
 # Nanolize
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-15 T6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/code #graphify/EXTRACTED #community/IA_dans_la_production_culturelle

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-15-t5.md"
 type: "concept"
-community: "Intel"
+community: "IA et Cybersécurité"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Intel
+  - community/IA_et_Cybersécurité
 ---
 
 # 汽车之家 (Autohome)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-15  Éthique, société et relations homme‑machine]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Intel
+#graphify/concept #graphify/EXTRACTED #community/IA_et_Cybersécurité

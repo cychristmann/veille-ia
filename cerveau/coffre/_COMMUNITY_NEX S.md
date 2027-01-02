@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[AMD Ryzen AI Max+ 495]] - concept - veilles/veille-ia-cn-2027-01-01-t1.md
-- [[AOOSTAR]] - concept - veilles/veille-ia-cn-2027-01-01-t1.md
-- [[NEX S]] - concept - veilles/veille-ia-cn-2027-01-01-t1.md
+- [[Veille Chine 2026-12-20  Développements industriels et économiques]] - document - veilles/veille-ia-cn-2026-12-20-t2.md
+- [[厦门大学人工智能学院]] - concept - veilles/veille-ia-cn-2026-12-20-t2.md
+- [[赛迪顾问 (CCID Consulting)]] - concept - veilles/veille-ia-cn-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

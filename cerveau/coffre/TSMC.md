@@ -11,6 +11,7 @@ tags:
 # TSMC
 
 ## Connections
+- [[AI Hardware Market]] - `conceptually_related_to` [EXTRACTED]
 - [[ASML]] - `references` [EXTRACTED]
 - [[Ayar Labs]] - `references` [EXTRACTED]
 - [[MediaTek]] - `references` [EXTRACTED]

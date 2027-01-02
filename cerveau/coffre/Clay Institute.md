@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t6.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-16"
+community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-16
+  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
 ---
 
 # Clay Institute
@@ -14,4 +14,4 @@ tags:
 - [[BSD Rank Conjecture]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16
+#graphify/concept #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA

@@ -1,18 +1,20 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-06-t3.md"
-type: "concept"
-community: "Salesforce"
+source_file: "feuilletons/f-0130.md"
+type: "code"
+community: "CoreWeave"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/CoreWeave
 ---
 
 # Marvell
 
 ## Connections
+- [[AI Hardware Market]] - `conceptually_related_to` [EXTRACTED]
 - [[CoreWeave]] - `shares_data_with` [INFERRED]
+- [[Lumentum]] - `references` [EXTRACTED]
 - [[Tower Semiconductor]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Salesforce
+#graphify/code #graphify/EXTRACTED #community/CoreWeave

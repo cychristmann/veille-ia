@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Claude_Code
 ---
 
 # AI Governance
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille États-Unis 2026-12-26  Gouvernance et régulation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

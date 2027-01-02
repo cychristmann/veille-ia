@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-19-t1.md"
 type: "concept"
-community: "LocalAI"
+community: "Superpowers Plugin"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/LocalAI
+  - community/Superpowers_Plugin
 ---
 
 # Bifrost
 
-#graphify/concept #graphify/EXTRACTED #community/LocalAI
+#graphify/concept #graphify/EXTRACTED #community/Superpowers_Plugin

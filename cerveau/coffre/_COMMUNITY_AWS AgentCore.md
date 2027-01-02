@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # AWS AgentCore
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AI Clarity]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
-- [[Brightfin]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
+- [[InclusionAI]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
+- [[MITNC-1.0]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
+- [[RefineICL-2]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +18,9 @@ members: 2
 TABLE source_file, type FROM #community/AWS_AgentCore
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+
+## Top bridge nodes
+- [[RefineICL-2]] - degree 3, connects to 1 community

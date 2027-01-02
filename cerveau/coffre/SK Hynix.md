@@ -1,16 +1,17 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t4.md"
 type: "concept"
-community: "Veille Chine 2026-12-10 : Chips & Infrastructure"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Chips__Infrastructure
+  - community/Intel
 ---
 
 # SK Hynix
 
 ## Connections
+- [[AI Hardware Market]] - `conceptually_related_to` [EXTRACTED]
 - [[ASML]] - `references` [EXTRACTED]
 - [[HBM4E]] - `references` [EXTRACTED]
 - [[Huawei]] - `conceptually_related_to` [EXTRACTED]
@@ -23,4 +24,4 @@ tags:
 - [[Veille États-Unis 2026-12-24]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-25  Adoption industrielle et économique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Chips__Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Intel

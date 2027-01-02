@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Xpeng
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Dossier Projet de loi américain KYC pour les modèles IA open source]] - document - dossiers/2026-12-11-3.md
-- [[Numerama]] - concept - veilles/veille-ia-fr-2026-12-03-t5.md
-- [[Projet de loi américain KYC pour modèles IA]] - concept - dossiers/2026-12-11-3.md
-- [[Ryan Lee]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
-- [[SCMP Tech]] - concept - feuilletons/f-0065.md
-- [[Sanxingdui Future Past]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - document - veilles/veille-ia-cn-2026-11-15-t1.md
-- [[投资界]] - concept - veilles/veille-ia-cn-2026-11-15-t1.md
+- [[Apple at Work Event]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[JOYNEXT]] - code - veilles/veille-ia-us-2026-12-28-t4.md
+- [[SENIOR]] - code - veilles/veille-ia-us-2026-12-28-t4.md
+- [[Turing AI Co-driving]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[VLA Adaptive Deceleration]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[X-VMC 2.0]] - concept - veilles/veille-ia-cn-2026-11-25-t5.md
+- [[XENITH]] - code - veilles/veille-ia-us-2026-12-28-t4.md
+- [[Xpeng]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[三顿半 (Saturnbird Coffee)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[哈啰 (Hello Bike)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[汪氏皮影 (Wang's Shadow Puppetry)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
-- 1 edge to [[_COMMUNITY_IT之家]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]]
+- 2 edges to [[_COMMUNITY_VLA]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
+- 1 edge to [[_COMMUNITY_何小鹏_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-28]]
 
 ## Top bridge nodes
-- [[SCMP Tech]] - degree 5, connects to 2 communities
-- [[Veille Chine 2026-11-15  Contenu et divertissement IA]] - degree 3, connects to 1 community
-- [[Ryan Lee]] - degree 3, connects to 1 community
-- [[Numerama]] - degree 2, connects to 1 community
+- [[Xpeng]] - degree 12, connects to 5 communities
+- [[Apple at Work Event]] - degree 5, connects to 1 community

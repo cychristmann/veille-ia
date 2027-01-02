@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t3.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Cryptographie post-quantique"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/GPT-63_Astra
+  - community/Cryptographie_post-quantique
 ---
 
 # Collectivités locales
@@ -14,4 +14,4 @@ tags:
 - [[Département du Var]] - `conceptually_related_to` [INFERRED]
 - [[Métropole toulonnaise]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/GPT-63_Astra
+#graphify/concept #graphify/INFERRED #community/Cryptographie_post-quantique

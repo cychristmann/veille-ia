@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t4.md"
 type: "concept"
-community: "T-Head"
+community: "Veille France 2026-12-29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/Veille_France_2026-12-29
 ---
 
 # AI时代，没有灵魂的“爱”，能否温暖人心？
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/T-Head
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-29

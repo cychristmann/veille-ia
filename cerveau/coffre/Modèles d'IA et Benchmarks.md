@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-09-t2.md"
 type: "concept"
-community: "CyberPlayground"
+community: "datasette-cluster-map"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CyberPlayground
+  - community/datasette-cluster-map
 ---
 
 # Modèles d'IA et Benchmarks
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-09  Modèles et performances]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CyberPlayground
+#graphify/concept #graphify/EXTRACTED #community/datasette-cluster-map

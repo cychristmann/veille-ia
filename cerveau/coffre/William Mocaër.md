@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t1.md"
 type: "concept"
-community: "Assistant de travail Tencent"
+community: "battle.training"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Assistant_de_travail_Tencent
+  - community/battletraining
 ---
 
 # William Mocaër
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Odystoria]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Assistant_de_travail_Tencent
+#graphify/concept #graphify/EXTRACTED #community/battletraining

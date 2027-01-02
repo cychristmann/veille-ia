@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Qualified
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AI made building a company much cheaper]] - concept - veilles/veille-ia-us-2027-01-01-t6.md
-- [[Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE]] - concept - veilles/veille-ia-us-2027-01-01-t6.md
-- [[Feuilleton ZeroTrain.ai Model Compilation]] - document - feuilletons/f-0127.md
-- [[Google Is Nixing Another Pixel Phone AI Feature]] - concept - veilles/veille-ia-us-2027-01-01-t6.md
-- [[Veille États-Unis 2027-01-01]] - document - veilles/veille-ia-us-2027-01-01-t6.md
-- [[ZeroTrain.ai]] - concept - feuilletons/f-0127.md
+- [[HarmonyOS 7]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[Huawei Mate 90]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[OSTA O1 Pro]] - code - veilles/veille-ia-cn-2026-11-17-t4.md
+- [[Veille Chine 2026-11-17 (T4)]] - document - veilles/veille-ia-cn-2026-11-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +19,3 @@ members: 6
 TABLE source_file, type FROM #community/Qualified
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2027-01-01]] - degree 5, connects to 1 community

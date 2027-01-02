@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-20-t6.md"
 type: "concept"
-community: "Dossier: L'IA menace la cryptographie"
+community: "Veille France 2026-11-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_menace_la_cryptographie
+  - community/Veille_France_2026-11-18
 ---
 
 # AI agent loop detection threshold
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_menace_la_cryptographie
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18

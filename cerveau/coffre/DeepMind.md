@@ -33,6 +33,7 @@ tags:
 - [[Signal]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-29]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-17  Modèles et plateformes IA]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-02  Applications sectorielles de l’IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-19  Financement et mouvements de marché]] - `references` [EXTRACTED]

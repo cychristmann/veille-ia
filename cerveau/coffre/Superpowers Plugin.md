@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t3.md"
 type: "concept"
-community: "Veille France 2026-12-19 : Autres articles"
+community: "Veille France 2026-12-08 : Investissements & Marché"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-19__Autres_articles
+  - community/Veille_France_2026-12-08__Investissements__Marché
 ---
 
 # Superpowers Plugin
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-19__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-08__Investissements__Marché

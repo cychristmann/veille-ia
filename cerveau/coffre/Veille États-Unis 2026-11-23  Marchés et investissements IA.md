@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-10 : Industries Créatives et Société"
+community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
+  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
 ---
 
 # Veille États-Unis 2026-11-23 : Marchés et investissements IA
@@ -19,4 +19,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[Nasdaq 100]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-10__Industries_Créatives_et_Société
+#graphify/document #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA

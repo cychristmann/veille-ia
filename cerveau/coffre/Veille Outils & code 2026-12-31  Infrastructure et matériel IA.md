@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-31-t3.md"
 type: "document"
-community: "Cursor"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Meta
 ---
 
 # Veille Outils & code 2026-12-31 : Infrastructure et matériel IA
@@ -16,4 +16,4 @@ tags:
 - [[Base Compute]] - `references` [EXTRACTED]
 - [[EnCharge AI EN3T Chip]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/Meta

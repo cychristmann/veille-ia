@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # YouTube
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Amazon ElastiCache]] - concept - veilles/veille-ia-dev-2026-12-08-t4.md
-- [[Amazon IVS]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Amazon Nova 2.5 Sonic]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Bedrock AgentCore]] - code - feuilletons/f-0076.md
-- [[Databox Genie]] - concept - veilles/veille-ia-dev-2026-12-12-t1.md
-- [[Hyland]] - concept - veilles/veille-ia-dev-2026-12-10-t2.md
-- [[Jamf Agentic AI Assistant]] - concept - veilles/veille-ia-dev-2026-12-11-t2.md
-- [[Model Context Protocol (MCP) Gateway]] - concept - veilles/veille-ia-dev-2026-12-30-t2.md
-- [[SWARM]] - concept - veilles/veille-ia-dev-2026-11-13-t3.md
-- [[SailPoint]] - code - feuilletons/f-0076.md
-- [[Senpex]] - concept - veilles/veille-ia-dev-2026-12-31-t1.md
-- [[Strands Box]] - code - veilles/veille-ia-dev-2026-12-09-t3.md
-- [[Strands harness]] - concept - veilles/veille-ia-dev-2026-11-19-t1.md
-- [[Veille Outils & code 2026-12-11  Agents autonomes et assistants]] - document - veilles/veille-ia-dev-2026-12-11-t2.md
+- [[Andrew Garbarino]] - concept - dossiers/2026-11-21-2.md
+- [[Bipartisan bill would require KYC checks for users of open-weight AI models]] - document - dossiers/2026-12-10-1.md
+- [[Dossier Vers une interdiction des modèles d’IA chinois dans les systèmes fédéraux américains]] - document - dossiers/2026-11-21-2.md
+- [[Département du Commerce]] - concept - dossiers/2026-12-10-1.md
+- [[House Energy and Commerce Committee]] - concept - dossiers/2026-12-10-1.md
+- [[John Moolenaar]] - concept - dossiers/2026-11-21-2.md
+- [[Josh Gottheimer]] - concept - dossiers/2026-12-10-1.md
+- [[Nvidia  Hugging Face défend l’IA open source après le départ de Jensen Huang]] - document - dossiers/2026-12-10-1.md
+- [[US Legislation on AI]] - concept - dossiers/2026-12-10-1.md
+- [[US bill targets anonymous access to foreign AI hacking tools]] - document - dossiers/2026-12-10-1.md
+- [[aa.com.tr]] - document - dossiers/2026-11-21-2.md
+- [[coinacademy.fr]] - document - dossiers/2026-11-21-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Autres articles]]
-- 1 edge to [[_COMMUNITY_Amazon Web Services]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_AWS Quick]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Autres articles_1]]
 
 ## Top bridge nodes
-- [[Bedrock AgentCore]] - degree 21, connects to 9 communities
+- [[US Legislation on AI]] - degree 11, connects to 4 communities

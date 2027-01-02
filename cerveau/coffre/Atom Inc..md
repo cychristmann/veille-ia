@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t4.md"
 type: "code"
-community: "Exploitation Agent"
+community: "Ramp"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exploitation_Agent
+  - community/Ramp
 ---
 
 # Atom Inc.
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Renesas Electronics Corp.]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exploitation_Agent
+#graphify/code #graphify/EXTRACTED #community/Ramp

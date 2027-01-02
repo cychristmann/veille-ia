@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[2026 Damo Award]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[5th AI & Future Media Innovation Competition]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[AI + Natural Resources]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[No. 1 Department Store]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Southern Finance Forum]] - concept - veilles/veille-ia-cn-2026-12-05-t5.md
-- [[Veille Chine 2026-12-05  IA dans les médias]] - document - veilles/veille-ia-cn-2026-12-05-t5.md
+- [[Agnes AI]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[Douyin Group]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[Veille Chine 2026-12-26  Économie et Médias]] - document - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[Y Combinator (YC)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[南京鼓楼“灯塔计划” (Nanjing Gulou Lighthouse Project)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
+- [[珠海·模数空间 (Zhuhai Modu Space)]] - concept - veilles/veille-ia-cn-2026-12-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +21,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-05__IA_dans_les_médias
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Meta_1]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-26  Économie et Médias]] - degree 6, connects to 1 community

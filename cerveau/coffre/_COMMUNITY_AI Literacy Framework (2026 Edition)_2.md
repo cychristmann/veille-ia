@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AI Literacy Framework (2026 Edition)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
-- [[Ministry of Education (China)]] - concept - veilles/veille-ia-cn-2026-11-30-t3.md
+- [[PRISM Benchmark]] - concept - veilles/veille-ia-dev-2026-12-04-t5.md
+- [[Veille Outils & code 2026-12-04  Évaluation, sûreté et performances des modèles IA]] - document - veilles/veille-ia-dev-2026-12-04-t5.md
 
 ## Live Query (requires Dataview plugin)
 

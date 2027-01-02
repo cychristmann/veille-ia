@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0076.md"
 type: "document"
-community: "Veille États-Unis 2026-11-17 : Régulation et litiges"
+community: "兰州大学"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+  - community/兰州大学
 ---
 
 # Feuilleton : L’IA agentique intensifie les cyber‑attaques massives
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Régulation_et_litiges
+#graphify/document #graphify/EXTRACTED #community/兰州大学

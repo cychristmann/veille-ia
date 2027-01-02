@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "ByteDance"
+community: "Amazon Web Services"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ByteDance
+  - community/Amazon_Web_Services
 ---
 
 # ByteDance
@@ -23,4 +23,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-31 T1]] - `references` [EXTRACTED]
 - [[梁汝波]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ByteDance
+#graphify/concept #graphify/EXTRACTED #community/Amazon_Web_Services

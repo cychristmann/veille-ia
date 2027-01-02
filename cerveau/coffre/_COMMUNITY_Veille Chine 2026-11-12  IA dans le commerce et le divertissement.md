@@ -1,19 +1,25 @@
 ---
 type: community
-members: 6
+members: 12
 ---
 
 # Veille Chine 2026-11-12 : IA dans le commerce et le divertissement
 
-**Members:** 6 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[JD.com]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Taobao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - document - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[傲融云客]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[息壤杯]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
-- [[绿地南昌卢塞恩OPC社区]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[BodyWHAT]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[Corse Matin]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Groupe Giboire]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[LaQuotidienne.fr]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Journal des Entreprises]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Le Moniteur]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Maddyness]] - concept - feuilletons/f-0022.md
+- [[Parti UDI]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[SACEM]] - concept - veilles/veille-ia-fr-2026-11-27-t4.md
+- [[TIDAL]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[TendanceHotellerie]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
+- [[Veille France 2026-11-27]] - document - veilles/veille-ia-fr-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
-- 1 edge to [[_COMMUNITY_Doubao]]
-- 1 edge to [[_COMMUNITY_ByteDance]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-30  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]]
+- 1 edge to [[_COMMUNITY_TSMC]]
+- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Cryptographie post-quantique]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-12  IA dans le commerce et le divertissement]] - degree 7, connects to 2 communities
-- [[JD.com]] - degree 2, connects to 1 community
+- [[Veille France 2026-11-27]] - degree 22, connects to 11 communities

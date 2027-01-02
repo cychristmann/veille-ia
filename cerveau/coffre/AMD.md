@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-10-t1.md"
+source_file: "veilles/veille-ia-us-2026-11-22-t3.md"
 type: "concept"
 community: "AMD"
 tags:
@@ -11,6 +11,7 @@ tags:
 # AMD
 
 ## Connections
+- [[AI Hardware Market]] - `conceptually_related_to` [EXTRACTED]
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - `references` [EXTRACTED]
 - [[David Tepper]] - `references` [EXTRACTED]
 - [[Dossier  Désactivation à distance des puces IA]] - `references` [EXTRACTED]

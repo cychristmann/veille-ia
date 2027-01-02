@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-12-t5.md"
 type: "concept"
-community: "Veille Sécurité IA 2026-12-11 T4"
+community: "Nubia"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Sécurité_IA_2026-12-11_T4
+  - community/Nubia
 ---
 
 # Nubia
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-11-12  Produits grand public et IA générative]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-11_T4
+#graphify/concept #graphify/EXTRACTED #community/Nubia

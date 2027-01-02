@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-18-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-21"
+community: "Salesforce"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-21
+  - community/Salesforce
 ---
 
 # Agents IA
@@ -16,4 +16,4 @@ tags:
 - [[Google]] - `conceptually_related_to` [EXTRACTED]
 - [[OpenAI]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-21
+#graphify/concept #graphify/EXTRACTED #community/Salesforce

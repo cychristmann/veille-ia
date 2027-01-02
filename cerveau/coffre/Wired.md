@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-1.md"
 type: "concept"
-community: "Copilot"
+community: "Chine"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Chine
 ---
 
 # Wired
@@ -15,4 +15,4 @@ tags:
 - [[CISA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-12  Sécurité, risques et éthique]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/Chine

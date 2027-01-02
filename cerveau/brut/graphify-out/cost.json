@@ -293,8 +293,14 @@
       "input_tokens": 51301,
       "output_tokens": 53738,
       "files": 1597
+    },
+    {
+      "date": "2027-01-02T06:08:58.002814+00:00",
+      "input_tokens": 47142,
+      "output_tokens": 42840,
+      "files": 1630
     }
   ],
-  "total_input_tokens": 2645792,
-  "total_output_tokens": 2607480
+  "total_input_tokens": 2692934,
+  "total_output_tokens": 2650320
 }

@@ -30,16 +30,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Apple]]
-- 1 edge to [[_COMMUNITY_Sam Altman]]
+- 1 edge to [[_COMMUNITY_GPT-6.2 Cyber]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-01  Régulation et politique]]
 - 1 edge to [[_COMMUNITY_Veille Chine 2026-11-18  Financement et marché]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-10  Industries Créatives et Société]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_DeepMind_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Dossier  Renforcement de l’alliance industrielle européenne d’IA]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_2]]
 
 ## Top bridge nodes
 - [[JPMorgan]] - degree 12, connects to 7 communities

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[HandsFree]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
-- [[Today AI]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
-- [[齐俊元]] - concept - veilles/veille-ia-cn-2026-12-30-t3.md
+- [[Pan Gongsheng]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[People's Bank of China (PBOC)]] - concept - veilles/veille-ia-cn-2026-12-04-t1.md
+- [[Veille Chine 2026-12-04 Politique et régulation]] - document - veilles/veille-ia-cn-2026-12-04-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-08-t5.md"
 type: "concept"
-community: "Agence du médicament"
+community: "Veille Outils & code 2026-12-13 : Benchmarks, performances et coûts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Agence_du_médicament
+  - community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts
 ---
 
 # Marvel
 
-#graphify/concept #graphify/EXTRACTED #community/Agence_du_médicament
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts

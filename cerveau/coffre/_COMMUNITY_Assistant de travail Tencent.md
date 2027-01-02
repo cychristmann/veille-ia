@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Odystoria]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[William Mocaër]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[Sand.ai]] - concept - veilles/veille-ia-cn-2026-12-29-t2.md
+- [[网宿科技 (Wangsu Tech)]] - concept - veilles/veille-ia-cn-2026-12-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 

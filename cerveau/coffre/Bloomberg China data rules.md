@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t5.md"
 type: "document"
-community: "Veille Outils & code 2026-12-20"
+community: "European Union"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-20
+  - community/European_Union
 ---
 
 # Bloomberg: China data rules
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26  Avancées technologiques et applications]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-20
+#graphify/document #graphify/EXTRACTED #community/European_Union

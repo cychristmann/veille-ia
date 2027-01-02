@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-26-t2.md"
 type: "concept"
-community: "Veille Chine 2026-12-26 : Industrie, Équipements et Infras"
+community: "Veille États-Unis 2026-12-13 : Recherche et Avancées Scientifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras
+  - community/Veille_États-Unis_2026-12-13__Recherche_et_Avancées_Scientifiques
 ---
 
 # RayNeo AI Glasses Market
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-26  Industrie, Équipements et Infras]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Industrie_Équipements_et_Infras
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13__Recherche_et_Avancées_Scientifiques

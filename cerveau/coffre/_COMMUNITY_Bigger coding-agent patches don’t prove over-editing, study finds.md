@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  L'IA bouleverse la recherche scientifique et mathématique]] - document - feuilletons/f-0036.md
+- [[Clarence]] - concept - dossiers/2026-12-27-1.md
 
 ## Live Query (requires Dataview plugin)
 

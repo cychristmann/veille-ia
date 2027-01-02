@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-11-21-t1.md"
-type: "concept"
+source_file: "feuilletons/f-0131.md"
+type: "code"
 community: "SpaceX"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/SpaceX
 ---
@@ -18,6 +18,7 @@ tags:
 - [[Broadcom]] - `conceptually_related_to` [EXTRACTED]
 - [[Cursor]] - `conceptually_related_to` [INFERRED]
 - [[Cursor]] - `references` [EXTRACTED]
+- [[Dossier Data-centers IA en orbite]] - `references` [EXTRACTED]
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[FCC]] - `references` [EXTRACTED]
 - [[Feuilleton  SpaceX développe sa propre puce d'IA avec Broadcom]] - `references` [EXTRACTED]
@@ -33,10 +34,13 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `shares_data_with` [INFERRED]
 - [[Open Secure AI Alliance]] - `references` [EXTRACTED]
+- [[Orbital AI Data Centers]] - `conceptually_related_to` [EXTRACTED]
+- [[Orbital AI Data Centers]] - `references` [EXTRACTED]
 - [[Orbital AI Infrastructure]] - `references` [EXTRACTED]
 - [[Project Starmind]] - `references` [EXTRACTED]
 - [[Project Starmind]] - `references` [EXTRACTED]
 - [[Projet Kessel]] - `conceptually_related_to` [EXTRACTED]
+- [[Projet Starmind]] - `references` [EXTRACTED]
 - [[SpaceXAI]] - `references` [EXTRACTED]
 - [[Starcloud]] - `references` [EXTRACTED]
 - [[Starmind]] - `references` [EXTRACTED]
@@ -63,6 +67,7 @@ tags:
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-13  Infrastructures, Matériel et Géopolitique]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-17]] - `references` [EXTRACTED]
+- [[Veille États-Unis 2027-01-02  Industrie, produits et marchés]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/code #graphify/EXTRACTED #community/SpaceX

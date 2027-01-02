@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t4.md"
 type: "concept"
-community: "Grok Bot"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Grok_Bot
+  - community/Amazon
 ---
 
 # AI Hallucination Challenges
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13  Régulation, compétition et marché]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Grok_Bot
+#graphify/concept #graphify/EXTRACTED #community/Amazon

@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # METR
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Labor Impact]] - concept - veilles/veille-ia-us-2026-11-27-t2.md
-- [[AI Transformation]] - concept - feuilletons/f-0050.md
-- [[ECC]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[Feuilleton 0050]] - document - feuilletons/f-0050.md
-- [[Feuilleton SAP acquiert la société française d'IA Pigment]] - document - feuilletons/f-0105.md
-- [[McKinsey]] - concept - veilles/veille-ia-fr-2026-12-30-t5.md
-- [[Next]] - concept - veilles/veille-ia-fr-2026-11-27-t1.md
-- [[Pigment]] - concept - feuilletons/f-0105.md
-- [[S4HANA]] - concept - veilles/veille-ia-fr-2026-12-13-t1.md
-- [[SAP]] - concept - feuilletons/f-0050.md
-- [[Veille États-Unis 2026-11-27  Impact sur l'emploi et l'économie]] - document - veilles/veille-ia-us-2026-11-27-t2.md
-- [[Veille États-Unis 2026-11-29  Impact économique et marché du travail]] - document - veilles/veille-ia-us-2026-11-29-t2.md
+- [[Flurra]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Genetec Model Context Protocol Connector]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Hub]] - concept - veilles/veille-ia-cn-2026-11-23-t4.md
+- [[NEXUS]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Superframes]] - code - veilles/veille-ia-dev-2026-11-26-t4.md
+- [[Veille Outils & code 2026-11-26 (T4)]] - document - veilles/veille-ia-dev-2026-11-26-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-30_1]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-24]]
-- 1 edge to [[_COMMUNITY_AI Agents_1]]
-- 1 edge to [[_COMMUNITY_AI Impact on Finance and Markets]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
 
 ## Top bridge nodes
-- [[SAP]] - degree 13, connects to 5 communities
-- [[McKinsey]] - degree 2, connects to 1 community
+- [[Hub]] - degree 3, connects to 2 communities
+- [[Veille Outils & code 2026-11-26 (T4)]] - degree 6, connects to 1 community

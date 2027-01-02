@@ -10,7 +10,7 @@ members: 9
 ## Members
 - [[Dossier L'auto-amélioration chez DeepMind]] - document - dossiers/2026-11-29-1.md
 - [[Impact de l'IA sur la société]] - concept - veilles/veille-ia-cn-2026-12-24-t3.md
-- [[Recursive Self-Improvement]] - concept - dossiers/2026-11-29-1.md
+- [[Recursive Self-Improvement]] - concept - veilles/veille-ia-dev-2026-12-22-t4.md
 - [[Stanford HAI]] - concept - dossiers/2026-12-22-3.md
 - [[Veille Chine 2026-12-24  Médias, contenu et éducation]] - document - veilles/veille-ia-cn-2026-12-24-t3.md
 - [[Veille États-Unis 2026-12-08  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-08-t1.md
@@ -28,7 +28,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
 - 1 edge to [[_COMMUNITY_DeepMind]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27]]
 

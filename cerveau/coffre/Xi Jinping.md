@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0077.md"
 type: "concept"
-community: "Donald Trump"
+community: "Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques
 ---
 
 # Xi Jinping
@@ -17,4 +17,4 @@ tags:
 - [[Trump]] - `references` [EXTRACTED]
 - [[WAIC 2026]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques

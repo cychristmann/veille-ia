@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-06-t1.md"
 type: "concept"
-community: "Allspring Global Investments"
+community: "EnBW Energie Baden-Württemberg AG"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Allspring_Global_Investments
+  - community/EnBW_Energie_Baden-Württemberg_AG
 ---
 
 # Wan 4.0
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Black Falcon]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Allspring_Global_Investments
+#graphify/concept #graphify/INFERRED #community/EnBW_Energie_Baden-Württemberg_AG

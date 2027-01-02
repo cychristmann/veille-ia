@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Bernstein]] - concept - veilles/veille-ia-cn-2027-01-01-t1.md
-- [[Veille Chine 2027-01-01]] - document - veilles/veille-ia-cn-2027-01-01-t1.md
+- [[Phai-E1]] - concept - veilles/veille-ia-cn-2026-12-25-t5.md
+- [[PhanthyMotus]] - concept - veilles/veille-ia-cn-2026-12-25-t5.md
 
 ## Live Query (requires Dataview plugin)
 

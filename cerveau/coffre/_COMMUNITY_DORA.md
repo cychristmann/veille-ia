@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Anne Gagneux]] - concept - veilles/veille-ia-fr-2026-12-22-t4.md
+- [[Consommation d'eau de l'IA]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

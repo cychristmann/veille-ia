@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "concept"
-community: "MedGemma 2"
+community: "SpaceX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/SpaceX
 ---
 
 # AlphaFold Kinome
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-13]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/MedGemma_2
+#graphify/concept #graphify/EXTRACTED #community/SpaceX

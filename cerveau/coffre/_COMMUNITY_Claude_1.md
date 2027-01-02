@@ -1,43 +1,47 @@
 ---
 type: community
-members: 30
+members: 34
 ---
 
 # Claude
 
-**Members:** 30 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AI Is Not Intelligent]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[AWS details how Zuora improved AI incident recall using another AI as its reference]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Agents take the wheel Robinhood’s AI trading leap]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Ari Emanuel says years of representing talent taught him something he still thinks AI lacks]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[Beyond the Superintelligence Race A Humanist AI Strategy for Europe]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[Bitcoin rallies after Anthropic research appears to temper quantum jitters]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Build an AI agent kill switch that stops a runaway run in seconds]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Cryptography Group Calls for ‘Fair and Non-Discriminatory’ AI Access]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[Everyone is tiring of AI content, especially Gen Z]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Google lets schools turn off AI in search but leaves an oversight gap]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[How to Set an AI Agent Confidence Threshold Escalation Rule That Holds]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[Job Postings Show Early Signs of AI Automation Impact]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Kansas declares disaster as AI hack leaves thousands waiting for unemployment checks]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Kwik Trip, Speedway and Wawa Sued Over Alleged AI Gas Price Fixing]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[OpenAI makes safety cases mandatory for all frontier AI research projects]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[OpenAI’s ‘wedding’ report shows the risks of humanizing AI]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[OpenClaw lets users ask about files without interrupting ongoing work]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Researchers outline guardrails for responsible AI use in healthcare]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[SAP is buying French AI firm Pigment]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Samsung and Intel bring AI-powered vRAN to commercial networks]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Superhuman agrees to settlement of up to $3.5 million over Grammarly’s AI experts]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Texas bill would bar AI from marriage, property ownership and legal personhood]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[The AI Agent Is Becoming a Private Employee]] - concept - veilles/veille-ia-us-2026-12-22-t5.md
-- [[The geography of risk How geospatial intelligence informs AI infrastructure investment]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Thousands of California Nurses on Strike Over AI Concerns]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Trump says, 'We'll see' when asked if he will sign AI chips export control bill]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Veille États-Unis 2026-12-22  Éthique, société et perception de l’IA]] - document - veilles/veille-ia-us-2026-12-22-t5.md
-- [[Veille États-Unis 2026-12-23]] - document - veilles/veille-ia-us-2026-12-23-t6.md
-- [[Who Decides What A.I. Music Is]] - concept - veilles/veille-ia-us-2026-12-23-t6.md
+- [[AI Chip Export Restriction Bill]] - concept - feuilletons/f-0080.md
+- [[AI Overwatch Act]] - concept - dossiers/2026-11-15-1.md
+- [[BLADE Act]] - concept - dossiers/2026-12-28-3.md
+- [[Blackwell Architecture]] - concept - dossiers/2026-12-26-2.md
+- [[China]] - concept - feuilletons/f-0001.md
+- [[Chinese Ministry of Commerce]] - concept - dossiers/2026-12-26-2.md
+- [[Chip Security Act]] - concept - dossiers/2026-11-15-1.md
+- [[Dossier Exportation de puces IA vers la Chine]] - document - dossiers/2026-12-22-1.md
+- [[Dossier Exportations de puces IA vers la Chine]] - document - dossiers/2026-12-25-1.md
+- [[Dossier Guerre technologique et chaîne d'approvisionnement]] - document - dossiers/2026-12-24-3.md
+- [[Dossier Guerre technologique et restrictions puces IA]] - document - dossiers/2026-12-23-2.md
+- [[Dossier Le revirement de Trump sur la loi de restriction des puces IA destinées à la Chine]] - document - dossiers/2026-12-28-3.md
+- [[Export Controls Modernization Act]] - concept - dossiers/2026-12-24-3.md
+- [[Export Controls Modernization Act of 2026 (S. 6088)]] - concept - dossiers/2026-12-28-3.md
+- [[FIS]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Gigabyte]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Government Accountability Project]] - concept - dossiers/2026-12-19-1.md
+- [[Helium Export Ban]] - concept - dossiers/2026-12-24-3.md
+- [[KT]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Linformatique.org]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[MATCH Act]] - concept - dossiers/2026-12-22-1.md
+- [[Nvidia B200]] - concept - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Orbital AI Infrastructure]] - concept - dossiers/2026-11-13-3.md
+- [[Terence Tao]] - concept - veilles/veille-ia-us-2026-12-03-t2.md
+- [[Tom Cotton]] - concept - dossiers/2026-12-22-1.md
+- [[US Congress]] - concept - veilles/veille-ia-us-2026-12-30-t1.md
+- [[United States]] - concept - veilles/veille-ia-us-2026-11-17-t1.md
+- [[Veille Chine 2026-12-10  Chips & Infrastructure]] - document - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[Veille États-Unis 2026-11-30  Infrastructure & Hardware]] - document - veilles/veille-ia-us-2026-11-30-t1.md
+- [[Veille États-Unis 2026-12-16  Régulation et politique IA]] - document - veilles/veille-ia-us-2026-12-16-t2.md
+- [[Veille États-Unis 2026-12-21  Régulation et politique de l'IA]] - document - veilles/veille-ia-us-2026-12-21-t2.md
+- [[Veille États-Unis 2026-12-22  Régulation et législation]] - document - veilles/veille-ia-us-2026-12-22-t1.md
+- [[miamiherald.com]] - concept - dossiers/2026-12-23-2.md
+- [[sixactualites.fr]] - concept - dossiers/2026-12-23-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,3 +49,29 @@ members: 30
 TABLE source_file, type FROM #community/Claude
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 14 edges to [[_COMMUNITY_NVIDIA]]
+- 3 edges to [[_COMMUNITY_ICAID]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]]
+- 2 edges to [[_COMMUNITY_Sam Altman_1]]
+- 2 edges to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Jensen Huang_1]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Chine_1]]
+- 1 edge to [[_COMMUNITY_DeepMind]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Dossier Collecte secrète de données par Claude Desktop_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Technical Marking]]
+
+## Top bridge nodes
+- [[US Congress]] - degree 20, connects to 7 communities
+- [[China]] - degree 12, connects to 5 communities
+- [[Dossier Exportations de puces IA vers la Chine]] - degree 6, connects to 3 communities
+- [[Linformatique.org]] - degree 3, connects to 2 communities
+- [[Orbital AI Infrastructure]] - degree 3, connects to 2 communities

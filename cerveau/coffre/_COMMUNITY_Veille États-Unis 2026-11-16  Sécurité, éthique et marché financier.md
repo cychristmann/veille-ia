@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Veille États-Unis 2026-11-16 : Sécurité, éthique et marché financier
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ARTEX AI Hacking Tool]] - concept - veilles/veille-ia-us-2026-11-16-t4.md
-- [[FBI AI Threat Reports]] - concept - veilles/veille-ia-us-2026-11-16-t4.md
-- [[Veille États-Unis 2026-11-16  Sécurité, éthique et marché financier]] - document - veilles/veille-ia-us-2026-11-16-t4.md
+- [[Japan's draft AI law]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Michelle Hinchey]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[New York court AI bill]] - concept - veilles/veille-ia-us-2026-11-28-t1.md
+- [[Veille États-Unis 2026-11-28  Régulation et législation]] - document - veilles/veille-ia-us-2026-11-28-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t1.md"
 type: "concept"
-community: "AI Governance"
+community: "Claude Code"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Claude_Code
 ---
 
 # China AI Training Data Policy
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26  Gouvernance et régulation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Governance
+#graphify/concept #graphify/EXTRACTED #community/Claude_Code

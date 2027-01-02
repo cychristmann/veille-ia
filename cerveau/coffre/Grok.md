@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-20-t4.md"
-type: "concept"
-community: "Copilot"
+source_file: "dossiers/2026-12-08-3.md"
+type: "code"
+community: "Veille Outils & code 2027-01-01"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_Outils__code_2027-01-01
 ---
 
 # Grok
@@ -25,4 +25,4 @@ tags:
 - [[Veille États-Unis 2026-11-14  Agents et Outils Technologiques]] - `references` [EXTRACTED]
 - [[xAI]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-01

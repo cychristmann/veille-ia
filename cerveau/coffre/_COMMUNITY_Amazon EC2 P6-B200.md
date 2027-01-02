@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Microsoft Korea]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
-- [[S2W]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
-- [[South Korean Financial Sector]] - concept - veilles/veille-ia-sec-2026-12-22-t1.md
+- [[AWS Outside Guardrails]] - concept - veilles/veille-ia-dev-2026-12-24-t3.md
+- [[Safety Cases]] - concept - veilles/veille-ia-dev-2026-12-24-t3.md
+- [[Veille Outils & code 2026-12-24  Sécurité, Guardrails et Gouvernance]] - document - veilles/veille-ia-dev-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +18,9 @@ members: 3
 TABLE source_file, type FROM #community/Amazon_EC2_P6-B200
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Safety Cases]] - degree 2, connects to 1 community

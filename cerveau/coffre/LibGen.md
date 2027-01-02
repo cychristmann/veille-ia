@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-31-2.md"
 type: "concept"
-community: "AI Security"
+community: "Project Vellum"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/Project_Vellum
 ---
 
 # LibGen
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Project Vellum]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Security
+#graphify/concept #graphify/EXTRACTED #community/Project_Vellum

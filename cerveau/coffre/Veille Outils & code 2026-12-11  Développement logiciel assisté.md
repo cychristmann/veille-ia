@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-27 (T3)"
+community: "Veille France 2027-01-01"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-27_T3
+  - community/Veille_France_2027-01-01
 ---
 
 # Veille Outils & code 2026-12-11 : Développement logiciel assisté
@@ -16,4 +16,4 @@ tags:
 - [[Lovable]] - `references` [EXTRACTED]
 - [[Vibe]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-27_T3
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2027-01-01

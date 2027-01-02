@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0045.md"
 type: "concept"
-community: "Kevin Feige"
+community: "同花顺财经"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Kevin_Feige
+  - community/同花顺财经
 ---
 
 # AI Chatbot Toys
 
-#graphify/concept #graphify/EXTRACTED #community/Kevin_Feige
+#graphify/concept #graphify/EXTRACTED #community/同花顺财经

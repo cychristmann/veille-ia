@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Crunchbase
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AI-powered Hacking]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
-- [[Rogue AI Agents]] - concept - veilles/veille-ia-us-2026-12-20-t2.md
-- [[Veille États-Unis 2026-12-20  Sécurité et risques]] - document - veilles/veille-ia-us-2026-12-20-t2.md
+- [[Crunchbase]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Veille France 2026-12-14  Investissements, marchés et compétitivité]] - document - veilles/veille-ia-fr-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

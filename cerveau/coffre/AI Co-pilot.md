@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Xpeng"
+community: "VLA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Xpeng
+  - community/VLA
 ---
 
 # AI Co-pilot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Turing Architecture]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Xpeng
+#graphify/concept #graphify/EXTRACTED #community/VLA

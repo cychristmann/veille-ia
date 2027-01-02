@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t1.md"
 type: "document"
-community: "Veille Outils & code 2026-12-10 (T5)"
+community: "Air Space Intelligence"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-10_T5
+  - community/Air_Space_Intelligence
 ---
 
 # Veille États-Unis 2026-12-19 : Régulation et gouvernance
@@ -14,4 +14,4 @@ tags:
 - [[Portland City Council]] - `references` [EXTRACTED]
 - [[SMART]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10_T5
+#graphify/document #graphify/EXTRACTED #community/Air_Space_Intelligence

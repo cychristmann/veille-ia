@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # CyberStrikeAI
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[同德 (Palit)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
-- [[影驰 (GALAX)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[CyberStrikeAI]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

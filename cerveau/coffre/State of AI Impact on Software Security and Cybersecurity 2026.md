@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-11-17 (T4)"
+community: "Veille Chine 2026-12-15 : Régulation et gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T4
+  - community/Veille_Chine_2026-12-15__Régulation_et_gouvernance
 ---
 
 # State of AI Impact on Software Security and Cybersecurity 2026
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-11-17 (T4)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T4
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Régulation_et_gouvernance

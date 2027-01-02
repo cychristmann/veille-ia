@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "ICAID"
+community: "Veille Outils & code 2026-11-24 (T4)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ICAID
+  - community/Veille_Outils__code_2026-11-24_T4
 ---
 
 # Intuit
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NightFalcon]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ICAID
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-24_T4

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0080.md"
 type: "concept"
-community: "Donald Trump"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/Claude
 ---
 
 # AI Chip Export Restriction Bill
@@ -15,4 +15,4 @@ tags:
 - [[NVIDIA]] - `conceptually_related_to` [INFERRED]
 - [[US Congress]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/Claude

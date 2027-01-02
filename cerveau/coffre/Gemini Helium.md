@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t4.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-19"
+community: "JPMorgan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-19
+  - community/JPMorgan
 ---
 
 # Gemini Helium
@@ -21,4 +21,4 @@ tags:
 - [[Veille Outils & code 2026-12-21]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-22 (T3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/JPMorgan

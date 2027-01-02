@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Kalray]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[AI Chatbot Toys]] - concept - feuilletons/f-0045.md
 
 ## Live Query (requires Dataview plugin)
 

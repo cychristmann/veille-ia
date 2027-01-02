@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Anthropic Global AI Pause Proposal]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[California AI Standards Bill]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[Hoel and Aguirre Paper on AI Accountability]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[NSA AI-powered Cryptography Restrictions]] - concept - veilles/veille-ia-us-2026-12-07-t1.md
-- [[Veille États-Unis 2026-12-07]] - document - veilles/veille-ia-us-2026-12-07-t1.md
+- [[Google FTC Settlement]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Nvidia AI Chip Exports]] - concept - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Springfield AI Moratorium]] - concept - veilles/veille-ia-us-2026-12-18-t2.md
+- [[Veille États-Unis 2026-12-18 (Régulation)]] - document - veilles/veille-ia-us-2026-12-18-t1.md
+- [[Veille États-Unis 2026-12-18 (Éducation)]] - document - veilles/veille-ia-us-2026-12-18-t2.md
 
 ## Live Query (requires Dataview plugin)
 

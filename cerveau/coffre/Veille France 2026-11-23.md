@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-15 : Modèles et plateformes IA"
+community: "Veille France 2027-01-01"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-15__Modèles_et_plateformes_IA
+  - community/Veille_France_2027-01-01
 ---
 
 # Veille France 2026-11-23
@@ -25,4 +25,4 @@ tags:
 - [[IA et vitesse sociétale]] - `references` [EXTRACTED]
 - [[TikTok IA Transparence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-15__Modèles_et_plateformes_IA
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2027-01-01

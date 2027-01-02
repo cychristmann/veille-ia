@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-25-t2.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Veille Outils & code 2026-12-30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Veille_Outils__code_2026-12-30
 ---
 
 # JFrog
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-30

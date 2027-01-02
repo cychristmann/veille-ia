@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-10-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-08"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-08
+  - community/Microsoft
 ---
 
 # Brad Smith
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Microsoft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

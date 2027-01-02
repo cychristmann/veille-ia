@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Barracuda
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[EVA-Bench]] - concept - veilles/veille-ia-dev-2026-12-02-t3.md
+- [[LEO Technologies]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
+- [[Verus]] - concept - veilles/veille-ia-us-2026-11-22-t4.md
 
 ## Live Query (requires Dataview plugin)
 

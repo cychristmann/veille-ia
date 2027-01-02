@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-29-1.md"
 type: "concept"
-community: "Dossier: OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA"
+community: "Assistant IA de santé publique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+  - community/Assistant_IA_de_santé_publique
 ---
 
 # Assurance Maladie
@@ -14,4 +14,4 @@ tags:
 - [[Assistant IA de santé publique]] - `references` [EXTRACTED]
 - [[Dossier Assistant IA de santé publique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_OpenAI_plaide_pour_une_agence_fédérale_américaine_de_gouvernance_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Assistant_IA_de_santé_publique

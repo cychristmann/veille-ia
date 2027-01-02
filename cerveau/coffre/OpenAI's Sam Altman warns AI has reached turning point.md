@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t6.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-26"
+community: "DeepMind"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-26
+  - community/DeepMind
 ---
 
 # OpenAI's Sam Altman warns AI has reached turning point
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-26
+#graphify/concept #graphify/EXTRACTED #community/DeepMind

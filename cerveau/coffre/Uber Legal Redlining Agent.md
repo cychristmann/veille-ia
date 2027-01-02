@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-17-t1.md"
 type: "concept"
-community: "Ascend"
+community: "Veille Chine 2026-12-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Ascend
+  - community/Veille_Chine_2026-12-16
 ---
 
 # Uber Legal Redlining Agent
@@ -15,4 +15,4 @@ tags:
 - [[OpenSearch]] - `references` [EXTRACTED]
 - [[Redis]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Ascend
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-16

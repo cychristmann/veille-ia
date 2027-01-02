@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-31"
+community: "Veille Chine 2026-12-30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-31
+  - community/Veille_Chine_2026-12-30
 ---
 
 # MAGI-2
@@ -15,4 +15,4 @@ tags:
 - [[Veille Chine 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-31]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-31
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-30

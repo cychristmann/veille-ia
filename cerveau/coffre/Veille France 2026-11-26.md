@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-fr-2026-11-26-t2.md"
+source_file: "veilles/veille-ia-fr-2026-11-26-t3.md"
 type: "document"
-community: "GPT-6.3 Astra"
+community: "Cryptographie post-quantique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Cryptographie_post-quantique
 ---
 
 # Veille France 2026-11-26
@@ -25,4 +25,4 @@ tags:
 - [[Spotify]] - `references` [EXTRACTED]
 - [[Ubisoft]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/document #graphify/EXTRACTED #community/Cryptographie_post-quantique

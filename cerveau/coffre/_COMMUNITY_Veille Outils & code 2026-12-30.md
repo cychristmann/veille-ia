@@ -1,13 +1,14 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Veille Outils & code 2026-12-30
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
+- [[Ascend 950]] - concept - veilles/veille-ia-cn-2026-12-30-t2.md
 - [[Dictator (Telegram Assistant)]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
 - [[GWM-Elysium-v1]] - concept - veilles/veille-ia-dev-2026-12-30-t3.md
 - [[Gemini Orchestrator]] - concept - veilles/veille-ia-dev-2026-12-30-t2.md
@@ -18,10 +19,10 @@ members: 14
 - [[Marlin-4B]] - concept - veilles/veille-ia-dev-2026-12-30-t1.md
 - [[Mistral 24B]] - concept - veilles/veille-ia-dev-2026-12-30-t1.md
 - [[Reuse Layer]] - concept - veilles/veille-ia-dev-2026-12-30-t3.md
-- [[Telegram]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
+- [[Telegram]] - concept - veilles/veille-ia-dev-2026-12-30-t3.md
 - [[Tencent Cloud AI Gateway]] - concept - veilles/veille-ia-dev-2026-12-30-t2.md
-- [[TinyASR]] - concept - veilles/veille-ia-dev-2026-12-30-t3.md
 - [[Veille Outils & code 2026-12-30]] - document - veilles/veille-ia-dev-2026-12-30-t3.md
+- [[openPangu]] - concept - veilles/veille-ia-cn-2026-12-30-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_YouTube_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-30_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-30]]
+- 1 edge to [[_COMMUNITY_Bedrock AgentCore]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-30]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-30]] - degree 11, connects to 3 communities
+- [[Veille Outils & code 2026-12-30]] - degree 11, connects to 2 communities
 - [[Telegram]] - degree 3, connects to 1 community
+- [[openPangu]] - degree 3, connects to 1 community

@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Veille Outils & code 2026-12-05 (t4)
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AI RMF (NIST)]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Bpifrance]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Doctolib]] - code - dossiers/2026-12-24-3.md
-- [[ISOIEC 42001]] - concept - veilles/veille-ia-fr-2026-12-04-t1.md
-- [[Nuance Labs]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[The AI Summit New York]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[UniCredit]] - concept - veilles/veille-ia-fr-2026-12-04-t3.md
-- [[Veille France 2026-12-04]] - document - veilles/veille-ia-fr-2026-12-04-t3.md
+- [[Bloomberg.com]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[CNBC]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Gasgoo]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[IMF]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Modern Healthcare]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Pony.ai]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[San Francisco Unified School District]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Technology Org]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Toyota]] - concept - veilles/veille-ia-us-2026-11-16-t5.md
+- [[USA Today]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Veille États-Unis 2026-11-16]] - document - veilles/veille-ia-us-2026-11-16-t5.md
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - document - veilles/veille-ia-us-2026-12-12-t3.md
+- [[Westborough Public Schools]] - concept - veilles/veille-ia-us-2026-12-12-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ASML]]
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_AI Security]]
-- 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
-- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_CASRAI]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société_2]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-04]] - degree 17, connects to 8 communities
-- [[Doctolib]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]] - degree 6, connects to 2 communities
+- [[Veille États-Unis 2026-11-16]] - degree 6, connects to 1 community
+- [[CNBC]] - degree 4, connects to 1 community
+- [[Pony.ai]] - degree 2, connects to 1 community

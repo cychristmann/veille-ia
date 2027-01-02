@@ -1,22 +1,35 @@
 ---
 type: community
-members: 9
+members: 22
 ---
 
 # AI Regulation
 
-**Members:** 9 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[AI Regulation]] - concept - veilles/veille-ia-us-2026-12-23-t1.md
-- [[AI Safety Testing]] - concept - veilles/veille-ia-us-2026-12-23-t1.md
-- [[Character.ai]] - concept - veilles/veille-ia-us-2026-11-27-t1.md
-- [[Elissa Slotkin]] - concept - veilles/veille-ia-us-2026-12-15-t1.md
-- [[Veille Chine 2026-12-03  Autres articles]] - document - veilles/veille-ia-cn-2026-12-03-t6.md
-- [[Veille Chine 2026-12-03  Politiques, régulation et standards]] - document - veilles/veille-ia-cn-2026-12-03-t3.md
-- [[Veille Chine 2026-12-09  Régulation et sécurité]] - document - veilles/veille-ia-cn-2026-12-09-t1.md
-- [[Veille États-Unis 2026-11-27  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-11-27-t1.md
-- [[Veille États-Unis 2026-12-23  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-23-t1.md
+- [[A2a-gateway]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
+- [[AMI Labs]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[ARGUS Assist]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[ARGUS Assist MCP]] - concept - veilles/veille-ia-dev-2026-12-16-t3.md
+- [[Code Mode]] - concept - veilles/veille-ia-dev-2026-11-28-t4.md
+- [[GameRefinery Model Context Protocol Server]] - concept - veilles/veille-ia-dev-2026-12-16-t3.md
+- [[GitHub Copilot for JetBrains]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
+- [[Google Ad Manager AI Agent Policy]] - concept - veilles/veille-ia-dev-2026-12-29-t6.md
+- [[HProxy]] - concept - veilles/veille-ia-dev-2026-12-25-t2.md
+- [[JEPA Architecture]] - concept - veilles/veille-ia-dev-2026-11-28-t1.md
+- [[MoEngage Merlin AI]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
+- [[Model Context Protocol]] - concept - veilles/veille-ia-dev-2026-12-21-t5.md
+- [[Shoply AI]] - concept - veilles/veille-ia-dev-2026-11-20-t5.md
+- [[Speculative Decoding]] - concept - veilles/veille-ia-dev-2026-11-28-t4.md
+- [[Things 3.26]] - code - veilles/veille-ia-dev-2026-12-26-t1.md
+- [[Veille IA Dev 2026-11-20 T5]] - document - veilles/veille-ia-dev-2026-11-20-t5.md
+- [[Veille Outils & code 2026-11-27 (T5)]] - document - veilles/veille-ia-dev-2026-11-27-t5.md
+- [[Veille Outils & code 2026-11-28]] - document - veilles/veille-ia-dev-2026-11-28-t2.md
+- [[Veille Outils & code 2026-11-28  Recherche et techniques avancées]] - document - veilles/veille-ia-dev-2026-11-28-t4.md
+- [[Veille Outils & code 2026-12-29  Autres articles]] - document - veilles/veille-ia-dev-2026-12-29-t6.md
+- [[WEX MCP Gateway]] - concept - veilles/veille-ia-dev-2026-12-29-t6.md
+- [[iRemotech]] - concept - veilles/veille-ia-dev-2026-12-06-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +39,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2027-01-01]]
-- 1 edge to [[_COMMUNITY_AI Security_1]]
+- 4 edges to [[_COMMUNITY_Claude Code]]
+- 3 edges to [[_COMMUNITY_Claude]]
+- 2 edges to [[_COMMUNITY_Datasette]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_AI Gateway]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_JPMorgan_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_IA dans la production culturelle]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-09_1]]
+- 1 edge to [[_COMMUNITY_Coinbase]]
 
 ## Top bridge nodes
-- [[AI Regulation]] - degree 8, connects to 2 communities
-- [[Character.ai]] - degree 2, connects to 1 community
+- [[Model Context Protocol]] - degree 36, connects to 18 communities
+- [[Veille Outils & code 2026-11-28]] - degree 3, connects to 1 community
+- [[Veille IA Dev 2026-11-20 T5]] - degree 3, connects to 1 community
+- [[HProxy]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-11-27 (T5)]] - degree 2, connects to 1 community

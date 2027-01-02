@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2027-01-01-t2.md"
 type: "document"
-community: "Veille Chine 2027-01-01 : Applications sectorielles"
+community: "Intel"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2027-01-01__Applications_sectorielles
+  - community/Intel
 ---
 
 # Veille Chine 2027-01-01 : Applications sectorielles
@@ -18,4 +18,4 @@ tags:
 - [[Santé]] - `conceptually_related_to` [EXTRACTED]
 - [[Tourisme]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2027-01-01__Applications_sectorielles
+#graphify/document #graphify/EXTRACTED #community/Intel

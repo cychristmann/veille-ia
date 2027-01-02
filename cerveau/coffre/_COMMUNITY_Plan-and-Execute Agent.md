@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Perfect Corp]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
-- [[YouCam Apps]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
+- [[AI音乐共创计划]] - concept - veilles/veille-ia-cn-2027-01-02-t4.md
+- [[网易云音乐]] - concept - veilles/veille-ia-cn-2027-01-02-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-24-t6.md"
 type: "code"
-community: "Veille France 2026-12-31 : Cyber‑sécurité et attaques IA"
+community: "Zscaler"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-31__Cybersécurité_et_attaques_IA
+  - community/Zscaler
 ---
 
 # Zscaler
@@ -18,4 +18,4 @@ tags:
 - [[Shadow AI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-09  Sécurité et menaces]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-31__Cybersécurité_et_attaques_IA
+#graphify/code #graphify/EXTRACTED #community/Zscaler

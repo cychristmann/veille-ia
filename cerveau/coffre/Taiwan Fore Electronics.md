@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-22-t2.md"
 type: "concept"
-community: "ASE Technology"
+community: "Deepfake Scams"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ASE_Technology
+  - community/Deepfake_Scams
 ---
 
 # Taiwan Fore Electronics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ASE Technology]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ASE_Technology
+#graphify/concept #graphify/EXTRACTED #community/Deepfake_Scams

@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Veille France 2026-12-30
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Alexandr Wang]] - concept - veilles/veille-ia-cn-2026-12-30-t1.md
-- [[BILGE (Turkish AI Model)]] - concept - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Feuilleton Meta book scraping offensive]] - document - feuilletons/f-0124.md
-- [[Hinge]] - concept - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Stephen Wolfram]] - concept - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Tailscale]] - concept - veilles/veille-ia-fr-2026-12-30-t5.md
-- [[Veille France 2026-12-30]] - document - veilles/veille-ia-fr-2026-12-30-t4.md
-- [[Veille États-Unis 2026-12-30  Controverses internes et discours des dirigeants]] - document - veilles/veille-ia-us-2026-12-30-t2.md
+- [[BleepingComputer]] - concept - veilles/veille-ia-sec-2026-12-30-t1.md
+- [[CyberSecurityNews]] - document - feuilletons/f-0032.md
+- [[Feuilleton Compromission du Microsoft Agent Framework]] - document - feuilletons/f-0032.md
+- [[Howl.Link]] - document - feuilletons/f-0032.md
+- [[Les Numériques]] - document - feuilletons/f-0030.md
+- [[OX Security]] - document - feuilletons/f-0032.md
+- [[SecurityWeek]] - concept - veilles/veille-ia-sec-2026-12-30-t1.md
+- [[Suisse]] - code - feuilletons/f-0030.md
+- [[The Hacker News]] - document - feuilletons/f-0032.md
+- [[The New Stack]] - document - feuilletons/f-0032.md
+- [[Veille Sécurité IA 2026-12-30  Vol de code IA]] - document - veilles/veille-ia-sec-2026-12-30-t1.md
+- [[wiz.io]] - document - feuilletons/f-0032.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,28 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Meta]]
-- 2 edges to [[_COMMUNITY_Sam Altman_2]]
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Fable 5.2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Federal Reserve]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-09  Autres articles]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Amazon Web Services]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Robbyant]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-30]]
-- 1 edge to [[_COMMUNITY_METR_1]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-26]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-30]] - degree 22, connects to 16 communities
-- [[Alexandr Wang]] - degree 8, connects to 4 communities
-- [[Feuilleton Meta book scraping offensive]] - degree 2, connects to 1 community
-- [[Veille États-Unis 2026-12-30  Controverses internes et discours des dirigeants]] - degree 2, connects to 1 community
+- [[Veille Sécurité IA 2026-12-30  Vol de code IA]] - degree 5, connects to 2 communities
+- [[Feuilleton Compromission du Microsoft Agent Framework]] - degree 7, connects to 1 community
+- [[Suisse]] - degree 3, connects to 1 community

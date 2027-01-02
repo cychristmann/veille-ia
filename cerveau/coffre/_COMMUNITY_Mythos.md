@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Mythos
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[360 Group]] - concept - veilles/veille-ia-cn-2026-12-23-t5.md
-- [[Mythos]] - concept - veilles/veille-ia-fr-2026-11-15-t4.md
+- [[EARWEISS SPORT QUIET]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Houmo AI (后摩智能)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Imvision Innovation]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Manifold AI]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Shopify]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - document - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[WPS]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
+- [[openKylin]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Doubao]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
 
 ## Top bridge nodes
-- [[Mythos]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-30  Outils et plateformes IA]] - degree 9, connects to 3 communities
+- [[WPS]] - degree 2, connects to 1 community

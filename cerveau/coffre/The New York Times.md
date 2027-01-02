@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-30-t3.md"
+source_file: "veilles/veille-ia-fr-2026-12-16-t7.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Autres articles"
+community: "Veille France 2026-12-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Autres_articles
+  - community/Veille_France_2026-12-16
 ---
 
 # The New York Times
@@ -16,4 +16,4 @@ tags:
 - [[Veille France 2026-12-16]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-16

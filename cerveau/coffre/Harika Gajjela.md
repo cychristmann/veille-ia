@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-01-t1.md"
 type: "concept"
-community: "Salesforce"
+community: "Veille France 2026-11-25"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Salesforce
+  - community/Veille_France_2026-11-25
 ---
 
 # Harika Gajjela
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Salesforce]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Salesforce
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-25

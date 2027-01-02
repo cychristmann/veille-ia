@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-20-t2.md"
-type: "concept"
+source_file: "feuilletons/f-0076.md"
+type: "code"
 community: "Codex"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Codex
 ---
@@ -52,4 +52,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[textGrain]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Codex
+#graphify/code #graphify/EXTRACTED #community/Codex

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-21-t1.md"
 type: "document"
-community: "AI Transparency Initiative"
+community: "Veille France 2026-12-31 : IA générative et contenus"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Transparency_Initiative
+  - community/Veille_France_2026-12-31__IA_générative_et_contenus
 ---
 
 # Veille France 2026-11-21 : Politique & gouvernance
@@ -15,4 +15,4 @@ tags:
 - [[Dinan (Municipality)]] - `references` [EXTRACTED]
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Transparency_Initiative
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-31__IA_générative_et_contenus

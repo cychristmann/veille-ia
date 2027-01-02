@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-29-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-03 : Modèles et performances des LLM"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+  - community/Cursor
 ---
 
 # HM Treasury
@@ -15,4 +15,4 @@ tags:
 - [[Harriet Rees]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Modèles_et_performances_des_LLM
+#graphify/concept #graphify/EXTRACTED #community/Cursor

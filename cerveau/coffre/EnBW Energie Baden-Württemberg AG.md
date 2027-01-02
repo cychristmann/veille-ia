@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t2.md"
 type: "concept"
-community: "EnBW Energie Baden-Württemberg AG"
+community: "Feuilleton: Cognition valorisée à 78 milliards $"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/EnBW_Energie_Baden-Württemberg_AG
+  - community/Feuilleton_Cognition_valorisée_à_78_milliards_
 ---
 
 # EnBW Energie Baden-Württemberg AG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NiCE Cognigy]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/EnBW_Energie_Baden-Württemberg_AG
+#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Cognition_valorisée_à_78_milliards_

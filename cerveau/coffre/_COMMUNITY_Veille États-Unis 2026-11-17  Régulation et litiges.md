@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  L’IA agentique intensifie les cyber‑attaques massives]] - document - feuilletons/f-0076.md
+- [[Veille États-Unis 2026-11-17  Régulation et litiges]] - document - veilles/veille-ia-us-2026-11-17-t1.md
 
 ## Live Query (requires Dataview plugin)
 

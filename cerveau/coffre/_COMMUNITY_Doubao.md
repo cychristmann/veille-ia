@@ -9,7 +9,7 @@ members: 5
 
 ## Members
 - [[Deepal L07]] - concept - veilles/veille-ia-cn-2026-11-23-t6.md
-- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-12-t3.md
+- [[Doubao]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 - [[Jianying]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 - [[Jimeng (即梦)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 - [[Veille Chine 2026-11-26  IA dans l’éducation, la recherche et la société]] - document - veilles/veille-ia-cn-2026-11-26-t4.md
@@ -22,12 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23]]
+- 1 edge to [[_COMMUNITY_Dossier L’IA comme solution à la pénurie de compétences]]
 - 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-04  Industrie et applications sectorielles]]
-- 1 edge to [[_COMMUNITY_Sam Altman_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
+- 1 edge to [[_COMMUNITY_Mythos]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-08]]
 
 ## Top bridge nodes
 - [[Doubao]] - degree 10, connects to 5 communities

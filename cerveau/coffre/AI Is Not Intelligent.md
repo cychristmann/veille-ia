@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t5.md"
 type: "concept"
-community: "Claude"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Sam_Altman
 ---
 
 # AI Is Not Intelligent
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-22  Éthique, société et perception de l’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

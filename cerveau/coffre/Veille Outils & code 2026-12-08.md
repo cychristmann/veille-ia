@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
+source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
 type: "document"
-community: "Datasette"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/YouTube
 ---
 
 # Veille Outils & code 2026-12-08
@@ -21,4 +21,4 @@ tags:
 - [[Emergent]] - `references` [EXTRACTED]
 - [[Prelude 9B]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette
+#graphify/document #graphify/EXTRACTED #community/YouTube

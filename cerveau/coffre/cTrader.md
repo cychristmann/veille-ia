@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-22-t5.md"
 type: "code"
-community: "cTrader"
+community: "LEO Technologies"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cTrader
+  - community/LEO_Technologies
 ---
 
 # cTrader
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GitHub MCP Registry]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cTrader
+#graphify/code #graphify/EXTRACTED #community/LEO_Technologies

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Chine 2027-01-01  Autres articles]] - document - veilles/veille-ia-cn-2027-01-01-t6.md
+- [[GoSearch GoAI]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 

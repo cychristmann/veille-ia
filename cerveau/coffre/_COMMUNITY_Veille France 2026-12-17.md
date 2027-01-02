@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton  Le Japon déploie son modèle d'IA Noetra optimisé]] - document - feuilletons/f-0106.md
+- [[Missouri]] - concept - dossiers/2027-01-02-1.md
 
 ## Live Query (requires Dataview plugin)
 

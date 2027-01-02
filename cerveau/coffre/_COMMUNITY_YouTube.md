@@ -1,44 +1,29 @@
 ---
 type: community
-members: 31
+members: 16
 ---
 
 # YouTube
 
-**Members:** 31 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[ARPA-H]] - concept - veilles/veille-ia-us-2026-12-09-t4.md
-- [[Affaire Thélyson Orélien]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Andy Burnham]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Counsel Health]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
-- [[Deepfakes]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Docusign]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[EPFL]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Equity (Syndicat)]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Fusemachines Inc.]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Gabriel Attal]] - concept - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Gods Don't Give Gifts (Film)]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[HireFoundry.ai]] - concept - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[IA Souveraine]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
-- [[Jean-Paul Charpin]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Musique IA]] - concept - feuilletons/f-0071.md
-- [[Musique générée par IA]] - concept - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Nouvelle-Zélande]] - concept - feuilletons/f-0071.md
-- [[Oura]] - concept - veilles/veille-ia-us-2026-12-13-t7.md
-- [[Régulation de l'IA]] - concept - veilles/veille-ia-fr-2026-11-14-t3.md
-- [[Sarah El Haïry]] - concept - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - document - veilles/veille-ia-fr-2026-11-14-t3.md
-- [[Veille France 2026-11-14  Société, éducation et culture]] - document - veilles/veille-ia-fr-2026-11-14-t1.md
-- [[Veille France 2026-12-01  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-01-t1.md
-- [[Veille France 2026-12-06  Applications grand public et contenus numériques]] - document - veilles/veille-ia-fr-2026-12-06-t3.md
-- [[Veille France 2026-12-06  Régulation et politique]] - document - veilles/veille-ia-fr-2026-12-06-t2.md
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - document - veilles/veille-ia-fr-2026-12-10-t4.md
-- [[Veille États-Unis 2026-12-05  Impact sociétal, éthique et contenu généré par IA]] - document - veilles/veille-ia-us-2026-12-05-t4.md
-- [[Veille États-Unis 2026-12-13  Régulation, Entreprises et Adoption]] - document - veilles/veille-ia-us-2026-12-13-t7.md
-- [[Waleed Diab]] - concept - veilles/veille-ia-us-2026-12-05-t4.md
-- [[YouTube]] - code - dossiers/2026-12-08-3.md
-- [[Élection présidentielle 2027]] - concept - veilles/veille-ia-fr-2026-12-06-t2.md
+- [[AWS WAF]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Amazon API Gateway]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Amazon SageMaker HyperPod]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Anything (Startup)]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Emergent]] - concept - veilles/veille-ia-dev-2026-12-08-t3.md
+- [[Global Inference Gateway]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Jules Agent]] - concept - veilles/veille-ia-dev-2026-12-30-t1.md
+- [[OpenEuroLLM]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Playwright MCP]] - concept - veilles/veille-ia-dev-2026-12-31-t2.md
+- [[Prelude 9B]] - code - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Project Jitro]] - concept - veilles/veille-ia-dev-2026-12-30-t1.md
+- [[Slurm]] - concept - veilles/veille-ia-dev-2026-11-21-t3.md
+- [[Veille Outils & code 2026-12-07  Autres articles]] - document - veilles/veille-ia-dev-2026-12-07-t6.md
+- [[Veille Outils & code 2026-12-08]] - document - veilles/veille-ia-dev-2026-12-08-t1.md
+- [[Veille Outils & code 2026-12-31]] - document - veilles/veille-ia-dev-2026-12-31-t2.md
+- [[WebMCP]] - concept - veilles/veille-ia-dev-2026-12-07-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,18 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_AI Security]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
-- 1 edge to [[_COMMUNITY_Union Européenne]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_2]]
+- 1 edge to [[_COMMUNITY_Datasette]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_1]]
+- 1 edge to [[_COMMUNITY_Devin]]
 
 ## Top bridge nodes
-- [[YouTube]] - degree 9, connects to 2 communities
-- [[Veille France 2026-12-01  Régulation et politique]] - degree 5, connects to 2 communities
-- [[Veille France 2026-12-10  IA dans la société et le quotidien]] - degree 4, connects to 2 communities
-- [[Deepfakes]] - degree 2, connects to 1 community
-- [[Veille France 2026-11-14  Régulation, politiques publiques et géopolitique]] - degree 2, connects to 1 community
+- [[Veille Outils & code 2026-12-08]] - degree 9, connects to 5 communities
+- [[Veille Outils & code 2026-12-31]] - degree 6, connects to 2 communities
+- [[Amazon SageMaker HyperPod]] - degree 5, connects to 1 community
+- [[Emergent]] - degree 2, connects to 1 community

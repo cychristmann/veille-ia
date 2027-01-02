@@ -1,30 +1,26 @@
 ---
 type: community
-members: 17
+members: 13
 ---
 
 # Veille États-Unis 2026-11-22 : Autres articles
 
-**Members:** 17 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Ari Weinstein]] - concept - dossiers/2026-12-16-2.md
-- [[Bambu Studio]] - concept - veilles/veille-ia-fr-2026-12-30-t3.md
-- [[Datasette Edit]] - concept - veilles/veille-ia-dev-2026-12-24-t6.md
-- [[Feuilleton OpenAI Skydive sur Windows]] - document - feuilletons/f-0088.md
-- [[Frontier Interfaces]] - concept - dossiers/2026-12-16-2.md
-- [[GPT-6.1 Terra]] - code - dossiers/2026-12-16-2.md
-- [[Huawei Cloud AI Hardware Solution]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Jarvis]] - code - veilles/veille-ia-dev-2026-12-31-t1.md
-- [[LangGraph Portfolio Advisor]] - concept - veilles/veille-ia-dev-2026-12-24-t6.md
-- [[OSWorld 2.1]] - concept - dossiers/2026-12-16-2.md
-- [[SenseNova 6.9 Flash]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Shanghai Renyimen Technology (任意门)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Shanghai Yuanxi Star Frequency Communication Technology (元汐)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Skydive]] - code - dossiers/2026-12-16-2.md
-- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-15-t1.md
-- [[Veille Outils & code 2026-12-24  Autres articles]] - document - veilles/veille-ia-dev-2026-12-24-t6.md
-- [[Yuanli Xingxing (元力星星)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Agentic Shield]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[Carnegie Mellon University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[F5]] - code - feuilletons/f-0076.md
+- [[Feuilleton  F5 rachète Zenity, spécialiste de la sécurité de l’IA]] - document - feuilletons/f-0074.md
+- [[Ironscales]] - code - veilles/veille-ia-sec-2026-12-18-t1.md
+- [[Microsoft 365 Copilot]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[RMIT University]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[ReLeak]] - concept - veilles/veille-ia-us-2026-12-04-t2.md
+- [[Resolvd]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Sans AI]] - concept - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Veille Sécurité IA 2026-12-11 T1]] - document - veilles/veille-ia-sec-2026-12-11-t1.md
+- [[Veille États-Unis 2026-12-04]] - document - veilles/veille-ia-us-2026-12-04-t3.md
+- [[Zenity]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +30,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_YouTube_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Federal AI Agency]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Devin]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_AI Agents_1]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_European Union_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16_2]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-05]]
 
 ## Top bridge nodes
-- [[Skydive]] - degree 11, connects to 3 communities
-- [[Veille Outils & code 2026-12-24  Autres articles]] - degree 5, connects to 2 communities
-- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - degree 4, connects to 1 community
-- [[Feuilleton OpenAI Skydive sur Windows]] - degree 2, connects to 1 community
+- [[Veille États-Unis 2026-12-04]] - degree 16, connects to 9 communities
+- [[Zenity]] - degree 5, connects to 1 community
+- [[F5]] - degree 4, connects to 1 community
+- [[Microsoft 365 Copilot]] - degree 4, connects to 1 community
+- [[Agentic Shield]] - degree 3, connects to 1 community

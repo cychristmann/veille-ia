@@ -1,5 +1,5 @@
 ---
-source_file: "dossiers/2026-11-29-1.md"
+source_file: "veilles/veille-ia-dev-2026-12-22-t4.md"
 type: "concept"
 community: "Recursive Self-Improvement"
 tags:

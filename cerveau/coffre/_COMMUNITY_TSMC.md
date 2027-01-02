@@ -27,18 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Microsoft]]
 - 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
 - 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
 - 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_AI Agents_1]]
 - 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
+- 1 edge to [[_COMMUNITY_AI Agents]]
 
 ## Top bridge nodes
+- [[TSMC]] - degree 8, connects to 4 communities
 - [[Veille États-Unis 2026-12-12]] - degree 7, connects to 4 communities
-- [[TSMC]] - degree 7, connects to 3 communities
 - [[Rivian]] - degree 3, connects to 1 community
 - [[Schneider Electric]] - degree 3, connects to 1 community
 - [[Veille France 2026-11-20  Régulation, souveraineté et enjeux géopolitiques]] - degree 3, connects to 1 community

@@ -3,24 +3,27 @@
 > Chaque nuit, le pilote parie sur l'actualité des jours suivants ; les veilles
 > suivantes tranchent. Note réécrite chaque nuit.
 
-**75 gagnés sur 132** (57 %), pour une confiance moyenne de 68 %. Score de Brier : 0.249 (0,25 = hasard, 0 = parfait).
+**77 gagnés sur 135** (57 %), pour une confiance moyenne de 68 %. Score de Brier : 0.248 (0,25 = hasard, 0 = parfait).
 
-Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.241, historique 0.232, moyenne 0.228).
+Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier — IA 0.24, historique 0.232, moyenne 0.228).
 
 ## En cours
 
-- Chine : au plus 17 articles (toutes sections) sur les 3 prochains jours — 69 %, échéance 2027-01-02 · [[Chine]]
-- Codex : au plus 11 articles (Outils & code) sur les 3 prochains jours — 65 %, échéance 2027-01-02 · [[Codex]]
-- GPT : au moins 8 articles (toutes sections) sur les 3 prochains jours — 63 %, échéance 2027-01-02 · [[GPT]]
 - Claude : au plus 48 articles (toutes sections) sur les 3 prochains jours — 62 %, échéance 2027-01-03 · [[Claude]]
 - Gemini : au plus 20 articles (toutes sections) sur les 3 prochains jours — 65 %, échéance 2027-01-03 · [[Gemini]]
 - GitHub : au moins 16 articles (toutes sections) sur les 3 prochains jours — 61 %, échéance 2027-01-03 · [[GitHub]]
 - Google : au plus 11 articles (France) sur les 3 prochains jours — 64 %, échéance 2027-01-04 · [[Google]]
 - AI Agents : au plus 11 articles (Outils & code) sur les 3 prochains jours — 67 %, échéance 2027-01-04 · [[AI Agents]]
 - China : au plus 10 articles (États-Unis) sur les 3 prochains jours — 64 %, échéance 2027-01-04 · [[China]]
+- Anthropic : au plus 50 articles (toutes sections) sur les 3 prochains jours — 62 %, échéance 2027-01-05 · [[Anthropic]]
+- Meta : au moins 9 articles (toutes sections) sur les 3 prochains jours — 61 %, échéance 2027-01-05 · [[Meta]]
+- AI agent : au plus 5 articles (Outils & code) sur les 3 prochains jours — 66 %, échéance 2027-01-05 · [[AI agent]]
 
 ## Tranchés
 
+- ❌ GPT : au moins 8 articles (toutes sections) sur les 3 prochains jours (63 %) → 6 article(s) · [[GPT]]
+- ✅ Codex : au plus 11 articles (Outils & code) sur les 3 prochains jours (65 %) → 9 article(s) · [[Codex]]
+- ✅ Chine : au plus 17 articles (toutes sections) sur les 3 prochains jours (69 %) → 7 article(s) · [[Chine]]
 - ❌ Amazon : au moins 8 articles (toutes sections) sur les 3 prochains jours (58 %) → 6 article(s) · [[Amazon]]
 - ❌ AI Agents : au moins 20 articles (toutes sections) sur les 3 prochains jours (64 %) → 19 article(s) · [[AI Agents]]
 - ✅ Google : au plus 13 articles (Outils & code) sur les 3 prochains jours (67 %) → 10 article(s) · [[Google]]
@@ -48,6 +51,3 @@ Probabilité retenue : celle de la moyenne de l'IA et de l'historique (Brier —
 - ✅ Trump : au moins 2 articles (toutes sections) sur les 3 prochains jours (58 %) → 9 article(s) · [[Trump]]
 - ❌ NVIDIA : au moins 6 articles (Outils & code) sur les 3 prochains jours (59 %) → 1 article(s) · [[NVIDIA]]
 - ✅ GitHub : au plus 18 articles (toutes sections) sur les 3 prochains jours (66 %) → 14 article(s) · [[GitHub]]
-- ❌ Meta : au moins 8 articles (toutes sections) sur les 3 prochains jours (60 %) → 6 article(s) · [[Meta]]
-- ✅ ChatGPT : au moins 4 articles (Outils & code) sur les 3 prochains jours (65 %) → 4 article(s) · [[ChatGPT]]
-- ✅ Google : au plus 11 articles (Outils & code) sur les 3 prochains jours (61 %) → 7 article(s) · [[Google]]

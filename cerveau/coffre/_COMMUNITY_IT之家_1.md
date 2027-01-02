@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # IT之家
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[CVE-2026-154269]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[Defused]] - concept - veilles/veille-ia-sec-2026-12-29-t1.md
-- [[Drupal]] - concept - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[LiteLLM]] - concept - veilles/veille-ia-sec-2026-12-19-t1.md
-- [[Veille Sécurité IA 2026-12-19 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-19-t1.md
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - document - veilles/veille-ia-sec-2026-12-20-t2.md
-- [[Veille Sécurité IA 2026-12-29 (Attaques)]] - document - veilles/veille-ia-sec-2026-12-29-t1.md
+- [[IT之家]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
+- [[Interim Measures for the Management of Generative AI Services]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - document - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[Veille Chine 2026-11-28  IA industrielle et robotique]] - document - veilles/veille-ia-cn-2026-11-28-t2.md
+- [[中国新闻网]] - concept - veilles/veille-ia-cn-2026-11-12-t2.md
+- [[华尔街见闻]] - concept - feuilletons/f-0033.md
+- [[证券之星]] - concept - feuilletons/f-0033.md
+- [[闲鱼]] - concept - veilles/veille-ia-cn-2026-12-11-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
+- 1 edge to [[_COMMUNITY_SCMP Tech]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - degree 4, connects to 2 communities
-- [[LiteLLM]] - degree 4, connects to 1 community
-- [[Veille Sécurité IA 2026-12-29 (Attaques)]] - degree 3, connects to 1 community
+- [[IT之家]] - degree 6, connects to 4 communities
+- [[Veille Chine 2026-11-12  Anthropic et concurrence]] - degree 5, connects to 1 community

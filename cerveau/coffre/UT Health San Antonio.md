@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-24-t1.md"
 type: "concept"
-community: "UT Health San Antonio"
+community: "AWS credsd daemon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/UT_Health_San_Antonio
+  - community/AWS_credsd_daemon
 ---
 
 # UT Health San Antonio
@@ -14,4 +14,4 @@ tags:
 - [[CPRIT]] - `references` [EXTRACTED]
 - [[Dr. K. Ian White]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/UT_Health_San_Antonio
+#graphify/concept #graphify/EXTRACTED #community/AWS_credsd_daemon

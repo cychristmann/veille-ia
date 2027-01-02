@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-23-t2.md"
 type: "concept"
-community: "IA dans l'enseignement supérieur"
+community: "Abstract Agentic Detection and Response"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IA_dans_lenseignement_supérieur
+  - community/Abstract_Agentic_Detection_and_Response
 ---
 
 # Astro AI
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Abstract Agentic Detection and Response]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IA_dans_lenseignement_supérieur
+#graphify/concept #graphify/EXTRACTED #community/Abstract_Agentic_Detection_and_Response

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-07-t6.md"
 type: "document"
-community: "Veille Outils & code 2026-12-31"
+community: "YouTube"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-31
+  - community/YouTube
 ---
 
 # Veille Outils & code 2026-12-07 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Anything (Startup)]] - `references` [EXTRACTED]
 - [[WebMCP]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-31
+#graphify/document #graphify/EXTRACTED #community/YouTube

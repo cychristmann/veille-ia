@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-15-t1.md"
 type: "concept"
-community: "Union Européenne"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Union_Européenne
+  - community/ICAID
 ---
 
 # Union Européenne
@@ -17,4 +17,4 @@ tags:
 - [[Veille France 2026-12-10  Régulation, gouvernance et souveraineté]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-15  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Union_Européenne
+#graphify/concept #graphify/EXTRACTED #community/ICAID

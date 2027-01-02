@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0085.md"
 type: "document"
-community: "Federal AI Agency"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Federal_AI_Agency
+  - community/SpaceX
 ---
 
 # Feuilleton: GPT-6.3 Astra détourné
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GPT-6.3 Astra]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Federal_AI_Agency
+#graphify/document #graphify/EXTRACTED #community/SpaceX

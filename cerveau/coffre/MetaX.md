@@ -13,5 +13,6 @@ tags:
 ## Connections
 - [[EvoInf]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [INFERRED]
+- [[Veille Outils & code 2027-01-02 (T4)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-18

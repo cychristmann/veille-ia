@@ -1,28 +1,21 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Veille Chine 2026-11-23 : Finance, marchés et investissements IA
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Anduril]] - code - veilles/veille-ia-us-2026-11-12-t3.md
-- [[Feuilleton Shield AI dévoile le prototype X‑BAT et délègue la navigation à GPT‑6 Astra]] - document - feuilletons/f-0020.md
-- [[Helsing]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Palantir]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Rafael]] - concept - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Shield AI]] - concept - feuilletons/f-0020.md
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - document - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - document - veilles/veille-ia-us-2026-11-11-t3.md
-- [[Veille États-Unis 2026-11-12 (Défense)]] - document - veilles/veille-ia-us-2026-11-12-t3.md
-- [[三花智控]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[上纬新材]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宁德时代]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[宇树科技]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[科达利]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
-- [[诺华 (Novartis)]] - concept - veilles/veille-ia-cn-2026-11-23-t3.md
+- [[ASUS]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[Applications d'astrologie]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[Jouets dotés de l'IA]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[Ministère sud-coréen des Sciences et des TIC]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[Nikkei]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[Veille France 2026-12-21]] - document - veilles/veille-ia-fr-2026-12-21-t6.md
+- [[Veolia]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[Web3]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,13 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
-- 1 edge to [[_COMMUNITY_DeepMind]]
+- 2 edges to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-04  Recherche, santé et société]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-23  Finance, marchés et investissements IA]] - degree 8, connects to 1 community
-- [[Shield AI]] - degree 4, connects to 1 community
-- [[Palantir]] - degree 3, connects to 1 community
-- [[Veille États-Unis 2026-11-11  Applications sectorielles de l'IA]] - degree 3, connects to 1 community
+- [[Veille France 2026-12-21]] - degree 12, connects to 5 communities
+- [[Web3]] - degree 2, connects to 1 community

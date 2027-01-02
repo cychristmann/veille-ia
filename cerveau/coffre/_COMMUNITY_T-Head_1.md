@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # T-Head
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[985高校：严禁这些信息，上传AI]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI时代，没有灵魂的“爱”，能否温暖人心？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI漫剧“抽卡师”：在“盲盒”里找镜头的人]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[AI短剧角色换脸“撞脸”知名演员]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[Veille Chine 2026-12-16  Impact sociétal et questions éthiques]] - document - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[一张AI账单，折射人工智能消费新趋势]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[当学校发展速度跟不上AI时，谁会被甩出去？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[把 AI 塞进原有的研发流程，就能提效吗？]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[清华教授刘嘉称AI时代考清北已没意义]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
-- [[莫言谈AI写作：“它没有人味儿”]] - concept - veilles/veille-ia-cn-2026-12-16-t4.md
+- [[GPT-4.1]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[KAIST]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Llama]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Microsoft Research]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[NIH]] - concept - veilles/veille-ia-us-2026-11-15-t4.md
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]] - document - veilles/veille-ia-us-2026-11-15-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +22,13 @@ members: 10
 TABLE source_file, type FROM #community/T-Head
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Apple]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA_2]]
+
+## Top bridge nodes
+- [[GPT-4.1]] - degree 2, connects to 1 community
+- [[KAIST]] - degree 2, connects to 1 community
+- [[Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.]] - degree 2, connects to 1 community

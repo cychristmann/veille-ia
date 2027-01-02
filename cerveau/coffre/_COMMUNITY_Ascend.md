@@ -1,27 +1,23 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Ascend
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Ascend]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[CUDA]] - concept - dossiers/2026-11-30-2.md
-- [[GLM]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[Harbor]] - code - veilles/veille-ia-dev-2026-12-17-t4.md
-- [[LongCat-2.5]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Meituan]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Telecom Star]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[Terminal Bench]] - concept - veilles/veille-ia-dev-2026-11-16-t1.md
-- [[Veille Chine 2026-11-21  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[iFlytek Spark]] - concept - veilles/veille-ia-cn-2026-12-12-t1.md
-- [[托普云农发布智能（AI）虫情测报灯9.0]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[物理AI浪潮下，在手订单充足的8家公司]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[程子芮：AI推动金融科技从数字化到数智化]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
-- [[香港人工智能与生命科学伦理研究院]] - concept - veilles/veille-ia-cn-2026-11-21-t3.md
+- [[Goke Microelectronics (国科微)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[ModelScope (魔搭社区)]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[Veille Chine 2026-12-12]] - document - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[Yuanguang Software]] - concept - veilles/veille-ia-cn-2026-12-12-t6.md
+- [[井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[作家马伯庸：不担心AI侵占写作领域]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[快手 Vision 设计 Agent 的多智能体与人机协同实践]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[篆刻笔墨遇上 AI 动画，虹口校园美育成果登陆中华艺术宫]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
+- [[马斯克抛出1000倍预言：AI智能体疯狂吞Token 人类只算零头]] - concept - veilles/veille-ia-cn-2026-12-12-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,17 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-04  Industrie et applications sectorielles]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-04_1]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
+- 1 edge to [[_COMMUNITY_Mythos]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
 - 1 edge to [[_COMMUNITY_Huawei]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-18]]
+- 1 edge to [[_COMMUNITY_ATEC2026 (AI and Robotics Real-World Extreme Challenge)_1]]
 
 ## Top bridge nodes
-- [[Ascend]] - degree 12, connects to 6 communities
-- [[Harbor]] - degree 3, connects to 2 communities
-- [[CUDA]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-12]] - degree 13, connects to 4 communities

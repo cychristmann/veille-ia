@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-24-3.md"
 type: "concept"
-community: "Emmanuel Macron"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Emmanuel_Macron
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Emmanuel Macron
@@ -29,4 +29,4 @@ tags:
 - [[Veille France 2026-12-11]] - `references` [EXTRACTED]
 - [[École de guerre]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Emmanuel_Macron
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

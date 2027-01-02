@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Amazon_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
 - [[Amazon Bedrock Trusted Access API]] - degree 2, connects to 1 community

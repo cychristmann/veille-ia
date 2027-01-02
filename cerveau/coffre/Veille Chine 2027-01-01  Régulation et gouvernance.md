@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2027-01-01-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-05"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-05
+  - community/Veille_France_2026-12-04
 ---
 
 # Veille Chine 2027-01-01 : Régulation et gouvernance
@@ -21,4 +21,4 @@ tags:
 - [[文章复盘乾隆与秦始皇决策，讨论AI范式变革]] - `cites` [EXTRACTED]
 - [[瑞芯微12月31日回应AI算力话题：RKNN工具链]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-05
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-04

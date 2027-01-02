@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-22-t4.md"
 type: "document"
-community: "Apple"
+community: "Veille France 2026-12-01 : Régulation et politique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Veille_France_2026-12-01__Régulation_et_politique
 ---
 
 # Veille États-Unis 2026-12-22
@@ -24,4 +24,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[Third Intelligence]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Apple
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-01__Régulation_et_politique

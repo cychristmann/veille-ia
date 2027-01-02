@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-11-t1.md"
 type: "document"
-community: "Model 7"
+community: "Veille France 2026-12-26"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Model_7
+  - community/Veille_France_2026-12-26
 ---
 
 # Anthropic Risk Report (August)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Model 7]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Model_7
+#graphify/document #graphify/INFERRED #community/Veille_France_2026-12-26

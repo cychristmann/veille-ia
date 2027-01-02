@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-13-t2.md"
 type: "concept"
-community: "Miss France 2027"
+community: "Sun Junhan"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Miss_France_2027
+  - community/Sun_Junhan
 ---
 
 # Shana Mendes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Miss France 2027]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Miss_France_2027
+#graphify/concept #graphify/EXTRACTED #community/Sun_Junhan

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t6.md"
 type: "document"
-community: "Claude"
+community: "Sam Altman"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Sam_Altman
 ---
 
 # Veille États-Unis 2026-12-23
@@ -33,4 +33,4 @@ tags:
 - [[Trump says, 'We'll see' when asked if he will sign AI chips export control bill]] - `references` [EXTRACTED]
 - [[Who Decides What A.I. Music Is]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Claude
+#graphify/document #graphify/EXTRACTED #community/Sam_Altman

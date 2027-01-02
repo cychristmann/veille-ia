@@ -1,24 +1,20 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # Veille France 2026-11-10
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI Act Content Marking]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[AI Data Platform]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Dell]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[DoorDash MCP Search Gateway]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Hugging Face Security Incident]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Nvidia GTC DC conference]] - code - veilles/veille-ia-us-2026-12-01-t5.md
-- [[Nvidia HGX B300]] - code - veilles/veille-ia-us-2026-11-21-t5.md
-- [[Raspberry Pi OS Security]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Veille Chine 2026-11-25  Économie et Marchés Financiers]] - document - veilles/veille-ia-cn-2026-11-25-t2.md
-- [[Veille Outils & code 2026-12-01  Autres articles]] - document - veilles/veille-ia-dev-2026-12-01-t4.md
-- [[Weight2Shell Backdoor]] - concept - veilles/veille-ia-dev-2026-12-01-t4.md
+- [[AI Omnibus]] - concept - dossiers/2026-12-02-2.md
+- [[Commission LIBE]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act]] - concept - dossiers/2026-12-08-3.md
+- [[Digital Services Act (DSA)]] - concept - dossiers/2026-12-02-2.md
+- [[Directive européenne de 2024 sur les violences faites aux femmes]] - concept - dossiers/2026-12-02-2.md
+- [[Dossier Impact des nouvelles régulations européennes]] - document - dossiers/2026-12-08-3.md
+- [[EU AI Act]] - concept - dossiers/2026-12-08-3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-02_1]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2027-01-01]]
 
 ## Top bridge nodes
-- [[Dell]] - degree 12, connects to 7 communities
-- [[Nvidia HGX B300]] - degree 2, connects to 1 community
+- [[Commission LIBE]] - degree 6, connects to 4 communities
+- [[EU AI Act]] - degree 2, connects to 1 community

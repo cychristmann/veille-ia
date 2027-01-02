@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
-- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[Spyro A Realm Beyond]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
+- [[Toys For Bob]] - concept - veilles/veille-ia-fr-2026-12-17-t6.md
 
 ## Live Query (requires Dataview plugin)
 

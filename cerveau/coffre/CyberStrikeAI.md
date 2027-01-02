@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Geoffrey Irving"
+community: "CyberStrikeAI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Geoffrey_Irving
+  - community/CyberStrikeAI
 ---
 
 # CyberStrikeAI
 
-#graphify/concept #graphify/EXTRACTED #community/Geoffrey_Irving
+#graphify/concept #graphify/EXTRACTED #community/CyberStrikeAI

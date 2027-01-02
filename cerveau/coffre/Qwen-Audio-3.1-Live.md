@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-02-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-09 : Recherche, données et outils scientifiques"
+community: "Veille États-Unis 2026-12-18 : Autres articles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques
+  - community/Veille_États-Unis_2026-12-18__Autres_articles
 ---
 
 # Qwen-Audio-3.1-Live
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-09__Recherche_données_et_outils_scientifiques
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18__Autres_articles

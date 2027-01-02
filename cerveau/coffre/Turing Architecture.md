@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Xpeng"
+community: "VLA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Xpeng
+  - community/VLA
 ---
 
 # Turing Architecture
@@ -15,4 +15,4 @@ tags:
 - [[Feuilleton 0049]] - `references` [EXTRACTED]
 - [[VLA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Xpeng
+#graphify/concept #graphify/EXTRACTED #community/VLA

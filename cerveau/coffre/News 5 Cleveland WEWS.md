@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-09-t1.md"
 type: "concept"
-community: "Aolian (Shanghai) Supply Chain Management"
+community: "Dossier : Jouets dotés de chatbots IA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aolian_Shanghai_Supply_Chain_Management
+  - community/Dossier__Jouets_dotés_de_chatbots_IA
 ---
 
 # News 5 Cleveland WEWS
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-09  Régulation et politiques publiques]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aolian_Shanghai_Supply_Chain_Management
+#graphify/concept #graphify/EXTRACTED #community/Dossier__Jouets_dotés_de_chatbots_IA

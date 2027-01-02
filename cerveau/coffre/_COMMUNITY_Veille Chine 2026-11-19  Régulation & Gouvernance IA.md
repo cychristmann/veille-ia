@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Veille Chine 2026-11-19 : Régulation & Gouvernance IA
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Fitch Ratings]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
-- [[University of British Columbia]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
-- [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-19-t2.md
+- [[AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Agentic Ecommerce Commons]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Google Samsung Smart Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Huawei Star River AI]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Kunlun Wanwei SkyAudio]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[MB.OS]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[McKinsey AI Report]] - concept - veilles/veille-ia-cn-2026-12-10-t3.md
+- [[Partenariat stratégique Mercedes-Benz et Meta]] - concept - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-01  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-12-01-t4.md
+- [[Veille Chine 2026-12-10]] - document - veilles/veille-ia-cn-2026-12-10-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
-- 1 edge to [[_COMMUNITY_PaperCut]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 2 communities
-- [[Fitch Ratings]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-10]] - degree 7, connects to 1 community
+- [[AI Glasses]] - degree 3, connects to 1 community

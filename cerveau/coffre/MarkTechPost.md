@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0031.md"
 type: "concept"
-community: "Edelbyte"
+community: "Hexatrust"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Edelbyte
+  - community/Hexatrust
 ---
 
 # MarkTechPost
 
-#graphify/concept #graphify/EXTRACTED #community/Edelbyte
+#graphify/concept #graphify/EXTRACTED #community/Hexatrust

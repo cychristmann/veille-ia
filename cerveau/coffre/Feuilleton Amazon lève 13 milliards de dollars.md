@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0059.md"
 type: "document"
-community: "Microsoft Outlook Outage"
+community: "Amazon"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Microsoft_Outlook_Outage
+  - community/Amazon
 ---
 
 # Feuilleton: Amazon lève 13 milliards de dollars
@@ -15,4 +15,4 @@ tags:
 - [[Barron's]] - `cites` [EXTRACTED]
 - [[GeekWire]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Microsoft_Outlook_Outage
+#graphify/document #graphify/EXTRACTED #community/Amazon

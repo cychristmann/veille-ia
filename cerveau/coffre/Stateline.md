@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0030.md"
 type: "document"
-community: "Département du travail américain"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Département_du_travail_américain
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Stateline
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Département du travail américain]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Département_du_travail_américain
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-29-2.md"
 type: "concept"
-community: "Veille Chine 2026-11-26"
+community: "MedGemma 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26
+  - community/MedGemma_2
 ---
 
 # LingBot
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Robbyant]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-26
+#graphify/concept #graphify/EXTRACTED #community/MedGemma_2

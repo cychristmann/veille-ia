@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[Kaszek]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[MetaReal]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[New Era Energy]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[Pampa Energía]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[Texas Critical Data Centers]] - concept - veilles/veille-ia-us-2026-12-24-t3.md
-- [[Veille États-Unis 2026-12-24]] - document - veilles/veille-ia-us-2026-12-24-t3.md
+- [[Banking AI Governance]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[MIIT 2027 Task List (AI, 6G, Data Centers)]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Mianyang AI Supermarket]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[RayNeo AI Glasses Market]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Suzhou AI Economic Impact]] - concept - veilles/veille-ia-cn-2026-12-26-t2.md
+- [[Veille Chine 2026-12-26  Industrie, Équipements et Infras]] - document - veilles/veille-ia-cn-2026-12-26-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +21,3 @@ members: 6
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-12-13__Recherche_et_Avancées_Scientifiques
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-10  Chips & Infrastructure_1]]
-- 1 edge to [[_COMMUNITY_Meta]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-24]] - degree 6, connects to 3 communities

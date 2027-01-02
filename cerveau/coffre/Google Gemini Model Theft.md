@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-31-t6.md"
 type: "concept"
-community: "Cursor"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Meta
 ---
 
 # Google Gemini Model Theft
@@ -14,4 +14,4 @@ tags:
 - [[AI Security Threats]] - `conceptually_related_to` [INFERRED]
 - [[Veille États-Unis 2026-12-31]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cursor
+#graphify/concept #graphify/EXTRACTED #community/Meta

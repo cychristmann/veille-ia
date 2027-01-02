@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Sam Altman_2]]
+- 1 edge to [[_COMMUNITY_Sam Altman_1]]
 
 ## Top bridge nodes
 - [[Veille Chine 2026-11-20  Régulation, Sécurité & Société]] - degree 6, connects to 1 community

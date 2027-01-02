@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Dossier : IA et découvertes scientifiques
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Dossier  IA et découvertes scientifiques]] - document - dossiers/2026-12-09-3.md
+- [[ThingsBoard]] - concept - veilles/veille-ia-us-2027-01-02-t3.md
+- [[Veille États-Unis 2027-01-02  Sécurité, cyber‑attaques et confiance numérique]] - document - veilles/veille-ia-us-2027-01-02-t3.md
 
 ## Live Query (requires Dataview plugin)
 

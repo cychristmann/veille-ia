@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t6.md"
 type: "document"
-community: "Comité d'experts français"
+community: "Veille Chine 2026-12-14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Veille_Chine_2026-12-14
 ---
 
 # Veille États-Unis 2026-12-21
@@ -21,6 +21,6 @@ tags:
 - [[SKKU Next-Generation AI Vision Sensor]] - `references` [EXTRACTED]
 - [[Workplace AI Data Security]] - `references` [EXTRACTED]
 - [[YouTube AI Shorts Effects]] - `references` [EXTRACTED]
-- [[iOS 27.3 Siri AI]] - `references` [EXTRACTED]
+- [[iOS 27]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-14

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-25-t2.md"
 type: "document"
-community: "Comité d'experts français"
+community: "ARTEX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/ARTEX
 ---
 
 # Veille Sécurité IA 2026-12-25 T2
@@ -15,4 +15,4 @@ tags:
 - [[Hugging Face]] - `references` [EXTRACTED]
 - [[PaperCut]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/document #graphify/EXTRACTED #community/ARTEX

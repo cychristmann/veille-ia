@@ -11,10 +11,10 @@ tags:
 # ChatGPT
 
 ## Connections
+- [[AI agent]] - `conceptually_related_to` [EXTRACTED]
 - [[ANSM]] - `conceptually_related_to` [INFERRED]
 - [[Agentic Commerce Protocol]] - `references` [EXTRACTED]
 - [[Amex]] - `references` [EXTRACTED]
-- [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Business Hub]] - `references` [EXTRACTED]
 - [[Charts of the Break Fresh Data On Paid Consumer AI]] - `references` [INFERRED]
 - [[ChatGPT Wallet]] - `references` [EXTRACTED]
@@ -49,6 +49,7 @@ tags:
 - [[Veille France 2026-12-30]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-31  Autres articles]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-31  IA générative et contenus]] - `references` [EXTRACTED]
+- [[Veille France 2027-01-02  Applications sectorielles de l’IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-19  Infrastructure et optimisation IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-11-24  Sécurité des agents de codage IA]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-18 (t5)]] - `references` [EXTRACTED]

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Agentic Commerce Measurement]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
-- [[NIQ and Similarweb]] - concept - veilles/veille-ia-dev-2026-12-04-t2.md
+- [[Joyoung]] - concept - veilles/veille-ia-cn-2026-11-27-t6.md
+- [[Veille Chine 2026-11-27  Matériel, puces et modèles de grande taille]] - document - veilles/veille-ia-cn-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

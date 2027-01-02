@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-25-1.md"
 type: "document"
-community: "US Congress"
+community: "Claude"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Claude
 ---
 
 # Dossier: Exportations de puces IA vers la Chine
@@ -18,4 +18,4 @@ tags:
 - [[MATCH Act]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/Claude

@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-27-1.md"
 type: "concept"
-community: "blockchain.news"
+community: "Sean Duffy"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blockchainnews
+  - community/Sean_Duffy
 ---
 
 # CSIRT européens
 
-#graphify/concept #graphify/EXTRACTED #community/blockchainnews
+#graphify/concept #graphify/EXTRACTED #community/Sean_Duffy

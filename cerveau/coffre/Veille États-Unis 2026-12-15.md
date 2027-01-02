@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-15-t1.md"
 type: "document"
-community: "Veille États-Unis 2026-12-15"
+community: "Veille Chine 2026-12-27 : Éthique, régulation et société IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-15
+  - community/Veille_Chine_2026-12-27__Éthique_régulation_et_société_IA
 ---
 
 # Veille États-Unis 2026-12-15
@@ -15,4 +15,4 @@ tags:
 - [[Nebula UND pilot program]] - `cites` [EXTRACTED]
 - [[Opinion  An AI ban is a terrible idea. Just look at Dune.]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-15
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-27__Éthique_régulation_et_société_IA

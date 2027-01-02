@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Employé OpenAI]] - concept - feuilletons/f-0102.md
-- [[Surveillance de la sécurité IA]] - concept - feuilletons/f-0102.md
+- [[AlphaProof Code]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
+- [[libsignal]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
 
 ## Live Query (requires Dataview plugin)
 

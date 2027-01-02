@@ -1,23 +1,17 @@
 ---
 type: community
-members: 10
+members: 4
 ---
 
 # Veille Chine 2026-12-21 : Économie et marché
 
-**Members:** 10 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[ADA Space]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Anshi China]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Baidu Maps]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[GreatWall Robotics]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Guoxing Aerospace]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Omdia]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Star-Compute Project]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[Unisound]] - concept - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Veille Chine 2026-11-13]] - document - veilles/veille-ia-cn-2026-11-13-t6.md
-- [[Zhang Qiuming]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[AI Market and Valuation]] - concept - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Hailiang Kefu]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Sanqi Huyu (002555.SZ)]] - code - veilles/veille-ia-cn-2026-12-21-t4.md
+- [[Veille Chine 2026-12-21  Économie et marché]] - document - veilles/veille-ia-cn-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,15 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Baidu]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-14]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Technical Marking]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Alibaba]]
+- 1 edge to [[_COMMUNITY_AI Agents_1]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-11-13]] - degree 17, connects to 9 communities
+- [[Veille Chine 2026-12-21  Économie et marché]] - degree 5, connects to 2 communities

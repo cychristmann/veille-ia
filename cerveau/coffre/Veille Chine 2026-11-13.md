@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-21 : Économie et marché"
+community: "Federal Reserve"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-21__Économie_et_marché
+  - community/Federal_Reserve
 ---
 
 # Veille Chine 2026-11-13
@@ -29,4 +29,4 @@ tags:
 - [[Unisound]] - `references` [EXTRACTED]
 - [[Zhipu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Économie_et_marché
+#graphify/document #graphify/EXTRACTED #community/Federal_Reserve

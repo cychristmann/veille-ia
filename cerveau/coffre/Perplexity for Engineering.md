@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t1.md"
 type: "concept"
-community: "Gemini"
+community: "Cursor"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Cursor
 ---
 
 # Perplexity for Engineering
@@ -17,4 +17,4 @@ tags:
 - [[Veille Outils & code 2026-12-18]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-19]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Gemini
+#graphify/concept #graphify/EXTRACTED #community/Cursor

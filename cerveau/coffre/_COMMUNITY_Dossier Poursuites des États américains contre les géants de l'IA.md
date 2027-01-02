@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Dossier: Poursuites des États américains contre les géants de l'IA
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[CWG]] - code - veilles/veille-ia-us-2026-12-28-t6.md
-- [[Model parameters]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
-- [[The Southern AI Business Summit]] - concept - veilles/veille-ia-us-2026-12-28-t6.md
-- [[Veille États-Unis 2026-12-28  Autres articles]] - document - veilles/veille-ia-us-2026-12-28-t6.md
+- [[Cryptopolitan]] - concept - dossiers/2026-12-17-1.md
+- [[Dossier Poursuites des États américains contre les géants de l'IA]] - document - dossiers/2026-12-17-1.md
+- [[Radio-Canada]] - concept - dossiers/2026-12-17-1.md
 
 ## Live Query (requires Dataview plugin)
 

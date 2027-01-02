@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-20-t3.md"
 type: "concept"
-community: "Trojan targeting AI development environments on Windows"
+community: "Veille États-Unis 2026-12-13 (T1)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Trojan_targeting_AI_development_environments_on_Windows
+  - community/Veille_États-Unis_2026-12-13_T1
 ---
 
 # Upwind
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Sécurité IA 2026-12-20  Défenses]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Trojan_targeting_AI_development_environments_on_Windows
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-13_T1

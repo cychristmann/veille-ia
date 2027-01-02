@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[PentAGI]] - concept - dossiers/2026-11-26-1.md
+- [[Feuilleton Procédures AI Act contre OpenAI et Anthropic]] - document - feuilletons/f-0061.md
 
 ## Live Query (requires Dataview plugin)
 

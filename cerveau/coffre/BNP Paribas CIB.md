@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-04-3.md"
 type: "concept"
-community: "Veille Chine 2026-11-29"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Jensen_Huang
 ---
 
 # BNP Paribas CIB
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Mistral AI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

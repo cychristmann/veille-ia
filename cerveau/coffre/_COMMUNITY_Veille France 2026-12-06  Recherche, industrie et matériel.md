@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[UNISOC]] - concept - veilles/veille-ia-us-2026-12-14-t2.md
+- [[兰州大学]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
 
 ## Live Query (requires Dataview plugin)
 

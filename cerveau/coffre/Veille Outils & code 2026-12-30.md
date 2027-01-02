@@ -19,8 +19,8 @@ tags:
 - [[Marlin-4B]] - `references` [EXTRACTED]
 - [[OpenCode]] - `references` [EXTRACTED]
 - [[Reuse Layer]] - `references` [EXTRACTED]
+- [[Telegram]] - `references` [EXTRACTED]
 - [[Tencent Cloud AI Gateway]] - `references` [EXTRACTED]
-- [[TinyASR]] - `references` [EXTRACTED]
 - [[openPangu]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-30

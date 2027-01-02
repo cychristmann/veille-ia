@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-14-t2.md"
 type: "concept"
-community: "Veille France 2026-12-06 : Recherche, industrie et matériel"
+community: "Figma Multiplayer Agent Platform"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-06__Recherche_industrie_et_matériel
+  - community/Figma_Multiplayer_Agent_Platform
 ---
 
 # UNISOC
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-06__Recherche_industrie_et_matériel
+#graphify/concept #graphify/EXTRACTED #community/Figma_Multiplayer_Agent_Platform

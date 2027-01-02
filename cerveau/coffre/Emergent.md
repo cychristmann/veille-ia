@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t3.md"
 type: "concept"
-community: "Datasette"
+community: "YouTube"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/YouTube
 ---
 
 # Emergent
@@ -14,4 +14,4 @@ tags:
 - [[Veille Outils & code 2026-12-04]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-08]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Datasette
+#graphify/concept #graphify/EXTRACTED #community/YouTube

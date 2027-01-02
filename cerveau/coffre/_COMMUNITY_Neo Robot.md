@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[1X]] - concept - veilles/veille-ia-us-2026-12-30-t4.md
-- [[Neo Robot]] - concept - veilles/veille-ia-us-2026-12-30-t4.md
+- [[EDITH Trial]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
+- [[NHS]] - concept - veilles/veille-ia-us-2026-11-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-24-t6.md"
 type: "document"
-community: "HomeView"
+community: "Veille Outils & code 2026-11-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/HomeView
+  - community/Veille_Outils__code_2026-11-26
 ---
 
 # Veille Outils & code 2026-11-24 (t6)
@@ -16,4 +16,4 @@ tags:
 - [[STEWARD]] - `references` [EXTRACTED]
 - [[Shirudo]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/HomeView
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-26

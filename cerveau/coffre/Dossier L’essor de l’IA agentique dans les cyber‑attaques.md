@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-18-3.md"
 type: "document"
-community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
+community: "Veille États-Unis 2026-12-05"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+  - community/Veille_États-Unis_2026-12-05
 ---
 
 # Dossier: L’essor de l’IA agentique dans les cyber‑attaques
@@ -21,4 +21,4 @@ tags:
 - [[hackernoon.com]] - `cites` [EXTRACTED]
 - [[journaldunet.com]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-05

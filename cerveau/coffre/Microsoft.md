@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2027-01-01-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-08"
+community: "Microsoft"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-08
+  - community/Microsoft
 ---
 
 # Microsoft
@@ -57,6 +57,7 @@ tags:
 - [[Microsoft Ignite 2026]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Outlook Outage]] - `conceptually_related_to` [EXTRACTED]
 - [[Microsoft Perception]] - `references` [EXTRACTED]
+- [[Microsoft alerte sur risque d'accident IA imminent]] - `references` [EXTRACTED]
 - [[Ministère de la Justice]] - `references` [EXTRACTED]
 - [[Model Risk Bench]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
@@ -127,4 +128,4 @@ tags:
 - [[Windows Server 2028]] - `references` [INFERRED]
 - [[daa International]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-08
+#graphify/concept #graphify/EXTRACTED #community/Microsoft

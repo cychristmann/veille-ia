@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-24"
+community: "Corée du Sud"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Outils__code_2026-12-24
+  - community/Corée_du_Sud
 ---
 
 # Examen des comptables fiscalistes
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Corée du Sud]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-12-24
+#graphify/concept #graphify/INFERRED #community/Corée_du_Sud

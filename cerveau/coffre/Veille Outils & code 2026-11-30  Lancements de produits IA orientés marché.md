@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-30-t5.md"
 type: "document"
-community: "Parallel AI"
+community: "Zhao Liying"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Parallel_AI
+  - community/Zhao_Liying
 ---
 
 # Veille Outils & code 2026-11-30 : Lancements de produits IA orientés marché
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Parallel AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Parallel_AI
+#graphify/document #graphify/EXTRACTED #community/Zhao_Liying

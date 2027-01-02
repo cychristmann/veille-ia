@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-28-t6.md"
 type: "code"
-community: "Dossier: Poursuites des États américains contre les géants de l'IA"
+community: "AI Automation"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+  - community/AI_Automation
 ---
 
 # CWG
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-28  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Dossier_Poursuites_des_États_américains_contre_les_géants_de_lIA
+#graphify/code #graphify/EXTRACTED #community/AI_Automation

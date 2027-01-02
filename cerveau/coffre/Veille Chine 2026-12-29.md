@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-29-t7.md"
+source_file: "veilles/veille-ia-cn-2026-12-29-t6.md"
 type: "document"
-community: "GPT-6 Astra"
+community: "Hypa (Hunyuan Physical Agent)"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/GPT-6_Astra
+  - community/Hypa_Hunyuan_Physical_Agent
 ---
 
 # Veille Chine 2026-12-29
@@ -16,4 +16,4 @@ tags:
 - [[Mercor AI Humor Study]] - `references` [EXTRACTED]
 - [[Robbyant]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/GPT-6_Astra
+#graphify/document #graphify/EXTRACTED #community/Hypa_Hunyuan_Physical_Agent

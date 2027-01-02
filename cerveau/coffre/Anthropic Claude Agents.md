@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t6.md"
 type: "code"
-community: "Least-to-Most Prompting"
+community: "Anthropic Claude Agents"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Least-to-Most_Prompting
+  - community/Anthropic_Claude_Agents
 ---
 
 # Anthropic Claude Agents
 
-#graphify/code #graphify/EXTRACTED #community/Least-to-Most_Prompting
+#graphify/code #graphify/EXTRACTED #community/Anthropic_Claude_Agents

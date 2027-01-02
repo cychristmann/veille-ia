@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-11-t2.md"
 type: "concept"
-community: "Opus 5.5"
+community: "Veille Outils & code 2027-01-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Opus_55
+  - community/Veille_Outils__code_2027-01-02
 ---
 
 # Shengquan Group
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-11  Technologie et infrastructure]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Opus_55
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-02

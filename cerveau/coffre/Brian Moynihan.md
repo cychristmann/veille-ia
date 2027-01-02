@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-21-t4.md"
 type: "concept"
-community: "Beijing AI Agent Conference"
+community: "2026 APAC Tech and Engineering Intelligence Conference"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Beijing_AI_Agent_Conference
+  - community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
 ---
 
 # Brian Moynihan
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-21  Investissement et adoption de l'IA en entreprise]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Beijing_AI_Agent_Conference
+#graphify/concept #graphify/EXTRACTED #community/2026_APAC_Tech_and_Engineering_Intelligence_Conference

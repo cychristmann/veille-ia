@@ -11,7 +11,7 @@ tags:
 # 万策企业AI操作系统 (Wance Enterprise AI OS)
 
 ## Connections
+- [[Kai-Fu Lee]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-12-22]] - `references` [EXTRACTED]
-- [[李开复 (Kai-Fu Lee)]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-22

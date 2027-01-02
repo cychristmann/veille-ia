@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-20-t3.md"
 type: "concept"
-community: "Dossier: L’IA comme solution à la pénurie de compétences"
+community: "Veille Chine 2026-12-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+  - community/Veille_Chine_2026-12-01
 ---
 
 # Supermicro
@@ -16,4 +16,4 @@ tags:
 - [[Veille Chine 2026-12-01]] - `references` [EXTRACTED]
 - [[Veille IA Dev 2026-11-20 T3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01

@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Veille États-Unis 2026-11-17 : Autres articles
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Anthropic Siren]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Capy]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Clay]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Dingent]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[PRIME BPM]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[SGLang]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[TensorRT-LLM]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
-- [[VORTIQ-X]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[Veille Outils & code 2026-11-27]] - document - veilles/veille-ia-dev-2026-11-27-t2.md
-- [[nexos.ai]] - concept - veilles/veille-ia-dev-2026-11-27-t2.md
+- [[Coloscopie assistée par l'IA]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[Deezer IA exclusion feature]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[Formation IA en milieu rural]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[IA et bien-être animal]] - concept - veilles/veille-ia-fr-2026-12-24-t3.md
+- [[IA et Éducation]] - concept - veilles/veille-ia-cn-2026-12-21-t5.md
+- [[Impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-cn-2026-12-21-t5.md
+- [[Veille Chine 2026-11-13  Éducation et formation]] - document - veilles/veille-ia-cn-2026-11-13-t1.md
+- [[Veille Chine 2026-12-21  Éducation, emploi et société]] - document - veilles/veille-ia-cn-2026-12-21-t5.md
+- [[Veille France 2026-12-24  Applications santé et société]] - document - veilles/veille-ia-fr-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,13 +24,3 @@ members: 10
 TABLE source_file, type FROM #community/Veille_États-Unis_2026-11-17__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_MedGemma 2]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-24 (T4)_2]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Dossier  Effondrement du boom IA et crise des data-centers]]
-
-## Top bridge nodes
-- [[Veille Outils & code 2026-11-27]] - degree 14, connects to 5 communities

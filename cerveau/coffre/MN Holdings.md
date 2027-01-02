@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-26-2.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
+community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
 ---
 
 # MN Holdings
@@ -15,4 +15,4 @@ tags:
 - [[Dossier  Impact des nouvelles restrictions américaines sur les budgets IA en Chine]] - `references` [EXTRACTED]
 - [[Saxo]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
+#graphify/concept #graphify/INFERRED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques

@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Régulation de l'IA en Chine]] - concept - veilles/veille-ia-cn-2026-12-24-t2.md
-- [[Veille Chine 2026-12-24  Régulation et éthique]] - document - veilles/veille-ia-cn-2026-12-24-t2.md
-- [[广州市人工智能发展促进条例]] - concept - veilles/veille-ia-cn-2026-12-24-t2.md
+- [[AMD GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[Nvidia GPU]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
+- [[VRAMShare]] - concept - veilles/veille-ia-dev-2026-12-14-t4.md
 
 ## Live Query (requires Dataview plugin)
 

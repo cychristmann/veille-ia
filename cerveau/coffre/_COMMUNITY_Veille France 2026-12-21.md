@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Veille France 2026-12-21
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Gemini Decision 2]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Groundcover Investigations]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[OpenJob]] - concept - veilles/veille-ia-dev-2026-12-16-t4.md
-- [[Veille Outils & code 2026-12-16  Évaluations, performances et benchmarks d’agents IA]] - document - veilles/veille-ia-dev-2026-12-16-t4.md
+- [[Data Center Financing]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Société Générale]] - concept - veilles/veille-ia-us-2026-12-01-t6.md
+- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - document - veilles/veille-ia-us-2026-12-01-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Gemini Decision 2]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-12-01  Marché et performance des actions IA]] - degree 3, connects to 1 community

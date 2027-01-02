@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-24-t2.md"
 type: "document"
-community: "Baidu"
+community: "Tencent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Baidu
+  - community/Tencent
 ---
 
 # Veille Chine 2026-11-24
@@ -18,4 +18,4 @@ tags:
 - [[Qualcomm]] - `references` [EXTRACTED]
 - [[Tuya Smart]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Baidu
+#graphify/document #graphify/EXTRACTED #community/Tencent

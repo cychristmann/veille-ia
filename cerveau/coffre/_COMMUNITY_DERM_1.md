@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[GPT-code-video-skills]] - code - veilles/veille-ia-dev-2026-12-31-t1.md
+- [[FDJ United]] - concept - dossiers/2026-11-26-3.md
 
 ## Live Query (requires Dataview plugin)
 

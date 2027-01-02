@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille Outils & code 2026-12-10 (T6)
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Cekura – Benchmarking emotional intelligence in voice AI]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[CoreStory V3 Cloud]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Escape launches AI self-care app]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Microsoft's MAI Code 2.1]] - concept - veilles/veille-ia-dev-2026-12-10-t6.md
-- [[Veille Outils & code 2026-12-10 (T6)]] - document - veilles/veille-ia-dev-2026-12-10-t6.md
+- [[Algos]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Collège de France]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Philippe Aghion]] - concept - veilles/veille-ia-fr-2026-11-27-t6.md
+- [[Veille France 2026-11-27  Autres articles]] - document - veilles/veille-ia-fr-2026-11-27-t6.md
 
 ## Live Query (requires Dataview plugin)
 

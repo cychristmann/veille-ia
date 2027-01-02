@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t1.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "ARTEX"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/ARTEX
 ---
 
 # Cyberattaques assistées par IA
@@ -15,4 +15,4 @@ tags:
 - [[PaperCut]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-12-27  Cybersécurité et IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/ARTEX

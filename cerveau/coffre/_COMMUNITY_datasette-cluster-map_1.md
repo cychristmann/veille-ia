@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[AlphaProof Code]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
-- [[libsignal]] - concept - veilles/veille-ia-dev-2026-12-18-t3.md
+- [[Canadian Medical Association]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
+- [[Women’s College Hospital]] - concept - veilles/veille-ia-us-2026-12-17-t4.md
 
 ## Live Query (requires Dataview plugin)
 

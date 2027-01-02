@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t3.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Cryptographie post-quantique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Cryptographie_post-quantique
 ---
 
 # Métiers manuels
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-07  Applications sectorielles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Cryptographie_post-quantique

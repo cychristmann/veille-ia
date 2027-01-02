@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[PLC Malware]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
-- [[Qi Xiangdong]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
-- [[Salon Community]] - concept - veilles/veille-ia-cn-2026-12-10-t5.md
-- [[Veille Chine 2026-12-10  Sécurité, éthique et risques]] - document - veilles/veille-ia-cn-2026-12-10-t5.md
+- [[Google DeepMind Gemini (CarbonNeon)]] - concept - veilles/veille-ia-dev-2026-12-29-t3.md
+- [[IBM Bob 2.0]] - concept - veilles/veille-ia-dev-2026-12-29-t3.md
+- [[NB3 Pixel Craft]] - concept - veilles/veille-ia-dev-2026-12-29-t3.md
+- [[Veille Outils & code 2026-12-29  Sécurité, gouvernance et risques des agents IA]] - document - veilles/veille-ia-dev-2026-12-29-t3.md
 
 ## Live Query (requires Dataview plugin)
 

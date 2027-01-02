@@ -1,5 +1,5 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-19-t1.md"
+source_file: "veilles/veille-ia-dev-2026-11-22-t2.md"
 type: "concept"
 community: "Qwen"
 tags:
@@ -11,6 +11,7 @@ tags:
 # Qwen
 
 ## Connections
+- [[ABForge]] - `references` [EXTRACTED]
 - [[AWS Lambda]] - `references` [EXTRACTED]
 - [[Alibaba]] - `references` [EXTRACTED]
 - [[CES 2027]] - `conceptually_related_to` [EXTRACTED]

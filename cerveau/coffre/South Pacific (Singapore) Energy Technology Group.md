@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-29-t3.md"
 type: "concept"
-community: "Arc"
+community: "EnBW"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Arc
+  - community/EnBW
 ---
 
 # South Pacific (Singapore) Energy Technology Group
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Arvica Cloud]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Arc
+#graphify/concept #graphify/EXTRACTED #community/EnBW

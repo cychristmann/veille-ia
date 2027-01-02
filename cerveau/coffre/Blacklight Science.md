@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-17-t2.md"
 type: "concept"
-community: "Bedrock AgentCore"
+community: "Veille France 2026-12-17 : Industrie et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Bedrock_AgentCore
+  - community/Veille_France_2026-12-17__Industrie_et_financement
 ---
 
 # Blacklight Science
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille France 2026-12-17  Industrie et financement]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Bedrock_AgentCore
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-17__Industrie_et_financement

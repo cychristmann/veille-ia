@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[CVE-2025-3248]] - concept - dossiers/2026-11-21-1.md
-- [[JadePuffer]] - concept - dossiers/2026-11-21-1.md
+- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
+- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
 
 ## Live Query (requires Dataview plugin)
 

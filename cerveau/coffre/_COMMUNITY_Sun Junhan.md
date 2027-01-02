@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton Discovery Loop lève 1,2 milliard]] - document - feuilletons/f-0072.md
-- [[L'Usine Digitale]] - document - feuilletons/f-0072.md
+- [[Miss France 2027]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Shana Mendes]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
 
 ## Live Query (requires Dataview plugin)
 

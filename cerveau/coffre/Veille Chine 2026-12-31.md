@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-cn-2026-12-31-t1.md"
+source_file: "veilles/veille-ia-cn-2026-12-31-t3.md"
 type: "document"
-community: "Veille Chine 2026-12-31"
+community: "Tencent"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-31
+  - community/Tencent
 ---
 
 # Veille Chine 2026-12-31
@@ -20,4 +20,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[新浪网]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-31
+#graphify/document #graphify/EXTRACTED #community/Tencent

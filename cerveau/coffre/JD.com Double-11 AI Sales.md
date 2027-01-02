@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-13-t5.md"
 type: "concept"
-community: "Skydive"
+community: "CIA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Skydive
+  - community/CIA
 ---
 
 # JD.com Double-11 AI Sales
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-11-13  Applications et services IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Skydive
+#graphify/concept #graphify/EXTRACTED #community/CIA

@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Veille Chine 2026-11-19 : Régulation & Gouvernance IA
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Actual]] - concept - veilles/veille-ia-fr-2026-12-22-t2.md
-- [[Holberton]] - concept - veilles/veille-ia-fr-2026-12-22-t2.md
-- [[Orsia]] - concept - veilles/veille-ia-fr-2026-12-22-t2.md
-- [[Veille France 2026-12-22  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-22-t2.md
+- [[APEC]] - concept - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Fitch Ratings]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Korean Financial Supervisory Service (韩国金融监督院)]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Li Dongsheng]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[Sinch]] - concept - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[TCL]] - code - veilles/veille-ia-cn-2026-11-17-t5.md
+- [[University of British Columbia]] - concept - veilles/veille-ia-cn-2026-12-19-t2.md
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - document - veilles/veille-ia-cn-2026-11-19-t1.md
+- [[Veille Chine 2026-12-19  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-19-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ChatGPT]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
-- 1 edge to [[_COMMUNITY_ANSSI]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-22  Applications sectorielles]] - degree 6, connects to 3 communities
+- [[Veille Chine 2026-11-19  Régulation & Gouvernance IA]] - degree 6, connects to 2 communities
+- [[Fitch Ratings]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-02-t3.md"
 type: "document"
-community: "Veille Outils & code 2026-12-31 : Autres articles"
+community: "Veille États-Unis 2026-12-01 : Sécurité et confiance IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-31__Autres_articles
+  - community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA
 ---
 
 # Veille États-Unis 2026-12-02 : Financement et investissement
@@ -15,4 +15,4 @@ tags:
 - [[Discovery Loop]] - `references` [EXTRACTED]
 - [[Google]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-31__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Sécurité_et_confiance_IA

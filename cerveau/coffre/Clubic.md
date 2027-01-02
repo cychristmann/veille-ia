@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0034.md"
+source_file: "veilles/veille-ia-fr-2026-12-26-t3.md"
 type: "concept"
-community: "AI Hulud"
+community: "Veille France 2026-12-04"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Hulud
+  - community/Veille_France_2026-12-04
 ---
 
 # Clubic
@@ -15,4 +15,4 @@ tags:
 - [[Science (Journal)]] - `cites` [EXTRACTED]
 - [[Veille France 2026-12-26]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Hulud
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-04

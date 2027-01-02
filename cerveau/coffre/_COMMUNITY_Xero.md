@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Xero]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Veille États-Unis 2026-12-23  Applications et usages sectoriels]] - document - veilles/veille-ia-us-2026-12-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 

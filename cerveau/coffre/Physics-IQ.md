@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2027-01-01-t5.md"
 type: "concept"
-community: "Opus 5.5"
+community: "Veille Outils & code 2027-01-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Opus_55
+  - community/Veille_Outils__code_2027-01-02
 ---
 
 # Physics-IQ
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[MiniMax-H3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Opus_55
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-02

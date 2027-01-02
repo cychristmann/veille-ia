@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Brezhoweb]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
-- [[Marie Demers]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
-- [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[GitHub AI Security Scans]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Sec-ACE]] - concept - veilles/veille-ia-dev-2026-12-03-t3.md
+- [[Veille Outils & code 2026-12-03  Sécurité et vulnérabilités]] - document - veilles/veille-ia-dev-2026-12-03-t3.md
 
 ## Live Query (requires Dataview plugin)
 

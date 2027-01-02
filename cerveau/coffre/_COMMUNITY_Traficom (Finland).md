@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Traficom (Finland)]] - concept - dossiers/2026-12-05-2.md
+- [[Daxly]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

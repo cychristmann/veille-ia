@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton La Chine intègre la coopération internationale dans sa loi sur l’IA]] - document - feuilletons/f-0115.md
+- [[Neutrino-2]] - concept - veilles/veille-ia-dev-2026-12-25-t1.md
 
 ## Live Query (requires Dataview plugin)
 

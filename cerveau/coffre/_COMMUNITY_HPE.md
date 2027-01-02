@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Minisforum]] - concept - veilles/veille-ia-fr-2026-12-26-t2.md
+- [[Feuilleton  Le Japon déploie son modèle d'IA Noetra optimisé]] - document - feuilletons/f-0106.md
 
 ## Live Query (requires Dataview plugin)
 

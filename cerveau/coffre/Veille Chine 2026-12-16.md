@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-16-t6.md"
 type: "document"
-community: "Veille Chine 2026-12-16"
+community: "ICAID"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-16
+  - community/ICAID
 ---
 
 # Veille Chine 2026-12-16
@@ -16,4 +16,4 @@ tags:
 - [[Kaiyuan Instruments]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-16
+#graphify/document #graphify/EXTRACTED #community/ICAID

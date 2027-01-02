@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-sec-2026-12-19-t1.md"
+source_file: "veilles/veille-ia-sec-2026-12-29-t1.md"
 type: "concept"
-community: "IT之家"
+community: "Veille Sécurité IA 2026-12-20 : Vulnérabilités"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/IT之家
+  - community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités
 ---
 
 # LiteLLM
@@ -16,4 +16,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-29 (Attaques)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/IT之家
+#graphify/concept #graphify/EXTRACTED #community/Veille_Sécurité_IA_2026-12-20__Vulnérabilités

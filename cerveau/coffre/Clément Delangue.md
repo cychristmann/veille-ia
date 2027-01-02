@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t1.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Veille Outils & code 2026-12-30"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Comité_dexperts_français
+  - community/Veille_Outils__code_2026-12-30
 ---
 
 # Clément Delangue
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Comité_dexperts_français
+#graphify/concept #graphify/INFERRED #community/Veille_Outils__code_2026-12-30

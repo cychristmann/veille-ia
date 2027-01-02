@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-3.md"
 type: "document"
-community: "Veille Chine 2026-12-04 : Industrie et applications sectorielles"
+community: "Veille France 2026-11-09 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-04__Industrie_et_applications_sectorielles
+  - community/Veille_France_2026-11-09__Autres_articles
 ---
 
 # Dossier: Jeux vidéo comme déflecteurs contre les agents IA malveillants
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tracebit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-04__Industrie_et_applications_sectorielles
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-09__Autres_articles

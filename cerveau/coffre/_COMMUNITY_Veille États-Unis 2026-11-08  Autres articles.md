@@ -1,18 +1,21 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # Veille États-Unis 2026-11-08 : Autres articles
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
 - [[Bangkok Post]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
 - [[Digital Trends]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - document - feuilletons/f-0060.md
+- [[Elvis Presley Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Eminem Music Rights Owners]] - code - veilles/veille-ia-us-2026-11-08-t2.md
+- [[Engadget]] - concept - feuilletons/f-0002.md
+- [[Feuilleton  Suno AI poursuivi de nouveau pour violation de droits d’auteur]] - document - feuilletons/f-0002.md
 - [[IT Brief Asia]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
-- [[The Verge]] - concept - veilles/veille-ia-us-2026-11-08-t6.md
+- [[Suno AI]] - concept - feuilletons/f-0002.md
 - [[Veille États-Unis 2026-11-08  Autres articles]] - document - veilles/veille-ia-us-2026-11-08-t6.md
 
 ## Live Query (requires Dataview plugin)
@@ -23,12 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_SpaceX]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-08  Applications sectorielles]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Applications sectorielles de l'IA]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
 
 ## Top bridge nodes
-- [[Feuilleton Nvidia fournit des serveurs IA pour SpaceX]] - degree 3, connects to 2 communities
 - [[Veille États-Unis 2026-11-08  Autres articles]] - degree 5, connects to 1 community
-- [[The Verge]] - degree 3, connects to 1 community
+- [[Engadget]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-17-t3.md"
-type: "code"
-community: "Model Context Protocol"
+source_file: "veilles/veille-ia-dev-2026-12-21-t5.md"
+type: "concept"
+community: "AI Regulation"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_Context_Protocol
+  - community/AI_Regulation
 ---
 
 # Model Context Protocol
@@ -48,4 +48,4 @@ tags:
 - [[WEX MCP Gateway]] - `conceptually_related_to` [EXTRACTED]
 - [[iRemotech]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Model_Context_Protocol
+#graphify/concept #graphify/EXTRACTED #community/AI_Regulation

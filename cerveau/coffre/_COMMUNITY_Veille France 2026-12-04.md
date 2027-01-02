@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille France 2026-12-04
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Alice Huang]] - concept - dossiers/2026-11-12-1.md
-- [[Alkaidsemi Technologies Corp.]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[Aperia International]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[AppFolio]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[CVA Innovation]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[Ecer.com]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[Equinix]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[Kunlun New Energy]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[Megaspeed]] - concept - dossiers/2026-11-28-3.md
-- [[Pékin]] - concept - dossiers/2026-11-12-1.md
-- [[Veille États-Unis 2026-12-28]] - document - veilles/veille-ia-us-2026-12-28-t3.md
-- [[XTX Technology Inc.]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
-- [[Youibot]] - concept - veilles/veille-ia-us-2026-12-28-t3.md
+- [[AI企业发债从500亿到4000亿美元 资本开支靠谁出钱]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[AI硬件订单锁到2027 应用端还在等收入]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[Claude Code 创始人想用 AI 解决祖传代码维护难题]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[Veille Chine 2027-01-01  Régulation et gouvernance]] - document - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[上海交大教授江晓原：AI写论文投稿暴涨10倍]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[中石科技12月31日回应AI算力话题：TIM产品送样验证]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[人工智能法（草案）推动人工智能向善发展]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[国投智能12月31日回应AI安全话题：安胜网络星盾平台]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[文章复盘乾隆与秦始皇决策，讨论AI范式变革]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
+- [[瑞芯微12月31日回应AI算力话题：RKNN工具链]] - concept - veilles/veille-ia-cn-2027-01-01-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +25,3 @@ members: 13
 TABLE source_file, type FROM #community/Veille_France_2026-12-04
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Chine]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-
-## Top bridge nodes
-- [[Megaspeed]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-12-28]] - degree 12, connects to 2 communities
-- [[Alice Huang]] - degree 3, connects to 1 community

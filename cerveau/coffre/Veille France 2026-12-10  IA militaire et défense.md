@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t1.md"
 type: "document"
-community: "Bedrock AgentCore"
+community: "Veille France 2026-12-17 : Industrie et financement"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bedrock_AgentCore
+  - community/Veille_France_2026-12-17__Industrie_et_financement
 ---
 
 # Veille France 2026-12-10 : IA militaire et défense
@@ -14,4 +14,4 @@ tags:
 - [[Emmanuel Macron]] - `references` [EXTRACTED]
 - [[Thales]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Bedrock_AgentCore
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-17__Industrie_et_financement

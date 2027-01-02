@@ -1,9 +1,9 @@
 ---
-source_file: "veilles/veille-ia-dev-2026-12-24-t6.md"
-type: "concept"
+source_file: "feuilletons/f-0076.md"
+type: "code"
 community: "Claude Code"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/Claude_Code
 ---
@@ -69,9 +69,11 @@ tags:
 - [[Perplexity AI Coding Agent]] - `references` [EXTRACTED]
 - [[Preliminary Claude Code benchmark reports a bad bargain longer sessions, fewer GPU wins]] - `references` [EXTRACTED]
 - [[RawTrail]] - `references` [EXTRACTED]
+- [[Red Rock]] - `references` [EXTRACTED]
 - [[SEOpen]] - `references` [EXTRACTED]
 - [[Scion]] - `conceptually_related_to` [INFERRED]
 - [[Seaside Ice Cream Parlour]] - `references` [EXTRACTED]
+- [[Simon Willison]] - `references` [EXTRACTED]
 - [[SkatterBencher]] - `references` [INFERRED]
 - [[SpannerCG]] - `conceptually_related_to` [INFERRED]
 - [[T3 Code]] - `references` [EXTRACTED]
@@ -148,6 +150,7 @@ tags:
 - [[Veille Outils & code 2026-12-30 (T5)]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2026-12-31]] - `references` [EXTRACTED]
 - [[Veille Outils & code 2027-01-01  Claude Code & Confidentialité]] - `references` [EXTRACTED]
+- [[Veille Outils & code 2027-01-02 (T3)]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-20  Vulnérabilités]] - `references` [EXTRACTED]
 - [[Vercel]] - `calls` [EXTRACTED]
 - [[Vite]] - `references` [EXTRACTED]
@@ -160,4 +163,4 @@ tags:
 - [[e2e]] - `references` [EXTRACTED]
 - [[n8n]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude_Code
+#graphify/code #graphify/EXTRACTED #community/Claude_Code

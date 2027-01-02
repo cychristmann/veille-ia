@@ -1,0 +1,95 @@
+{
+ "date": "2027-01-02",
+ "fournisseurs": {
+  "groq": {
+   "entree": 93283,
+   "sortie": 44341,
+   "appels": 48
+  },
+  "gemini": {
+   "entree": 71526,
+   "sortie": 47724,
+   "appels": 8
+  }
+ },
+ "etapes": {
+  "agent": {
+   "groq": {
+    "entree": 55356,
+    "sortie": 32738,
+    "appels": 25
+   },
+   "gemini": {
+    "entree": 7881,
+    "sortie": 2895,
+    "appels": 3
+   }
+  },
+  "memoire": {
+   "groq": {
+    "entree": 5844,
+    "sortie": 1918,
+    "appels": 1
+   }
+  },
+  "redacteur": {
+   "groq": {
+    "entree": 16211,
+    "sortie": 5960,
+    "appels": 11
+   }
+  },
+  "tendances": {
+   "gemini": {
+    "entree": 6190,
+    "sortie": 682,
+    "appels": 1
+   }
+  },
+  "graphify": {
+   "gemini": {
+    "entree": 47142,
+    "sortie": 42840,
+    "appels": 1
+   }
+  },
+  "cerveau": {
+   "gemini": {
+    "entree": 7273,
+    "sortie": 728,
+    "appels": 2
+   },
+   "groq": {
+    "entree": 310,
+    "sortie": 252,
+    "appels": 1
+   }
+  },
+  "interprete": {
+   "groq": {
+    "entree": 3224,
+    "sortie": 1333,
+    "appels": 5
+   }
+  },
+  "briefing": {
+   "groq": {
+    "entree": 6174,
+    "sortie": 841,
+    "appels": 2
+   },
+   "gemini": {
+    "entree": 3040,
+    "sortie": 579,
+    "appels": 1
+   }
+  },
+  "pilote": {
+   "groq": {
+    "entree": 6164,
+    "sortie": 1299,
+    "appels": 3
+   }
+  }
+ }
+}

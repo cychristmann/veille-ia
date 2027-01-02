@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0071.md"
 type: "concept"
-community: "YouTube"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Amazon
 ---
 
 # Nouvelle-Zélande
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YouTube]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Amazon

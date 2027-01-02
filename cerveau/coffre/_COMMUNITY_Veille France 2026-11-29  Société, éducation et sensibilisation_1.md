@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[Bionic]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
-- [[LM Link]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
-- [[LM Studio]] - concept - veilles/veille-ia-dev-2026-12-23-t6.md
+- [[Academic Misconduct]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Central South University]] - concept - veilles/veille-ia-cn-2026-11-19-t4.md
+- [[Veille Chine 2026-11-19  Recherche et Éthique]] - document - veilles/veille-ia-cn-2026-11-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 

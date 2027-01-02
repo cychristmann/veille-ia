@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-16-t1.md"
 type: "document"
-community: "Tencent"
+community: "Qwen"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Tencent
+  - community/Qwen
 ---
 
 # Veille Chine 2026-11-16 : Modèles et fondations
@@ -15,4 +15,4 @@ tags:
 - [[MotrixSim1.0]] - `references` [EXTRACTED]
 - [[Qwen]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Tencent
+#graphify/document #graphify/EXTRACTED #community/Qwen

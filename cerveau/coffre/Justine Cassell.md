@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-27-t1.md"
 type: "concept"
-community: "Département du travail américain"
+community: "Veille Outils & code 2026-12-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Département_du_travail_américain
+  - community/Veille_Outils__code_2026-12-02
 ---
 
 # Justine Cassell
@@ -14,4 +14,4 @@ tags:
 - [[INRIA Paris]] - `references` [EXTRACTED]
 - [[Quartz en Français]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Département_du_travail_américain
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02

@@ -1,25 +1,21 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # ASML
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AWS Glue Data Catalog]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Amazon SageMaker AI]] - concept - veilles/veille-ia-dev-2026-12-20-t5.md
-- [[Claude Duet]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Inkling 2 Mini]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
-- [[LLM]] - code - veilles/veille-ia-dev-2026-12-11-t7.md
-- [[Luciole]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Neural Hive]] - concept - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Ollama]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille France 2026-12-11  Agents IA et applications grand public]] - document - veilles/veille-ia-fr-2026-12-11-t3.md
-- [[Veille Outils & code 2026-12-10 (T4)]] - document - veilles/veille-ia-dev-2026-12-10-t4.md
-- [[Veille Outils & code 2026-12-11  Nouveaux outils et applications]] - document - veilles/veille-ia-dev-2026-12-11-t7.md
-- [[Veille Outils & code 2026-12-20 (T5)]] - document - veilles/veille-ia-dev-2026-12-20-t5.md
+- [[Cuttlefish]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[Google Cloud TPUs]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
+- [[H2O.ai]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[MFlashKV]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[Nemotron Models]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[Olmo]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[OpenMed]] - concept - veilles/veille-ia-dev-2026-12-10-t1.md
+- [[Veille Outils & code 2026-12-10]] - document - veilles/veille-ia-dev-2026-12-10-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,15 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_Comité d'experts français]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22_1]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-11  Innovations techniques et produits IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_2]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-12]]
 
 ## Top bridge nodes
-- [[Claude Duet]] - degree 4, connects to 2 communities
-- [[Inkling 2 Mini]] - degree 3, connects to 2 communities
-- [[Ollama]] - degree 5, connects to 1 community
-- [[LLM]] - degree 3, connects to 1 community
+- [[Cuttlefish]] - degree 2, connects to 1 community
+- [[Nemotron Models]] - degree 2, connects to 1 community

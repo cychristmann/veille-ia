@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-27-t4.md"
 type: "code"
-community: "2026 APAC Tech and Engineering Intelligence Conference"
+community: "LeaderboardCoup"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
+  - community/LeaderboardCoup
 ---
 
 # University of Hawaiʻi at Mānoa
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Disaster Response AI Tools]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/2026_APAC_Tech_and_Engineering_Intelligence_Conference
+#graphify/code #graphify/EXTRACTED #community/LeaderboardCoup

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-07-t2.md"
 type: "concept"
-community: "Nanjing University of Aeronautics and Astronautics"
+community: "Veille Chine 2026-12-05 : IA industrielle, matériel et puissance de calcul"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Nanjing_University_of_Aeronautics_and_Astronautics
+  - community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul
 ---
 
 # Kairos Materials
 
-#graphify/concept #graphify/EXTRACTED #community/Nanjing_University_of_Aeronautics_and_Astronautics
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_industrielle_matériel_et_puissance_de_calcul

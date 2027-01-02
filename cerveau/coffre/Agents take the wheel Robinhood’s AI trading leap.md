@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-23-t6.md"
 type: "concept"
-community: "Claude"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Claude
+  - community/Sam_Altman
 ---
 
 # Agents take the wheel: Robinhood’s AI trading leap
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-23]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Claude
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

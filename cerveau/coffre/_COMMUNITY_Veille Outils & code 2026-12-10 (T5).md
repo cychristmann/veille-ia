@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Air Space Intelligence]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[Federal Aviation Administration]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
-- [[Portland City Council]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[SMART]] - concept - veilles/veille-ia-us-2026-12-19-t1.md
-- [[Veille États-Unis 2026-12-19  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-19-t1.md
+- [[Bizmatics Launches PrognoAI Suite]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Build generative AI apps with guardrails users can trust]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Embed security into AI applications from the first commit]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Veille Outils & code 2026-12-10 (T5)]] - document - veilles/veille-ia-dev-2026-12-10-t5.md
+- [[Where Rules, TFIDF, and Small Models Still Beat LLMs]] - concept - veilles/veille-ia-dev-2026-12-10-t5.md
 
 ## Live Query (requires Dataview plugin)
 

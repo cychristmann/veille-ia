@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "concept"
-community: "Sam Altman"
+community: "Mythos"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Mythos
 ---
 
 # Houmo AI (后摩智能)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[openKylin]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/Mythos

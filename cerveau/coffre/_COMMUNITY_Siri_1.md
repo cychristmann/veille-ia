@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Siri
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Deletion Tuning]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
-- [[New York University]] - concept - veilles/veille-ia-cn-2026-11-15-t2.md
+- [[APT38]] - concept - dossiers/2026-12-27-2.md
+- [[American AI Tools]] - code - feuilletons/f-0109.md
+- [[Binance]] - concept - dossiers/2026-12-27-2.md
+- [[BlueNoroff]] - concept - dossiers/2026-12-27-2.md
+- [[FaceStealer]] - concept - dossiers/2026-12-27-2.md
+- [[North Korean Hackers]] - code - feuilletons/f-0109.md
+- [[Sapphire Sleet]] - concept - dossiers/2026-12-27-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Siri
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+
+## Top bridge nodes
+- [[FaceStealer]] - degree 6, connects to 1 community

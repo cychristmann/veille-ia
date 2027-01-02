@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t3.md"
 type: "document"
-community: "Muru"
+community: "CloudOffix"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Muru
+  - community/CloudOffix
 ---
 
 # Veille Chine 2026-12-25 : Régulation, éthique et sécurité
 
-#graphify/document #graphify/EXTRACTED #community/Muru
+#graphify/document #graphify/EXTRACTED #community/CloudOffix

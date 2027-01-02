@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Xavier Schällebaum]] - concept - veilles/veille-ia-fr-2026-12-20-t6.md
+- [[Pope Leo]] - code - veilles/veille-ia-us-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

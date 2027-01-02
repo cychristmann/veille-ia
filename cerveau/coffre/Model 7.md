@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t4.md"
 type: "concept"
-community: "Model 7"
+community: "Veille France 2026-12-26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Model_7
+  - community/Veille_France_2026-12-26
 ---
 
 # Model 7
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-27 (T3)]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-11  Sécurité, risques et usages malveillants]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Model_7
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-26

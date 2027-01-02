@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0086.md"
 type: "concept"
-community: "Feuilleton: Procédures AI Act contre OpenAI et Anthropic"
+community: "Veille Chine 2026-12-03 : Marché, investissements et financement"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Feuilleton_Procédures_AI_Act_contre_OpenAI_et_Anthropic
+  - community/Veille_Chine_2026-12-03__Marché_investissements_et_financement
 ---
 
 # Breakout
 
-#graphify/concept #graphify/EXTRACTED #community/Feuilleton_Procédures_AI_Act_contre_OpenAI_et_Anthropic
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-03__Marché_investissements_et_financement

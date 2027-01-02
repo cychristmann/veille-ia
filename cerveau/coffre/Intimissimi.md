@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-14-t4.md"
 type: "concept"
-community: "Aion 1.0"
+community: "Intimissimi"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Aion_10
+  - community/Intimissimi
 ---
 
 # Intimissimi
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Lectra]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Aion_10
+#graphify/concept #graphify/EXTRACTED #community/Intimissimi

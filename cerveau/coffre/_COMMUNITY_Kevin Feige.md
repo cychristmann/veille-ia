@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Kevin Feige
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude Haiku 4.5]] - concept - veilles/veille-ia-dev-2026-11-26-t3.md
+- [[Akko]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
+- [[Linx68]] - concept - veilles/veille-ia-fr-2026-12-28-t4.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Veille Sécurité IA 2026-12-23 (T1)
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AI Hulud Worm]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Gemini Titanium]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Kaspersky]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[PyMilvus]] - concept - veilles/veille-ia-sec-2026-12-23-t1.md
-- [[Sella Nevo]] - concept - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Veille Sécurité IA 2026-12-15  Menaces IA et perspectives 2027]] - document - veilles/veille-ia-sec-2026-12-15-t4.md
-- [[Veille Sécurité IA 2026-12-20  Gouvernance]] - document - veilles/veille-ia-sec-2026-12-20-t4.md
-- [[Veille Sécurité IA 2026-12-23 (T1)]] - document - veilles/veille-ia-sec-2026-12-23-t1.md
+- [[DeepSeek Harness v0.4.1-alpha.2]] - concept - veilles/veille-ia-cn-2027-01-02-t5.md
+- [[Huawei Cloud]] - concept - veilles/veille-ia-cn-2027-01-02-t5.md
+- [[LLaDA3.0-Live]] - concept - veilles/veille-ia-cn-2027-01-02-t5.md
+- [[RSI for Infra]] - concept - veilles/veille-ia-cn-2027-01-02-t5.md
+- [[Veille Chine 2027-01-02  Recherche, modèles et outils IA]] - document - veilles/veille-ia-cn-2027-01-02-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-30]]
 
 ## Top bridge nodes
-- [[Veille Sécurité IA 2026-12-23 (T1)]] - degree 5, connects to 2 communities
-- [[Gemini Titanium]] - degree 3, connects to 1 community
+- [[LLaDA3.0-Live]] - degree 3, connects to 2 communities

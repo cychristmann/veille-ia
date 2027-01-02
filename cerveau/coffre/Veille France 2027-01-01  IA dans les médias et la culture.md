@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2027-01-01-t1.md"
 type: "document"
-community: "Fable 5.2"
+community: "Veille France 2027-01-01 : IA dans les médias et la culture"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Fable_52
+  - community/Veille_France_2027-01-01__IA_dans_les_médias_et_la_culture
 ---
 
 # Veille France 2027-01-01 : IA dans les médias et la culture
@@ -22,4 +22,4 @@ tags:
 - [[SNRTnews]] - `references` [EXTRACTED]
 - [[ladepeche.fr]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Fable_52
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2027-01-01__IA_dans_les_médias_et_la_culture

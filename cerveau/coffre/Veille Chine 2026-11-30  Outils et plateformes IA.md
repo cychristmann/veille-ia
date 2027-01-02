@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-30-t1.md"
 type: "document"
-community: "Sam Altman"
+community: "Mythos"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/Mythos
 ---
 
 # Veille Chine 2026-11-30 : Outils et plateformes IA
@@ -21,4 +21,4 @@ tags:
 - [[iFlytek (科大讯飞)]] - `references` [EXTRACTED]
 - [[openKylin]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Sam_Altman
+#graphify/document #graphify/EXTRACTED #community/Mythos

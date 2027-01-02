@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-15-t3.md"
 type: "concept"
-community: "Emmanuel Macron"
+community: "Veille Chine 2026-11-20 : Régulation, Sécurité & Société"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Emmanuel_Macron
+  - community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société
 ---
 
 # Protection de l'enfance
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Emmanuel Macron]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Emmanuel_Macron
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-20__Régulation_Sécurité__Société

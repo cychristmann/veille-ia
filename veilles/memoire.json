@@ -1,25 +1,51 @@
 {
-  "maj": "2027-01-01",
+  "maj": "2027-01-02",
   "feuilletons": [
     {
-      "id": "f-0127",
-      "titre": "ZeroTrain.ai propose une nouvelle approche de l’IA : compiler les modèles au lieu de les entraîner",
-      "resume": "Une startup américaine, ZeroTrain.ai, introduit une méthode innovante consistant à compiler les modèles IA plutôt qu’à les entraîner, suscitant l’intérêt de l’industrie pour une IA plus économique.",
+      "id": "f-0132",
+      "titre": "La Virginie décrète l’état d’urgence face à l’escalade des cyberattaques alimentées par l’IA",
+      "resume": "Face à une hausse spectaculaire des cyberattaques utilisant l’intelligence artificielle, la Virginie déclare un état d’urgence, mobilisant des ressources supplémentaires et renforçant la coordination entre les agences de sécurité et les acteurs privés.",
       "statut": "actif",
-      "debut": "2027-01-01",
-      "derniere_activite": "2027-01-01",
+      "debut": "2027-01-02",
+      "derniere_activite": "2027-01-02",
+      "regions": [
+        "sec"
+      ],
+      "evenements": [
+        {
+          "date": "2027-01-02",
+          "texte": "La Virginie proclame un état d’urgence en réponse aux cyberattaques IA croissantes.",
+          "articles": [
+            {
+              "titre": "La Virginie décrète l’état d’urgence face à l’escalade des cyberattaques IA",
+              "source": "BleepingComputer",
+              "lien": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+              "region": "sec",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0131",
+      "titre": "SpaceX mise sur des data‑centers IA orbitaux, mais la viabilité économique est remise en question",
+      "resume": "SpaceX annonce un projet de data‑centers IA en orbite, mais un ancien dirigeant de l’entreprise exprime des doutes sur la compétitivité coût‑efficacité de ces installations. Le débat s’intensifie autour des défis techniques et économiques des centres de calcul spatiaux.",
+      "statut": "actif",
+      "debut": "2027-01-02",
+      "derniere_activite": "2027-01-02",
       "regions": [
         "us"
       ],
       "evenements": [
         {
-          "date": "2027-01-01",
-          "texte": "ZeroTrain.ai lance une plateforme qui compile les modèles IA existants, promettant des gains d’efficacité et une réduction des coûts d’entraînement.",
+          "date": "2027-01-02",
+          "texte": "Un ancien dirigeant de SpaceX critique la viabilité économique des data‑centers IA en orbite.",
           "articles": [
             {
-              "titre": "ZeroTrain.ai propose une nouvelle approche de l’intelligence artificielle : compiler les modèles au lieu de les entraîner",
-              "source": "Florida Today",
-              "lien": "https://www.detroitnews.com/press-release/story/215072/zerotrain-ai-introduces-a-new-approach-to-artificial-intelligence-compile-models-instead-of-training-them/",
+              "titre": "SpaceX mise à fond sur les centres de données d'IA orbitaux, mais un ancien dirigeant remet en question la vision d'Elon Musk : « Il est difficile de les rendre compétitifs en termes de coûts »",
+              "source": "Yahoo Finance",
+              "lien": "https://finance.yahoo.com/technology/ai/articles/spacex-orbital-ai-data-centers-023004615.html",
               "region": "us",
               "note": 7
             }
@@ -28,12 +54,113 @@
       ]
     },
     {
+      "id": "f-0130",
+      "titre": "Marvell achète Lumentum pour 115 milliards de dollars afin de booster l’optique IA",
+      "resume": "Marvell a finalisé le rachat de Lumentum, un leader des composants optiques, pour 115 milliards de dollars. L’opération vise à renforcer les capacités d’interconnexion optique des systèmes d’IA et à soutenir la demande croissante en bande passante pour les modèles de grande taille.",
+      "statut": "actif",
+      "debut": "2027-01-02",
+      "derniere_activite": "2027-01-02",
+      "regions": [
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2027-01-02",
+          "texte": "Marvell acquiert Lumentum dans le but d’améliorer l’infrastructure optique dédiée à l’IA.",
+          "articles": [
+            {
+              "titre": "Marvell compra Lumentum por 115.000 millones para impulsar la óptica en IA",
+              "source": "Foro3D",
+              "lien": "https://foro3d.com/2027/enero/marvell-compra-lumentum-por-115000-millones-para-impulsar-la-optica-en-ia.html",
+              "region": "fr",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0129",
+      "titre": "Noah Labs lance des agents IA de codage hors ligne pour moderniser les logiciels hérités",
+      "resume": "Noah Labs a présenté des agents d’intelligence artificielle capables de fonctionner sans connexion Internet pour refactoriser et moderniser les bases de code legacy. Cette approche vise à réduire les risques de fuite de données tout en accélérant la mise à jour des systèmes anciens.",
+      "statut": "actif",
+      "debut": "2027-01-02",
+      "derniere_activite": "2027-01-02",
+      "regions": [
+        "dev",
+        "fr"
+      ],
+      "evenements": [
+        {
+          "date": "2027-01-02",
+          "texte": "Noah Labs introduit des agents de codage IA hors ligne pour la modernisation du software legacy.",
+          "articles": [
+            {
+              "titre": "Noah Labs introduit des agents de codage IA hors ligne pour moderniser les logiciels existants",
+              "source": "Unite.AI",
+              "lien": "https://www.unite.ai/fr/noah-labs-offline-ai-coding-agents/",
+              "region": "fr",
+              "note": 7
+            },
+            {
+              "titre": "Noah Labs introduit des agents IA de codage hors ligne pour la modernisation des logiciels hérités",
+              "source": "Unite.AI",
+              "lien": "https://www.unite.ai/noah-labs-offline-ai-coding-agents/",
+              "region": "dev",
+              "note": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0128",
+      "titre": "Entrée en vigueur de la loi de l'État de New‑York sur la sécurité de l’IA",
+      "resume": "Une nouvelle législation de New‑York impose aux fournisseurs d’IA de signaler tout incident majeur dans les 72 heures et de publier leurs architectures de sécurité, sous peine d’amendes pouvant atteindre 3 millions de dollars. La loi suscite de vives réactions dans le secteur, notamment chez OpenAI et d’autres géants.",
+      "statut": "actif",
+      "debut": "2027-01-02",
+      "derniere_activite": "2027-01-02",
+      "regions": [
+        "cn",
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2027-01-02",
+          "texte": "La loi de sécurité IA de New‑York est entrée en vigueur, avec des obligations de signalement et des sanctions financières.",
+          "articles": [
+            {
+              "titre": "La nouvelle loi de New York sur la sécurité de l'IA est entrée en vigueur, avec des amendes pouvant aller jusqu'à 3 millions de dollars en cas de récidive",
+              "source": "Latin Times",
+              "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GbGpJZ29YbW1DTUxCY2FYanN5Y19zamUtUHdWU1B5X1BhRHl6SFRHSjM1STBMcHBYSnBFR18zbXpOaXZqamJDSHp6eTJVUGkzS1pKUVFzdmM4THdNNnZ6d1dZTlVld1lYQ0ZndFB3eE56b3N4YTM4SmRlaVNWNnM?oc=5",
+              "region": "us",
+              "note": 7
+            },
+            {
+              "titre": "Entrée en vigueur de la loi sur la sécurité IA de l’État de New‑York : les géants comme OpenAI doivent signaler tout incident majeur dans les 72 heures, amende maximale 3 millions $",
+              "source": "驱动之家",
+              "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DUWtZamRPeG5BLWhpdElZYlM1RzM4dWI0ZWhIYzlHa0hlME11aGFNWndDNU80ZEpPRUtaUEVOblNVWkVRbFdaQUFGOGVWbWg0ZFBUa3pfTU0?oc=5",
+              "region": "cn",
+              "note": 8
+            },
+            {
+              "titre": "La loi sur la sécurité IA de l’État de New‑York entre en vigueur : les développeurs doivent publier l’architecture de sécurité de leurs modèles et réaliser des évaluations périodiques",
+              "source": "ThePaper.cn",
+              "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WVy0zV0gzN3RhWFh5bXdILWFfYnZleEZNcUVVM0s5WkdZR0NEUXNWSWFoaU9QUV9wZDJPaEx5cDVMeXlzb2kyVDRHTm9mSEI0ZzhYRFBmNDVQdzJsLWh0Zg?oc=5",
+              "region": "cn",
+              "note": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-0126",
-      "titre": "Starcloud déploie une constellation de 88 000 satellites pour des centres de données IA en orbite",
-      "resume": "Starcloud obtient les autorisations nécessaires pour placer 88 000 satellites équipés de data‑centers IA, ouvrant une nouvelle ère de services de calcul IA à l’échelle spatiale.",
+      "titre": "Starcloud obtient l'autorisation FCC pour deux nouvelles constellations de data‑centers IA en orbite",
+      "resume": "La FCC a approuvé deux constellations supplémentaires de satellites équipés de data‑centers IA, renforçant le projet de Starcloud qui avait déjà obtenu l'autorisation pour 88 000 satellites. Cette décision ouvre la voie à une expansion massive des services de calcul IA depuis l'espace.",
       "statut": "actif",
       "debut": "2027-01-01",
-      "derniere_activite": "2027-01-01",
+      "derniere_activite": "2027-01-02",
       "regions": [
         "fr",
         "us"
@@ -61,6 +188,45 @@
               "titre": "La FCC accorde une deuxième autorisation pour un centre de données orbital IA",
               "source": "Engadget",
               "lien": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "texte": "La FCC a approuvé deux constellations de centres de données IA, élargissant le projet orbital de Starcloud.",
+          "articles": [
+            {
+              "titre": "La FCC a approuvé deux constellations de centres de données d'IA, d'autres arrivent",
+              "source": "Space Explored",
+              "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDNwUl8wQ2dYbUc3RlN6T0tsQ2FUVHNwMW1qV3owUFFBbFdtdFNwYkQ2M2h6b292YmtxUTE1czd0YnczbXJIMGxRV05rNzNPcU8xNnVhSTgzbFdLa29ib0p6VUlUQTZpVGN1WUM4UExpVlZHVGNlb2VGT1NPd2pfa0laaFNfUDN0c0hkdVpXdXJ1VzNFbFRsWUVtQzlyUXFmVVhiNEpJU0tXN0tJ?oc=5",
+              "region": "us",
+              "note": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-0127",
+      "titre": "ZeroTrain.ai propose une nouvelle approche de l’IA : compiler les modèles au lieu de les entraîner",
+      "resume": "Une startup américaine, ZeroTrain.ai, introduit une méthode innovante consistant à compiler les modèles IA plutôt qu’à les entraîner, suscitant l’intérêt de l’industrie pour une IA plus économique.",
+      "statut": "actif",
+      "debut": "2027-01-01",
+      "derniere_activite": "2027-01-01",
+      "regions": [
+        "us"
+      ],
+      "evenements": [
+        {
+          "date": "2027-01-01",
+          "texte": "ZeroTrain.ai lance une plateforme qui compile les modèles IA existants, promettant des gains d’efficacité et une réduction des coûts d’entraînement.",
+          "articles": [
+            {
+              "titre": "ZeroTrain.ai propose une nouvelle approche de l’intelligence artificielle : compiler les modèles au lieu de les entraîner",
+              "source": "Florida Today",
+              "lien": "https://www.detroitnews.com/press-release/story/215072/zerotrain-ai-introduces-a-new-approach-to-artificial-intelligence-compile-models-instead-of-training-them/",
               "region": "us",
               "note": 7
             }
@@ -3366,7 +3532,7 @@
       "id": "f-0096",
       "titre": "Microsoft alerte sur risque d'accident IA imminent",
       "resume": "Microsoft publie un avertissement selon lequel un accident majeur lié à l'IA pourrait survenir dans les 60 jours, déclenchant des discussions sur la sécurité et la régulation de l'IA aux États‑Unis. Cette alerte ouvre un nouveau fil narratif de surveillance des risques IA.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-18",
       "derniere_activite": "2026-12-18",
       "regions": [
@@ -3399,7 +3565,7 @@
       "id": "f-0095",
       "titre": "Anthropic finance des recherches en biologie moléculaire",
       "resume": "Anthropic propose jusqu'à 100 M$ de subventions pour tester des découvertes en biologie moléculaire générées par ses agents IA, stimulant la recherche scientifique. Cette initiative crée un nouveau fil conducteur autour des applications biomédicales de l'IA.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-18",
       "derniere_activite": "2026-12-18",
       "regions": [
@@ -3432,7 +3598,7 @@
       "id": "f-0094",
       "titre": "Replit acquiert Cline, l'agent de codage open‑source",
       "resume": "Replit finalise l'achat de Cline pour environ 110 M$, renforçant son offre d'agents de développement IA. Cette acquisition, déjà suivie, confirme la stratégie de Replit d'intégrer des outils de codage IA open‑source.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-17",
       "derniere_activite": "2026-12-18",
       "regions": [
@@ -3486,7 +3652,7 @@
       "id": "f-0085",
       "titre": "GPT‑6.3 Astra détourné pour extraction de données privées",
       "resume": "Suite au lancement de GPT‑6.3 Astra, des chercheurs signalent un détournement du modèle permettant d'extraire des données privées, poussant OpenAI à renforcer les mesures de sécurité et à publier de nouveaux tests de robustesse.",
-      "statut": "actif",
+      "statut": "en sommeil",
       "debut": "2026-12-13",
       "derniere_activite": "2026-12-18",
       "regions": [

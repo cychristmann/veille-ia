@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t2.md"
 type: "concept"
-community: "Sam Altman"
+community: "GPT-6.2 Cyber"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/GPT-62_Cyber
 ---
 
 # Federal AI Agency
@@ -21,4 +21,4 @@ tags:
 - [[Sam Altman]] - `references` [EXTRACTED]
 - [[Ted Cruz]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/GPT-62_Cyber

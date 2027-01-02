@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Datasette Agent
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Datasette Agent]] - concept - veilles/veille-ia-dev-2026-12-05-t5.md
-- [[Datasette Enrichments]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[GLM-5.4]] - concept - veilles/veille-ia-cn-2026-12-19-t1.md
-- [[Google Cloud]] - concept - veilles/veille-ia-cn-2026-11-17-t2.md
-- [[HoloAgent-1]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Pydantic Logfire]] - concept - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[Simon Willison]] - code - veilles/veille-ia-dev-2026-12-17-t2.md
-- [[Veille Outils & code 2026-11-24 (t5)]] - document - veilles/veille-ia-dev-2026-11-24-t5.md
-- [[Veille Outils & code 2026-12-17]] - document - veilles/veille-ia-dev-2026-12-17-t5.md
-- [[termix_ai]] - concept - veilles/veille-ia-dev-2026-11-24-t5.md
+- [[Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[How much of the AI hype is real]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Iowa’s prison system is using AI to try to reduce recidivism]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Microsoft AI chief alarmed at pace of development]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[New AI Agent Added to Meredith.edu]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Robot dogs, drones and data China’s AI-driven, connected vision of future warfare]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[The AI winners and losers of 2026]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[UNM, Harvard launch $1M DOE project on materials for AI-era power generation]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
+- [[Veille États-Unis 2026-12-14]] - document - veilles/veille-ia-us-2026-12-14-t2.md
+- [[Victorian election AI audit finds chatbots could influence how people vote]] - concept - veilles/veille-ia-us-2026-12-14-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +26,3 @@ members: 10
 TABLE source_file, type FROM #community/Datasette_Agent
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_DeepSeek Flash]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Jensen Huang]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-26  Éducation et Société]]
-
-## Top bridge nodes
-- [[Datasette Agent]] - degree 4, connects to 2 communities
-- [[GLM-5.4]] - degree 3, connects to 2 communities
-- [[Google Cloud]] - degree 2, connects to 1 community

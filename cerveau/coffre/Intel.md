@@ -11,6 +11,7 @@ tags:
 # Intel
 
 ## Connections
+- [[AI Hardware Market]] - `conceptually_related_to` [EXTRACTED]
 - [[ASML]] - `references` [EXTRACTED]
 - [[ASRock Industrial]] - `references` [EXTRACTED]
 - [[CoreWeave]] - `shares_data_with` [INFERRED]

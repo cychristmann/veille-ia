@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-16-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-07 : Éducation et formation IA"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+  - community/Sam_Altman
 ---
 
 # Citrix NetScaler
@@ -14,4 +14,4 @@ tags:
 - [[CVE-2026-141110]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-16]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-07__Éducation_et_formation_IA
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

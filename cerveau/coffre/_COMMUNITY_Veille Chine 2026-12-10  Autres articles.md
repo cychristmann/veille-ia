@@ -1,23 +1,19 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Veille Chine 2026-12-10 : Autres articles
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[AI Employment Impact]] - concept - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[AI Investment]] - concept - veilles/veille-ia-cn-2026-12-14-t5.md
-- [[Betty AI Film]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Central Economic Work Conference]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Fan Haoyu]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Livis AI Glasses]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Lixiang Auto]] - concept - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Autres articles]] - document - veilles/veille-ia-cn-2026-12-10-t6.md
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - document - veilles/veille-ia-cn-2026-12-10-t2.md
-- [[Veille Chine 2026-12-14  Financement et marché de l'IA]] - document - veilles/veille-ia-cn-2026-12-14-t5.md
+- [[Eaton Zveare]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Housecall Pro]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Instinct AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Ivy AI]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Nigeria AI Border System]] - concept - veilles/veille-ia-us-2026-12-11-t5.md
+- [[Veille États-Unis 2026-12-11 T5]] - document - veilles/veille-ia-us-2026-12-11-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_AI Governance]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-09]]
+- 1 edge to [[_COMMUNITY_Google]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-10  Politique & Régulation]] - degree 4, connects to 2 communities
-- [[Veille Chine 2026-12-10  Autres articles]] - degree 6, connects to 1 community
+- [[Veille États-Unis 2026-12-11 T5]] - degree 5, connects to 1 community

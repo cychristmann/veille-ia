@@ -19,6 +19,7 @@ tags:
 - [[Post-Quantum Cryptography]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-31 T4]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-02  Autres articles]] - `references` [EXTRACTED]
+- [[Virginia]] - `references` [EXTRACTED]
 - [[Wired]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/NSA

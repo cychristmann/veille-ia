@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Hootsuite]] - concept - veilles/veille-ia-fr-2026-12-11-t5.md
+- [[Veille Sécurité IA 2026-12-24  Attaques IA ciblant des secteurs stratégiques]] - document - veilles/veille-ia-sec-2026-12-24-t3.md
 
 ## Live Query (requires Dataview plugin)
 

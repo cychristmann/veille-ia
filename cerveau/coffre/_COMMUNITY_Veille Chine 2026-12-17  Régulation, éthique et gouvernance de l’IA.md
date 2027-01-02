@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[AI Governance and Policy]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[AI Infrastructure and Industrial Development]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[AI Market Sustainability and Risks]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[NeurIPS 2026 AI Alignment and Fairness]] - concept - veilles/veille-ia-cn-2026-12-17-t4.md
-- [[Veille Chine 2026-12-17  Régulation, éthique et gouvernance de l’IA]] - document - veilles/veille-ia-cn-2026-12-17-t4.md
+- [[Veille Chine 2026-12-09]] - document - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[北京市促进人工智能+视听”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[新老侨商广西南宁共话AI时代跨境合作]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[第三届“京沪论坛”]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
+- [[较真局 AI学习机批改出错算不算产品缺陷？]] - concept - veilles/veille-ia-cn-2026-12-09-t5.md
 
 ## Live Query (requires Dataview plugin)
 

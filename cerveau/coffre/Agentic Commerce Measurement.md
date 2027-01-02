@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-04-t2.md"
 type: "concept"
-community: "Odystoria"
+community: "DORA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Odystoria
+  - community/DORA
 ---
 
 # Agentic Commerce Measurement
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[NIQ and Similarweb]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Odystoria
+#graphify/concept #graphify/EXTRACTED #community/DORA

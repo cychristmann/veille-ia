@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-24-t3.md"
 type: "document"
-community: "Veille France 2026-11-25"
+community: "Veille États-Unis 2026-11-17 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-25
+  - community/Veille_États-Unis_2026-11-17__Autres_articles
 ---
 
 # Veille France 2026-12-24 : Applications santé et société
@@ -17,4 +17,4 @@ tags:
 - [[IA et bien-être animal]] - `references` [EXTRACTED]
 - [[Impact de l'IA sur l'emploi]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-25
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-17__Autres_articles

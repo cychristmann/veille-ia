@@ -12,10 +12,10 @@ tags:
 
 ## Connections
 - [[AI Agents]] - `conceptually_related_to` [EXTRACTED]
+- [[AI agent]] - `conceptually_related_to` [INFERRED]
+- [[AI agent]] - `references` [EXTRACTED]
 - [[Amazon]] - `conceptually_related_to` [INFERRED]
 - [[App Store for AI Agents]] - `references` [EXTRACTED]
-- [[Apple AI Agent]] - `conceptually_related_to` [INFERRED]
-- [[Apple AI Agent]] - `references` [EXTRACTED]
 - [[Apple at Work Event]] - `references` [EXTRACTED]
 - [[Autorité coréenne (KFTC)]] - `references` [EXTRACTED]
 - [[Commission LIBE]] - `references` [EXTRACTED]

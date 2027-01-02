@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Veille Chine 2026-12-14
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AIROB]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[AIVA]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Hu Xinrong]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
-- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Seres]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Tencent WeSure]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[Veille Chine 2026-12-14]] - document - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
-- [[Wuhan Textile University]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
-- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
-- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[ZTE]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
-- [[Zhipu Alpha]] - concept - veilles/veille-ia-cn-2026-12-14-t3.md
+- [[AI Agent Retry Backoff Strategy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Agents Liability]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Hacking Tools Tracking]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[AI Toys Safety Concerns]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Anthropic AI Agent Bureaucracy]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Apple Music]] - concept - veilles/veille-ia-cn-2027-01-02-t4.md
+- [[Gemini 3 Flash]] - concept - veilles/veille-ia-cn-2027-01-02-t4.md
+- [[GitHub Copilot Cloud Sessions]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Neel Nanda DeepMind Resignation]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[SKKU Next-Generation AI Vision Sensor]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Veille Chine 2027-01-02  Applications sectorielles de l’IA]] - document - veilles/veille-ia-cn-2027-01-02-t4.md
+- [[Veille États-Unis 2026-12-21]] - document - veilles/veille-ia-us-2026-12-21-t6.md
+- [[Workplace AI Data Security]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[YouTube AI Shorts Effects]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
+- [[iOS 27]] - concept - veilles/veille-ia-us-2026-12-21-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,11 +30,3 @@ members: 18
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-14
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
-- 1 edge to [[_COMMUNITY_Apple_1]]
-
-## Top bridge nodes
-- [[Veille Chine 2026-12-14]] - degree 5, connects to 1 community
-- [[RISC-V]] - degree 3, connects to 1 community

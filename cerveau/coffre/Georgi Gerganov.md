@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-03-t4.md"
 type: "concept"
-community: "Comité d'experts français"
+community: "Veille Outils & code 2026-12-30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Comité_dexperts_français
+  - community/Veille_Outils__code_2026-12-30
 ---
 
 # Georgi Gerganov
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Hugging Face]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-30

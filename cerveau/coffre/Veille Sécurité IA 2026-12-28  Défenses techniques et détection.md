@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-28-t4.md"
 type: "document"
-community: "Parallel AI"
+community: "Zhao Liying"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Parallel_AI
+  - community/Zhao_Liying
 ---
 
 # Veille Sécurité IA 2026-12-28 : Défenses techniques et détection
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Post-Validation AI Audit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Parallel_AI
+#graphify/document #graphify/EXTRACTED #community/Zhao_Liying

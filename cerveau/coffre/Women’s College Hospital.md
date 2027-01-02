@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-17-t4.md"
 type: "concept"
-community: "CyberPlayground"
+community: "datasette-cluster-map"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/CyberPlayground
+  - community/datasette-cluster-map
 ---
 
 # Women’s College Hospital
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Canadian Medical Association]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/CyberPlayground
+#graphify/concept #graphify/EXTRACTED #community/datasette-cluster-map

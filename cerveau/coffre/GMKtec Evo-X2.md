@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-10-t5.md"
 type: "concept"
-community: "Workiva"
+community: "Bifrost"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Workiva
+  - community/Bifrost
 ---
 
 # GMKtec Evo-X2
 
-#graphify/concept #graphify/EXTRACTED #community/Workiva
+#graphify/concept #graphify/EXTRACTED #community/Bifrost

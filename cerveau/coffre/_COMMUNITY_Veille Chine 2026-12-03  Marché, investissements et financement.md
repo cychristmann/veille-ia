@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Louis Perez]] - code - veilles/veille-ia-fr-2026-11-09-t3.md
+- [[协创数据]] - concept - veilles/veille-ia-cn-2026-12-16-t6.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # mashable.com
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Citadel]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
-- [[Situational Awareness]] - concept - veilles/veille-ia-fr-2026-11-29-t7.md
+- [[Examen crucial en Corée du Sud en plein scandale de triche à l'IA]] - document - dossiers/2026-11-22-2.md
 
 ## Live Query (requires Dataview plugin)
 

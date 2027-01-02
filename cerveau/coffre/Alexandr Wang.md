@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-30-t1.md"
 type: "concept"
-community: "Veille France 2026-12-30"
+community: "Meta"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-30
+  - community/Meta
 ---
 
 # Alexandr Wang
@@ -20,4 +20,4 @@ tags:
 - [[Veille France 2027-01-01  Régulation, gouvernance et incidents liés à l’IA]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-30  Controverses internes et discours des dirigeants]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-30
+#graphify/concept #graphify/EXTRACTED #community/Meta

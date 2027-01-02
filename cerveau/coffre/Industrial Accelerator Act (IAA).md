@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-03-3.md"
 type: "concept"
-community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+  - community/Comité_dexperts_français
 ---
 
 # Industrial Accelerator Act (IAA)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier  Renforcement de l’alliance industrielle européenne d’IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

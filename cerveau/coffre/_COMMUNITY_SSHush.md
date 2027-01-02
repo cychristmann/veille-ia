@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[GitHub Pull Request Artifacts]] - concept - veilles/veille-ia-dev-2026-12-15-t1.md
+- [[PentAGI]] - concept - dossiers/2026-11-26-1.md
 
 ## Live Query (requires Dataview plugin)
 

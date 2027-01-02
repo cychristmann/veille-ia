@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Veille Chine 2026-12-17 : IA dans l’éducation, la recherche et le secteur public
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[AWS Strands Evals]] - concept - veilles/veille-ia-dev-2026-12-24-t5.md
-- [[Ethereum Foundation AI Coding Benchmark]] - concept - veilles/veille-ia-dev-2026-12-24-t5.md
-- [[Rambler Bench]] - concept - veilles/veille-ia-dev-2026-12-23-t4.md
-- [[The Register]] - concept - veilles/veille-ia-dev-2026-12-23-t4.md
-- [[Veille Outils & code 2026-12-24  Benchmarks, Tests & Évaluations]] - document - veilles/veille-ia-dev-2026-12-24-t5.md
+- [[Veille Chine 2026-12-17  IA dans l’éducation, la recherche et le secteur public]] - document - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[中国网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[北京大学新闻网]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
+- [[深圳政府在线]] - concept - veilles/veille-ia-cn-2026-12-17-t5.md
 
 ## Live Query (requires Dataview plugin)
 

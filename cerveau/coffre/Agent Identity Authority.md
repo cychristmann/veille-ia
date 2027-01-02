@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-14-t4.md"
 type: "concept"
-community: "Tuhao Yingyuan"
+community: "Saviynt"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Tuhao_Yingyuan
+  - community/Saviynt
 ---
 
 # Agent Identity Authority
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Saviynt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Tuhao_Yingyuan
+#graphify/concept #graphify/EXTRACTED #community/Saviynt

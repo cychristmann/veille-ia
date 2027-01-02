@@ -1,13 +1,13 @@
 ---
-source_file: "dossiers/2026-12-27-1.md"
+source_file: "dossiers/2026-11-26-1.md"
 type: "concept"
-community: "Pong"
+community: "Sysdig"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Pong
+  - community/Sysdig
 ---
 
 # CAIRN
 
-#graphify/concept #graphify/EXTRACTED #community/Pong
+#graphify/concept #graphify/EXTRACTED #community/Sysdig

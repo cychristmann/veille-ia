@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-30-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-29"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Jensen_Huang
 ---
 
 # Mistral AI
@@ -46,4 +46,4 @@ tags:
 - [[Vibe Coding Sandbox]] - `references` [EXTRACTED]
 - [[Vibe Sandboxes]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

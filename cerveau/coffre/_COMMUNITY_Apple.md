@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Apple
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ASM]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Besi]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Earendil]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[IndiGo Ventures]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Kaiser Permanente]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[NuPlay AI]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Pickle]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Third Intelligence]] - concept - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Veille États-Unis 2026-12-22]] - document - veilles/veille-ia-us-2026-12-22-t4.md
-- [[Veille États-Unis 2026-12-28  Innovations technologiques et applications]] - document - veilles/veille-ia-us-2026-12-28-t4.md
-- [[Zodiem]] - code - veilles/veille-ia-us-2026-12-28-t4.md
+- [[ChatGPT Agent]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[CloudBackend AB]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[JoinAI]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[LinkedIn]] - concept - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[SimplifAI Studio]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Songying Technology]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Teradyne]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[The LAB Miami]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[U-M School of Information]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Veille France 2026-12-19  Agents IA et intégration]] - document - veilles/veille-ia-fr-2026-12-19-t2.md
+- [[Veille États-Unis 2026-11-18]] - document - veilles/veille-ia-us-2026-11-18-t6.md
+- [[Wolters Kluwer]] - concept - veilles/veille-ia-us-2026-11-18-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_Intel_3]]
-- 1 edge to [[_COMMUNITY_JPMorgan]]
-- 1 edge to [[_COMMUNITY_Meta]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_Xpeng_1]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Codex]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_T-Head_1]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-22]] - degree 12, connects to 5 communities
-- [[Veille États-Unis 2026-12-28  Innovations technologiques et applications]] - degree 3, connects to 1 community
+- [[Veille États-Unis 2026-11-18]] - degree 11, connects to 4 communities
+- [[Veille France 2026-12-19  Agents IA et intégration]] - degree 4, connects to 2 communities

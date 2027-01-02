@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-13-3.md"
 type: "concept"
-community: "Opus 5.5"
+community: "Veille Outils & code 2027-01-02"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Opus_55
+  - community/Veille_Outils__code_2027-01-02
 ---
 
 # Opus 5.5
@@ -17,4 +17,4 @@ tags:
 - [[MiniMax-H3]] - `references` [EXTRACTED]
 - [[Veille Chine 2026-11-11  Technologie et infrastructure]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Opus_55
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-02

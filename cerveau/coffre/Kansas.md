@@ -1,9 +1,9 @@
 ---
-source_file: "feuilletons/f-0030.md"
-type: "code"
+source_file: "dossiers/2027-01-02-1.md"
+type: "concept"
 community: "Veille Chine 2026-12-01 : Adoption et marché de l'IA"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
   - community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
 ---
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[经济观察网]] - `cites` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-01__Adoption_et_marché_de_lIA

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-20-t1.md"
 type: "code"
-community: "Veille États-Unis 2026-12-01 : Applications sectorielles de l’IA"
+community: "Veille IA US 2026-12-03 T1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
+  - community/Veille_IA_US_2026-12-03_T1
 ---
 
 # PixVerse
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-01__Applications_sectorielles_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T1

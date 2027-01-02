@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-26-t3.md"
 type: "concept"
-community: "Solana"
+community: "Axelera AI"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Solana
+  - community/Axelera_AI
 ---
 
 # Department of Energy (DOE)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[University at Buffalo]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Solana
+#graphify/concept #graphify/EXTRACTED #community/Axelera_AI

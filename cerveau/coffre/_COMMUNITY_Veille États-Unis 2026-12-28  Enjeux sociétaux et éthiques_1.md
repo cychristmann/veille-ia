@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Veille Sécurité IA 2026-12-27  Incidents et perspectives IA]] - document - veilles/veille-ia-sec-2026-12-27-t4.md
+- [[Veille France 2026-12-01  Autres articles]] - document - veilles/veille-ia-fr-2026-12-01-t6.md
 
 ## Live Query (requires Dataview plugin)
 

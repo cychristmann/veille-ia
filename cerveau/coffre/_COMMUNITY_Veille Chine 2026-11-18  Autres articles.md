@@ -1,28 +1,24 @@
 ---
 type: community
-members: 15
+members: 11
 ---
 
 # Veille Chine 2026-11-18 : Autres articles
 
-**Members:** 15 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Delaware AI-run company proposal]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Draftable]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Futurism]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[PYMNTS.com]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[SC Media]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
-- [[SiliconANGLE]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[South Korea Defense Ministry]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[SpaceX Super Intelligence]] - concept - veilles/veille-ia-us-2026-12-08-t6.md
-- [[The New York Times]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[The Wall Street Journal]] - concept - veilles/veille-ia-us-2026-12-30-t3.md
-- [[Veille États-Unis 2026-11-08  Perception publique et sociétale]] - document - veilles/veille-ia-us-2026-11-08-t5.md
-- [[Veille États-Unis 2026-12-08]] - document - veilles/veille-ia-us-2026-12-08-t6.md
-- [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - document - veilles/veille-ia-us-2026-12-30-t3.md
-- [[tech-insider.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
-- [[vr.org]] - concept - veilles/veille-ia-us-2026-11-08-t5.md
+- [[800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[AI芯片被偷、600万元赃款被洗白……企业绝望时，浦东这支团队力挽狂澜]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Can RayNeo’s smart glasses become a habit]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[SMM：算力小金属钽与钨 供给收缩与AI半导体需求爆发下的供需重构]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[Veille Chine 2026-11-18  Autres articles]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[中国报道：AI浪潮之下，APEC拓展亚太合作新边界]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[人工智能科技公共服务平台发布]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[北京语言大学第二届“人工智能+教育”应用创新大赛赛前实训营举办]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[花旗调查：香港每13人有一名千万富翁 62%准亿万富翁每天使用AI]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[英伟达最新财报超预期：AI的叙事或许比“黄仁勋溢价”更宏大]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
+- [[计算机（网安）学院任福继教授获评“我是科学人”2025年度特别贡献科学家]] - document - veilles/veille-ia-cn-2026-11-18-t7.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +26,3 @@ members: 15
 TABLE source_file, type FROM #community/Veille_Chine_2026-11-18__Autres_articles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles_1]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_CASRAI]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-16]]
-
-## Top bridge nodes
-- [[Veille États-Unis 2026-12-30  Sécurité et cyberattaques liées à l’IA]] - degree 9, connects to 3 communities
-- [[The New York Times]] - degree 4, connects to 2 communities
-- [[Veille États-Unis 2026-12-08]] - degree 5, connects to 1 community

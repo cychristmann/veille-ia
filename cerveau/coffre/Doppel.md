@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-16-t3.md"
 type: "concept"
-community: "Veille France 2026-11-18"
+community: "Dossier : IA et découvertes scientifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-18
+  - community/Dossier__IA_et_découvertes_scientifiques
 ---
 
 # Doppel
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-11-18
+#graphify/concept #graphify/EXTRACTED #community/Dossier__IA_et_découvertes_scientifiques

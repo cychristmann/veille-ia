@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "LeaderboardCoup"
+community: "CyberPlayground"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LeaderboardCoup
+  - community/CyberPlayground
 ---
 
 # ArcForge
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ARC Mesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LeaderboardCoup
+#graphify/code #graphify/EXTRACTED #community/CyberPlayground

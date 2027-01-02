@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2026-12-30-t2.md"
 type: "concept"
-community: "ByteDance"
+community: "Amazon Web Services"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/ByteDance
+  - community/Amazon_Web_Services
 ---
 
 # UI-TARS
@@ -17,4 +17,4 @@ tags:
 - [[Veille Sécurité IA 2026-12-30  Exploitation de failles IA]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-31 T1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/ByteDance
+#graphify/concept #graphify/EXTRACTED #community/Amazon_Web_Services

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-19-t1.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-10 (T5)"
+community: "Air Space Intelligence"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-10_T5
+  - community/Air_Space_Intelligence
 ---
 
 # Air Space Intelligence
@@ -14,4 +14,4 @@ tags:
 - [[Federal Aviation Administration]] - `references` [EXTRACTED]
 - [[SMART]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10_T5
+#graphify/concept #graphify/EXTRACTED #community/Air_Space_Intelligence

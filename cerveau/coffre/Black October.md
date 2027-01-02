@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-28-1.md"
 type: "concept"
-community: "Veille Chine 2026-11-29"
+community: "Jensen Huang"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Jensen_Huang
 ---
 
 # Black October
@@ -14,4 +14,4 @@ tags:
 - [[Dossier Compromission des sandbox Vibe de Mistral AI]] - `cites` [EXTRACTED]
 - [[Wiz]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/concept #graphify/EXTRACTED #community/Jensen_Huang

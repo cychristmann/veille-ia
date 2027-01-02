@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-29-t2.md"
 type: "document"
-community: "Veille France 2026-12-31 : IA générative et contenus"
+community: "MedGemma 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-31__IA_générative_et_contenus
+  - community/MedGemma_2
 ---
 
 # Veille États-Unis 2026-12-29 : Financement et investissements
@@ -17,4 +17,4 @@ tags:
 - [[PlayStation]] - `references` [EXTRACTED]
 - [[Robbyant]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-31__IA_générative_et_contenus
+#graphify/document #graphify/EXTRACTED #community/MedGemma_2

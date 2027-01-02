@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-28-t1.md"
 type: "concept"
-community: "Veille France 2026-12-27"
+community: "Dossier: Google TV 100% IA"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-12-27
+  - community/Dossier_Google_TV_100_IA
 ---
 
 # AI Chip Export Regulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-28  Régulation et politiques publiques]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-12-27
+#graphify/concept #graphify/INFERRED #community/Dossier_Google_TV_100_IA

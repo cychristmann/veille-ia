@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GitHub MCP Registry]] - concept - veilles/veille-ia-dev-2026-12-22-t5.md
-- [[cTrader]] - code - veilles/veille-ia-dev-2026-12-22-t5.md
+- [[Bernstein]] - concept - veilles/veille-ia-cn-2027-01-01-t1.md
+- [[Veille Chine 2027-01-01]] - document - veilles/veille-ia-cn-2027-01-01-t1.md
 
 ## Live Query (requires Dataview plugin)
 

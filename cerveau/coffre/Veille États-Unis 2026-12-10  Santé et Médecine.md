@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t4.md"
 type: "document"
-community: "InfoQ.cn"
+community: "Veille Outils & code 2026-12-31 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/InfoQcn
+  - community/Veille_Outils__code_2026-12-31__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-10 : Santé et Médecine
@@ -15,4 +15,4 @@ tags:
 - [[ChatGPT]] - `references` [EXTRACTED]
 - [[FDA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/InfoQcn
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-31__Autres_articles

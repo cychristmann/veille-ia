@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille France 2026-12-08
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Digital Viruses]] - concept - dossiers/2026-12-29-3.md
-- [[Fondation pour l'enfance Report]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Le Monde Pixels]] - document - veilles/veille-ia-fr-2026-12-27-t3.md
-- [[OpenAI Training Incident]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Quartz]] - concept - veilles/veille-ia-fr-2026-12-08-t4.md
-- [[Veille France 2026-12-08]] - document - veilles/veille-ia-fr-2026-12-08-t4.md
+- [[AI-powered Cyberattacks]] - concept - dossiers/2027-01-02-1.md
+- [[Abigail Spanberger]] - concept - veilles/veille-ia-sec-2027-01-02-t2.md
+- [[National Guard]] - concept - dossiers/2027-01-02-1.md
+- [[North Dakota]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
+- [[OpenSSH]] - concept - veilles/veille-ia-dev-2026-12-29-t4.md
+- [[Veille Sécurité IA 2027-01-02 (Ransomware)]] - document - veilles/veille-ia-sec-2027-01-02-t2.md
+- [[Veille États-Unis 2027-01-01  Régulation et politique]] - document - veilles/veille-ia-us-2027-01-01-t1.md
+- [[Virginia]] - concept - veilles/veille-ia-sec-2027-01-02-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-26]]
-- 1 edge to [[_COMMUNITY_Dossier Google TV 100% IA]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Codex]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-08]] - degree 3, connects to 1 community
-- [[Digital Viruses]] - degree 2, connects to 1 community
-- [[Le Monde Pixels]] - degree 2, connects to 1 community
+- [[Virginia]] - degree 6, connects to 1 community
+- [[Veille Sécurité IA 2027-01-02 (Ransomware)]] - degree 3, connects to 1 community
+- [[OpenSSH]] - degree 2, connects to 1 community

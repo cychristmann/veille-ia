@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-11-17-t2.md"
-type: "code"
-community: "Veille Outils & code 2026-11-17 (T3)"
+source_file: "dossiers/2026-11-26-2.md"
+type: "concept"
+community: "Alibaba"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-11-17_T3
+  - community/Alibaba
 ---
 
 # US Department of Commerce
@@ -16,4 +16,4 @@ tags:
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-11-17_T3
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

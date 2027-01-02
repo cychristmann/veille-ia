@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-12-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-21 : Applications et produits"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-21__Applications_et_produits
+  - community/Comité_dexperts_français
 ---
 
 # Embodied AI
@@ -14,4 +14,4 @@ tags:
 - [[Robin Li]] - `references` [EXTRACTED]
 - [[Su Hao]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Applications_et_produits
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

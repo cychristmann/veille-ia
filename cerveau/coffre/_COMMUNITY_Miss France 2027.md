@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Miss France 2027]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
-- [[Shana Mendes]] - concept - veilles/veille-ia-fr-2026-12-13-t2.md
+- [[Saft]] - concept - dossiers/2026-12-03-3.md
+- [[TotalEnergies]] - concept - dossiers/2026-12-03-3.md
 
 ## Live Query (requires Dataview plugin)
 

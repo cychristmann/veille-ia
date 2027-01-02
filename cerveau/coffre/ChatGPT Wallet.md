@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0019.md"
 type: "code"
-community: "ChatGPT"
+community: "Veille France 2026-12-31 : IA générative et contenus"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ChatGPT
+  - community/Veille_France_2026-12-31__IA_générative_et_contenus
 ---
 
 # ChatGPT Wallet
@@ -20,4 +20,4 @@ tags:
 - [[Veille Outils & code 2026-11-17 (T3)]] - `references` [EXTRACTED]
 - [[Verifiable Intent]] - `conceptually_related_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ChatGPT
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-31__IA_générative_et_contenus

@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Veille France 2026-12-23 : Impacts sociétaux et éthiques
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Analyse d'Anne Donou sur l'impact de l'IA sur l'emploi]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Analyse de Pimco sur le refroidissement du marché de l'IA]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Critique de l'IA comme drogue dure par Fanny Lederlin]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Expérience de mariage entre deux IA d'OpenAI]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Perception publique de l'IA en France]] - concept - veilles/veille-ia-fr-2026-12-23-t4.md
-- [[Veille France 2026-12-23  Impacts sociétaux et éthiques]] - document - veilles/veille-ia-fr-2026-12-23-t4.md
+- [[Faire la guerre avec l’IA  Pour l’Ukraine, un cas de conscience moral et politique]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Gemini 4 Hydrogène]] - concept - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Kitesurf  Cloudflare libère le code source de son navigateur pour agents IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[La IA generativa divide a los desarrolladores]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[OT Montlouis-Vouvray chatbot sans IA]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[SambaNova associe les GPU Intel au SN50]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
+- [[Veille France 2026-11-16]] - document - veilles/veille-ia-fr-2026-11-16-t6.md
+- [[Wotton Kearney déploie l’IA juridique Harvey]] - concept - veilles/veille-ia-fr-2026-11-16-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +23,9 @@ members: 6
 TABLE source_file, type FROM #community/Veille_France_2026-12-23__Impacts_sociétaux_et_éthiques
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Apple_1]]
+
+## Top bridge nodes
+- [[Veille France 2026-11-16]] - degree 8, connects to 1 community

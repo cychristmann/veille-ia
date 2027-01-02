@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # CIA
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[CIA]] - concept - dossiers/2026-12-05-2.md
-- [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - document - veilles/veille-ia-cn-2026-11-26-t6.md
+- [[CPython Memory Vulnerability]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[JD.com Double-11 AI Sales]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[OpenAI Codex Acquisition]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Orphan AI Agents Management]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[PPIO OpenDesign]] - concept - veilles/veille-ia-cn-2026-11-13-t5.md
+- [[Veille Chine 2026-11-13  Applications et services IA]] - document - veilles/veille-ia-cn-2026-11-13-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +21,3 @@ members: 2
 TABLE source_file, type FROM #community/CIA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-
-## Top bridge nodes
-- [[CIA]] - degree 3, connects to 1 community
-- [[Veille Chine 2026-11-26  Débats et perceptions publiques]] - degree 2, connects to 1 community

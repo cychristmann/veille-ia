@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-20-t7.md"
 type: "document"
-community: "Veille États-Unis 2026-11-25 : IA dans la culture et les médias"
+community: "Dossier : Alliance européenne pour une IA souveraine"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+  - community/Dossier__Alliance_européenne_pour_une_IA_souveraine
 ---
 
 # Veille Chine 2026-11-20
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI Chip Redesign Breakthroughs]] - `references` [EXTRACTED]
 - [[SpaceX AI Chip Debt Financing Conflict]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__IA_dans_la_culture_et_les_médias
+#graphify/document #graphify/EXTRACTED #community/Dossier__Alliance_européenne_pour_une_IA_souveraine

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[ALC01]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[启元 (Qiyuan)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[西湖大学 (Westlake University)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
-- [[阿里巴巴达摩院 (Alibaba DAMO Academy)]] - concept - veilles/veille-ia-cn-2026-12-23-t2.md
+- [[DeepSeek Ascend 950DT Update]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[StepFun Step 5]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Ultralytics VLM]] - concept - veilles/veille-ia-dev-2026-12-03-t2.md
+- [[Veille Outils & code 2026-12-03  Modèles et performances des LLM]] - document - veilles/veille-ia-dev-2026-12-03-t2.md
 
 ## Live Query (requires Dataview plugin)
 

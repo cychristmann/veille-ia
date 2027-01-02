@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-29-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Recherche et modèles"
+community: "Assistant de travail Tencent"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-18__Recherche_et_modèles
+  - community/Assistant_de_travail_Tencent
 ---
 
 # 网宿科技 (Wangsu Tech)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Sand.ai]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-18__Recherche_et_modèles
+#graphify/concept #graphify/INFERRED #community/Assistant_de_travail_Tencent

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Pentera]] - concept - veilles/veille-ia-sec-2026-12-12-t2.md
-- [[VERIMORPH]] - concept - veilles/veille-ia-sec-2026-12-11-t3.md
-- [[Veille Sécurité IA 2026-12-11 T3]] - document - veilles/veille-ia-sec-2026-12-11-t3.md
-- [[Veille Sécurité IA 2026-12-12 T2]] - document - veilles/veille-ia-sec-2026-12-12-t2.md
+- [[Artificial]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
+- [[Mira Murati]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
+- [[Murati]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
+- [[Thinking Machines]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Veille_France_2026-12-20__Adoption_industrielle__économique
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ICAID]]
+
+## Top bridge nodes
+- [[Mira Murati]] - degree 3, connects to 1 community

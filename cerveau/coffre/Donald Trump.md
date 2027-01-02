@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t1.md"
 type: "concept"
-community: "Donald Trump"
+community: "Veille États-Unis 2026-11-18 : IA appliquée aux secteurs spécifiques"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Donald_Trump
+  - community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques
 ---
 
 # Donald Trump
@@ -20,9 +20,11 @@ tags:
 - [[Feuilleton f-0077]] - `references` [EXTRACTED]
 - [[Feuilleton Donald Trump refuse de signer le projet de loi sur les puces IA chinoises]] - `references` [EXTRACTED]
 - [[G20]] - `conceptually_related_to` [EXTRACTED]
+- [[Le Figaro]] - `cites` [EXTRACTED]
 - [[NVIDIA]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Sam Altman]] - `conceptually_related_to` [EXTRACTED]
+- [[US Department of Labor]] - `references` [EXTRACTED]
 - [[US Financial Regulators]] - `references` [EXTRACTED]
 - [[USA]] - `references` [INFERRED]
 - [[Veille France 2026-12-15  Régulation et politique]] - `references` [EXTRACTED]
@@ -34,4 +36,4 @@ tags:
 - [[Veille États-Unis 2026-12-25 T1]] - `references` [EXTRACTED]
 - [[Xi Jinping]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Donald_Trump
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-18__IA_appliquée_aux_secteurs_spécifiques

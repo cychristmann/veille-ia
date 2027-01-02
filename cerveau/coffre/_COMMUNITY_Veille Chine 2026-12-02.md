@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Veille Chine 2026-12-02
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AI假研报批量发出 卖方研究为何更难辨]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[AI辅助攻击激增]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[Bittensor 子网与Pluralis]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[PoliceAI (UK)]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[Veille Chine 2026-12-24  Sécurité et menaces]] - document - veilles/veille-ia-cn-2026-12-24-t4.md
-- [[美国警方试用 AI 转录工具]] - concept - veilles/veille-ia-cn-2026-12-24-t4.md
+- [[Acteurs du secteur privé IA (Anthropic, OpenAI, Elon Musk)]] - concept - dossiers/2026-11-24-1.md
+- [[Appel à l’action de Bridgetown]] - document - dossiers/2026-11-24-1.md
+- [[Dossier  Vers un cadre mondial de sécurité de l’IA]] - document - dossiers/2026-11-24-1.md
+- [[France]] - concept - veilles/veille-ia-fr-2026-11-20-t1.md
+- [[SALA (Systèmes d'armes létales autonomes)]] - concept - dossiers/2026-11-25-1.md
+- [[Sommet spécial de Bridgetown]] - concept - dossiers/2026-11-24-1.md
+- [[Sud global]] - concept - dossiers/2026-11-24-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-01  Sécurité et confiance IA]]
 
 ## Top bridge nodes
-- [[Veille Chine 2026-12-24  Sécurité et menaces]] - degree 5, connects to 1 community
+- [[France]] - degree 3, connects to 1 community

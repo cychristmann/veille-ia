@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton L’Australie crée un organe de régulation dédié à l’intelligence artificielle]] - document - feuilletons/f-0005.md
+- [[Dossier Preuve IA de la conjecture du rang BSD]] - document - dossiers/2026-12-20-3.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t3.md"
 type: "concept"
-community: "Veille Chine 2026-11-16 : Infrastructure et puissance de calcul"
+community: "Veille Chine 2026-11-29 : IA industrielle et robotique"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
+  - community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique
 ---
 
 # Naver Cloud
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[South Korea State AI Chips]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-16__Infrastructure_et_puissance_de_calcul
+#graphify/concept #graphify/INFERRED #community/Veille_Chine_2026-11-29__IA_industrielle_et_robotique

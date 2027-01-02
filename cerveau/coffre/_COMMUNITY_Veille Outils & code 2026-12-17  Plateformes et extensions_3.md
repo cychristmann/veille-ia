@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Vercel’s CEO thinks the next big AI speedup won’t come from smarter models]] - document - veilles/veille-ia-dev-2026-11-29-t4.md
+- [[Citrini]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
 
 ## Live Query (requires Dataview plugin)
 

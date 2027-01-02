@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Crunchbase
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Blaze AutoPose 2.0]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Blender]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
+- [[Brezhoweb]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Marie Demers]] - concept - veilles/veille-ia-fr-2026-12-21-t4.md
+- [[Veille France 2026-12-21  IA dans la société, la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-12-21-t4.md
 
 ## Live Query (requires Dataview plugin)
 

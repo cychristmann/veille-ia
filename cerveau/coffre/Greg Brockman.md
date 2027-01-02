@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0087.md"
 type: "concept"
-community: "Sam Altman"
+community: "GPT-6.2 Cyber"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/GPT-62_Cyber
 ---
 
 # Greg Brockman
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-01  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/GPT-62_Cyber

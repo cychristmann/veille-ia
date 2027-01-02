@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # ANSSI
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AI degree programs]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Clemson University]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Google AI features]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[LAUSD]] - concept - veilles/veille-ia-us-2026-11-28-t2.md
-- [[Veille États-Unis 2026-11-28  Éducation et institutions]] - document - veilles/veille-ia-us-2026-11-28-t2.md
+- [[ANSSI]] - concept - dossiers/2026-12-06-1.md
+- [[Capcom]] - concept - veilles/veille-ia-fr-2026-12-25-t3.md
+- [[DGSE]] - concept - veilles/veille-ia-fr-2026-12-25-t3.md
+- [[Dossier Failles cryptographiques critiques découvertes par OpenAI et Anthropic]] - document - dossiers/2026-12-19-3.md
+- [[INRIA]] - concept - dossiers/2026-12-04-3.md
+- [[PANAME]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[PEReN]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
+- [[Veille France 2026-12-12  Sécurité & Cybermenaces]] - document - veilles/veille-ia-fr-2026-12-12-t2.md
+- [[Veille France 2026-12-25  Sécurité et cyber‑menaces]] - document - veilles/veille-ia-fr-2026-12-25-t3.md
+- [[lemagit.fr]] - concept - dossiers/2026-11-14-1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +25,18 @@ members: 5
 TABLE source_file, type FROM #community/ANSSI
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_ICAID_1]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_NSA]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-12]]
+- 1 edge to [[_COMMUNITY_Dossier Collecte secrète de données par Claude Desktop_1]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-28]]
+
+## Top bridge nodes
+- [[ANSSI]] - degree 9, connects to 4 communities
+- [[Veille France 2026-12-12  Sécurité & Cybermenaces]] - degree 4, connects to 3 communities
+- [[PANAME]] - degree 4, connects to 1 community

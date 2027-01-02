@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t2.md"
 type: "document"
-community: "Copilot"
+community: "Veille Outils & code 2027-01-01"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_Outils__code_2027-01-01
 ---
 
 # Veille États-Unis 2026-12-10 : Infrastructures et Énergie
@@ -14,4 +14,4 @@ tags:
 - [[Elon Musk]] - `references` [EXTRACTED]
 - [[Nscale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-01

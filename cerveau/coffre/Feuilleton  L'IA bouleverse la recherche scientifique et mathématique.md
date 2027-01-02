@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0036.md"
 type: "document"
-community: "Bigger coding-agent patches don’t prove over-editing, study finds"
+community: "Feuilleton : L'IA bouleverse la recherche scientifique et mathématique"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+  - community/Feuilleton__LIA_bouleverse_la_recherche_scientifique_et_mathématique
 ---
 
 # Feuilleton : L'IA bouleverse la recherche scientifique et mathématique
 
-#graphify/document #graphify/EXTRACTED #community/Bigger_coding-agent_patches_dont_prove_over-editing_study_finds
+#graphify/document #graphify/EXTRACTED #community/Feuilleton__LIA_bouleverse_la_recherche_scientifique_et_mathématique

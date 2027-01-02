@@ -1,32 +1,27 @@
 ---
 type: community
-members: 19
+members: 14
 ---
 
 # Veille France 2026-12-10
 
-**Members:** 19 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AI-assisted Cybersecurity Threats]] - concept - veilles/veille-ia-us-2026-12-10-t1.md
-- [[AdvanceGxP]] - concept - dossiers/2026-12-06-2.md
-- [[Bill Gates]] - concept - dossiers/2026-12-22-3.md
-- [[Epita]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[France Tourisme Tech]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Gates Foundation]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[Institut national pour l’évaluation et la sécurité de l’intelligence artificielle]] - concept - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[MHRA]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[MI6]] - concept - veilles/veille-ia-cn-2026-12-06-t3.md
-- [[Meta AI Data Center (Louisiana)]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
-- [[Randstad]] - concept - veilles/veille-ia-us-2026-12-11-t6.md
-- [[Relevé AWS du 3 décembre 2026]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
-- [[Sana Bouyahia]] - concept - dossiers/2026-12-06-2.md
-- [[Veille France 2026-12-06  Sécurité et chiffrement]] - document - veilles/veille-ia-fr-2026-12-06-t1.md
-- [[Veille France 2026-12-10]] - document - veilles/veille-ia-fr-2026-12-10-t5.md
-- [[Veille États-Unis 2026-12-06  Régulation et gouvernance]] - document - veilles/veille-ia-us-2026-12-06-t2.md
-- [[Veille États-Unis 2026-12-10]] - document - veilles/veille-ia-us-2026-12-10-t1.md
-- [[Veille États-Unis 2026-12-11 T6]] - document - veilles/veille-ia-us-2026-12-11-t6.md
-- [[Virage AI]] - concept - veilles/veille-ia-fr-2026-12-10-t6.md
+- [[Global Funds Bet on ‘New India’ in Search of Growth Beyond AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Global education leaders gather at UH Mānoa to explore AI‘s impact]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[KU pursues its first AI bachelor’s degree]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Kaiser nurses plan holiday strike at California hospitals over AI use]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Retail AI Done Right Balancing Smart Automation with Human Connection]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Saint Mary’s joins Indiana colleges in $30.2 million AI initiative]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Should AI chatbots be integrated into children's toys]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[The AI Elite Are Preparing for Eternal Life, While Writing Off Yours]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[USI Alumnus Combines Computer Science, AI and Entrepreneurship to Build Financial Literacy App for Kids]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - document - veilles/veille-ia-us-2026-12-19-t4.md
+- [[What Will It Take to Trust AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,22 +29,3 @@ members: 19
 TABLE source_file, type FROM #community/Veille_France_2026-12-10
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 3 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Emmanuel Macron]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-24]]
-- 1 edge to [[_COMMUNITY_ARTEX]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
-- 1 edge to [[_COMMUNITY_FAA]]
-
-## Top bridge nodes
-- [[Veille France 2026-12-10]] - degree 9, connects to 4 communities
-- [[Veille États-Unis 2026-12-11 T6]] - degree 8, connects to 4 communities
-- [[Bill Gates]] - degree 8, connects to 3 communities
-- [[Veille France 2026-12-06  Sécurité et chiffrement]] - degree 6, connects to 3 communities
-- [[AI-assisted Cybersecurity Threats]] - degree 3, connects to 1 community

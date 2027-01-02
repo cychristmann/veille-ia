@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-20-t5.md"
 type: "document"
-community: "ASML"
+community: "Ollama"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ASML
+  - community/Ollama
 ---
 
 # Veille Outils & code 2026-12-20 (T5)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Amazon SageMaker AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ASML
+#graphify/document #graphify/EXTRACTED #community/Ollama

@@ -1,18 +1,26 @@
 ---
 type: community
-members: 5
+members: 13
 ---
 
 # Dossier: Collecte secrète de données par Claude Desktop
 
-**Members:** 5 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Dossier Collecte secrète de données par Claude Desktop]] - document - dossiers/2026-12-31-3.md
-- [[EDPS]] - concept - dossiers/2026-12-31-3.md
-- [[RGPD]] - concept - dossiers/2026-11-28-3.md
-- [[Veille France 2026-12-31  Régulation et conformité RGPD]] - document - veilles/veille-ia-fr-2026-12-31-t1.md
-- [[snrtnews.com]] - concept - dossiers/2026-12-31-3.md
+- [[2026 Openvela AI Hardware Global Developer Competition]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[2026 Tongminghu Forum]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[China Telecom HK AI Computing Center]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Douyin Life Services]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Microsoft CEO Satya Nadella]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Sam Altman's Personal Agent]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Shanghai Digital Jianghai International Industrial New City]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Taobao Flash Sale AI]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[VLAI Robotics]] - concept - veilles/veille-ia-cn-2026-12-07-t3.md
+- [[Veille Chine 2026-12-07]] - document - veilles/veille-ia-cn-2026-12-07-t7.md
+- [[Xiaomi]] - concept - veilles/veille-ia-cn-2026-11-20-t6.md
+- [[Xiaomi AI Glasses Pro]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[蚂蚁灵影 (Ant Lingying)]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  IA générative et contenus]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_US Congress]]
-- 1 edge to [[_COMMUNITY_Federal AI Agency]]
-- 1 edge to [[_COMMUNITY_NIST_1]]
-- 1 edge to [[_COMMUNITY_ANSSI]]
+- 2 edges to [[_COMMUNITY_Veille Chine 2026-12-22]]
+- 1 edge to [[_COMMUNITY_SpaceX_1]]
+- 1 edge to [[_COMMUNITY_Sam Altman_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
 
 ## Top bridge nodes
-- [[Dossier Collecte secrète de données par Claude Desktop]] - degree 6, connects to 3 communities
-- [[Veille France 2026-12-31  Régulation et conformité RGPD]] - degree 3, connects to 2 communities
-- [[RGPD]] - degree 3, connects to 1 community
+- [[Xiaomi]] - degree 4, connects to 3 communities
+- [[Veille Chine 2026-12-07]] - degree 11, connects to 2 communities

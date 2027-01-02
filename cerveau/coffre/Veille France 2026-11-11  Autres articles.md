@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-11-t5.md"
 type: "document"
-community: "Veille Chine 2026-11-29"
+community: "Jensen Huang"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-29
+  - community/Jensen_Huang
 ---
 
 # Veille France 2026-11-11 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Mistral AI]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-29
+#graphify/document #graphify/EXTRACTED #community/Jensen_Huang

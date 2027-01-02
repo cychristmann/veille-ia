@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-27-2.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-06"
+community: "Siri"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-06
+  - community/Siri
 ---
 
 # FaceStealer
@@ -18,4 +18,4 @@ tags:
 - [[North Korean Hackers]] - `references` [EXTRACTED]
 - [[Sapphire Sleet]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-06
+#graphify/concept #graphify/EXTRACTED #community/Siri

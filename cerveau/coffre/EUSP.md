@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-3.md"
 type: "concept"
-community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+  - community/Comité_dexperts_français
 ---
 
 # EUSP
@@ -17,4 +17,4 @@ tags:
 - [[Shadow]] - `conceptually_related_to` [EXTRACTED]
 - [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

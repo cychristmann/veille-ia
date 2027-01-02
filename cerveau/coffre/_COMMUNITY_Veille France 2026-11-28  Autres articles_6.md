@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Paychex]] - concept - veilles/veille-ia-us-2026-12-30-t4.md
+- [[Veille Sécurité IA 2026-12-27  Vulnérabilités et recherches IA]] - document - veilles/veille-ia-sec-2026-12-27-t3.md
 
 ## Live Query (requires Dataview plugin)
 

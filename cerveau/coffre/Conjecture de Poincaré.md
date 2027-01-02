@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-30-t5.md"
 type: "concept"
-community: "Cloudflare"
+community: "AI Security"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cloudflare
+  - community/AI_Security
 ---
 
 # Conjecture de Poincaré
@@ -14,4 +14,4 @@ tags:
 - [[Grigori Perelman]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-30]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cloudflare
+#graphify/concept #graphify/EXTRACTED #community/AI_Security

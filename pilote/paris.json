@@ -3348,7 +3348,7 @@
    "id": "2026-12-30-1",
    "date": "2026-12-30",
    "echeance": "2027-01-02",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Chine",
    "sections": [
     "fr",
@@ -3368,13 +3368,15 @@
    "probabilite_ia": 0.78,
    "probabilite_stat": 0.73,
    "historique": "15/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 7,
+   "resolu_le": "2027-01-02"
   },
   {
    "id": "2026-12-30-2",
    "date": "2026-12-30",
    "echeance": "2027-01-02",
-   "statut": "en_cours",
+   "statut": "gagne",
    "entite": "Codex",
    "sections": [
     "dev"
@@ -3390,13 +3392,15 @@
    "probabilite_ia": 0.71,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 9,
+   "resolu_le": "2027-01-02"
   },
   {
    "id": "2026-12-30-3",
    "date": "2026-12-30",
    "echeance": "2027-01-02",
-   "statut": "en_cours",
+   "statut": "perdu",
    "entite": "GPT",
    "sections": [
     "fr",
@@ -3416,7 +3420,9 @@
    "probabilite_ia": 0.66,
    "probabilite_stat": 0.68,
    "historique": "14/20",
-   "methode": "melange"
+   "methode": "melange",
+   "observe": 6,
+   "resolu_le": "2027-01-02"
   },
   {
    "id": "2026-12-31-1",
@@ -3560,6 +3566,80 @@
    "probabilite_ia": 0.68,
    "probabilite_stat": 0.68,
    "historique": "14/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2027-01-02-1",
+   "date": "2027-01-02",
+   "echeance": "2027-01-05",
+   "statut": "en_cours",
+   "entite": "Anthropic",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 50,
+   "horizon": 3,
+   "probabilite": 0.62,
+   "enonce": "Anthropic : au plus 50 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Anthropic montre une tendance à se stabiliser après le pic de 21 articles hier ; le total des 3 prochains jours devrait rester sous 50, comme le suggèrent les baisses récentes dans la section Outils & code.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.68,
+   "probabilite_stat": 0.64,
+   "historique": "13/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2027-01-02-2",
+   "date": "2027-01-02",
+   "echeance": "2027-01-05",
+   "statut": "en_cours",
+   "entite": "Meta",
+   "sections": [
+    "fr",
+    "us",
+    "cn",
+    "dev",
+    "sec"
+   ],
+   "comparaison": "au_moins",
+   "seuil": 9,
+   "horizon": 3,
+   "probabilite": 0.61,
+   "enonce": "Meta : au moins 9 articles (toutes sections) sur les 3 prochains jours",
+   "raisonnement": "Meta a déjà atteint 16 articles en France cette semaine, mais aucune annonce majeure n’est prévue ; le plafond de 12 articles sur l’ensemble des sections semble réaliste compte tenu du ralentissement observé.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.72,
+   "probabilite_stat": 0.59,
+   "historique": "12/20",
+   "methode": "melange"
+  },
+  {
+   "id": "2027-01-02-3",
+   "date": "2027-01-02",
+   "echeance": "2027-01-05",
+   "statut": "en_cours",
+   "entite": "AI agent",
+   "sections": [
+    "dev"
+   ],
+   "comparaison": "au_plus",
+   "seuil": 5,
+   "horizon": 3,
+   "probabilite": 0.66,
+   "enonce": "AI agent : au plus 5 articles (Outils & code) sur les 3 prochains jours",
+   "raisonnement": "AI agent bénéficie d’un intérêt soutenu aux États‑Unis, mais les récentes couvertures médiatiques ont chuté ; le seuil de 11 articles au total pour les 3 prochains jours est donc probable.",
+   "phrase_ia": "",
+   "rejoue": false,
+   "probabilite_ia": 0.66,
+   "probabilite_stat": 0.73,
+   "historique": "15/20",
    "methode": "melange"
   }
  ]

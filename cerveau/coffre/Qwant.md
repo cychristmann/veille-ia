@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0034.md"
 type: "concept"
-community: "Dossier : Renforcement de l’alliance industrielle européenne d’IA"
+community: "Comité d'experts français"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+  - community/Comité_dexperts_français
 ---
 
 # Qwant
@@ -19,4 +19,4 @@ tags:
 - [[Staan]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-19  Régulation, souveraineté et enjeux sociétaux]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Dossier__Renforcement_de_lalliance_industrielle_européenne_dIA
+#graphify/concept #graphify/EXTRACTED #community/Comité_dexperts_français

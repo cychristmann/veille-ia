@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-01-t1.md"
 type: "concept"
-community: "YouTube"
+community: "Amazon"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/YouTube
+  - community/Amazon
 ---
 
 # Deepfakes
@@ -14,4 +14,4 @@ tags:
 - [[Equity (Syndicat)]] - `conceptually_related_to` [INFERRED]
 - [[Union Européenne]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/YouTube
+#graphify/concept #graphify/EXTRACTED #community/Amazon

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Cognition (Start-up)]] - concept - feuilletons/f-0069.md
-- [[Feuilleton Cognition valorisée à 78 milliards $]] - document - feuilletons/f-0069.md
+- [[EnBW Energie Baden-Württemberg AG]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
+- [[NiCE Cognigy]] - concept - veilles/veille-ia-fr-2026-12-01-t2.md
 
 ## Live Query (requires Dataview plugin)
 

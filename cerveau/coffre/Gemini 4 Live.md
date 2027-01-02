@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "concept"
-community: "Cryptographie post-quantique"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cryptographie_post-quantique
+  - community/Sam_Altman
 ---
 
 # Gemini 4 Live
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-03  Nouveaux outils et applications multimodales]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-03  Avancées technologiques et modèles IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cryptographie_post-quantique
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

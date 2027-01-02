@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-05 : IA dans les médias"
+community: "Veille États-Unis 2026-11-25 : Régulation, éthique et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-05__IA_dans_les_médias
+  - community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société
 ---
 
 # Veille Chine 2026-12-05 : IA dans les médias
@@ -17,4 +17,4 @@ tags:
 - [[No. 1 Department Store]] - `references` [EXTRACTED]
 - [[Southern Finance Forum]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-05__IA_dans_les_médias
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-25__Régulation_éthique_et_société

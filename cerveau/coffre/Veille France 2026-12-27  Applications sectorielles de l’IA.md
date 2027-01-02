@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-27-t5.md"
 type: "document"
-community: "Greenlight"
+community: "Veille Chine 2026-11-12 : Anthropic et concurrence"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Greenlight
+  - community/Veille_Chine_2026-11-12__Anthropic_et_concurrence
 ---
 
 # Veille France 2026-12-27 : Applications sectorielles de l’IA
@@ -15,4 +15,4 @@ tags:
 - [[Nikita]] - `references` [EXTRACTED]
 - [[Things (App)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Greenlight
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-12__Anthropic_et_concurrence

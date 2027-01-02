@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0003.md"
 type: "code"
-community: "CoreWeave"
+community: "AI Agents"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CoreWeave
+  - community/AI_Agents
 ---
 
 # Broadcom
@@ -26,4 +26,4 @@ tags:
 - [[Veille États-Unis 2026-12-12]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-31  Marché et investissement]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CoreWeave
+#graphify/code #graphify/EXTRACTED #community/AI_Agents

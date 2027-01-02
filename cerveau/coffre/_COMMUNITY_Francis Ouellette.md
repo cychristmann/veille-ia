@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Frogger]] - concept - feuilletons/f-0086.md
+- [[Dossier Escalade des cyberattaques alimentées par l’IA en Virginie]] - document - dossiers/2027-01-02-1.md
 
 ## Live Query (requires Dataview plugin)
 

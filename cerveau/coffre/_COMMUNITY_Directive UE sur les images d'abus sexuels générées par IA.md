@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Directive UE sur les images d'abus sexuels générées par IA
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Artificial]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
-- [[Mira Murati]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
-- [[Murati]] - concept - veilles/veille-ia-us-2026-12-18-t3.md
-- [[Thinking Machines]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
+- [[Veille Chine 2026-12-27  Éthique, régulation et société IA]] - document - veilles/veille-ia-cn-2026-12-27-t4.md
+- [[兰德报告：人工智能分布式生态的治理挑战]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
+- [[多家期刊声明AI使用规范]] - concept - veilles/veille-ia-cn-2026-12-27-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +18,3 @@ members: 4
 TABLE source_file, type FROM #community/Directive_UE_sur_les_images_dabus_sexuels_générées_par_IA
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_ICAID]]
-
-## Top bridge nodes
-- [[Mira Murati]] - degree 3, connects to 1 community

@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # MedGemma 2
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AlphaFold Kinome]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Ambient Quality Agent (AQuA)]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Claude Managed Agents]] - concept - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Codex Persistent Mode]] - concept - veilles/veille-ia-dev-2026-12-13-t1.md
-- [[EvoTrias Plugin]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[FAST-Evolve Toolchain]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[How LLMs Are Trained A Step-by-Step Guide]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[OpenAI Coding Agent]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[PostHog]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[Veille Outils & code 2026-11-14  Autres articles]] - document - veilles/veille-ia-dev-2026-11-14-t6.md
-- [[Veille Outils & code 2026-12-13]] - document - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[ZAYA1.5 Diffusion]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
-- [[vLLM]] - concept - veilles/veille-ia-dev-2026-12-13-t6.md
+- [[BAIC]] - code - veilles/veille-ia-us-2026-12-29-t2.md
+- [[DeepRoute.ai]] - code - veilles/veille-ia-us-2026-12-29-t2.md
+- [[Dossier Financement record de Robbyant]] - document - dossiers/2026-12-29-2.md
+- [[Feedzai]] - concept - veilles/veille-ia-fr-2026-12-29-t1.md
+- [[Feuilleton Robbyant lève près de 900 M$ pour son IA incarnée]] - document - feuilletons/f-0114.md
+- [[Guoda Pharmacy]] - concept - dossiers/2026-12-29-2.md
+- [[LingBot]] - concept - dossiers/2026-12-29-2.md
+- [[Robbyant]] - concept - veilles/veille-ia-cn-2026-12-29-t2.md
+- [[Veille France 2026-12-29  Financements et investissements IA]] - document - veilles/veille-ia-fr-2026-12-29-t1.md
+- [[Veille États-Unis 2026-12-29  Financement et investissements]] - document - veilles/veille-ia-us-2026-12-29-t2.md
+- [[VinFast]] - code - veilles/veille-ia-us-2026-12-29-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Claude Code]]
-- 2 edges to [[_COMMUNITY_Federal AI Agency]]
-- 1 edge to [[_COMMUNITY_Datasette]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-17  Autres articles]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Model Context Protocol]]
+- 2 edges to [[_COMMUNITY_Veille France 2026-11-19  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-30]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_Hypa (Hunyuan Physical Agent)]]
 
 ## Top bridge nodes
-- [[Veille Outils & code 2026-12-13]] - degree 12, connects to 4 communities
-- [[Veille Outils & code 2026-11-14  Autres articles]] - degree 3, connects to 1 community
-- [[PostHog]] - degree 2, connects to 1 community
-- [[Codex Persistent Mode]] - degree 2, connects to 1 community
-- [[vLLM]] - degree 2, connects to 1 community
+- [[Robbyant]] - degree 9, connects to 3 communities
+- [[Veille États-Unis 2026-12-29  Financement et investissements]] - degree 5, connects to 3 communities
+- [[Veille France 2026-12-29  Financements et investissements IA]] - degree 3, connects to 1 community

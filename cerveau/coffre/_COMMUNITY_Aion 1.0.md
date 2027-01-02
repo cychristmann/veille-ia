@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Intimissimi]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
-- [[Lectra]] - concept - veilles/veille-ia-fr-2026-12-14-t4.md
+- [[Aion 1.0]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
+- [[Phi Silica]] - concept - veilles/veille-ia-dev-2026-11-27-t1.md
 
 ## Live Query (requires Dataview plugin)
 

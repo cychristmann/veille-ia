@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Ramp
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Advanced Micro-Fabrication Equipment]] - concept - dossiers/2026-12-26-2.md
+- [[Atom Inc.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
+- [[Renesas Electronics Corp.]] - code - veilles/veille-ia-us-2026-12-24-t4.md
 
 ## Live Query (requires Dataview plugin)
 

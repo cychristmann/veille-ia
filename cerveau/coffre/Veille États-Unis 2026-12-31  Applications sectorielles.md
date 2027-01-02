@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-31-t4.md"
 type: "document"
-community: "Veille Chine 2026-12-30"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-30
+  - community/Cursor
 ---
 
 # Veille États-Unis 2026-12-31 : Applications sectorielles
@@ -15,4 +15,4 @@ tags:
 - [[IA Agents]] - `references` [EXTRACTED]
 - [[Mustafa Suleyman]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-30
+#graphify/document #graphify/EXTRACTED #community/Cursor

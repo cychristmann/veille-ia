@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t4.md"
 type: "document"
-community: "Veille France 2026-12-25 : Santé et bien‑être"
+community: "Enhance Lab"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-25__Santé_et_bienêtre
+  - community/Enhance_Lab
 ---
 
 # Character.AI Chat Auction Opens Tuesday
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-30  Finance, crypto et marchés]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-25__Santé_et_bienêtre
+#graphify/document #graphify/EXTRACTED #community/Enhance_Lab

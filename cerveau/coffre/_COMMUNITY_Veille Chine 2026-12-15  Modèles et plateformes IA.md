@@ -1,27 +1,19 @@
 ---
 type: community
-members: 14
+members: 6
 ---
 
 # Veille Chine 2026-12-15 : Modèles et plateformes IA
 
-**Members:** 14 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Agent IA Apple]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Bot-out et managers]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Chauffage piloté par IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Double nature de l'IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Formation vidéo et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Hypothèse de Riemann et IA]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA dans le tourisme]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA du fisc]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et créativité]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et forces nucléaires]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et inégalités étudiantes]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[IA et vitesse sociétale]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[TikTok IA Transparence]] - concept - veilles/veille-ia-fr-2026-11-23-t6.md
-- [[Veille France 2026-11-23]] - document - veilles/veille-ia-fr-2026-11-23-t6.md
+- [[Huawei Cloud AI Hardware Solution]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[SenseNova 6.9 Flash]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Shanghai Renyimen Technology (任意门)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Shanghai Yuanxi Star Frequency Communication Technology (元汐)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - document - veilles/veille-ia-cn-2026-12-15-t1.md
+- [[Yuanli Xingxing (元力星星)]] - concept - veilles/veille-ia-cn-2026-12-15-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +21,10 @@ members: 14
 TABLE source_file, type FROM #community/Veille_Chine_2026-12-15__Modèles_et_plateformes_IA
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Skydive_1]]
+- 1 edge to [[_COMMUNITY_SpaceX]]
+
+## Top bridge nodes
+- [[Veille Chine 2026-12-15  Modèles et plateformes IA]] - degree 4, connects to 2 communities

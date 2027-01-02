@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0126.md"
+source_file: "feuilletons/f-0015.md"
 type: "concept"
-community: "SpaceX"
+community: "Starcloud"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SpaceX
+  - community/Starcloud
 ---
 
 # FCC
@@ -13,6 +13,7 @@ tags:
 ## Connections
 - [[Project Starmind]] - `references` [EXTRACTED]
 - [[SpaceX]] - `references` [EXTRACTED]
-- [[Starcloud]] - `references` [EXTRACTED]
+- [[Starcloud]] - `conceptually_related_to` [EXTRACTED]
+- [[Starcloud obtient l'autorisation FCC]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SpaceX
+#graphify/concept #graphify/EXTRACTED #community/Starcloud

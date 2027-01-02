@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[Dr Rohit Dhawan]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[HM Treasury]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Harriet Rees]] - concept - veilles/veille-ia-us-2026-11-29-t1.md
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - document - veilles/veille-ia-us-2026-11-29-t1.md
+- [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - document - dossiers/2026-12-24-2.md
+- [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - document - feuilletons/f-0093.md
+- [[Maison Blanche]] - concept - feuilletons/f-0093.md
+- [[Sommet du G20 à Doral]] - concept - dossiers/2026-12-24-2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_何小鹏]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-11-29  Régulation et politiques publiques]] - degree 2, connects to 1 community
+- [[Feuilleton Amazon et Microsoft rejoignent l'accord de sécurité IA de la Maison Blanche]] - degree 3, connects to 2 communities
+- [[Dossier Appel de Sam Altman à la création d’une agence fédérale de régulation de l’IA]] - degree 3, connects to 1 community

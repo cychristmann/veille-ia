@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-23-2.md"
 type: "concept"
-community: "US Congress"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Claude
 ---
 
 # sixactualites.fr
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Guerre technologique et restrictions puces IA]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Congress
+#graphify/concept #graphify/EXTRACTED #community/Claude

@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0058.md"
 type: "concept"
-community: "Sam Altman"
+community: "GPT-6.2 Cyber"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Sam_Altman
+  - community/GPT-62_Cyber
 ---
 
 # Oaktree
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Feuilleton  Turbulences financières d'OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Sam_Altman
+#graphify/concept #graphify/EXTRACTED #community/GPT-62_Cyber

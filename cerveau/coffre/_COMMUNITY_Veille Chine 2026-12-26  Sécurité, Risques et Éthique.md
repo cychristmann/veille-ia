@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[North Dakota]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
-- [[Veille États-Unis 2027-01-01  Régulation et politique]] - document - veilles/veille-ia-us-2027-01-01-t1.md
-- [[Virginia]] - concept - veilles/veille-ia-us-2027-01-01-t1.md
+- [[GNAT Foundry AI Safety Code]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[OpenAI dot]] - concept - veilles/veille-ia-dev-2026-12-05-t7.md
+- [[Veille Outils & code 2026-12-05  Autres articles]] - document - veilles/veille-ia-dev-2026-12-05-t7.md
 
 ## Live Query (requires Dataview plugin)
 

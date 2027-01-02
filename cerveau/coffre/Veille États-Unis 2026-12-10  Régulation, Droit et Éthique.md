@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-10-t3.md"
 type: "document"
-community: "Veille France 2026-12-31 : Cyber‑sécurité et attaques IA"
+community: "HaloPSA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-31__Cybersécurité_et_attaques_IA
+  - community/HaloPSA
 ---
 
 # Veille États-Unis 2026-12-10 : Régulation, Droit et Éthique
@@ -16,4 +16,4 @@ tags:
 - [[Gov. Abigail Spanberger]] - `references` [EXTRACTED]
 - [[OpenAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-31__Cybersécurité_et_attaques_IA
+#graphify/document #graphify/EXTRACTED #community/HaloPSA

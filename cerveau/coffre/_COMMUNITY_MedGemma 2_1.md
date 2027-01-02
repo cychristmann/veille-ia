@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # MedGemma 2
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[DeepSeek AI Risk Management Policy]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Ergo]] - concept - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[MedGemma 2]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Mistral 5]] - concept - veilles/veille-ia-dev-2026-12-18-t2.md
-- [[Nemotron]] - concept - veilles/veille-ia-dev-2026-12-12-t2.md
-- [[Veille Chine 2026-12-04  Recherche, modèles et technologies avancées]] - document - veilles/veille-ia-cn-2026-12-04-t4.md
-- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - document - veilles/veille-ia-dev-2026-12-04-t3.md
-- [[Veille Outils & code 2026-12-18  Nouveaux modèles et multimodalité]] - document - veilles/veille-ia-dev-2026-12-18-t2.md
-- [[openJiuwen]] - concept - veilles/veille-ia-cn-2026-12-04-t4.md
+- [[AI时代技术团队独有的人类优势]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[AI诈骗的蔓延与全民攻防]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[AI驱动的系统现代化改造]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[Jaeger 链路追踪 AI 辅助排障]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[Veille Chine 2026-12-28 T6]] - document - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[人工智能科技伦理专题报告会]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[保定校区人工智能赋能工作效率提升培训]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
+- [[物业与AI搭子]] - concept - veilles/veille-ia-cn-2026-12-28-t6.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,17 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_DeepSeek Flash]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
-- 1 edge to [[_COMMUNITY_Claude Code]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-07]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  IA générative et contenus_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01]]
-- 1 edge to [[_COMMUNITY_Federal AI Agency]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_DeepSeek]]
+- 1 edge to [[_COMMUNITY_Amazon Web Services_1]]
 
 ## Top bridge nodes
-- [[MedGemma 2]] - degree 5, connects to 3 communities
-- [[Veille Outils & code 2026-12-04  Nouveaux modèles et fondations IA]] - degree 5, connects to 2 communities
-- [[Nemotron]] - degree 4, connects to 2 communities
-- [[Ergo]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-12-28 T6]] - degree 10, connects to 3 communities

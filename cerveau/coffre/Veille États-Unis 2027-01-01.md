@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2027-01-01-t6.md"
 type: "document"
-community: "Qualified"
+community: "Veille Chine 2026-11-20 : Éducation & Médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qualified
+  - community/Veille_Chine_2026-11-20__Éducation__Médias
 ---
 
 # Veille États-Unis 2027-01-01
@@ -17,4 +17,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[ZeroTrain.ai]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qualified
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Éducation__Médias

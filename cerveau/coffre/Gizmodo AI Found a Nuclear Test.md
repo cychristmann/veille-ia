@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t4.md"
 type: "document"
-community: "T-Head"
+community: "Veille Chine 2026-12-10 : Chips & Infrastructure"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/T-Head
+  - community/Veille_Chine_2026-12-10__Chips__Infrastructure
 ---
 
 # Gizmodo: AI Found a Nuclear Test
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-26  Impact sociétal et culturel]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/T-Head
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Chips__Infrastructure

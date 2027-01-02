@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-03-t3.md"
 type: "document"
-community: "Cryptographie post-quantique"
+community: "Dossier: L’essor de l’IA agentique dans les cyber‑attaques"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cryptographie_post-quantique
+  - community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques
 ---
 
 # Veille États-Unis 2026-12-03 : Avancées technologiques et modèles IA
@@ -18,4 +18,4 @@ tags:
 - [[OpenAI-SpaceX Cursor Agreement]] - `references` [EXTRACTED]
 - [[Step 5]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cryptographie_post-quantique
+#graphify/document #graphify/EXTRACTED #community/Dossier_Lessor_de_lIA_agentique_dans_les_cyberattaques

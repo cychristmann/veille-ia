@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Veille France 2026-12-06 : Éducation, emploi et société
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Bertrand Gaufryau]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
-- [[Rapport IET sur l'ingénierie]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
-- [[Veille France 2026-12-06  Éducation, emploi et société]] - document - veilles/veille-ia-fr-2026-12-06-t5.md
-- [[Étude Ifop pour OpenAI]] - concept - veilles/veille-ia-fr-2026-12-06-t5.md
+- [[Florida Court]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[SRN News]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[TrustedSec]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
+- [[Veille États-Unis 2026-12-04  Autres articles]] - document - veilles/veille-ia-us-2026-12-04-t5.md
+- [[WKYC]] - concept - veilles/veille-ia-us-2026-12-04-t5.md
 
 ## Live Query (requires Dataview plugin)
 

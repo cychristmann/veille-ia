@@ -1,11 +1,11 @@
 ---
-source_file: "veilles/veille-ia-us-2026-12-04-t1.md"
+source_file: "veilles/veille-ia-us-2026-12-04-t3.md"
 type: "document"
-community: "Veille États-Unis 2026-12-12 : Applications et adoption dans l’éducation et la société"
+community: "Veille États-Unis 2026-11-22 : Autres articles"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+  - community/Veille_États-Unis_2026-11-22__Autres_articles
 ---
 
 # Veille États-Unis 2026-12-04
@@ -28,4 +28,4 @@ tags:
 - [[Resolvd]] - `references` [EXTRACTED]
 - [[Zenity]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-12__Applications_et_adoption_dans_léducation_et_la_société
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-22__Autres_articles

@@ -8,7 +8,7 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[AMD]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
+- [[AMD]] - concept - veilles/veille-ia-us-2026-11-22-t3.md
 - [[AMD 霄龙嵌入式 9006 系列 SP7]] - concept - veilles/veille-ia-cn-2026-11-10-t1.md
 - [[Bloomberg]] - document - dossiers/2026-12-19-2.md
 - [[Dossier  Désactivation à distance des puces IA]] - document - dossiers/2026-12-19-2.md
@@ -31,22 +31,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_CoreWeave]]
 - 2 edges to [[_COMMUNITY_Intel_1]]
 - 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
-- 1 edge to [[_COMMUNITY_T-Head]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-27 (T3)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-10_1]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18 (T2)]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-22_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Meta]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-23  Finance, marchés et investissements IA_1]]
+- 1 edge to [[_COMMUNITY_Veille France 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Orange]]
+- 1 edge to [[_COMMUNITY_T-Head]]
+- 1 edge to [[_COMMUNITY_Goldman Sachs]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_Huawei]]
 
 ## Top bridge nodes
-- [[AMD]] - degree 14, connects to 7 communities
+- [[AMD]] - degree 15, connects to 7 communities
 - [[Veille États-Unis 2026-11-08]] - degree 5, connects to 3 communities
 - [[Dossier  Désactivation à distance des puces IA]] - degree 7, connects to 2 communities
 - [[Veille France 2026-11-28]] - degree 3, connects to 2 communities

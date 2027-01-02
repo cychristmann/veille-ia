@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t1.md"
 type: "document"
-community: "Workiva"
+community: "Veille Chine 2026-12-24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Workiva
+  - community/Veille_Chine_2026-12-24
 ---
 
 # Veille Chine 2026-12-24
 
-#graphify/document #graphify/EXTRACTED #community/Workiva
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-24

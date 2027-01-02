@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-25-t5.md"
 type: "concept"
-community: "Phai-E1"
+community: "Cohere Transcript 2 Nano"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Phai-E1
+  - community/Cohere_Transcript_2_Nano
 ---
 
 # PhanthyMotus
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Phai-E1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Phai-E1
+#graphify/concept #graphify/EXTRACTED #community/Cohere_Transcript_2_Nano

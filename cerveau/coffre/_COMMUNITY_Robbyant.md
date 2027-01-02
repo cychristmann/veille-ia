@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Robbyant
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Datasette Lite]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[InfoHawk]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Martin Casado]] - concept - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Satya Nadella]] - concept - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[Veille France 2026-12-31  Éthique, gouvernance et société]] - document - veilles/veille-ia-fr-2026-12-31-t7.md
-- [[Veille Outils & code 2026-12-21 (T8)]] - document - veilles/veille-ia-dev-2026-12-21-t8.md
-- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - document - veilles/veille-ia-us-2026-12-21-t3.md
-- [[Yubikey-Agent]] - code - veilles/veille-ia-dev-2026-12-21-t8.md
+- [[AIVA]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[BioMap]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Jilin Province]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[RISC-V]] - concept - veilles/veille-ia-cn-2026-11-13-t3.md
+- [[SeedRealtime 1.0]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Veille Chine 2026-11-19  Applications industrielles]] - document - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[Volcano Engine]] - concept - veilles/veille-ia-cn-2026-12-22-t2.md
+- [[Yuewen]] - concept - veilles/veille-ia-cn-2026-11-19-t3.md
+- [[ZF200]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[ZTE]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
+- [[ZTE R6910 G4]] - concept - veilles/veille-ia-cn-2026-12-11-t4.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 1 edge to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Codex]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-30_1]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-23]]
+- 1 edge to [[_COMMUNITY_Federal Reserve_1]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-29]]
 
 ## Top bridge nodes
-- [[Satya Nadella]] - degree 6, connects to 3 communities
-- [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - degree 5, connects to 2 communities
-- [[Veille Outils & code 2026-12-21 (T8)]] - degree 4, connects to 1 community
-- [[Veille France 2026-12-31  Éthique, gouvernance et société]] - degree 2, connects to 1 community
+- [[RISC-V]] - degree 3, connects to 1 community
+- [[AIVA]] - degree 2, connects to 1 community

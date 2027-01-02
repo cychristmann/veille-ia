@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Amazon Australia]] - code - veilles/veille-ia-us-2026-12-24-t5.md
+- [[ICEBERG 2.0]] - concept - veilles/veille-ia-dev-2026-12-09-t6.md
 
 ## Live Query (requires Dataview plugin)
 

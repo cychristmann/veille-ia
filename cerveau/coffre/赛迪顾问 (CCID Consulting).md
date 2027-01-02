@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-20-t2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
+community: "NEX S"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+  - community/NEX_S
 ---
 
 # 赛迪顾问 (CCID Consulting)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Chine 2026-12-20  Développements industriels et économiques]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+#graphify/concept #graphify/EXTRACTED #community/NEX_S

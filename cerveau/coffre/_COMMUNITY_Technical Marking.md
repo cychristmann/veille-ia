@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Technical Marking
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Alibaba]] - concept - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[ColorOS 17]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Hangzhou AI Ecosystem]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[OPPO]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Southern Power Grid]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - document - veilles/veille-ia-cn-2026-11-20-t2.md
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-04-t3.md
-- [[Veille Chine 2026-12-09  Applications sectorielles]] - document - veilles/veille-ia-cn-2026-12-09-t3.md
-- [[Veille Chine 2026-12-09  Infrastructure et industrie]] - document - veilles/veille-ia-cn-2026-12-09-t4.md
-- [[Wuxi AI Industry]] - concept - veilles/veille-ia-cn-2026-12-04-t3.md
+- [[AI Air Traffic Control System]] - concept - feuilletons/f-0098.md
+- [[Bryan Bedford]] - concept - dossiers/2026-12-19-1.md
+- [[Chicago O'Hare Airport]] - concept - dossiers/2026-12-19-1.md
+- [[FAA]] - concept - dossiers/2026-12-20-1.md
+- [[Feuilleton 0098 FAA AI Integration]] - document - feuilletons/f-0098.md
+- [[Flow Management Data and Services (FMDS)]] - concept - dossiers/2026-12-20-1.md
+- [[Jennifer Homendy]] - concept - dossiers/2026-12-20-1.md
+- [[Michael Rejent]] - concept - dossiers/2026-12-19-1.md
+- [[NTSB (National Transportation Safety Board)]] - concept - dossiers/2026-12-20-1.md
+- [[Office of Special Counsel]] - concept - dossiers/2026-12-19-1.md
+- [[SMART AI System]] - concept - dossiers/2026-12-19-1.md
+- [[SMART Program]] - concept - dossiers/2026-12-20-1.md
+- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - document - veilles/veille-ia-us-2026-11-14-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,31 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_NVIDIA]]
-- 2 edges to [[_COMMUNITY_T-Head]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-21  Économie et marché]]
-- 1 edge to [[_COMMUNITY_Gemini]]
-- 1 edge to [[_COMMUNITY_AI Cybersecurity and Threats]]
-- 1 edge to [[_COMMUNITY_Qwen_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-20  Régulation, Sécurité & Société_1]]
-- 1 edge to [[_COMMUNITY_Intel_3]]
-- 1 edge to [[_COMMUNITY_Lenovo]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-17 (T3)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-29_1]]
-- 1 edge to [[_COMMUNITY_ByteDance]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-11-12]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-15  Modèles et performances]]
-- 1 edge to [[_COMMUNITY_Sam Altman_2]]
-- 1 edge to [[_COMMUNITY_Amazon]]
-- 1 edge to [[_COMMUNITY_Tencent]]
-- 1 edge to [[_COMMUNITY_DeepSeek]]
-- 1 edge to [[_COMMUNITY_Meta_1]]
-- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-21]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
+- 1 edge to [[_COMMUNITY_Microsoft]]
+- 1 edge to [[_COMMUNITY_Claude_1]]
 
 ## Top bridge nodes
-- [[Alibaba]] - degree 23, connects to 17 communities
-- [[Veille Chine 2026-12-04  Industrie et applications sectorielles]] - degree 7, connects to 2 communities
-- [[OPPO]] - degree 4, connects to 1 community
-- [[Veille Chine 2026-11-20  Santé & Biotechnologie]] - degree 2, connects to 1 community
-- [[Veille Chine 2026-12-09  Infrastructure et industrie]] - degree 2, connects to 1 community
+- [[FAA]] - degree 9, connects to 2 communities
+- [[Veille États-Unis 2026-11-14  Incident FAA et Intelligence Artificielle]] - degree 3, connects to 1 community

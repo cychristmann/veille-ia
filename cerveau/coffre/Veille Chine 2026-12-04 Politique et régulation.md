@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-04-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-26 : Autres articles"
+community: "Today AI"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26__Autres_articles
+  - community/Today_AI
 ---
 
 # Veille Chine 2026-12-04: Politique et régulation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[People's Bank of China (PBOC)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26__Autres_articles
+#graphify/document #graphify/EXTRACTED #community/Today_AI

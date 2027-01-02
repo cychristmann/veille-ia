@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Hôpitaux de Chartres]] - concept - veilles/veille-ia-fr-2026-12-21-t2.md
-- [[Veille France 2026-12-21  Santé et recherche médicale]] - document - veilles/veille-ia-fr-2026-12-21-t2.md
+- [[Robinhood]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
+- [[Trading MCP Server]] - concept - veilles/veille-ia-dev-2026-12-20-t2.md
 
 ## Live Query (requires Dataview plugin)
 

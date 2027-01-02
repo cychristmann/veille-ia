@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-15-t7.md"
 type: "concept"
-community: "Copilot"
+community: "Veille Outils & code 2027-01-01"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_Outils__code_2027-01-01
 ---
 
 # SK Group
@@ -14,4 +14,4 @@ tags:
 - [[Chey Tae-won]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Autres articles]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Copilot
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-01

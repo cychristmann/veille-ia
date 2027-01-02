@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-27-t4.md"
 type: "document"
-community: "Model 7"
+community: "Veille France 2026-12-26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Model_7
+  - community/Veille_France_2026-12-26
 ---
 
 # Veille Outils & code 2026-12-27 (T4)
@@ -18,4 +18,4 @@ tags:
 - [[Manus AI Browser Operator]] - `references` [EXTRACTED]
 - [[Tedcub]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Model_7
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-26

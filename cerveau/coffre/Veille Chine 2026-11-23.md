@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-23-t6.md"
 type: "document"
-community: "Veille Chine 2026-11-23"
+community: "Dossier: L’IA comme solution à la pénurie de compétences"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-23
+  - community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences
 ---
 
 # Veille Chine 2026-11-23
@@ -21,4 +21,4 @@ tags:
 - [[Tencent]] - `references` [EXTRACTED]
 - [[WenDuoduo AI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-23
+#graphify/document #graphify/EXTRACTED #community/Dossier_LIA_comme_solution_à_la_pénurie_de_compétences

@@ -1,11 +1,11 @@
 ---
-source_file: "feuilletons/f-0076.md"
-type: "code"
-community: "Veille Outils & code 2026-12-02"
+source_file: "veilles/veille-ia-sec-2026-12-14-t1.md"
+type: "concept"
+community: "Sam Altman"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-02
+  - community/Sam_Altman
 ---
 
 # Vite
@@ -18,4 +18,4 @@ tags:
 - [[Gemini CLI]] - `references` [EXTRACTED]
 - [[Veille Sécurité IA 2026-12-14  Exploits de failles affectant les modèles IA]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-02
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

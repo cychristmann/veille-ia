@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0102.md"
 type: "concept"
-community: "Employé OpenAI"
+community: "Philippe Bihouix"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Employé_OpenAI
+  - community/Philippe_Bihouix
 ---
 
 # Surveillance de la sécurité IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Employé OpenAI]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Employé_OpenAI
+#graphify/concept #graphify/EXTRACTED #community/Philippe_Bihouix

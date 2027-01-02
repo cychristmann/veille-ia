@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-sec-2027-01-01-t4.md"
 type: "document"
-community: "E310 Starcore Pro AI"
+community: "Veille Sécurité IA 2027-01-01"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/E310_Starcore_Pro_AI
+  - community/Veille_Sécurité_IA_2027-01-01
 ---
 
 # Veille Sécurité IA 2027-01-01
@@ -14,4 +14,4 @@ tags:
 - [[Quote-to-Cash System]] - `references` [EXTRACTED]
 - [[Revenue Agents]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/E310_Starcore_Pro_AI
+#graphify/document #graphify/EXTRACTED #community/Veille_Sécurité_IA_2027-01-01

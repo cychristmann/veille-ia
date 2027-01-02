@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-26-t2.md"
 type: "concept"
-community: "HPE"
+community: "Minisforum"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/HPE
+  - community/Minisforum
 ---
 
 # Minisforum
 
-#graphify/concept #graphify/EXTRACTED #community/HPE
+#graphify/concept #graphify/EXTRACTED #community/Minisforum

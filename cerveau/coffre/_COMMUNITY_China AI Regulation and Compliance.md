@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # China AI Regulation and Compliance
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[China AI Regulation and Compliance]] - concept - veilles/veille-ia-cn-2026-12-10-t1.md
+- [[同德 (Palit)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[影驰 (GALAX)]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
 
 ## Live Query (requires Dataview plugin)
 

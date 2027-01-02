@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-19-2.md"
 type: "concept"
-community: "AI Cybersecurity and Threats"
+community: "Wikimedia Foundation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Cybersecurity_and_Threats
+  - community/Wikimedia_Foundation
 ---
 
 # Wikimedia Foundation
@@ -15,4 +15,4 @@ tags:
 - [[OpenAI]] - `references` [EXTRACTED]
 - [[Wikipedia]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Cybersecurity_and_Threats
+#graphify/concept #graphify/EXTRACTED #community/Wikimedia_Foundation

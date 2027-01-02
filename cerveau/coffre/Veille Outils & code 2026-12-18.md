@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-18-t1.md"
 type: "document"
-community: "Gemini"
+community: "Cursor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Gemini
+  - community/Cursor
 ---
 
 # Veille Outils & code 2026-12-18
@@ -14,4 +14,4 @@ tags:
 - [[Perplexity for Engineering]] - `references` [EXTRACTED]
 - [[Replit]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Gemini
+#graphify/document #graphify/EXTRACTED #community/Cursor

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-13-t6.md"
 type: "document"
-community: "MedGemma 2"
+community: "SpaceX"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/MedGemma_2
+  - community/SpaceX
 ---
 
 # Veille Outils & code 2026-12-13
@@ -24,4 +24,4 @@ tags:
 - [[PostHog]] - `references` [EXTRACTED]
 - [[ZAYA1.5 Diffusion]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/MedGemma_2
+#graphify/document #graphify/EXTRACTED #community/SpaceX

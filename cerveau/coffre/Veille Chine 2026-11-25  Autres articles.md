@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-25-t8.md"
 type: "document"
-community: "Figma Multiplayer Agent Platform"
+community: "Veille Outils & code 2026-12-14 : Vulnérabilités"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Figma_Multiplayer_Agent_Platform
+  - community/Veille_Outils__code_2026-12-14__Vulnérabilités
 ---
 
 # Veille Chine 2026-11-25 : Autres articles
 
-#graphify/document #graphify/EXTRACTED #community/Figma_Multiplayer_Agent_Platform
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-14__Vulnérabilités

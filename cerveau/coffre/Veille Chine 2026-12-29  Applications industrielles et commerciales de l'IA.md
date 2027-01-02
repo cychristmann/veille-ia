@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-29-t4.md"
 type: "document"
-community: "Veille France 2026-12-29"
+community: "Alibaba"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-29
+  - community/Alibaba
 ---
 
 # Veille Chine 2026-12-29 : Applications industrielles et commerciales de l'IA
@@ -14,4 +14,4 @@ tags:
 - [[Qwen]] - `references` [EXTRACTED]
 - [[Tipsy Chat]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-29
+#graphify/document #graphify/EXTRACTED #community/Alibaba

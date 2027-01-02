@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Veille États-Unis 2026-12-11 : Innovations techniques et produits IA
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Gemini Transcribe]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
-- [[Gemini Transcribe Live 1]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
-- [[Grok Bot]] - concept - veilles/veille-ia-dev-2026-11-14-t2.md
-- [[Jabra Evolve3]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
-- [[Moore Threads 96GB Gaming Card]] - concept - veilles/veille-ia-fr-2026-12-29-t3.md
-- [[OpenTV AI Video Studio]] - concept - veilles/veille-ia-fr-2026-12-29-t3.md
-- [[Oxtak Watch]] - concept - veilles/veille-ia-fr-2026-12-29-t3.md
-- [[Policy Compass]] - concept - veilles/veille-ia-us-2026-12-11-t3.md
-- [[TestMu AI Venus]] - concept - veilles/veille-ia-dev-2026-12-11-t5.md
-- [[Veille France 2026-12-29  Applications grand public et consommateur]] - document - veilles/veille-ia-fr-2026-12-29-t3.md
-- [[Veille Outils & code 2026-12-11  Outils vocaux et multimodaux]] - document - veilles/veille-ia-dev-2026-12-11-t5.md
-- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - document - veilles/veille-ia-us-2026-12-11-t3.md
-- [[ZAYA1.5-8B-Diffusion]] - concept - veilles/veille-ia-dev-2026-12-11-t1.md
+- [[Bosch (博世)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Canonical]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Hisense (海信)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Pangu Information (盘古信息)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Rockchip (瑞芯微)]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Ubuntu Desktop]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Ubuntu Desktop Launcher]] - concept - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Veille Chine 2026-11-27]] - document - veilles/veille-ia-cn-2026-11-27-t9.md
+- [[Veille Chine 2026-12-29  Modèles, recherche et performances IA]] - document - veilles/veille-ia-cn-2026-12-29-t5.md
+- [[iFlytek (科大讯飞)]] - concept - veilles/veille-ia-cn-2026-11-30-t1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-15  Recherche et applications avancées de l'IA]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-29]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-11]]
-- 1 edge to [[_COMMUNITY_ASML_1]]
+- 1 edge to [[_COMMUNITY_Mythos]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Veille États-Unis 2026-12-11  Innovations techniques et produits IA]] - degree 7, connects to 2 communities
-- [[Grok Bot]] - degree 4, connects to 2 communities
-- [[ZAYA1.5-8B-Diffusion]] - degree 2, connects to 1 community
+- [[Veille Chine 2026-11-27]] - degree 7, connects to 1 community
+- [[iFlytek (科大讯飞)]] - degree 3, connects to 1 community

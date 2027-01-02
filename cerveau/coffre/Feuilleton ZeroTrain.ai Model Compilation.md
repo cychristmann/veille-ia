@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0127.md"
 type: "document"
-community: "Qualified"
+community: "Veille Chine 2026-11-20 : Éducation & Médias"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Qualified
+  - community/Veille_Chine_2026-11-20__Éducation__Médias
 ---
 
 # Feuilleton: ZeroTrain.ai Model Compilation
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ZeroTrain.ai]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Qualified
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Éducation__Médias

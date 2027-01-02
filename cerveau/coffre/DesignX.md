@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-31-t1.md"
 type: "code"
-community: "Veille France 2026-11-24"
+community: "DesignX"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_France_2026-11-24
+  - community/DesignX
 ---
 
 # DesignX
 
-#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-11-24
+#graphify/code #graphify/EXTRACTED #community/DesignX

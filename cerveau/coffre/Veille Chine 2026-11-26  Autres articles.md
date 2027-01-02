@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-26-t7.md"
 type: "document"
-community: "Veille Outils & code 2026-12-03 : Sécurité et vulnérabilités"
+community: "Veille Outils & code 2026-12-24 : Sécurité, Guardrails et Gouvernance"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+  - community/Veille_Outils__code_2026-12-24__Sécurité_Guardrails_et_Gouvernance
 ---
 
 # Veille Chine 2026-11-26 : Autres articles
@@ -14,4 +14,4 @@ tags:
 - [[Bochuan Data]] - `references` [EXTRACTED]
 - [[Xinghaitu]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-03__Sécurité_et_vulnérabilités
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-24__Sécurité_Guardrails_et_Gouvernance

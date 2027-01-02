@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-19-t4.md"
 type: "document"
-community: "Nature NeurIPS AI Research Analysis"
+community: "Alpamayo 2 Edge"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Nature_NeurIPS_AI_Research_Analysis
+  - community/Alpamayo_2_Edge
 ---
 
 # Veille Chine 2026-12-19 : IA et société / culture
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nature NeurIPS AI Research Analysis]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Nature_NeurIPS_AI_Research_Analysis
+#graphify/document #graphify/EXTRACTED #community/Alpamayo_2_Edge

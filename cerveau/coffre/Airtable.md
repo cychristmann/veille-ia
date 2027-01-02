@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-11-t5.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-13 : Benchmarks, performances et coûts"
+community: "Veille États-Unis 2026-12-18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts
+  - community/Veille_États-Unis_2026-12-18
 ---
 
 # Airtable
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-13__Benchmarks_performances_et_coûts
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-18

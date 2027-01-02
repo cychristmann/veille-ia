@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0106.md"
 type: "concept"
-community: "Veille Chine 2026-12-10 : Chips & Infrastructure"
+community: "Intel"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-10__Chips__Infrastructure
+  - community/Intel
 ---
 
 # Japon
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Noetra]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Chips__Infrastructure
+#graphify/concept #graphify/EXTRACTED #community/Intel

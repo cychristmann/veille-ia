@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Police Nationale]] - concept - veilles/veille-ia-fr-2026-12-02-t5.md
-- [[Veille France 2026-12-02  Recherche, performances et infrastructure IA]] - document - veilles/veille-ia-fr-2026-12-02-t5.md
+- [[Perfect Corp]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
+- [[YouCam Apps]] - concept - veilles/veille-ia-dev-2026-12-23-t5.md
 
 ## Live Query (requires Dataview plugin)
 

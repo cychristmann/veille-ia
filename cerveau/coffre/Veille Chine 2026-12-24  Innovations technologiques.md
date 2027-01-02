@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-24-t5.md"
 type: "document"
-community: "Veille Chine 2026-12-21 : Applications et produits"
+community: "Comité d'experts français"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-21__Applications_et_produits
+  - community/Comité_dexperts_français
 ---
 
 # Veille Chine 2026-12-24 : Innovations technologiques
@@ -15,4 +15,4 @@ tags:
 - [[AutoKernel DeepSeek-V4.1-Flash Inference Solution]] - `references` [EXTRACTED]
 - [[Su Hao]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-21__Applications_et_produits
+#graphify/document #graphify/EXTRACTED #community/Comité_dexperts_français

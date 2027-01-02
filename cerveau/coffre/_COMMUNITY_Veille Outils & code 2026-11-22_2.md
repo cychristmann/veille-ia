@@ -1,27 +1,33 @@
 ---
 type: community
-members: 14
+members: 20
 ---
 
 # Veille Outils & code 2026-11-22
 
-**Members:** 14 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Global Funds Bet on ‘New India’ in Search of Growth Beyond AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Global education leaders gather at UH Mānoa to explore AI‘s impact]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[KU pursues its first AI bachelor’s degree]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Kaiser nurses plan holiday strike at California hospitals over AI use]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Retail AI Done Right Balancing Smart Automation with Human Connection]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Saint Mary’s joins Indiana colleges in $30.2 million AI initiative]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Should AI chatbots be integrated into children's toys]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[The AI Elite Are Preparing for Eternal Life, While Writing Off Yours]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[USI Alumnus Combines Computer Science, AI and Entrepreneurship to Build Financial Literacy App for Kids]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Veille États-Unis 2026-12-19  Applications et impact sociétal]] - document - veilles/veille-ia-us-2026-12-19-t4.md
-- [[What Will It Take to Trust AI]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
-- [[You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement]] - concept - veilles/veille-ia-us-2026-12-19-t4.md
+- [[AWS Lambda GPU Inference]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Agent Compute Engine]] - concept - veilles/veille-ia-us-2026-11-22-t1.md
+- [[Agorapulse]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Archie]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[DGX Spark]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Distributed KV Caching]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Dynatrace]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[GPT-Live-1.1]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[Meta TLX]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Nemotron 3 Ultra]] - concept - veilles/veille-ia-dev-2026-11-22-t2.md
+- [[Picsart Platform]] - concept - veilles/veille-ia-dev-2026-11-21-t2.md
+- [[Raph Levien]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Rust]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Snap Easy Lens CLI]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Stitch Loop]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Veille Outils & code 2026-11-22]] - document - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - document - veilles/veille-ia-us-2026-11-22-t1.md
+- [[Visa Agentic Ready]] - concept - veilles/veille-ia-dev-2026-11-22-t1.md
+- [[WaitFeed]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
+- [[gitroots]] - concept - veilles/veille-ia-dev-2026-11-22-t3.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +35,25 @@ members: 14
 TABLE source_file, type FROM #community/Veille_Outils__code_2026-11-22
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_YouTube]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
+- 1 edge to [[_COMMUNITY_Claude Code]]
+- 1 edge to [[_COMMUNITY_Qwen]]
+- 1 edge to [[_COMMUNITY_GPT-6 Astra]]
+- 1 edge to [[_COMMUNITY_Ollama]]
+- 1 edge to [[_COMMUNITY_Sam Altman_2]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-19]]
+- 1 edge to [[_COMMUNITY_Apple_1]]
+- 1 edge to [[_COMMUNITY_Amazon]]
+- 1 edge to [[_COMMUNITY_Google]]
+
+## Top bridge nodes
+- [[Veille Outils & code 2026-11-22]] - degree 25, connects to 9 communities
+- [[Veille États-Unis 2026-11-22  Infrastructure et matériel IA]] - degree 3, connects to 2 communities
+- [[Archie]] - degree 3, connects to 1 community
+- [[Agent Compute Engine]] - degree 3, connects to 1 community
+- [[Meta TLX]] - degree 2, connects to 1 community

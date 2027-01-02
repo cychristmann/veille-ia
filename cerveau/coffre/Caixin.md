@@ -1,13 +1,13 @@
 ---
 source_file: "feuilletons/f-0021.md"
 type: "concept"
-community: "blockchain.news"
+community: "mashable.com"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/blockchainnews
+  - community/mashablecom
 ---
 
 # Caixin
 
-#graphify/concept #graphify/EXTRACTED #community/blockchainnews
+#graphify/concept #graphify/EXTRACTED #community/mashablecom

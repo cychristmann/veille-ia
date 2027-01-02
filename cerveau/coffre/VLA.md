@@ -1,11 +1,11 @@
 ---
 source_file: "feuilletons/f-0049.md"
 type: "concept"
-community: "Xpeng"
+community: "VLA"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Xpeng
+  - community/VLA
 ---
 
 # VLA
@@ -18,4 +18,4 @@ tags:
 - [[Xpeng]] - `references` [EXTRACTED]
 - [[何小鹏]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Xpeng
+#graphify/concept #graphify/EXTRACTED #community/VLA

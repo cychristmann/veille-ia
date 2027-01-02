@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-11-t2.md"
 type: "concept"
-community: "Veille Chine 2026-11-20 : Éducation & Médias"
+community: "Dossier: Collecte secrète de données par Claude Desktop"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-20__Éducation__Médias
+  - community/Dossier_Collecte_secrète_de_données_par_Claude_Desktop
 ---
 
 # Xiaomi AI Glasses Pro
@@ -15,4 +15,4 @@ tags:
 - [[Xiaomi]] - `references` [EXTRACTED]
 - [[蚂蚁灵影 (Ant Lingying)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-20__Éducation__Médias
+#graphify/concept #graphify/EXTRACTED #community/Dossier_Collecte_secrète_de_données_par_Claude_Desktop

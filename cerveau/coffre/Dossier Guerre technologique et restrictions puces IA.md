@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-23-2.md"
 type: "document"
-community: "US Congress"
+community: "Claude"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Claude
 ---
 
 # Dossier: Guerre technologique et restrictions puces IA
@@ -17,4 +17,4 @@ tags:
 - [[miamiherald.com]] - `cites` [EXTRACTED]
 - [[sixactualites.fr]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/US_Congress
+#graphify/document #graphify/EXTRACTED #community/Claude

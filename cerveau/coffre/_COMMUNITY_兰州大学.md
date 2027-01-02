@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[兰州大学]] - concept - veilles/veille-ia-cn-2026-12-31-t3.md
+- [[Feuilleton  L’IA agentique intensifie les cyber‑attaques massives]] - document - feuilletons/f-0076.md
 
 ## Live Query (requires Dataview plugin)
 

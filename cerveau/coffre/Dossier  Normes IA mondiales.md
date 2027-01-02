@@ -1,13 +1,13 @@
 ---
 source_file: "dossiers/2026-11-25-3.md"
 type: "document"
-community: "DORA"
+community: "cyberattaques par IA"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DORA
+  - community/cyberattaques_par_IA
 ---
 
 # Dossier : Normes IA mondiales
 
-#graphify/document #graphify/EXTRACTED #community/DORA
+#graphify/document #graphify/EXTRACTED #community/cyberattaques_par_IA

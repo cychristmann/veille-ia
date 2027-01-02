@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[EnBW]] - code - veilles/veille-ia-us-2026-12-01-t4.md
-- [[NiCE]] - code - veilles/veille-ia-us-2026-12-01-t4.md
+- [[Arc]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
+- [[Dia]] - concept - veilles/veille-ia-fr-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

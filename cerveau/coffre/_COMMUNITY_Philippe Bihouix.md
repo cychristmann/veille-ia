@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Feuilleton  IA médicale prédit des biomarqueurs et risques de maladies à partir de la morphologie 3D]] - document - feuilletons/f-0057.md
-- [[IA médicale (morphologie 3D)]] - concept - feuilletons/f-0057.md
+- [[Employé OpenAI]] - concept - feuilletons/f-0102.md
+- [[Surveillance de la sécurité IA]] - concept - feuilletons/f-0102.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-11-28-t2.md"
 type: "code"
-community: "Insee"
+community: "Veille France 2026-12-19 : Autres articles"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Insee
+  - community/Veille_France_2026-12-19__Autres_articles
 ---
 
 # LocalAI
 
-#graphify/code #graphify/EXTRACTED #community/Insee
+#graphify/code #graphify/EXTRACTED #community/Veille_France_2026-12-19__Autres_articles

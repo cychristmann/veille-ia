@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[DATAW.AI]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
-- [[RWIP]] - concept - veilles/veille-ia-fr-2026-11-18-t1.md
+- [[LeaderboardCoup]] - concept - veilles/veille-ia-sec-2026-12-22-t5.md
+- [[Veille Sécurité IA 2026-12-22  Faux profils IA et phishing]] - document - veilles/veille-ia-sec-2026-12-22-t5.md
 
 ## Live Query (requires Dataview plugin)
 

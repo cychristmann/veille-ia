@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t5.md"
 type: "code"
-community: "Veille Chine 2026-12-12 : Gouvernance, éthique et régulation de l’IA"
+community: "Veille IA US 2026-12-03 T2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+  - community/Veille_IA_US_2026-12-03_T2
 ---
 
 # SPECTER3
 
-#graphify/code #graphify/EXTRACTED #community/Veille_Chine_2026-12-12__Gouvernance_éthique_et_régulation_de_lIA
+#graphify/code #graphify/EXTRACTED #community/Veille_IA_US_2026-12-03_T2

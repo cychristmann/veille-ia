@@ -29,12 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_CoreWeave]]
 - 2 edges to [[_COMMUNITY_AMD]]
-- 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_ASML]]
-- 1 edge to [[_COMMUNITY_CoreWeave]]
+- 1 edge to [[_COMMUNITY_NVIDIA]]
 
 ## Top bridge nodes
-- [[Intel]] - degree 10, connects to 3 communities
+- [[Intel]] - degree 11, connects to 3 communities
 - [[Veille États-Unis 2026-12-23  Impact économique et financier]] - degree 3, connects to 1 community
 - [[Feuilleton 0038]] - degree 3, connects to 1 community

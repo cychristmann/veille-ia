@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-11-t2.md"
 type: "document"
-community: "Copilot"
+community: "Veille Outils & code 2027-01-01"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Copilot
+  - community/Veille_Outils__code_2027-01-01
 ---
 
 # Veille États-Unis 2026-12-11 : Marchés, financement et enjeux économiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Nscale]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Copilot
+#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2027-01-01

@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-19-t5.md"
 type: "document"
-community: "Pope Leo"
+community: "Veille États-Unis 2026-11-13 : Enjeux du marché et turbulences"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Pope_Leo
+  - community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences
 ---
 
 # Veille France 2026-12-19 : Usages sectoriels et créativité
 
-#graphify/document #graphify/EXTRACTED #community/Pope_Leo
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-13__Enjeux_du_marché_et_turbulences

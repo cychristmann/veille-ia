@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-28-3.md"
 type: "concept"
-community: "US Congress"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Claude
 ---
 
 # Export Controls Modernization Act of 2026 (S. 6088)
@@ -19,4 +19,4 @@ tags:
 - [[MATCH Act]] - `references` [EXTRACTED]
 - [[US Congress]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Congress
+#graphify/concept #graphify/EXTRACTED #community/Claude

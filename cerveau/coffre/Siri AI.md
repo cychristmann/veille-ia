@@ -11,8 +11,8 @@ tags:
 # Siri AI
 
 ## Connections
+- [[AI agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Apple]] - `references` [EXTRACTED]
-- [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
 - [[John Ternus]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Apple

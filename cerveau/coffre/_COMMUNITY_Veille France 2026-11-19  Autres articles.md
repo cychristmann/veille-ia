@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Veille France 2026-11-19 : Autres articles
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AI General Education 100]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[CE Jinxin]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[EKS]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Goldbach Conjecture]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Muxi Shares]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Qian Xuesen Library]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Veille Chine 2026-12-10  Recherche, innovation et modèles]] - document - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Wangyu Group]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
-- [[Yelp]] - concept - veilles/veille-ia-cn-2026-12-10-t4.md
+- [[AI Computing Power]] - concept - veilles/veille-ia-cn-2026-12-12-t4.md
+- [[Ant]] - concept - veilles/veille-ia-cn-2026-12-11-t2.md
+- [[LingSante]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[StudioX AI]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - document - veilles/veille-ia-cn-2026-12-12-t4.md
+- [[Veille États-Unis 2026-11-23]] - document - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Visa Crypto Labs]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
+- [[Xalgorix]] - concept - veilles/veille-ia-us-2026-11-23-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,3 +23,15 @@ members: 9
 TABLE source_file, type FROM #community/Veille_France_2026-11-19__Autres_articles
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_MedGemma 2]]
+- 1 edge to [[_COMMUNITY_Dossier Collecte secrète de données par Claude Desktop]]
+- 1 edge to [[_COMMUNITY_Nano Banana]]
+- 1 edge to [[_COMMUNITY_Veille Sécurité IA 2026-12-23 (T1)_1]]
+- 1 edge to [[_COMMUNITY_Ascend]]
+- 1 edge to [[_COMMUNITY_Huawei]]
+
+## Top bridge nodes
+- [[Ant]] - degree 9, connects to 5 communities
+- [[Veille Chine 2026-12-12  Applications industrielles et sectorielles de l’IA]] - degree 3, connects to 1 community

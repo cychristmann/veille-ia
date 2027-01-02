@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-05-t4.md"
 type: "concept"
-community: "Andrej Karpathy"
+community: "Veille France 2026-12-23"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Andrej_Karpathy
+  - community/Veille_France_2026-12-23
 ---
 
 # Nengke Technology
@@ -14,4 +14,4 @@ tags:
 - [[Veille Chine 2026-12-05  Recherche, modèles et communautés]] - `references` [EXTRACTED]
 - [[Zu Jun]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Andrej_Karpathy
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-23

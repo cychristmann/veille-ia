@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-25-t3.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-07"
+community: "MiniMax"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-07
+  - community/MiniMax
 ---
 
 # MiniMax
@@ -28,4 +28,4 @@ tags:
 - [[Yan Junjie]] - `conceptually_related_to` [EXTRACTED]
 - [[昇腾异构计算架构 CANN]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-07
+#graphify/concept #graphify/EXTRACTED #community/MiniMax

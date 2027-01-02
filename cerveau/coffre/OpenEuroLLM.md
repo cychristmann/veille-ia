@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-08-t1.md"
 type: "code"
-community: "Datasette"
+community: "YouTube"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Datasette
+  - community/YouTube
 ---
 
 # OpenEuroLLM
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Prelude 9B]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Datasette
+#graphify/code #graphify/EXTRACTED #community/YouTube

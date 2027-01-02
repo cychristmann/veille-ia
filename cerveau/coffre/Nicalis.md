@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-11-23-t4.md"
 type: "concept"
-community: "GPT-6.3 Astra"
+community: "Cryptographie post-quantique"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/GPT-63_Astra
+  - community/Cryptographie_post-quantique
 ---
 
 # Nicalis
@@ -14,4 +14,4 @@ tags:
 - [[The Binding of Isaac]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/GPT-63_Astra
+#graphify/concept #graphify/EXTRACTED #community/Cryptographie_post-quantique

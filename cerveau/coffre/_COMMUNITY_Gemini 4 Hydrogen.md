@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Gemini 4 Hydrogen
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[AI in production at Microsoft Ignite]] - concept - veilles/veille-ia-dev-2026-11-12-t7.md
@@ -15,7 +15,6 @@ members: 24
 - [[Expo Cloud Simulators for AI Coding Agents]] - concept - veilles/veille-ia-dev-2026-11-12-t6.md
 - [[Gemini 4 Hydrogen]] - concept - feuilletons/f-0010.md
 - [[Google Antigravity Orchestrator]] - concept - veilles/veille-ia-dev-2026-11-17-t1.md
-- [[Google Maps]] - concept - feuilletons/f-0010.md
 - [[Granite 4.1]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
 - [[LLMON]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
 - [[LiquidCodec]] - code - veilles/veille-ia-dev-2026-11-13-t5.md
@@ -42,24 +41,24 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Claude Code]]
+- 2 edges to [[_COMMUNITY_Gemini]]
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
 - 2 edges to [[_COMMUNITY_Codex]]
-- 2 edges to [[_COMMUNITY_Gemini_1]]
-- 1 edge to [[_COMMUNITY_Federal AI Agency]]
-- 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Copilot_1]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2027-01-01]]
+- 1 edge to [[_COMMUNITY_Copilot]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-12]]
+- 1 edge to [[_COMMUNITY_METR]]
 - 1 edge to [[_COMMUNITY_DeepMind]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-13  Développements et investissements corporatifs_1]]
+- 1 edge to [[_COMMUNITY_Copilot_1]]
+- 1 edge to [[_COMMUNITY_Google]]
 - 1 edge to [[_COMMUNITY_Veille France 2026-11-17]]
+- 1 edge to [[_COMMUNITY_Amazon]]
 - 1 edge to [[_COMMUNITY_Cursor]]
-- 1 edge to [[_COMMUNITY_Amazon_1]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-26]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-15]]
 - 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-21]]
 
 ## Top bridge nodes
-- [[Gemini 4 Hydrogen]] - degree 16, connects to 8 communities
+- [[Gemini 4 Hydrogen]] - degree 16, connects to 9 communities
 - [[Veille Outils & code 2026-11-13]] - degree 7, connects to 4 communities
 - [[Veille Outils & code 2026-11-12]] - degree 13, connects to 2 communities
 - [[Veille Outils & code 2026-11-13 (T5)]] - degree 5, connects to 2 communities

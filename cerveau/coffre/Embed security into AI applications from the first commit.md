@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-10-t5.md"
 type: "concept"
-community: "Chine"
+community: "Veille Outils & code 2026-12-10 (T5)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Chine
+  - community/Veille_Outils__code_2026-12-10_T5
 ---
 
 # Embed security into AI applications from the first commit
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille Outils & code 2026-12-10 (T5)]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Chine
+#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-10_T5

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-09-t3.md"
 type: "code"
-community: "Alpamayo 2 Edge"
+community: "CVS Health"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Alpamayo_2_Edge
+  - community/CVS_Health
 ---
 
 # Apache Kafka
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[KubeMQ]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Alpamayo_2_Edge
+#graphify/code #graphify/EXTRACTED #community/CVS_Health

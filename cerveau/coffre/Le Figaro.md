@@ -12,6 +12,7 @@ tags:
 
 ## Connections
 - [[Disney]] - `references` [EXTRACTED]
+- [[Donald Trump]] - `cites` [EXTRACTED]
 - [[Dossier OpenAI plaide pour une agence fédérale américaine de gouvernance de l’IA]] - `references` [EXTRACTED]
 - [[Netflix]] - `references` [EXTRACTED]
 - [[Veille France 2026-11-20  IPO et dynamique du marché de l'IA]] - `cites` [EXTRACTED]

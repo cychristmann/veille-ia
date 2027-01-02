@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Veille France 2026-12-31 : Cyber‑sécurité et attaques IA
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[ASUS]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Applications d'astrologie]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Jouets dotés de l'IA]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Ministère sud-coréen des Sciences et des TIC]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Nikkei]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Veille France 2026-12-21]] - document - veilles/veille-ia-fr-2026-12-21-t6.md
-- [[Veolia]] - code - veilles/veille-ia-fr-2026-12-21-t5.md
-- [[Web3]] - concept - veilles/veille-ia-fr-2026-12-21-t5.md
+- [[Cyera]] - concept - veilles/veille-ia-us-2026-12-17-t2.md
+- [[PromptArmor]] - concept - veilles/veille-ia-us-2026-12-17-t2.md
+- [[Veille France 2026-12-31  Cyber‑sécurité et attaques IA]] - document - veilles/veille-ia-fr-2026-12-31-t2.md
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - document - veilles/veille-ia-us-2026-12-17-t2.md
+- [[Wakefield]] - concept - veilles/veille-ia-fr-2026-12-31-t2.md
+- [[glibc]] - concept - veilles/veille-ia-fr-2026-12-31-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +23,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-08]]
-- 1 edge to [[_COMMUNITY_FAA]]
-- 1 edge to [[_COMMUNITY_ASML_2]]
+- 1 edge to [[_COMMUNITY_Jensen Huang]]
 - 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_HaloPSA]]
 
 ## Top bridge nodes
-- [[Veille France 2026-12-21]] - degree 12, connects to 5 communities
-- [[Web3]] - degree 2, connects to 1 community
+- [[Veille France 2026-12-31  Cyber‑sécurité et attaques IA]] - degree 6, connects to 4 communities
+- [[Veille États-Unis 2026-12-17  Sécurité et sûreté de l'IA]] - degree 5, connects to 3 communities

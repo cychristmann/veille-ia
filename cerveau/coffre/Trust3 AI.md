@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-11-t4.md"
 type: "code"
-community: "Veille États-Unis 2026-12-25 : Développements technologiques et modèles d’IA"
+community: "Wuhan University of Science and Technology"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-25__Développements_technologiques_et_modèles_dIA
+  - community/Wuhan_University_of_Science_and_Technology
 ---
 
 # Trust3 AI
 
-#graphify/code #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-25__Développements_technologiques_et_modèles_dIA
+#graphify/code #graphify/EXTRACTED #community/Wuhan_University_of_Science_and_Technology

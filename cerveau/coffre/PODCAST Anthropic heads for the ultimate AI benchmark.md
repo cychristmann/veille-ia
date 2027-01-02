@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-12-t7.md"
 type: "concept"
-community: "Veille France 2026-12-11"
+community: "Veille Chine 2026-12-10 : Chips & Infrastructure"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-11
+  - community/Veille_Chine_2026-12-10__Chips__Infrastructure
 ---
 
 # PODCAST: Anthropic heads for the ultimate AI benchmark
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-11-12]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-10__Chips__Infrastructure

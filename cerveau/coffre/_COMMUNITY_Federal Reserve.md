@@ -55,9 +55,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 1 edge to [[_COMMUNITY_NVIDIA]]
 - 1 edge to [[_COMMUNITY_AI Act]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-30_1]]
+- 1 edge to [[_COMMUNITY_Meta_1]]
 - 1 edge to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Donald Trump]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-18  IA appliquée aux secteurs spécifiques]]
 
 ## Top bridge nodes
 - [[Veille France 2027-01-01  Régulation, gouvernance et incidents liés à l’IA]] - degree 5, connects to 3 communities

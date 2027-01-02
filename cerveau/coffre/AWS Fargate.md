@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-15-t1.md"
 type: "concept"
-community: "Veille Chine 2026-12-26 : Sécurité, Risques et Éthique"
+community: "Deep Insight"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-12-26__Sécurité_Risques_et_Éthique
+  - community/Deep_Insight
 ---
 
 # AWS Fargate
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Deep Insight]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-26__Sécurité_Risques_et_Éthique
+#graphify/concept #graphify/EXTRACTED #community/Deep_Insight

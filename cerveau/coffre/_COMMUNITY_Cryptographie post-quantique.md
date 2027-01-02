@@ -1,25 +1,43 @@
 ---
 type: community
-members: 12
+members: 30
 ---
 
 # Cryptographie post-quantique
 
-**Members:** 12 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Azerbaïdjan]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
-- [[Cryptographie post-quantique]] - concept - feuilletons/f-0067.md
-- [[Failles cryptographiques]] - concept - feuilletons/f-0067.md
-- [[Feuilleton Une IA publique, assistante de santé]] - document - feuilletons/f-0119.md
-- [[Free]] - concept - veilles/veille-ia-fr-2026-12-08-t5.md
-- [[IA et Cybersécurité]] - concept - veilles/veille-ia-fr-2026-12-05-t3.md
-- [[IA publique assistante de santé]] - concept - feuilletons/f-0119.md
-- [[RSA 2048 bits]] - concept - veilles/veille-ia-fr-2026-12-04-t2.md
-- [[Traficom (Finlande)]] - concept - veilles/veille-ia-fr-2026-12-05-t2.md
-- [[Veille Chine 2026-12-29 Sécurité et risques liés à l'IA]] - document - veilles/veille-ia-cn-2026-12-29-t1.md
-- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - document - veilles/veille-ia-fr-2026-12-04-t2.md
-- [[Veille France 2026-12-05  IA et sécurité  cryptographie]] - document - veilles/veille-ia-fr-2026-12-05-t3.md
+- [[AI Medical Advice]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[ANSM]] - concept - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Agent Studio]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Capital Economics]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Centres antipoison]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Collectivités locales]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Danone]] - concept - veilles/veille-ia-fr-2026-11-26-t2.md
+- [[Département du Var]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Elior]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Freedom Holding Corp.]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Friend (startup)]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Libertify]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Marvel Studios]] - concept - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Motherbrain]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Métiers manuels]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Métropole toulonnaise]] - concept - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[New York State Government]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Nicalis]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Rencontres numériques du Pays basque]] - concept - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Samsara]] - concept - veilles/veille-ia-fr-2026-12-18-t3.md
+- [[Spotify]] - concept - veilles/veille-ia-fr-2026-11-22-t1.md
+- [[The Binding of Isaac]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Ubisoft]] - concept - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Vallourec]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
+- [[Veille France 2026-11-23  IA dans la culture et l’éducation]] - document - veilles/veille-ia-fr-2026-11-23-t4.md
+- [[Veille France 2026-11-26]] - document - veilles/veille-ia-fr-2026-11-26-t3.md
+- [[Veille France 2026-11-27  Santé et régulation]] - document - veilles/veille-ia-fr-2026-11-27-t3.md
+- [[Veille France 2026-12-07  Applications sectorielles]] - document - veilles/veille-ia-fr-2026-12-07-t3.md
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - document - veilles/veille-ia-fr-2026-12-24-t4.md
+- [[Worldline]] - concept - veilles/veille-ia-fr-2026-11-21-t2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +47,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_NSA]]
-- 2 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
-- 2 edges to [[_COMMUNITY_ICAID]]
-- 1 edge to [[_COMMUNITY_Amazon Web Services]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
+- 2 edges to [[_COMMUNITY_Google]]
+- 2 edges to [[_COMMUNITY_NVIDIA]]
+- 1 edge to [[_COMMUNITY_Claude]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 1 edge to [[_COMMUNITY_ICAID]]
+- 1 edge to [[_COMMUNITY_Gemini]]
+- 1 edge to [[_COMMUNITY_Mistral]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Baidu]]
+- 1 edge to [[_COMMUNITY_Muse]]
+- 1 edge to [[_COMMUNITY_ARTEX]]
+- 1 edge to [[_COMMUNITY_MiniMax]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-11-12  IA dans le commerce et le divertissement]]
 
 ## Top bridge nodes
-- [[Cryptographie post-quantique]] - degree 9, connects to 4 communities
-- [[Veille France 2026-12-04  Sécurité et cyber‑menaces]] - degree 7, connects to 3 communities
-- [[Failles cryptographiques]] - degree 3, connects to 2 communities
+- [[Veille France 2026-11-26]] - degree 13, connects to 5 communities
+- [[ANSM]] - degree 6, connects to 3 communities
+- [[Veille France 2026-12-24  Culture, médias et divertissement]] - degree 6, connects to 2 communities
+- [[Libertify]] - degree 5, connects to 1 community
+- [[Ubisoft]] - degree 5, connects to 1 community

@@ -1,19 +1,24 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Veille Outils & code 2026-12-31 : Autres articles
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[C3 AI]] - concept - veilles/veille-ia-us-2026-12-02-t3.md
-- [[Discovery Loop]] - concept - veilles/veille-ia-fr-2026-12-02-t3.md
-- [[Jeff Dean]] - code - veilles/veille-ia-us-2026-12-02-t2.md
-- [[Khosla Ventures]] - concept - dossiers/2026-12-06-2.md
-- [[Radical Ventures]] - concept - dossiers/2026-12-06-2.md
-- [[Veille États-Unis 2026-12-02  Financement et investissement]] - document - veilles/veille-ia-us-2026-12-02-t3.md
+- [[American Medical Association (AMA)]] - concept - veilles/veille-ia-us-2026-12-10-t4.md
+- [[FDA]] - concept - veilles/veille-ia-cn-2026-12-24-t1.md
+- [[ThePaper.cn]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - document - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[Veille Chine 2026-12-25 Adoption et cas d'usage IA]] - document - veilles/veille-ia-cn-2026-12-25-t1.md
+- [[Veille États-Unis 2026-12-10  Santé et Médecine]] - document - veilles/veille-ia-us-2026-12-10-t4.md
+- [[京报网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[汽车公社]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[温州新闻网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[至顶网]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
+- [[西藏自治区科学技术厅]] - concept - veilles/veille-ia-cn-2026-11-30-t5.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Google]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-02]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-06  Infrastructure, déploiement et monitoring]]
+- 1 edge to [[_COMMUNITY_ChatGPT]]
+- 1 edge to [[_COMMUNITY_Google]]
+- 1 edge to [[_COMMUNITY_Tencent]]
+- 1 edge to [[_COMMUNITY_Veille Chine 2026-12-01  Adoption et marché de l'IA]]
 
 ## Top bridge nodes
-- [[Discovery Loop]] - degree 7, connects to 3 communities
-- [[Veille États-Unis 2026-12-02  Financement et investissement]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-11-30  Applications sectorielles de l'IA]] - degree 7, connects to 1 community
+- [[Veille États-Unis 2026-12-10  Santé et Médecine]] - degree 3, connects to 1 community
+- [[Veille Chine 2026-12-25 Adoption et cas d'usage IA]] - degree 3, connects to 1 community
+- [[American Medical Association (AMA)]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-22-t1.md"
 type: "concept"
-community: "Veille États-Unis 2026-12-19"
+community: "Veille Chine 2026-12-08"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-12-19
+  - community/Veille_Chine_2026-12-08
 ---
 
 # Tim Sweeney
@@ -14,4 +14,4 @@ tags:
 - [[Epic Games]] - `references` [EXTRACTED]
 - [[Veille France 2026-12-16  IA créative et médias]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-19
+#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-12-08

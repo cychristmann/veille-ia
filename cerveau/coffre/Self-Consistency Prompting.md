@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-31-t1.md"
 type: "concept"
-community: "Self-Consistency Prompting"
+community: "Veille États-Unis 2026-11-26 : Applications industrielles"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Self-Consistency_Prompting
+  - community/Veille_États-Unis_2026-11-26__Applications_industrielles
 ---
 
 # Self-Consistency Prompting
 
-#graphify/concept #graphify/EXTRACTED #community/Self-Consistency_Prompting
+#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-26__Applications_industrielles

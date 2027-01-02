@@ -1,17 +1,17 @@
 ---
 source_file: "dossiers/2026-12-16-2.md"
 type: "concept"
-community: "Apple"
+community: "Skydive"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Apple
+  - community/Skydive
 ---
 
 # macOS
 
 ## Connections
-- [[Apple AI Agent]] - `conceptually_related_to` [EXTRACTED]
+- [[AI agent]] - `conceptually_related_to` [EXTRACTED]
 - [[Skydive]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Apple
+#graphify/concept #graphify/EXTRACTED #community/Skydive

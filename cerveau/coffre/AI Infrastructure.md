@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t4.md"
 type: "concept"
-community: "AI Cybersecurity and Threats"
+community: "Alibaba"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/AI_Cybersecurity_and_Threats
+  - community/Alibaba
 ---
 
 # AI Infrastructure
@@ -21,4 +21,4 @@ tags:
 - [[Veille États-Unis 2026-12-08  Sécurité, éthique et risques]] - `conceptually_related_to` [EXTRACTED]
 - [[Wikimedia Foundation]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/AI_Cybersecurity_and_Threats
+#graphify/concept #graphify/EXTRACTED #community/Alibaba

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-02-t4.md"
 type: "concept"
-community: "Cryptographie post-quantique"
+community: "Sam Altman"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Cryptographie_post-quantique
+  - community/Sam_Altman
 ---
 
 # Tau Voice v2
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Gemini 4 Live]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Cryptographie_post-quantique
+#graphify/concept #graphify/EXTRACTED #community/Sam_Altman

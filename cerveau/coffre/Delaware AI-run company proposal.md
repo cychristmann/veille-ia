@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-08-t6.md"
 type: "concept"
-community: "Veille Chine 2026-11-18 : Autres articles"
+community: "Veille France 2026-12-16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-18__Autres_articles
+  - community/Veille_France_2026-12-16
 ---
 
 # Delaware AI-run company proposal
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Veille États-Unis 2026-12-08]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Chine_2026-11-18__Autres_articles
+#graphify/concept #graphify/EXTRACTED #community/Veille_France_2026-12-16

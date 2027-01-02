@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-26-t4.md"
 type: "document"
-community: "Veille Outils & code 2026-12-26 : Études, benchmarks et coûts"
+community: "Spyro: A Realm Beyond"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-26__Études_benchmarks_et_coûts
+  - community/Spyro_A_Realm_Beyond
 ---
 
 # Veille Outils & code 2026-12-26 : Études, benchmarks et coûts
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[3DGameAgentBench]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-26__Études_benchmarks_et_coûts
+#graphify/document #graphify/EXTRACTED #community/Spyro_A_Realm_Beyond

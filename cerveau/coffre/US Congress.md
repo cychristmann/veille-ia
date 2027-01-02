@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-30-t1.md"
 type: "concept"
-community: "US Congress"
+community: "Claude"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/US_Congress
+  - community/Claude
 ---
 
 # US Congress
@@ -32,4 +32,4 @@ tags:
 - [[Veille États-Unis 2026-12-22  Régulation et législation]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-12-30  Régulation et politique]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/US_Congress
+#graphify/concept #graphify/EXTRACTED #community/Claude

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Context Studio]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
-- [[Starburst]] - concept - veilles/veille-ia-fr-2026-11-28-t3.md
+- [[Post-Validation AI Audit]] - concept - veilles/veille-ia-sec-2026-12-28-t4.md
+- [[Veille Sécurité IA 2026-12-28  Défenses techniques et détection]] - document - veilles/veille-ia-sec-2026-12-28-t4.md
 
 ## Live Query (requires Dataview plugin)
 

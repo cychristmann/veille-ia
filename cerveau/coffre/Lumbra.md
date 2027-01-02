@@ -1,13 +1,13 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-10-t1.md"
 type: "concept"
-community: "Workiva"
+community: "Lumbra"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Workiva
+  - community/Lumbra
 ---
 
 # Lumbra
 
-#graphify/concept #graphify/EXTRACTED #community/Workiva
+#graphify/concept #graphify/EXTRACTED #community/Lumbra

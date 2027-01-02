@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Feuilleton Patrons de l’IA appelés à témoigner]] - document - feuilletons/f-0087.md
+- [[Maryland]] - concept - dossiers/2027-01-02-1.md
 
 ## Live Query (requires Dataview plugin)
 

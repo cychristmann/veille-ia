@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[SES AI]] - concept - veilles/veille-ia-us-2026-12-30-t4.md
+- [[Bitrix24]] - concept - veilles/veille-ia-fr-2026-12-19-t3.md
 
 ## Live Query (requires Dataview plugin)
 

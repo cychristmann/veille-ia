@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-26-t1.md"
 type: "document"
-community: "AI Governance"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Governance
+  - community/Claude_Code
 ---
 
 # Veille États-Unis 2026-12-26 : Gouvernance et régulation
@@ -15,4 +15,4 @@ tags:
 - [[China AI Training Data Policy]] - `references` [EXTRACTED]
 - [[Illinois AI Accountability Laws 2027]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Governance
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

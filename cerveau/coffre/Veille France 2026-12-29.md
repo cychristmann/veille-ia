@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-29-t6.md"
 type: "document"
-community: "Veille France 2026-12-29"
+community: "Veille France 2026-12-30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_France_2026-12-29
+  - community/Veille_France_2026-12-30
 ---
 
 # Veille France 2026-12-29
@@ -23,4 +23,4 @@ tags:
 - [[Tencent Video]] - `references` [EXTRACTED]
 - [[Tipsy Chat]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-29
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-12-30

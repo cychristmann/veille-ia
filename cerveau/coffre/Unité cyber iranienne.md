@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-12-14-1.md"
 type: "concept"
-community: "Veille France 2026-11-16 : Santé, recherche médicale et biomédicale"
+community: "何小鹏"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+  - community/何小鹏
 ---
 
 # Unité cyber iranienne
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Dossier Escalade des cyber-attaques assistées par IA]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Veille_France_2026-11-16__Santé_recherche_médicale_et_biomédicale
+#graphify/concept #graphify/INFERRED #community/何小鹏

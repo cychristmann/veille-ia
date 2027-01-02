@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[Mythic Vanguard]] - concept - veilles/veille-ia-fr-2026-12-27-t4.md
+- [[Software Analyst Cyber Research (SACR)]] - concept - veilles/veille-ia-us-2026-12-09-t3.md
 
 ## Live Query (requires Dataview plugin)
 

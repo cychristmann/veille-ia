@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-30-t2.md"
 type: "concept"
-community: "Projet de loi américain KYC"
+community: "AI-Guided Drug Discovery"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Projet_de_loi_américain_KYC
+  - community/AI-Guided_Drug_Discovery
 ---
 
 # NamuICT
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI-Guided Drug Discovery]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Projet_de_loi_américain_KYC
+#graphify/concept #graphify/EXTRACTED #community/AI-Guided_Drug_Discovery

@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-11-23-t4.md"
 type: "document"
-community: "AI Security"
+community: "Claude Code"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AI_Security
+  - community/Claude_Code
 ---
 
 # Veille États-Unis 2026-11-23 : Sécurité et risques liés à l’IA
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AI Security]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AI_Security
+#graphify/document #graphify/EXTRACTED #community/Claude_Code

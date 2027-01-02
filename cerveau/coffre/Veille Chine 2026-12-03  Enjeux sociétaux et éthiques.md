@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-12-03-t5.md"
 type: "document"
-community: "Surveillance des risques IA"
+community: "Tuhao Yingyuan"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Surveillance_des_risques_IA
+  - community/Tuhao_Yingyuan
 ---
 
 # Veille Chine 2026-12-03 : Enjeux sociétaux et éthiques
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Propriété intellectuelle et IA]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Surveillance_des_risques_IA
+#graphify/document #graphify/EXTRACTED #community/Tuhao_Yingyuan

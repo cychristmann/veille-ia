@@ -39,8 +39,7 @@
       "TechTarget": "https://www.techtarget.com/feeds/news/",
       "Crypto Briefing": "https://cryptobriefing.com/feed/",
       "Superpower Daily": "https://superpowerdaily.com/rss.xml",
-      "PPC Land": "https://ppc.land/rss/",
-      "Futurism": "https://futurism.com/feed"
+      "PPC Land": "https://ppc.land/rss/"
     },
     "cn": {
       "InfoQ.cn": "https://www.infoq.cn/feed",
@@ -573,6 +572,7 @@
   "refusees": [
     "fourweekmba.com",
     "tech-insider.org",
-    "niemanlab.org"
+    "niemanlab.org",
+    "futurism.com"
   ]
 }

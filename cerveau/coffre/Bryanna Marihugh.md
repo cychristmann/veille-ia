@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-23-t3.md"
 type: "concept"
-community: "Veille États-Unis 2026-11-09 (Applications)"
+community: "Bryanna Marihugh"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_États-Unis_2026-11-09_Applications
+  - community/Bryanna_Marihugh
 ---
 
 # Bryanna Marihugh
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Linux 7.5]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_États-Unis_2026-11-09_Applications
+#graphify/concept #graphify/EXTRACTED #community/Bryanna_Marihugh

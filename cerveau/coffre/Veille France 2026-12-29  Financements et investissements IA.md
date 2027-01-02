@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-fr-2026-12-29-t1.md"
 type: "document"
-community: "Veille Chine 2026-11-26"
+community: "MedGemma 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Veille_Chine_2026-11-26
+  - community/MedGemma_2
 ---
 
 # Veille France 2026-12-29 : Financements et investissements IA
@@ -15,4 +15,4 @@ tags:
 - [[Robbyant]] - `references` [EXTRACTED]
 - [[xAI]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-11-26
+#graphify/document #graphify/EXTRACTED #community/MedGemma_2

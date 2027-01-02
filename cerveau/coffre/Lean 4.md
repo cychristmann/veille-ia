@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-21-3.md"
 type: "code"
-community: "Ollama"
+community: "Veille Outils & code 2026-12-16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Ollama
+  - community/Veille_Outils__code_2026-12-16
 ---
 
 # Lean 4
@@ -20,4 +20,4 @@ tags:
 - [[Mathlib]] - `references` [EXTRACTED]
 - [[Riemann Hypothesis]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Ollama
+#graphify/code #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-16

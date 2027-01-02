@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-21-t8.md"
 type: "concept"
-community: "Robbyant"
+community: "ICAID"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Robbyant
+  - community/ICAID
 ---
 
 # Satya Nadella
@@ -18,4 +18,4 @@ tags:
 - [[Veille Outils & code 2026-12-21 (T8)]] - `cites` [EXTRACTED]
 - [[Veille États-Unis 2026-12-21  Sécurité et cybermenaces liées à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Robbyant
+#graphify/concept #graphify/EXTRACTED #community/ICAID

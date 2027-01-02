@@ -1,11 +1,11 @@
 ---
 source_file: "dossiers/2026-11-22-2.md"
 type: "concept"
-community: "Veille Outils & code 2026-12-11"
+community: "Han Won-seok"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Veille_Outils__code_2026-12-11
+  - community/Han_Won-seok
 ---
 
 # Han Won-seok
@@ -15,4 +15,4 @@ tags:
 - [[Suneung Exam]] - `references` [EXTRACTED]
 - [[Veille États-Unis 2026-11-15  Scandale de triche à l'IA]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Veille_Outils__code_2026-12-11
+#graphify/concept #graphify/EXTRACTED #community/Han_Won-seok

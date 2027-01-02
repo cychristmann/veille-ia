@@ -39,25 +39,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_NIST]]
-- 5 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
+- 7 edges to [[_COMMUNITY_NIST]]
+- 6 edges to [[_COMMUNITY_Veille Outils & code 2026-11-22]]
 - 3 edges to [[_COMMUNITY_ICAID]]
-- 3 edges to [[_COMMUNITY_Cryptographie post-quantique]]
+- 3 edges to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
 - 2 edges to [[_COMMUNITY_Claude]]
-- 2 edges to [[_COMMUNITY_Veille États-Unis 2026-12-06]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-20]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-05 (t4)]]
-- 1 edge to [[_COMMUNITY_Veille France 2026-12-31  Cyber‑sécurité et attaques IA_1]]
-- 1 edge to [[_COMMUNITY_Copilot]]
-- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-02]]
-- 1 edge to [[_COMMUNITY_FAA]]
-- 1 edge to [[_COMMUNITY_Dossier  Risque de rupture du chiffrement face aux avancées mathématiques de l’IA]]
-- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-12  Applications et adoption dans l’éducation et la société]]
-- 1 edge to [[_COMMUNITY_ANSSI]]
+- 1 edge to [[_COMMUNITY_Veille Outils & code 2026-12-16]]
+- 1 edge to [[_COMMUNITY_ASML]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-11-22  Autres articles]]
+- 1 edge to [[_COMMUNITY_Veille France 2026-12-08]]
+- 1 edge to [[_COMMUNITY_Chine_1]]
+- 1 edge to [[_COMMUNITY_Sam Altman_2]]
+- 1 edge to [[_COMMUNITY_Dossier Cyberattaques massives assistées par IA]]
+- 1 edge to [[_COMMUNITY_Veille États-Unis 2026-12-02  Autres articles]]
+- 1 edge to [[_COMMUNITY_Trump Administration]]
+- 1 edge to [[_COMMUNITY_Dell]]
+- 1 edge to [[_COMMUNITY_HaloPSA]]
+- 1 edge to [[_COMMUNITY_ANSSI_1]]
 
 ## Top bridge nodes
 - [[NSA]] - degree 35, connects to 10 communities
-- [[CISA]] - degree 9, connects to 4 communities
+- [[CISA]] - degree 10, connects to 5 communities
 - [[Post-Quantum Cryptography]] - degree 9, connects to 4 communities
 - [[Dossier NSA restrictions on AI-powered cryptography]] - degree 4, connects to 2 communities
 - [[Feuilleton AI vulnerabilities in cryptographic algorithms]] - degree 5, connects to 1 community

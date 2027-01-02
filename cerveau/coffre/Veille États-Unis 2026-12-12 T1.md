@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-12-t1.md"
 type: "document"
-community: "Jen Easterly"
+community: "Veille États-Unis 2026-12-09 : Éducation et société"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Jen_Easterly
+  - community/Veille_États-Unis_2026-12-09__Éducation_et_société
 ---
 
 # Veille États-Unis 2026-12-12 T1
@@ -14,4 +14,4 @@ tags:
 - [[Advanced Technology & Digital Security Committee]] - `references` [EXTRACTED]
 - [[Jen Easterly]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Jen_Easterly
+#graphify/document #graphify/EXTRACTED #community/Veille_États-Unis_2026-12-09__Éducation_et_société

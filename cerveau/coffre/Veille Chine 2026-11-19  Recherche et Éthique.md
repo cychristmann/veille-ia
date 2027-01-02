@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-cn-2026-11-19-t4.md"
 type: "document"
-community: "Central South University"
+community: "Veille France 2026-11-29 : Société, éducation et sensibilisation"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Central_South_University
+  - community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation
 ---
 
 # Veille Chine 2026-11-19 : Recherche et Éthique
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Central South University]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Central_South_University
+#graphify/document #graphify/EXTRACTED #community/Veille_France_2026-11-29__Société_éducation_et_sensibilisation

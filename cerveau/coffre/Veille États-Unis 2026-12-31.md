@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-us-2026-12-31-t6.md"
 type: "document"
-community: "Cursor"
+community: "Meta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cursor
+  - community/Meta
 ---
 
 # Veille États-Unis 2026-12-31
@@ -16,4 +16,4 @@ tags:
 - [[HaloPSA Ticket API Abuse]] - `references` [EXTRACTED]
 - [[Rogue AI Incident Response]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cursor
+#graphify/document #graphify/EXTRACTED #community/Meta

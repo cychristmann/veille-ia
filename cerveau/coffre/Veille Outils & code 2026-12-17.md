@@ -1,11 +1,11 @@
 ---
 source_file: "veilles/veille-ia-dev-2026-12-17-t5.md"
 type: "document"
-community: "Datasette Agent"
+community: "Veille Chine 2026-12-18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Datasette_Agent
+  - community/Veille_Chine_2026-12-18
 ---
 
 # Veille Outils & code 2026-12-17
@@ -16,4 +16,4 @@ tags:
 - [[HoloAgent-1]] - `references` [EXTRACTED]
 - [[Pydantic Logfire]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Datasette_Agent
+#graphify/document #graphify/EXTRACTED #community/Veille_Chine_2026-12-18
